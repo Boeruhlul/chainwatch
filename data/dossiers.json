@@ -10929,6 +10929,43 @@
     "github"
    ]
   },
+  "inspectstellar": {
+   "id": "inspectstellar",
+   "name": "Inspect Stellar",
+   "aliases": [
+    "Inspect Stellar"
+   ],
+   "keys": [
+    "n:inspectstellar"
+   ],
+   "firstSeen": "2026-11-28",
+   "lastActivity": "2026-11-28",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-11-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-28",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/atapercnell/stellar-testnet-receipt",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "intainmarketstest": {
    "id": "intainmarketstest",
    "name": "IntainMarketsTest",
