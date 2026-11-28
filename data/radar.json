@@ -9539,6 +9539,18 @@
    "date": "2026-11-28"
   },
   {
+   "key": "chaincontract:qdayaevum:0xa7e10a06d1a333ba7437712833595fb4aebfc288",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AllowanceVault op QDAY Aevum",
+   "url": "https://explorer-test.qday.info/address/0xa7e10a06d1a333ba7437712833595fb4aebfc288",
+   "meta": {
+    "chain": "QDAY Aevum",
+    "addr": "0xa7e10a06d1a333ba7437712833595fb4aebfc288"
+   },
+   "date": "2026-11-28"
+  },
+  {
    "key": "chaincontract:qdayaevum:0xfac8ebb7d8f494618068b7ef86ff9a0767b34209",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10622,6 +10634,7 @@
    "chaincontract:qdayaevum:0x9f59524dd9002e4a96fafdd11c0f1a9a7b5809a5",
    "chaincontract:qdayaevum:0xa27789f1d49640e392294873c0d4577000ee5287",
    "chaincontract:qdayaevum:0xa38a8d54406d417ecfcd884bba12e18079f74418",
+   "chaincontract:qdayaevum:0xa7e10a06d1a333ba7437712833595fb4aebfc288",
    "chaincontract:qdayaevum:0xaeca0beb9ecedbe45dbb2fe74524de31ddf0aa89",
    "chaincontract:qdayaevum:0xc12819acfea15773ce49c001f6f23842cc4480da",
    "chaincontract:qdayaevum:0xc3cd5bef962c78e5f673386f808046e9812e905e",
