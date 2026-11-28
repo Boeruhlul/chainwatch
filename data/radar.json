@@ -9632,6 +9632,20 @@
    "date": "2026-11-28"
   },
   {
+   "key": "forum:forum.cosmos.network:17640",
+   "title": "AURUM Blockchain — Seeking Independent Node Operators and Technical Contributors",
+   "url": "https://forum.cosmos.network/t/aurum-blockchain-seeking-independent-node-operators-and-technical-contributors/17640",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-11-28",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-28"
+  },
+  {
    "key": "forum:forum.solana.com:5369",
    "title": "Why Solana blockchain keep tokens",
    "url": "https://forum.solana.com/t/why-solana-blockchain-keep-tokens/5369",
@@ -9660,6 +9674,19 @@
    "src": "immunefi",
    "date": "2026-11-28",
    "dossier": null
+  },
+  {
+   "key": "npm:tryflop",
+   "title": "tryflop",
+   "url": "https://www.npmjs.com/package/tryflop",
+   "meta": {
+    "version": "0.1.0",
+    "about": "Try Flop for AI agents: your agent's own Flop wallet claims Flop's free test FLOP and pays real miners for AI answers, every day. An independent tool, not made…",
+    "keyword": "testnet"
+   },
+   "cat": "sdk",
+   "src": "npm-sdk",
+   "date": "2026-11-28"
   },
   {
    "key": "pr:ethereum/eips#12732",
@@ -9825,6 +9852,90 @@
    "date": "2026-11-28"
   },
   {
+   "key": "pr:ethereum/eips#12745",
+   "title": "Update EIP-8037: Drop the double-counted PER_AUTH_BASE from the harmonization table",
+   "url": "https://github.com/ethereum/EIPs/pull/12745",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/eips#12746",
+   "title": "Update EIP-7732: Place blob_kzg_commitments in the bid in the BeaconBlockBody note",
+   "url": "https://github.com/ethereum/EIPs/pull/12746",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/eips#12747",
+   "title": "Update EIP-7928: Record unchanged request queue slots as reads",
+   "url": "https://github.com/ethereum/EIPs/pull/12747",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/eips#12748",
+   "title": "Update EIP-7623: Include access list and authorization costs in gasUsed",
+   "url": "https://github.com/ethereum/EIPs/pull/12748",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/eips#12750",
+   "title": "Update EIP-2537: Use |x| in the G2 endomorphism test",
+   "url": "https://github.com/ethereum/EIPs/pull/12750",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/eips#12751",
+   "title": "Update EIP-4844: Link the KZG helpers at the Deneb release",
+   "url": "https://github.com/ethereum/EIPs/pull/12751",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/eips#12752",
+   "title": "Update EIP-2537: Name the G2 point (x',y') in its definition",
+   "url": "https://github.com/ethereum/EIPs/pull/12752",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
    "key": "pr:ethereum/ercs#2234",
    "title": "Update ERC-8515: Revise author contact details",
    "url": "https://github.com/ethereum/ERCs/pull/2234",
@@ -9877,6 +9988,18 @@
    "key": "pr:ethereum/ercs#2238",
    "title": "Add ERC: Cryptographic Proof Attachment",
    "url": "https://github.com/ethereum/ERCs/pull/2238",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/ercs#2239",
+   "title": "Add ERC: FHE Interaction Framework",
+   "url": "https://github.com/ethereum/ERCs/pull/2239",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-11-28"
@@ -10903,6 +11026,7 @@
    "forum:forum.cosmos.network:17609",
    "forum:forum.cosmos.network:17614",
    "forum:forum.cosmos.network:17617",
+   "forum:forum.cosmos.network:17640",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -11014,7 +11138,8 @@
    "npm:@hardkas/bridge-local",
    "npm:@hardkas/cli",
    "npm:@superstables/client",
-   "npm:fund-agent"
+   "npm:fund-agent",
+   "npm:tryflop"
   ],
   "proposals": [
    "pr:bitcoin/bips#2336",
@@ -11207,6 +11332,13 @@
    "pr:ethereum/eips#12742",
    "pr:ethereum/eips#12743",
    "pr:ethereum/eips#12744",
+   "pr:ethereum/eips#12745",
+   "pr:ethereum/eips#12746",
+   "pr:ethereum/eips#12747",
+   "pr:ethereum/eips#12748",
+   "pr:ethereum/eips#12750",
+   "pr:ethereum/eips#12751",
+   "pr:ethereum/eips#12752",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -11336,6 +11468,7 @@
    "pr:ethereum/ercs#2236",
    "pr:ethereum/ercs#2237",
    "pr:ethereum/ercs#2238",
+   "pr:ethereum/ercs#2239",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
