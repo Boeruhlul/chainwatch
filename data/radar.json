@@ -9846,6 +9846,30 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/ercs#2237",
+   "title": "Add ERC: AI Cell Completeness Framework",
+   "url": "https://github.com/ethereum/ERCs/pull/2237",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "pr:ethereum/ercs#2238",
+   "title": "Add ERC: Cryptographic Proof Attachment",
+   "url": "https://github.com/ethereum/ERCs/pull/2238",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-28"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-28"
   }
  ],
  "seen": {
@@ -11295,6 +11319,8 @@
    "pr:ethereum/ercs#2234",
    "pr:ethereum/ercs#2235",
    "pr:ethereum/ercs#2236",
+   "pr:ethereum/ercs#2237",
+   "pr:ethereum/ercs#2238",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
