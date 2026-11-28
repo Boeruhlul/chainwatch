@@ -9618,6 +9618,20 @@
    "date": "2026-11-28"
   },
   {
+   "key": "forum:ethereum-magicians.org:30542",
+   "title": "Draft ERC: FHE Interaction Framework (FHE-IF)",
+   "url": "https://ethereum-magicians.org/t/draft-erc-fhe-interaction-framework-fhe-if/30542",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-11-28",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-28"
+  },
+  {
    "key": "forum:forum.solana.com:5369",
    "title": "Why Solana blockchain keep tokens",
    "url": "https://forum.solana.com/t/why-solana-blockchain-keep-tokens/5369",
@@ -10785,6 +10799,7 @@
    "forum:ethereum-magicians.org:30538",
    "forum:ethereum-magicians.org:30539",
    "forum:ethereum-magicians.org:30541",
+   "forum:ethereum-magicians.org:30542",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
