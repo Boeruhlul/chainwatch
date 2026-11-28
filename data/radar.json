@@ -9515,6 +9515,18 @@
    "date": "2026-11-28"
   },
   {
+   "key": "chaincontract:qdayaevum:0x0cd21e8d5a9307b39f4e05338bcd86301dc6a43e",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "PayrollVaultFactory op QDAY Aevum",
+   "url": "https://explorer-test.qday.info/address/0x0cd21e8d5a9307b39f4e05338bcd86301dc6a43e",
+   "meta": {
+    "chain": "QDAY Aevum",
+    "addr": "0x0cd21e8d5a9307b39f4e05338bcd86301dc6a43e"
+   },
+   "date": "2026-11-28"
+  },
+  {
    "key": "chaincontract:qdayaevum:0x8ad21c204984b915498a98dabcd7a7acc03392bb",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10602,6 +10614,7 @@
    "chaincontract:prana:0xe3e01d327bc2bee7a5754c1e7ff23158e017688e",
    "chaincontract:prana:0xfb5b83ed7f54e5fa45ed528dbe2167bb0b93b1e6",
    "chaincontract:qdayaevum:0x05ccde845230a0e749138452e9460929033eccc3",
+   "chaincontract:qdayaevum:0x0cd21e8d5a9307b39f4e05338bcd86301dc6a43e",
    "chaincontract:qdayaevum:0x0d93a398de615c92b04961dd042471fea4b7eac6",
    "chaincontract:qdayaevum:0x1402465f04cf62fb822f0e4fd0f9cd2be595ad88",
    "chaincontract:qdayaevum:0x15debe3bed0a0bf705b6800d279f038097dc1706",
