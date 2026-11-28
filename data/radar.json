@@ -9578,6 +9578,34 @@
    "date": "2026-11-28"
   },
   {
+   "key": "forum:ethereum-magicians.org:30539",
+   "title": "Draft ERC: AI Cell Completeness Framework (ACCF) - a verifiable, expiring state of AI units across infrastructure, protocol and economic conditions, with rules for how it survives change",
+   "url": "https://ethereum-magicians.org/t/draft-erc-ai-cell-completeness-framework-accf-a-verifiable-expiring-state-of-ai-units-across-infrastructure-protocol-and-economic-conditions-with-rules-for-how-it-survives-change/30539",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-11-28",
+    "posts": 1,
+    "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-28"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30541",
+   "title": "Draft ERC: Cryptographic Proof Attachment Standard",
+   "url": "https://ethereum-magicians.org/t/draft-erc-cryptographic-proof-attachment-standard/30541",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-11-28",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-28"
+  },
+  {
    "key": "forum:forum.solana.com:5369",
    "title": "Why Solana blockchain keep tokens",
    "url": "https://forum.solana.com/t/why-solana-blockchain-keep-tokens/5369",
@@ -10718,6 +10746,8 @@
    "forum:ethereum-magicians.org:30522",
    "forum:ethereum-magicians.org:30525",
    "forum:ethereum-magicians.org:30538",
+   "forum:ethereum-magicians.org:30539",
+   "forum:ethereum-magicians.org:30541",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
