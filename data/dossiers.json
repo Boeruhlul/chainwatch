@@ -28794,8 +28794,8 @@
     "n:verasmartchain"
    ],
    "firstSeen": "2026-11-24",
-   "lastActivity": "2026-11-24",
-   "stage": "testnet",
+   "lastActivity": "2026-11-28",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -28804,6 +28804,10 @@
     {
      "stage": "testnet",
      "date": "2026-11-24"
+    },
+    {
+     "stage": "draait",
+     "date": "2026-11-28"
     }
    ],
    "evidence": [
@@ -28825,6 +28829,24 @@
      "url": "https://github.com/ethereum-lists/chains/pull/9155",
      "testnetName": true,
      "strength": "running"
+    },
+    {
+     "date": "2026-11-28",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0x1fa5d0b3…",
+     "url": "https://testnet-explorer.verachain.cloud/explorer/address/0x1fa5d0b3df16279b28a61689228e5e39022de6f8",
+     "strength": "running"
+    },
+    {
+     "date": "2026-11-28",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0xef461dec…",
+     "url": "https://testnet-explorer.verachain.cloud/explorer/address/0xef461dec119183d1923524291cea3d70738bc7b0",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -28839,12 +28861,27 @@
    "explorer": "https://testnet-explorer.verachain.cloud/explorer",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 83721)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 83721)",
+    "launchpad-kandidaat op de chain"
    ],
    "families": [
-    "register"
+    "register",
+    "onchain"
    ],
-   "liveRpc": "https://testnet-rpc.verachain.cloud"
+   "liveRpc": "https://testnet-rpc.verachain.cloud",
+   "eco": {
+    "dex": [],
+    "launchpad": [
+     {
+      "addr": "0xef461dec119183d1923524291cea3d70738bc7b0",
+      "date": "2026-11-28"
+     },
+     {
+      "addr": "0x1fa5d0b3df16279b28a61689228e5e39022de6f8",
+      "date": "2026-11-28"
+     }
+    ]
+   }
   },
   "verifiable": {
    "id": "verifiable",
