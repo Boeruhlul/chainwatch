@@ -13793,6 +13793,43 @@
     "register"
    ]
   },
+  "metachain": {
+   "id": "metachain",
+   "name": "META CHAIN",
+   "aliases": [
+    "META CHAIN"
+   ],
+   "keys": [
+    "n:metachain"
+   ],
+   "firstSeen": "2026-11-28",
+   "lastActivity": "2026-11-28",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-11-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-28",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/metachain-dev/metachain-sdk-testnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "meth": {
    "id": "meth",
    "name": "meth",
