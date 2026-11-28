@@ -9937,6 +9937,54 @@
     "markt"
    ]
   },
+  "goalchain": {
+   "id": "goalchain",
+   "name": "GOAL Chain",
+   "aliases": [
+    "GOAL Chain"
+   ],
+   "keys": [
+    "d:goalmanager.io",
+    "id:716777",
+    "n:goalchain"
+   ],
+   "firstSeen": "2026-11-28",
+   "lastActivity": "2026-11-28",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-11-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-28",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 716777",
+     "url": "https://github.com/ethereum-lists/chains/pull/9176",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "716777"
+   ],
+   "website": "https://goalmanager.io",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.goalmanager.io",
+    "https://rpc2.goalmanager.io"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "googleclouduniversalledger": {
    "id": "googleclouduniversalledger",
    "name": "Google Cloud Universal Ledger",

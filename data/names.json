@@ -1980,6 +1980,7 @@
   "gnosischain:main",
   "gnosischiado:main",
   "gnosischiado:test",
+  "goalchain:pre",
   "goat:main",
   "goatnetwork:main",
   "gobbl:test",
