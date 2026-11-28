@@ -9,7 +9,9 @@
     "ok": true
   },
   "ct-hostnames": {
-    "ok": true,
+    "ok": false,
+    "error": "crt.sh onbereikbaar — rpc.chain.%: This operation was aborted; rpc.mainnet.%: tijdsbudget op",
+    "failingSince": "2026-11-28T14:05:46.628Z",
     "lastNotifiedAt": "2026-11-23T12:45:50.151Z"
   },
   "blob-submitters": {
