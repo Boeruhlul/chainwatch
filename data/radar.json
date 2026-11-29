@@ -9750,6 +9750,20 @@
    "date": "2026-11-29"
   },
   {
+   "key": "forum:delvingbitcoin.org:3133",
+   "title": "Taprim: Build and analyze custom Taproot spending conditions",
+   "url": "https://delvingbitcoin.org/t/taprim-build-and-analyze-custom-taproot-spending-conditions/3133",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-11-29",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-29"
+  },
+  {
    "key": "pr:bitcoin/bips#2374",
    "title": "BIP373: Clarify signed-for public key in MuSig2 fields",
    "url": "https://github.com/bitcoin/bips/pull/2374",
@@ -10688,6 +10702,7 @@
    "forum:delvingbitcoin.org:3122",
    "forum:delvingbitcoin.org:3123",
    "forum:delvingbitcoin.org:3128",
+   "forum:delvingbitcoin.org:3133",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
