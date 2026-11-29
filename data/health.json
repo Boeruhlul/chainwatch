@@ -41,9 +41,7 @@
     "ok": true
   },
   "hyperlane": {
-    "ok": false,
-    "error": "HTTP 429 voor https://raw.githubusercontent.com/hyperlane-xyz/hyperlane-registry/main/chains/metadata.yaml",
-    "failingSince": "2026-11-29T12:20:55.478Z",
+    "ok": true,
     "lastNotifiedAt": "2026-11-29T12:20:55.478Z"
   },
   "blockscout": {
