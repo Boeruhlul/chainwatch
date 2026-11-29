@@ -2917,6 +2917,54 @@
     "register"
    ]
   },
+  "bilo": {
+   "id": "bilo",
+   "name": "Bilo",
+   "aliases": [
+    "Bilo"
+   ],
+   "keys": [
+    "d:bilo.network",
+    "id:2453",
+    "n:bilo"
+   ],
+   "firstSeen": "2026-11-29",
+   "lastActivity": "2026-11-29",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-11-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 2453",
+     "url": "https://github.com/ethereum-lists/chains/pull/9182",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "2453"
+   ],
+   "website": "https://explorer.bilo.network/#/hakkinda",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.bilo.network"
+   ],
+   "explorer": "https://explorer.bilo.network",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "binance": {
    "id": "binance",
    "name": "Binance",
