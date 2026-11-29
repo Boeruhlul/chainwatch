@@ -21733,6 +21733,45 @@
     "launchpad": []
    }
   },
+  "prasadreddysaethrion": {
+   "id": "prasadreddysaethrion",
+   "name": "prasadreddys/aethrion",
+   "aliases": [
+    "prasadreddys/aethrion"
+   ],
+   "keys": [
+    "gh:prasadreddys"
+   ],
+   "firstSeen": "2026-11-29",
+   "lastActivity": "2026-11-29",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-11-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-29",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/prasadreddys/aethrion",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://aethrion.pages.dev",
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "primium": {
    "id": "primium",
    "name": "Primium",
