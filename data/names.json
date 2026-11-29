@@ -4564,6 +4564,7 @@
   "taoevm:main",
   "taoevm:test",
   "taonetwork:main",
+  "tap:lead",
   "taproot:main",
   "taraxa:main",
   "taraxa:test",

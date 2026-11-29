@@ -27690,6 +27690,43 @@
     "register"
    ]
   },
+  "tap": {
+   "id": "tap",
+   "name": "Tap",
+   "aliases": [
+    "Tap"
+   ],
+   "keys": [
+    "n:tap"
+   ],
+   "firstSeen": "2026-11-29",
+   "lastActivity": "2026-11-29",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-11-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-29",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/angeldev-tech/solana-pmamm-keeper",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "tataserviceblockchain": {
    "id": "tataserviceblockchain",
    "name": "TataService Blockchain",
