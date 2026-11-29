@@ -3563,6 +3563,54 @@
    ],
    "mainnetSince": "2026-10-29"
   },
+  "bloclabs": {
+   "id": "bloclabs",
+   "name": "blocLabs",
+   "aliases": [
+    "blocLabs"
+   ],
+   "keys": [
+    "d:bloclabs.io",
+    "id:202611",
+    "n:bloclabs"
+   ],
+   "firstSeen": "2026-11-29",
+   "lastActivity": "2026-11-29",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-11-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 202611",
+     "url": "https://github.com/ethereum-lists/chains/pull/9178",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "202611"
+   ],
+   "website": "https://bloclabs.io",
+   "architecture": "EVM",
+   "rpc": [
+    "https://testnet.bloclabs.io"
+   ],
+   "explorer": "https://explorer.bloclabs.io",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "bluewolfchain": {
    "id": "bluewolfchain",
    "name": "Bluewolfchain",
