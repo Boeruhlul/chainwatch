@@ -12731,6 +12731,15 @@
    "evidence": [
     {
      "date": "2026-11-29",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0x5c85a43b…",
+     "url": "https://explorer.linklooot.com/address/0x5c85a43b70e5cc4044622c703293dd70d7533f9d",
+     "strength": "running"
+    },
+    {
+     "date": "2026-11-29",
      "source": "ethlists-pr",
      "family": "register",
      "kind": "proposal",
@@ -12759,12 +12768,24 @@
    "explorer": "https://explorer.linklooot.com",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 7011)"
+    "draaiend netwerk aangetoond (ecosystem: DEX (Uniswap v2-fork) 0x5c85a43b…)",
+    "DEX op de chain gevonden"
    ],
    "families": [
+    "onchain",
     "register"
    ],
-   "liveRpc": "https://rpc.linklooot.com"
+   "liveRpc": "https://rpc.linklooot.com",
+   "eco": {
+    "dex": [
+     {
+      "addr": "0x5c85a43b70e5cc4044622c703293dd70d7533f9d",
+      "type": "Uniswap v2-fork",
+      "date": "2026-11-29"
+     }
+    ],
+    "launchpad": []
+   }
   },
   "liquidcollective": {
    "id": "liquidcollective",
