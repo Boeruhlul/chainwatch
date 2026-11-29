@@ -9892,6 +9892,20 @@
    "dossier": null
   },
   {
+   "key": "forum:ethresear.ch:26313",
+   "title": "Unrig: A Prediction Market Protocol That Needs No Liquidity and Can't Be Rigged",
+   "url": "https://ethresear.ch/t/unrig-a-prediction-market-protocol-that-needs-no-liquidity-and-cant-be-rigged/26313",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-11-29",
+    "posts": 3,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-29"
+  },
+  {
    "key": "pr:bitcoin/bips#2374",
    "title": "BIP373: Clarify signed-for public key in MuSig2 fields",
    "url": "https://github.com/bitcoin/bips/pull/2374",
@@ -11089,6 +11103,7 @@
    "forum:ethresear.ch:26300",
    "forum:ethresear.ch:26304",
    "forum:ethresear.ch:26305",
+   "forum:ethresear.ch:26313",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
