@@ -2870,6 +2870,7 @@
   "metal:main",
   "metalblockchain:main",
   "metalcchain:main",
+  "metalethereum:lead",
   "metalinknetwork:main",
   "metall2:main",
   "metall2:test",
