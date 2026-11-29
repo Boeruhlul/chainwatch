@@ -27604,10 +27604,14 @@
    ],
    "firstSeen": "2026-11-29",
    "lastActivity": "2026-11-29",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-11-29"
+    },
+    {
+     "stage": "draait",
      "date": "2026-11-29"
     }
    ],
@@ -27620,6 +27624,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 810161",
      "url": "https://github.com/ethereum-lists/chains/pull/9181",
      "strength": "technical"
+    },
+    {
+     "date": "2026-11-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 810161",
+     "url": "https://github.com/ethereum-lists/chains/pull/9181",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -27632,13 +27645,14 @@
     "https://exploretata.duckdns.org/rpc"
    ],
    "explorer": "https://exploretata.duckdns.org",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 810161)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpctata.duckdns.org/rpc"
   },
   "tatcoin": {
    "id": "tatcoin",
