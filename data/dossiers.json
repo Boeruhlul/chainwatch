@@ -22212,6 +22212,55 @@
    },
    "org": "Ritual (Niraj Pant, Akilesh Potti)"
   },
+  "pyraxforge": {
+   "id": "pyraxforge",
+   "name": "PYRAX Forge",
+   "aliases": [
+    "PYRAX Forge"
+   ],
+   "keys": [
+    "d:pyrax.org",
+    "id:710823",
+    "n:pyraxforge"
+   ],
+   "firstSeen": "2026-11-29",
+   "lastActivity": "2026-11-29",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-11-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 710823",
+     "url": "https://github.com/ethereum-lists/chains/pull/9179",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "710823"
+   ],
+   "website": "https://pyrax.org",
+   "architecture": "EVM",
+   "github": "https://github.com/PYRAX-NETWORK",
+   "rpc": [
+    "https://forge-rpc.pyrax.org"
+   ],
+   "explorer": "https://pyrax-forge.explorer.pyrax.org",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "qdayaevum": {
    "id": "qdayaevum",
    "name": "QDAY Aevum",

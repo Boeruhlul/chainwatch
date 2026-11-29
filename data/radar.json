@@ -9852,6 +9852,18 @@
    "date": "2026-11-29"
   },
   {
+   "key": "chaincontract:giwasepolia:0x752ca93f6f5efc7b9465322d5d167a4aeb96094b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "JebiRouterV2 op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x752ca93f6f5efc7b9465322d5d167a4aeb96094b",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x752ca93f6f5efc7b9465322d5d167a4aeb96094b"
+   },
+   "date": "2026-11-29"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xba800208a813f32bd87211c2b254f5852b0eb0f2",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10143,6 +10155,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/ercs#2247",
+   "title": "Update ERC-8506: claims sharing acceptance evidence",
+   "url": "https://github.com/ethereum/ERCs/pull/2247",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
   }
  ],
  "seen": {
@@ -10402,6 +10426,7 @@
    "chaincontract:giwasepolia:0x73f4b58b8c7be99a8cc065d31ee7bef8a45bd6f7",
    "chaincontract:giwasepolia:0x741e929c7b7c480d04774cbdb5e47a590f626783",
    "chaincontract:giwasepolia:0x7521f9c0981b83f626b68e185ecf8c9f9de416c5",
+   "chaincontract:giwasepolia:0x752ca93f6f5efc7b9465322d5d167a4aeb96094b",
    "chaincontract:giwasepolia:0x7633e670f85164a87db710b8415df79236eca0fb",
    "chaincontract:giwasepolia:0x7635ba27adbc2fb630104ec4feba185fc1c4bf47",
    "chaincontract:giwasepolia:0x7736bb4341491c011087d407d76318f4a581395f",
@@ -11645,6 +11670,7 @@
    "pr:ethereum/ercs#2244",
    "pr:ethereum/ercs#2245",
    "pr:ethereum/ercs#2246",
+   "pr:ethereum/ercs#2247",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
