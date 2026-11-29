@@ -2,9 +2,6 @@
   "github-discovery": {
     "ok": true
   },
-  "funding-rss": {
-    "ok": true
-  },
   "rollup-factory": {
     "ok": true
   },
@@ -44,8 +41,10 @@
     "ok": true
   },
   "hyperlane": {
-    "ok": true,
-    "lastNotifiedAt": "2026-11-20T11:35:31.394Z"
+    "ok": false,
+    "error": "HTTP 429 voor https://raw.githubusercontent.com/hyperlane-xyz/hyperlane-registry/main/chains/metadata.yaml",
+    "failingSince": "2026-11-29T12:20:55.478Z",
+    "lastNotifiedAt": "2026-11-29T12:20:55.478Z"
   },
   "blockscout": {
     "ok": true,
@@ -64,6 +63,9 @@
   "coingecko": {
     "ok": true,
     "lastNotifiedAt": "2026-10-21T13:40:42.834Z"
+  },
+  "funding-rss": {
+    "ok": true
   },
   "research": {
     "ok": true
