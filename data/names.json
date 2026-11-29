@@ -5019,6 +5019,7 @@
   "wirexpay:main",
   "wirexpay:test",
   "wispchainmainnetchainid9926:pre",
+  "withdraw:lead",
   "witness:main",
   "witnesschain:main",
   "wmc:test",

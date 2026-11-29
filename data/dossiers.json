@@ -30050,6 +30050,43 @@
     "onderzoek"
    ]
   },
+  "withdraw": {
+   "id": "withdraw",
+   "name": "Withdraw",
+   "aliases": [
+    "Withdraw"
+   ],
+   "keys": [
+    "n:withdraw"
+   ],
+   "firstSeen": "2026-11-29",
+   "lastActivity": "2026-11-29",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-11-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-29",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/Timi16/pesabridge",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "wortex": {
    "id": "wortex",
    "name": "Wortex",
