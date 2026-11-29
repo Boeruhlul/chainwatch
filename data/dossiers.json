@@ -12704,6 +12704,54 @@
     "onderzoek"
    ]
   },
+  "linklooot": {
+   "id": "linklooot",
+   "name": "LinkLooot",
+   "aliases": [
+    "LinkLooot"
+   ],
+   "keys": [
+    "d:linklooot.com",
+    "id:7011",
+    "n:linklooot"
+   ],
+   "firstSeen": "2026-11-29",
+   "lastActivity": "2026-11-29",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-11-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 7011",
+     "url": "https://github.com/ethereum-lists/chains/pull/9177",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "7011"
+   ],
+   "website": "https://linklooot.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.linklooot.com"
+   ],
+   "explorer": "https://explorer.linklooot.com",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "liquidcollective": {
    "id": "liquidcollective",
    "name": "liquidcollective",
