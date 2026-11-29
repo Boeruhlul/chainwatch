@@ -9748,6 +9748,138 @@
     "addr": "0x10641e7bef6d36ce4edf7779db5334433b0dfd81"
    },
    "date": "2026-11-29"
+  },
+  {
+   "key": "pr:bitcoin/bips#2374",
+   "title": "BIP373: Clarify signed-for public key in MuSig2 fields",
+   "url": "https://github.com/bitcoin/bips/pull/2374",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12761",
+   "title": "Update EIP-198: Divide by GQUADDIVISOR in the RSA example",
+   "url": "https://github.com/ethereum/EIPs/pull/12761",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12762",
+   "title": "Update EIP-150: Cap the gas of every call at all but one 64th",
+   "url": "https://github.com/ethereum/EIPs/pull/12762",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12763",
+   "title": "Update EIP-2384: Fix the offset from the Byzantium bomb delay",
+   "url": "https://github.com/ethereum/EIPs/pull/12763",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12764",
+   "title": "Update EIP-2200: Point the proof's states to EIP-1283",
+   "url": "https://github.com/ethereum/EIPs/pull/12764",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12765",
+   "title": "Update EIP-197: Count pairs, not points, in the gas cost",
+   "url": "https://github.com/ethereum/EIPs/pull/12765",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12766",
+   "title": "Update EIP-197: Accept the point at infinity in the G_2 order check",
+   "url": "https://github.com/ethereum/EIPs/pull/12766",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12767",
+   "title": "Update EIP-2929: Warm the CREATE address only after the sender checks",
+   "url": "https://github.com/ethereum/EIPs/pull/12767",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12768",
+   "title": "Update EIP-2929: Use the cold account cost in the witness time estimate",
+   "url": "https://github.com/ethereum/EIPs/pull/12768",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12769",
+   "title": "Update EIP-2929: Fix the name of accessed_addresses",
+   "url": "https://github.com/ethereum/EIPs/pull/12769",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12770",
+   "title": "Update EIP-2565: Fix the name of GQUADDIVISOR",
+   "url": "https://github.com/ethereum/EIPs/pull/12770",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
   }
  ],
  "seen": {
@@ -10919,6 +11051,7 @@
    "pr:bitcoin/bips#2371",
    "pr:bitcoin/bips#2372",
    "pr:bitcoin/bips#2373",
+   "pr:bitcoin/bips#2374",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -11091,6 +11224,16 @@
    "pr:ethereum/eips#12758",
    "pr:ethereum/eips#12759",
    "pr:ethereum/eips#12760",
+   "pr:ethereum/eips#12761",
+   "pr:ethereum/eips#12762",
+   "pr:ethereum/eips#12763",
+   "pr:ethereum/eips#12764",
+   "pr:ethereum/eips#12765",
+   "pr:ethereum/eips#12766",
+   "pr:ethereum/eips#12767",
+   "pr:ethereum/eips#12768",
+   "pr:ethereum/eips#12769",
+   "pr:ethereum/eips#12770",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
