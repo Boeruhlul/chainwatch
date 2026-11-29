@@ -10181,6 +10181,18 @@
    "date": "2026-11-29"
   },
   {
+   "key": "pr:ethereum/eips#12773",
+   "title": "Update EIP-8425: support BIP-32 seed recovery",
+   "url": "https://github.com/ethereum/EIPs/pull/12773",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
    "key": "pr:ethereum/ercs#2242",
    "title": "Add ERC: Serial-Numbered Fungible Tokens",
    "url": "https://github.com/ethereum/ERCs/pull/2242",
@@ -11624,6 +11636,7 @@
    "pr:ethereum/eips#12770",
    "pr:ethereum/eips#12771",
    "pr:ethereum/eips#12772",
+   "pr:ethereum/eips#12773",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
