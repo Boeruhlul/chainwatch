@@ -10395,7 +10395,7 @@
     "n:hskchain"
    ],
    "firstSeen": "2026-10-16",
-   "lastActivity": "2026-11-23",
+   "lastActivity": "2026-11-29",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -10423,6 +10423,15 @@
      "url": "https://www.plataformamedia.com/en/2026/11/18/hsk-chain-and-base-collaborate-to-connect-asias-premier-onchain-asset-with-global-liquidity/",
      "stage": "mainnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-11-29",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/briantrivo/payguard-x402",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -10432,11 +10441,12 @@
    "mainnetSince": "2026-10-16",
    "confidence": "B",
    "reasons": [
-    "2 onafhankelijke bronfamilies: markt, onderzoek"
+    "3 onafhankelijke bronfamilies: markt, onderzoek, github"
    ],
    "families": [
     "markt",
-    "onderzoek"
+    "onderzoek",
+    "github"
    ],
    "research": {
     "confidence": "C",

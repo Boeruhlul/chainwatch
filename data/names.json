@@ -2077,6 +2077,7 @@
   "hashfire:main",
   "hashi:research",
   "hashkey:main",
+  "hashkeychain:lead",
   "hashkeychain:main",
   "hashkeychain:test",
   "hashkeychaintestnetdiscard:test",
