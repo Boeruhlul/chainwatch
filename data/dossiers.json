@@ -22225,10 +22225,14 @@
    ],
    "firstSeen": "2026-11-29",
    "lastActivity": "2026-11-29",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-11-29"
+    },
+    {
+     "stage": "draait",
      "date": "2026-11-29"
     }
    ],
@@ -22241,6 +22245,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 710823",
      "url": "https://github.com/ethereum-lists/chains/pull/9179",
      "strength": "technical"
+    },
+    {
+     "date": "2026-11-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 710823",
+     "url": "https://github.com/ethereum-lists/chains/pull/9179",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -22253,13 +22266,14 @@
     "https://forge-rpc.pyrax.org"
    ],
    "explorer": "https://pyrax-forge.explorer.pyrax.org",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 710823)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://forge-rpc.pyrax.org"
   },
   "qdayaevum": {
    "id": "qdayaevum",
