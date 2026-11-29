@@ -10000,6 +10000,20 @@
    "dossier": null
   },
   {
+   "key": "forum:ethereum-magicians.org:30552",
+   "title": "RPC Standards #39, November 30, 2026",
+   "url": "https://ethereum-magicians.org/t/rpc-standards-39-november-30-2026/30552",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-11-29",
+    "posts": 1,
+    "views": 18
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-29"
+  },
+  {
    "key": "forum:ethresear.ch:26313",
    "title": "Unrig: A Prediction Market Protocol That Needs No Liquidity and Can't Be Rigged",
    "url": "https://ethresear.ch/t/unrig-a-prediction-market-protocol-that-needs-no-liquidity-and-cant-be-rigged/26313",
@@ -11198,6 +11212,7 @@
    "forum:ethereum-magicians.org:30539",
    "forum:ethereum-magicians.org:30541",
    "forum:ethereum-magicians.org:30542",
+   "forum:ethereum-magicians.org:30552",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
