@@ -9997,6 +9997,90 @@
    "src": "proposals",
    "date": "2026-11-29",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#12771",
+   "title": "Update EIP-8252: retain the last finalized block's post-state",
+   "url": "https://github.com/ethereum/EIPs/pull/12771",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/eips#12772",
+   "title": "Update EIP-1193: Fix CloseEvent status code links",
+   "url": "https://github.com/ethereum/EIPs/pull/12772",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/ercs#2242",
+   "title": "Add ERC: Serial-Numbered Fungible Tokens",
+   "url": "https://github.com/ethereum/ERCs/pull/2242",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/ercs#2243",
+   "title": "Update ERC-8447: per-swarm agent declarations and final evidence deadlines",
+   "url": "https://github.com/ethereum/ERCs/pull/2243",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/ercs#2244",
+   "title": "Update ERC-5573: Fix inconsistent action names in the example description",
+   "url": "https://github.com/ethereum/ERCs/pull/2244",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/ercs#2245",
+   "title": "Update ERC-8471: resolution interval in every round, cold-state expiry read",
+   "url": "https://github.com/ethereum/ERCs/pull/2245",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
+  },
+  {
+   "key": "pr:ethereum/ercs#2246",
+   "title": "Update ERC-8447: initiator-role and succession checks in the reference registry",
+   "url": "https://github.com/ethereum/ERCs/pull/2246",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-29"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-29"
   }
  ],
  "seen": {
@@ -11355,6 +11439,8 @@
    "pr:ethereum/eips#12768",
    "pr:ethereum/eips#12769",
    "pr:ethereum/eips#12770",
+   "pr:ethereum/eips#12771",
+   "pr:ethereum/eips#12772",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -11487,6 +11573,11 @@
    "pr:ethereum/ercs#2239",
    "pr:ethereum/ercs#2240",
    "pr:ethereum/ercs#2241",
+   "pr:ethereum/ercs#2242",
+   "pr:ethereum/ercs#2243",
+   "pr:ethereum/ercs#2244",
+   "pr:ethereum/ercs#2245",
+   "pr:ethereum/ercs#2246",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
