@@ -10322,6 +10322,20 @@
    "date": "2026-11-30"
   },
   {
+   "key": "forum:ethereum-magicians.org:30560",
+   "title": "All Core Devs - Testing (ACDT) #106, December 7, 2026",
+   "url": "https://ethereum-magicians.org/t/all-core-devs-testing-acdt-106-december-7-2026/30560",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-11-30",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-30"
+  },
+  {
    "key": "forum:ethresear.ch:26314",
    "title": "Should we account for the extractor-caused security loss?",
    "url": "https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314",
@@ -10330,6 +10344,20 @@
     "created": "2026-11-30",
     "posts": 1,
     "views": 13
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26315",
+   "title": "Exploring grouping storage slots in the database layer",
+   "url": "https://ethresear.ch/t/exploring-grouping-storage-slots-in-the-database-layer/26315",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-11-30",
+    "posts": 1,
+    "views": 11
    },
    "cat": "techniek",
    "src": "forums",
@@ -11413,6 +11441,7 @@
    "forum:ethereum-magicians.org:30552",
    "forum:ethereum-magicians.org:30554",
    "forum:ethereum-magicians.org:30557",
+   "forum:ethereum-magicians.org:30560",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -11461,6 +11490,7 @@
    "forum:ethresear.ch:26305",
    "forum:ethresear.ch:26313",
    "forum:ethresear.ch:26314",
+   "forum:ethresear.ch:26315",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
