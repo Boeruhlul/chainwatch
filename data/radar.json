@@ -10282,6 +10282,18 @@
    "date": "2026-11-30"
   },
   {
+   "key": "chaincontract:qdayaevum:0x53cc03faeb7fc370919762399828fbcc2412a347",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AgentPassVault op QDAY Aevum",
+   "url": "https://explorer-test.qday.info/address/0x53cc03faeb7fc370919762399828fbcc2412a347",
+   "meta": {
+    "chain": "QDAY Aevum",
+    "addr": "0x53cc03faeb7fc370919762399828fbcc2412a347"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30554",
    "title": "EIP-####: SSZ Keccak Merkleization",
    "url": "https://ethereum-magicians.org/t/eip-ssz-keccak-merkleization/30554",
@@ -11077,6 +11089,7 @@
    "chaincontract:qdayaevum:0x4122869db62e124ecdc5a958ace83059f8818cbd",
    "chaincontract:qdayaevum:0x4c27c984af03a71e89362683940f9d054d5d14c9",
    "chaincontract:qdayaevum:0x4cd19a15a37dc241938b9b0bee67e007556554ce",
+   "chaincontract:qdayaevum:0x53cc03faeb7fc370919762399828fbcc2412a347",
    "chaincontract:qdayaevum:0x624c478779ccc80299baa2a22833bab88e18198e",
    "chaincontract:qdayaevum:0x66687369d9c683aaaadae98b747b63ee7e0662e3",
    "chaincontract:qdayaevum:0x6ad5470827e371edcb0344bb5ea88333fecb9bf6",
