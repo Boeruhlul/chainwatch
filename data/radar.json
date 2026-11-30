@@ -10067,6 +10067,18 @@
    "date": "2026-11-30"
   },
   {
+   "key": "chaincontract:giwasepolia:0x65dc67f34cf7538571fc8cc564d57f1567597148",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "CurveSale op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x65dc67f34cf7538571fc8cc564d57f1567597148",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x65dc67f34cf7538571fc8cc564d57f1567597148"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x6d81cb59ea653db46915e38da26f473df4678efa",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10599,6 +10611,7 @@
    "chaincontract:giwasepolia:0x658c298554f2c4e78e1ad6b7333994df56faba1f",
    "chaincontract:giwasepolia:0x6591b7c12c736b9cf49949b44188730660e18cd0",
    "chaincontract:giwasepolia:0x65a5c1fd2b55189745b4dd1605c5c0793ac19460",
+   "chaincontract:giwasepolia:0x65dc67f34cf7538571fc8cc564d57f1567597148",
    "chaincontract:giwasepolia:0x66a31a0b0762f6a1426b968733703f38a918bb56",
    "chaincontract:giwasepolia:0x6711c0a2afd06bc979b1db1da4af65dccb930fd8",
    "chaincontract:giwasepolia:0x67229c8bb4d6847d516a5d0b0ed2c6e07fb0535f",
