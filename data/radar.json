@@ -10418,6 +10418,20 @@
    "date": "2026-11-30"
   },
   {
+   "key": "forum:forum.cosmos.network:17664",
+   "title": "[Proposal] [DRAFT] Update the blocks_per_year Parameter (Tokenomics workstream, 1 of 4)",
+   "url": "https://forum.cosmos.network/t/proposal-draft-update-the-blocks-per-year-parameter-tokenomics-workstream-1-of-4/17664",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-11-30",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-30"
+  },
+  {
    "key": "pr:bitcoin/bips#2375",
    "title": "scripts: reject unterminated BIP preambles",
    "url": "https://github.com/bitcoin/bips/pull/2375",
@@ -10466,9 +10480,81 @@
    "date": "2026-11-30"
   },
   {
+   "key": "pr:ethereum/eips#12777",
+   "title": "Update EIP-7495: Move to Last Call",
+   "url": "https://github.com/ethereum/EIPs/pull/12777",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/eips#12778",
+   "title": "Update EIP-7916: Move to Last Call",
+   "url": "https://github.com/ethereum/EIPs/pull/12778",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/eips#12779",
+   "title": "Update EIP-7773: Move to Last Call",
+   "url": "https://github.com/ethereum/EIPs/pull/12779",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/eips#12780",
+   "title": "Update EIP-7688: Move to Last Call",
+   "url": "https://github.com/ethereum/EIPs/pull/12780",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/eips#12781",
+   "title": "Update EIP-7773: Add Hoodi timestamp",
+   "url": "https://github.com/ethereum/EIPs/pull/12781",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
    "key": "pr:ethereum/ercs#2248",
    "title": "Update ERC-8419: link ERC-8338/8414; add the two-layer result-domain test case",
    "url": "https://github.com/ethereum/ERCs/pull/2248",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/ercs#2249",
+   "title": "Update ERC-8468: a withdrawn suspension returns the record to its adopter",
+   "url": "https://github.com/ethereum/ERCs/pull/2249",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-11-30"
@@ -11579,6 +11665,7 @@
    "forum:forum.cosmos.network:17640",
    "forum:forum.cosmos.network:17656",
    "forum:forum.cosmos.network:17663",
+   "forum:forum.cosmos.network:17664",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -11917,6 +12004,11 @@
    "pr:ethereum/eips#12774",
    "pr:ethereum/eips#12775",
    "pr:ethereum/eips#12776",
+   "pr:ethereum/eips#12777",
+   "pr:ethereum/eips#12778",
+   "pr:ethereum/eips#12779",
+   "pr:ethereum/eips#12780",
+   "pr:ethereum/eips#12781",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -12056,6 +12148,7 @@
    "pr:ethereum/ercs#2246",
    "pr:ethereum/ercs#2247",
    "pr:ethereum/ercs#2248",
+   "pr:ethereum/ercs#2249",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
