@@ -10665,7 +10665,7 @@
     "n:hskchain"
    ],
    "firstSeen": "2026-10-16",
-   "lastActivity": "2026-11-29",
+   "lastActivity": "2026-11-30",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -10701,6 +10701,15 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/briantrivo/payguard-x402",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/vi5hnuraj/Basis",
      "strength": "technical"
     }
    ],
