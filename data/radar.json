@@ -10210,6 +10210,48 @@
    "date": "2026-11-30"
   },
   {
+   "key": "forum:ethereum-magicians.org:30554",
+   "title": "EIP-####: SSZ Keccak Merkleization",
+   "url": "https://ethereum-magicians.org/t/eip-ssz-keccak-merkleization/30554",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-11-30",
+    "posts": 1,
+    "views": 16
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26314",
+   "title": "Should we account for the extractor-caused security loss?",
+   "url": "https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-11-30",
+    "posts": 1,
+    "views": 13
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17656",
+   "title": "CAM-Cosmos Asset Mining: A New Case for Atom",
+   "url": "https://forum.cosmos.network/t/cam-cosmos-asset-mining-a-new-case-for-atom/17656",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-11-30",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-30"
+  },
+  {
    "key": "pr:bitcoin/bips#2375",
    "title": "scripts: reject unterminated BIP preambles",
    "url": "https://github.com/bitcoin/bips/pull/2375",
@@ -11190,6 +11232,7 @@
    "forum:ethereum-magicians.org:30541",
    "forum:ethereum-magicians.org:30542",
    "forum:ethereum-magicians.org:30552",
+   "forum:ethereum-magicians.org:30554",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -11237,6 +11280,7 @@
    "forum:ethresear.ch:26304",
    "forum:ethresear.ch:26305",
    "forum:ethresear.ch:26313",
+   "forum:ethresear.ch:26314",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -11295,6 +11339,7 @@
    "forum:forum.cosmos.network:17614",
    "forum:forum.cosmos.network:17617",
    "forum:forum.cosmos.network:17640",
+   "forum:forum.cosmos.network:17656",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
