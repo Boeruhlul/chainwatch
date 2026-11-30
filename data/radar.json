@@ -9993,6 +9993,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0x0483bac2fe3ed354c900d46b4467a00b5ba09822",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "HodlerMissionBridge op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x0483bac2fe3ed354c900d46b4467a00b5ba09822",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x0483bac2fe3ed354c900d46b4467a00b5ba09822"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x16f3d468685bbf4e081769fdb3c2620ed228723e",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10210,6 +10222,7 @@
    "chaincontract:giwasepolia:0x025bcc44f70df0e65391db3d6774028a4de36447",
    "chaincontract:giwasepolia:0x0284129aa76e4b5b55518c722afa5936d446d24e",
    "chaincontract:giwasepolia:0x02ceb93591449af9635d5cabb501054d41b42021",
+   "chaincontract:giwasepolia:0x0483bac2fe3ed354c900d46b4467a00b5ba09822",
    "chaincontract:giwasepolia:0x05b250e9a81c5eb2ad481fb7ace5e084017126f8",
    "chaincontract:giwasepolia:0x0654670ed51d87c9c3c36f727d158f4bfe4d0c96",
    "chaincontract:giwasepolia:0x06b9f0bc04154cc4a5493aea3af1ac61156b9de4",
