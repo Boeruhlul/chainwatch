@@ -10011,6 +10011,18 @@
    "date": "2026-11-30"
   },
   {
+   "key": "chaincontract:giwasepolia:0xb5d414c91dca86c31af332ae5c855731383511ab",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AlphaPactAlgorithmMarket op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xb5d414c91dca86c31af332ae5c855731383511ab",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xb5d414c91dca86c31af332ae5c855731383511ab"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xcf31bfddf7fe77ed62d239a06a4fef8ab81440d8",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10410,6 +10422,7 @@
    "chaincontract:giwasepolia:0xb3fc80ba1b02588846f5cb4ae180ce493f668611",
    "chaincontract:giwasepolia:0xb4053e58f17db86e2820a99bad10a3f4964d8f34",
    "chaincontract:giwasepolia:0xb4156225e9c81ce07da46db2b7e463cb3d424d5b",
+   "chaincontract:giwasepolia:0xb5d414c91dca86c31af332ae5c855731383511ab",
    "chaincontract:giwasepolia:0xb66be2ab74d1e9af56061f4d3857ee9586bd045c",
    "chaincontract:giwasepolia:0xb687b4711b163bc4c6f447a514cf6cc0dafbda56",
    "chaincontract:giwasepolia:0xb6cc4cc0f787d964e68b07b6520e396d68b2fecc",
