@@ -24421,6 +24421,43 @@
     "github"
    ]
   },
+  "redealeo": {
+   "id": "redealeo",
+   "name": "Rede Aleo",
+   "aliases": [
+    "Rede Aleo"
+   ],
+   "keys": [
+    "n:redealeo"
+   ],
+   "firstSeen": "2026-11-30",
+   "lastActivity": "2026-11-30",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-11-30"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-30",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/Jparadoxo6570/j-paradoxo-pdx",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "regulatedlayerone": {
    "id": "regulatedlayerone",
    "name": "Regulated Layer One",
