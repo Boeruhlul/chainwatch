@@ -10294,6 +10294,18 @@
    "date": "2026-11-30"
   },
   {
+   "key": "chaincontract:qdayaevum:0x9ff69e75ce02389d25337cc97d49acc15b982ce3",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "TachFactory op QDAY Aevum",
+   "url": "https://explorer-test.qday.info/address/0x9ff69e75ce02389d25337cc97d49acc15b982ce3",
+   "meta": {
+    "chain": "QDAY Aevum",
+    "addr": "0x9ff69e75ce02389d25337cc97d49acc15b982ce3"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "chaincontract:qdayaevum:0xb3fadd8979daa3bbe434cedb8aace8a104d668ea",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10302,6 +10314,18 @@
    "meta": {
     "chain": "QDAY Aevum",
     "addr": "0xb3fadd8979daa3bbe434cedb8aace8a104d668ea"
+   },
+   "date": "2026-11-30"
+  },
+  {
+   "key": "chaincontract:qdayaevum:0xcec46bb0d4a380955d451dbcb3412887924c6ebf",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SessionVault op QDAY Aevum",
+   "url": "https://explorer-test.qday.info/address/0xcec46bb0d4a380955d451dbcb3412887924c6ebf",
+   "meta": {
+    "chain": "QDAY Aevum",
+    "addr": "0xcec46bb0d4a380955d451dbcb3412887924c6ebf"
    },
    "date": "2026-11-30"
   },
@@ -11244,6 +11268,7 @@
    "chaincontract:qdayaevum:0x9ce6f91fcd725a4f54083469fbe170ae1930ce41",
    "chaincontract:qdayaevum:0x9d2cf5776359fd502a1a09862d8ef03f41446442",
    "chaincontract:qdayaevum:0x9f59524dd9002e4a96fafdd11c0f1a9a7b5809a5",
+   "chaincontract:qdayaevum:0x9ff69e75ce02389d25337cc97d49acc15b982ce3",
    "chaincontract:qdayaevum:0xa27789f1d49640e392294873c0d4577000ee5287",
    "chaincontract:qdayaevum:0xa38a8d54406d417ecfcd884bba12e18079f74418",
    "chaincontract:qdayaevum:0xa7e10a06d1a333ba7437712833595fb4aebfc288",
@@ -11253,6 +11278,7 @@
    "chaincontract:qdayaevum:0xc3cd5bef962c78e5f673386f808046e9812e905e",
    "chaincontract:qdayaevum:0xc81c215c64a5145067f56dd461cb058f05a7c898",
    "chaincontract:qdayaevum:0xca1f3bfdfc4004eef19111b8d4d2e420744198ce",
+   "chaincontract:qdayaevum:0xcec46bb0d4a380955d451dbcb3412887924c6ebf",
    "chaincontract:qdayaevum:0xd17e08cd03b074a9f2e1f6a69ccd239fa7c24e2e",
    "chaincontract:qdayaevum:0xd3da6b00a525f7093557d3ba0feebeec00099df5",
    "chaincontract:qdayaevum:0xd408b2f3354beabcedd8490c46fa5e8acd7ae782",
