@@ -10264,6 +10264,20 @@
    "date": "2026-11-30"
   },
   {
+   "key": "forum:forum.cosmos.network:17663",
+   "title": "Gaia v29.2.0 Software Upgrade (Expedited)",
+   "url": "https://forum.cosmos.network/t/gaia-v29-2-0-software-upgrade-expedited/17663",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-11-30",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-30"
+  },
+  {
    "key": "pr:bitcoin/bips#2375",
    "title": "scripts: reject unterminated BIP preambles",
    "url": "https://github.com/bitcoin/bips/pull/2375",
@@ -10279,6 +10293,18 @@
    "key": "pr:ethereum/eips#12774",
    "title": "Add EIP: SSZ Keccak Merkleization",
    "url": "https://github.com/ethereum/EIPs/pull/12774",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/eips#12775",
+   "title": "Update EIP-8141: Tighten static chain ID and fee-product bounds",
+   "url": "https://github.com/ethereum/EIPs/pull/12775",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-11-30"
@@ -11353,6 +11379,7 @@
    "forum:forum.cosmos.network:17617",
    "forum:forum.cosmos.network:17640",
    "forum:forum.cosmos.network:17656",
+   "forum:forum.cosmos.network:17663",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -11689,6 +11716,7 @@
    "pr:ethereum/eips#12772",
    "pr:ethereum/eips#12773",
    "pr:ethereum/eips#12774",
+   "pr:ethereum/eips#12775",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
