@@ -7288,6 +7288,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 199714",
      "url": "https://github.com/ethereum-lists/chains/pull/9185",
      "strength": "technical"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 199714",
+     "url": "https://github.com/ethereum-lists/chains/pull/9185",
+     "strength": "running"
     }
    ],
    "chainIds": [
