@@ -10185,6 +10185,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0xda71ee4cfcb30af796a5334c1efa202acac92b84",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "ALMMBinPoolFeeCarry op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xda71ee4cfcb30af796a5334c1efa202acac92b84",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xda71ee4cfcb30af796a5334c1efa202acac92b84"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xe737946f8b0381d8a6f3eb3a3b82b5822050cbeb",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10748,6 +10760,7 @@
    "chaincontract:giwasepolia:0xd78a76e0eccbc838b9a96df9dac9942c8d2bb263",
    "chaincontract:giwasepolia:0xd87e1361bd82e972cc469f49ca2e5fc24bbcdd6b",
    "chaincontract:giwasepolia:0xda23ddaf30d5945b3c4850eaf800d65f44048b80",
+   "chaincontract:giwasepolia:0xda71ee4cfcb30af796a5334c1efa202acac92b84",
    "chaincontract:giwasepolia:0xdae5f89335e84e8dc51d857f20f17cc93e80c17b",
    "chaincontract:giwasepolia:0xdae7c1b694f9a044619f5d48286f808dda8c4107",
    "chaincontract:giwasepolia:0xdbd241cb3b218b613554d58edcc4984e873c1d22",
