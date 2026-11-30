@@ -21772,6 +21772,44 @@
     "github"
    ]
   },
+  "primemateriacommonsprimeforge": {
+   "id": "primemateriacommonsprimeforge",
+   "name": "PrimeMateriaCommons/prime-forge",
+   "aliases": [
+    "PrimeMateriaCommons/prime-forge"
+   ],
+   "keys": [
+    "gh:primemateriacommons"
+   ],
+   "firstSeen": "2026-11-30",
+   "lastActivity": "2026-11-30",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-11-30"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-30",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/PrimeMateriaCommons/prime-forge",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "primium": {
    "id": "primium",
    "name": "Primium",
