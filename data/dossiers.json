@@ -11411,6 +11411,44 @@
     "github"
    ]
   },
+  "kamikazechasercel2node": {
+   "id": "kamikazechasercel2node",
+   "name": "kamikazechaser/cel2-node",
+   "aliases": [
+    "kamikazechaser/cel2-node"
+   ],
+   "keys": [
+    "gh:kamikazechaser"
+   ],
+   "firstSeen": "2026-11-30",
+   "lastActivity": "2026-11-30",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-11-30"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-11-30",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/kamikazechaser/cel2-node",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis, OP rollup-config",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "kaspa": {
    "id": "kaspa",
    "name": "Kaspa",
