@@ -10294,6 +10294,18 @@
    "date": "2026-11-30"
   },
   {
+   "key": "chaincontract:qdayaevum:0xb3fadd8979daa3bbe434cedb8aace8a104d668ea",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AheadPool op QDAY Aevum",
+   "url": "https://explorer-test.qday.info/address/0xb3fadd8979daa3bbe434cedb8aace8a104d668ea",
+   "meta": {
+    "chain": "QDAY Aevum",
+    "addr": "0xb3fadd8979daa3bbe434cedb8aace8a104d668ea"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3139",
    "title": "Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
    "url": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139",
@@ -11150,6 +11162,7 @@
    "chaincontract:qdayaevum:0xa38a8d54406d417ecfcd884bba12e18079f74418",
    "chaincontract:qdayaevum:0xa7e10a06d1a333ba7437712833595fb4aebfc288",
    "chaincontract:qdayaevum:0xaeca0beb9ecedbe45dbb2fe74524de31ddf0aa89",
+   "chaincontract:qdayaevum:0xb3fadd8979daa3bbe434cedb8aace8a104d668ea",
    "chaincontract:qdayaevum:0xc12819acfea15773ce49c001f6f23842cc4480da",
    "chaincontract:qdayaevum:0xc3cd5bef962c78e5f673386f808046e9812e905e",
    "chaincontract:qdayaevum:0xc81c215c64a5145067f56dd461cb058f05a7c898",
