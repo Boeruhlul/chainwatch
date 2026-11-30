@@ -9962,6 +9962,18 @@
    "date": "2026-11-29"
   },
   {
+   "key": "chaincontract:giwasepolia:0x16f3d468685bbf4e081769fdb3c2620ed228723e",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BridgeFacet op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x16f3d468685bbf4e081769fdb3c2620ed228723e",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x16f3d468685bbf4e081769fdb3c2620ed228723e"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x39906c81dfcdf316ad6a10798c061aacf04ba94d",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10006,6 +10018,18 @@
    "meta": {
     "chain": "GIWA Sepolia",
     "addr": "0xa08bb0f9883aaf5ef9bef78a2dec2b487d0472dd"
+   },
+   "date": "2026-11-30"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0xa8497a5a09a9ea5c3cbd25bc33467787b8d66805",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "InstantSwap op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xa8497a5a09a9ea5c3cbd25bc33467787b8d66805",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xa8497a5a09a9ea5c3cbd25bc33467787b8d66805"
    },
    "date": "2026-11-30"
   },
@@ -10125,6 +10149,7 @@
    "chaincontract:giwasepolia:0x151b311c24aec109c2ca652c3327e7e58551de6f",
    "chaincontract:giwasepolia:0x1698b41f2026efb7f7d55a8513c33d68c4c09b0d",
    "chaincontract:giwasepolia:0x16ec08cf5f1b17fd949f3ee2e64cc5b12d830587",
+   "chaincontract:giwasepolia:0x16f3d468685bbf4e081769fdb3c2620ed228723e",
    "chaincontract:giwasepolia:0x1778c45066221046285e13800e9cf9be1fd68733",
    "chaincontract:giwasepolia:0x17daa97065359d4530f227233a05227db84c8386",
    "chaincontract:giwasepolia:0x17e3cbf0d321b9455019773bc38999ec72048440",
@@ -10406,6 +10431,7 @@
    "chaincontract:giwasepolia:0xa708d017bf65706e7dd7ba4fd477ccd65f84a469",
    "chaincontract:giwasepolia:0xa79bae402b94a85b5adb4358a2c501a9ef3460ab",
    "chaincontract:giwasepolia:0xa7c097fdc7d9a83c05b42e4cd047c026c2a5ba6a",
+   "chaincontract:giwasepolia:0xa8497a5a09a9ea5c3cbd25bc33467787b8d66805",
    "chaincontract:giwasepolia:0xa873d48312092d82b07686277ef0ad253424bb70",
    "chaincontract:giwasepolia:0xa9ca0c10cd6b6398679b578dce192cb4caa5bc71",
    "chaincontract:giwasepolia:0xaa1ac19b2287b1f1fcb8217b76b365f96234786e",
