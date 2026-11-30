@@ -10386,6 +10386,54 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/eips#12776",
+   "title": "Update EIP-8141: Treat exceptional halts like reverts in rollback wording",
+   "url": "https://github.com/ethereum/EIPs/pull/12776",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/ercs#2248",
+   "title": "Update ERC-8419: link ERC-8338/8414; add the two-layer result-domain test case",
+   "url": "https://github.com/ethereum/ERCs/pull/2248",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#740",
+   "title": "VoteStateV5: updates to break dependency on SIMD-0674",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/740",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#741",
+   "title": "SIMD-0741: Remove Transaction V0",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/741",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-11-30"
   }
  ],
  "seen": {
@@ -11797,6 +11845,7 @@
    "pr:ethereum/eips#12773",
    "pr:ethereum/eips#12774",
    "pr:ethereum/eips#12775",
+   "pr:ethereum/eips#12776",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -11935,6 +11984,7 @@
    "pr:ethereum/ercs#2245",
    "pr:ethereum/ercs#2246",
    "pr:ethereum/ercs#2247",
+   "pr:ethereum/ercs#2248",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -11947,7 +11997,9 @@
    "pr:solana-foundation/solana-improvement-documents#727",
    "pr:solana-foundation/solana-improvement-documents#732",
    "pr:solana-foundation/solana-improvement-documents#737",
-   "pr:solana-foundation/solana-improvement-documents#738"
+   "pr:solana-foundation/solana-improvement-documents#738",
+   "pr:solana-foundation/solana-improvement-documents#740",
+   "pr:solana-foundation/solana-improvement-documents#741"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
