@@ -10258,6 +10258,18 @@
    "date": "2026-11-30"
   },
   {
+   "key": "chaincontract:giwasepolia:0xfab0b93842900fb060f155ae4ae0d76a1355f495",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "OptimisticOracleV2Sim op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xfab0b93842900fb060f155ae4ae0d76a1355f495",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xfab0b93842900fb060f155ae4ae0d76a1355f495"
+   },
+   "date": "2026-11-30"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30554",
    "title": "EIP-####: SSZ Keccak Merkleization",
    "url": "https://ethereum-magicians.org/t/eip-ssz-keccak-merkleization/30554",
@@ -10896,6 +10908,7 @@
    "chaincontract:giwasepolia:0xf9be7cf7a6ca186a4bf22c5ce1de91c8b859ccf5",
    "chaincontract:giwasepolia:0xfa7d3027d1f844c307ecea2c506a81166fa37a2c",
    "chaincontract:giwasepolia:0xfaabd31cadff163b0ec09c61f9504d4aea01c27e",
+   "chaincontract:giwasepolia:0xfab0b93842900fb060f155ae4ae0d76a1355f495",
    "chaincontract:giwasepolia:0xfb5e5e3e8417726110768d80428505e8bcea2dea",
    "chaincontract:giwasepolia:0xfbb6e50896221c45f7f59cc2f38869b22493d91d",
    "chaincontract:giwasepolia:0xfc13139bbe9acc987a4d0782a98b016396a59511",
