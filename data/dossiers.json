@@ -24281,7 +24281,8 @@
    "aliases": [
     "Real Finance",
     "REAL",
-    "REUR"
+    "REUR",
+    "Real"
    ],
    "keys": [
     "n:real",
@@ -24289,7 +24290,7 @@
     "n:reur"
    ],
    "firstSeen": "2026-10-28",
-   "lastActivity": "2026-10-28",
+   "lastActivity": "2026-11-30",
    "stage": "aangekondigd",
    "stageHistory": [
     {
@@ -24307,6 +24308,15 @@
      "url": "https://defillama.com/research/interview/real-finance-vp-on-why-rwas-need-a-purpose-built-l1",
      "stage": "aangekondigd",
      "strength": "soft"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/teamalethia17-max/streampay-xrpl",
+     "strength": "technical"
     }
    ],
    "architecture": "L1 · RWA, dual validator model (hybrid EVM/Cosmos)",
@@ -24337,13 +24347,13 @@
     "file": "2026-10-28-initial.json"
    },
    "org": "Real Finance",
-   "confidence": "C",
+   "confidence": "B",
    "reasons": [
-    "alleen onderzoek",
-    "onderzoeksoordeel C"
+    "2 onafhankelijke bronfamilies: onderzoek, github"
    ],
    "families": [
-    "onderzoek"
+    "onderzoek",
+    "github"
    ]
   },
   "realtime": {
