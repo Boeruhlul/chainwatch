@@ -10296,6 +10296,20 @@
    "date": "2026-11-30"
   },
   {
+   "key": "forum:ethereum-magicians.org:30557",
+   "title": "P2P networking #12 December 02, 2026",
+   "url": "https://ethereum-magicians.org/t/p2p-networking-12-december-02-2026/30557",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-11-30",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-11-30"
+  },
+  {
    "key": "forum:ethresear.ch:26314",
    "title": "Should we account for the extractor-caused security loss?",
    "url": "https://ethresear.ch/t/should-we-account-for-the-extractor-caused-security-loss/26314",
@@ -11337,6 +11351,7 @@
    "forum:ethereum-magicians.org:30542",
    "forum:ethereum-magicians.org:30552",
    "forum:ethereum-magicians.org:30554",
+   "forum:ethereum-magicians.org:30557",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
