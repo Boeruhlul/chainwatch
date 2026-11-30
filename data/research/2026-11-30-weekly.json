@@ -1,0 +1,208 @@
+[
+  {
+    "name": "Zero (LayerZero)",
+    "aliases": ["LayerZero Zero", "Zero L1", "ATLAS", "Open ATLAS"],
+    "org": "LayerZero Labs",
+    "architecture": "L1 · 'multi-core world computer' met Atomicity Zones · delegated proof-of-stake",
+    "stage": "testnet",
+    "confidence": "B",
+    "why": "Nieuw bewijs bij een dossier dat sinds 28 oktober stil was. Mainnet en de eerste app, de 'headless exchange' ATLAS, staan gepland voor vandaag (30 november). Sinds 23 november kan ZRO gestaked worden en Flare is genesis-validator.",
+    "facts": [
+      { "claim": "'LayerZero has set Nov. 30 for the launch of its Zero mainnet and ATLAS trading infrastructure'; 'LayerZero ATLAS is the first application launching on Zero'; initiële capaciteit 200.000 TPS; een deel van de fees gaat naar 'buying and burning ZRO'", "url": "https://crypto.news/layerzero-zero-mainnet-atlas-november-30-launch/", "date": "2026-10-20" },
+      { "claim": "'Flare has joined LayerZero's Zero blockchain as a genesis validator'; Zero gebruikt delegated proof-of-stake; ZRO-staking opende op 23 november; op 25 november werden meer genesis-validators genoemd; het mainnet 'is planned to launch Monday, November 30, 2026'", "url": "https://wisevoter.com/world/2026/11/27/flare-joins-layerzero-zero-genesis-validator", "date": "2026-11-27" },
+      { "claim": "In de docs: 'Zero was announced on February 10, 2026'; tijdlijn 'Mainnet | 2026', 'Testnet | Prior to mainnet'; doel '2 million transactions per second (TPS) per Zone'", "url": "https://docs.layerzero.network/chain" }
+    ],
+    "hypotheses": [
+      "Er is (nog) geen bron die bevestigt dat het mainnet vandaag echt live ging. De fase is daarom 'testnet' en niet 'mainnet'.",
+      "ZRO bestaat al, dus een klassieke airdrop ligt niet voor de hand. Wel kan de eerste 'trading venue' bovenop ATLAS een vroege kans zijn.",
+      "Let op imitaties: geen bron noemt een chain ID of mainnet-RPC. Duikt die op buiten layerzero.network, behandel het dan als waarschuwing."
+    ],
+    "website": "https://docs.layerzero.network/chain",
+    "expectedLaunch": "2026-11-30 (gepland, volgens crypto.news en wisevoter)",
+    "nextSignals": [
+      "officiële bevestiging mainnet live en een chain ID in chainlist/ethereum-lists",
+      "eerste trading venues op Open ATLAS",
+      "volledige lijst genesis-validators"
+    ]
+  },
+  {
+    "name": "BNB Chain NewL1",
+    "aliases": ["NewL1", "BNB next-gen L1"],
+    "org": "BNB Chain",
+    "architecture": "EVM L1 naast BSC · PoSA, max 64 validators · 200 ms blokken · BNB als enige gas-token",
+    "stage": "development",
+    "confidence": "B",
+    "why": "Op 26 november verscheen de litepaper. Het testnet schuift van 'eind 2026' naar Q1 2027 en het mainnet naar H2 2027. Er komt geen nieuwe token, en er is een optionele shielded pool.",
+    "facts": [
+      { "claim": "Litepaper gepubliceerd; publiek testnet in Q1 2027 en mainnet 'in the second half of the year'; BNB blijft native token, 'with no new native token planned'; gereserveerde blokruimte voor betalingen, een optionele shielded pool en AI-agent-permissies; de pool-circuits zijn niet geaudit", "url": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai", "date": "2026-11-26" },
+      { "claim": "Blokken van 200 ms met ~20 ms preconfirmations via 'SubBlocks'; doel 'exceeding 100,000 TPS'; bouwt voort op BSC's Proof-of-Staked-Authority met max 64 validators; EVM-compatibel; eerder doel was testnet eind 2026, nu Q1 2027 en mainnet H2 2027", "url": "https://crypto.news/bnb-chain-new-layer-1-litepaper-trading-payments/", "date": "2026-11-26" }
+    ],
+    "hypotheses": [
+      "Er is geen nieuwe token, dus geen airdrop van de chain zelf. Vroege DEX's en launchpads op het testnet (bijvoorbeeld van het Four.meme- of PancakeSwap-team) zijn het eerste om op te letten."
+    ],
+    "website": "https://www.bnbchain.org",
+    "expectedLaunch": "testnet Q1 2027, mainnet H2 2027 (volgens cointelegraph/crypto.news)",
+    "nextSignals": [
+      "chain-ID-aanvraag voor het testnet",
+      "repo of release van de client",
+      "testnet-faucet en eerste dApps"
+    ]
+  },
+  {
+    "name": "Whitechain",
+    "aliases": ["Whitechain L2", "WhiteBIT L2"],
+    "org": "WhiteBIT / W Group",
+    "architecture": "EVM L2 · OP Stack · gas-token WBT",
+    "stage": "mainnet",
+    "confidence": "B",
+    "why": "Een exchange-chain die van L1 naar OP Stack-L2 is gemigreerd. Het 'Developer Mainnet' draait, de publieke lancering stond voor 'later in November' en is dus nu of binnenkort. Er is nog geen DEX of launchpad bekend: let op de eerste.",
+    "facts": [
+      { "claim": "Whitechain draait 'as an Ethereum Layer 2 since October 26, 2026', eerder 'a standalone Layer 1'; OP Stack; officiële docs noemen chain ID 1875; WBT is gas-token met een fee-floor van 5 gwei; één sequencer bij de lancering; publieke datum 'not yet given'", "url": "https://cryptoticker.io/en/whitebit-coin-falls-below-67-whitechain-layer-2/", "date": "2026-11-13" },
+      { "claim": "Tweet van @Whitechain_io van 9 november: 'Developer Mainnet is live for builders and partners. Public launch later in November.'", "url": "https://www.tradingview.com/news/coinmarketcal:8a3cc207f094b:0-whitebit-coin-whitechain-opens-its-ethereum-layer-2-to-the-public-nov-2026/", "date": "2026-11-09" },
+      { "claim": "Persbericht: meer dan 140 teams meldden zich voor het Builders Program 'ahead of the network's public launch planned for later in November'", "url": "https://fortune.com/press-releases/whitebit-expands-beyond-crypto-trading-40m-users-2026-11-19/", "date": "2026-11-19" }
+    ],
+    "hypotheses": [
+      "Onder die 140 builder-teams zitten waarschijnlijk de eerste DEX en het eerste launchpad op de L2. Hun namen zijn nog niet gepubliceerd.",
+      "Een Superchain-registratie (superchain-registry) is een logische volgende stap. Dat is niet bevestigd."
+    ],
+    "chainIds": [1875],
+    "nextSignals": [
+      "publieke lanceringsdatum en bridge-UI",
+      "eerste DEX/launchpad-contracten op chain 1875",
+      "PR in de superchain-registry"
+    ]
+  },
+  {
+    "name": "FLOP Network",
+    "aliases": ["Flop Labs", "FLOP"],
+    "org": "Flop Labs",
+    "architecture": "L1 · account-based (niet EVM) · 'proof of useful inference' · ~1 s blokken",
+    "stage": "testnet",
+    "confidence": "B",
+    "why": "Airdrop-kans. Het testnet ging op 24 november live (devnet → testnet) en de airdrop meet activiteit. Er is een conceptverdeling van ~4,4 mld FLOP voor miners, agents en validators, met een mainnetdoel in Q1 2027.",
+    "facts": [
+      { "claim": "Testnet 'goes live today, November 24'; agents krijgen dagelijkse faucet-claims; miners en validators 'fully sponsored'; 'Faucet tokens alone earn nothing', de airdrop meet activiteit; account-based in plaats van EVM, met ~1 s blokken; miners hebben 16 GB+ VRAM nodig; het testnet 'may run up to 90 days'; conceptpool ~4,4 mld FLOP, 'provisional until the Yellow Paper is final'", "url": "https://www.coingabbar.com/en/flop-network-testnet-launch-today-agents-can-join-free", "date": "2026-11-24" }
+    ],
+    "hypotheses": [
+      "De mainnetdatum in Q1 2027 komt alleen uit een kop/afbeelding van coingabbar en is dus zwak bevestigd.",
+      "Devnet-activiteit telt niet mee ('nothing carries over'). Vroeg instappen op het testnet is daarom wat telt."
+    ],
+    "website": "https://flop.finance/testnet/",
+    "expectedLaunch": "mainnet Q1 2027 (alleen genoemd door coingabbar, zwak)",
+    "nextSignals": [
+      "definitieve Yellow Paper met tokenverdeling",
+      "validator-ranking na de grace period van 14 dagen",
+      "eerste dApps of DEX op het testnet"
+    ]
+  },
+  {
+    "name": "PEOPLE",
+    "aliases": ["People's Blockchain", "PPL"],
+    "org": "people-blockchain (GitHub)",
+    "stage": "development",
+    "confidence": "D",
+    "why": "Een onbekende chain met een harde datum in de eigen repo: 'Mainnet Beta' en een PPL-sale openen op 10 december 2026, verschoven van 1 december. Het project is vroeg en klein, met een gecombineerde token-sale. Dat vraagt extra voorzichtigheid.",
+    "facts": [
+      { "claim": "Gemergede PR 'fix(website): PEOPLE Mainnet Beta opens 10 December 2026': 'Move public opening date for PEOPLE Mainnet Beta and the PPL sale from 1 December 2026 to 10 December 2026 00:00 UTC'; 'No contract, amount, or deploy changes'", "url": "https://github.com/people-blockchain/people/pull/146", "date": "2026-11-29" }
+    ],
+    "hypotheses": [
+      "Chaintype, team en website zijn onbekend. De enige bron is de eigen repo, en de combinatie 'mainnet beta + token-sale' past bij een presale-patroon. Eerst verifiëren, niet als kans behandelen.",
+      "Duikt er een chain ID of RPC op vóór 10 december, controleer dan of het domein bij de repo hoort."
+    ],
+    "website": "https://github.com/people-blockchain/people",
+    "expectedLaunch": "2026-12-10 00:00 UTC (mainnet beta, volgens PR #146)",
+    "nextSignals": [
+      "chain-ID-aanvraag of genesis-config in de repo",
+      "website-domein en team",
+      "audit van het sale-contract"
+    ]
+  },
+  {
+    "name": "Circle Arc",
+    "aliases": ["Arc", "Arc Network"],
+    "org": "Circle",
+    "architecture": "EVM L1 · gas in USDC · proof of authority (PoS in 2027 onderzocht)",
+    "stage": "mainnet",
+    "confidence": "A",
+    "why": "Correctie op een verouderd dossier, dat nog op 'lead/C' staat. Het Arc-mainnet is sinds 16 september publiek, met Aave V4, Morpho en Uniswap vanaf dag één. De volledige ARC-supply is gemint, maar een publieke tokenlancering is niet besloten.",
+    "facts": [
+      { "claim": "Circle 'opened the public mainnet of its Arc Layer 1 blockchain on Wednesday'; op dag één live: Aave V4, Morpho en Uniswap; onder de 11 validator-instellingen zitten BlackRock, DTCC, ICE, Mastercard en Visa; 10 mld ARC gemint als 'a technical milestone, not a commitment to launch them publicly'; gas in USDC; overstap van PoA naar PoS in 2027 wordt onderzocht", "url": "https://www.theblock.co/news/ecosystems/2026-09-16-circle-launches-arc-mainnet-with-blackrock-and-visa-among-validators-mints-10-billion-arc-tokens-415250", "date": "2026-09-16" }
+    ],
+    "hypotheses": [
+      "Een eventuele publieke ARC-distributie (airdrop aan gebruikers of builders) is niet aangekondigd. Het enige signaal om te volgen is een governance- of tokenbesluit van Circle."
+    ],
+    "ecosystem": { "dex": "Uniswap (dag één, volgens The Block)" },
+    "nextSignals": [
+      "besluit over publieke ARC-lancering",
+      "nieuwe native DEX's of launchpads buiten Uniswap",
+      "PoS-voorstel voor 2027"
+    ]
+  },
+  {
+    "name": "AFX",
+    "aliases": ["AFX sovereign L1"],
+    "org": "AFX",
+    "architecture": "Soevereine L1 voor derivaten · eigen execution layer · DAG-consensus · FIX-protocol",
+    "stage": "testnet",
+    "confidence": "C",
+    "why": "Nieuw voor het systeem, er is nog geen dossier. Het is een perp-DEX-L1 zonder VC, met een seizoensgebonden points-programma waarvan de punten 'at a unified rate during TGE' worden ingewisseld. Een airdrop-kans, maar de bronnen zijn betaalde persberichten.",
+    "facts": [
+      { "claim": "Testnet 'officially launched'; 'a high-performance sovereign Layer 1 purpose-built for decentralized derivatives'; 'sub-100ms finality'; >28.000 testnetpunten 'eligible for eventual conversion into native tokens'; AFX 'eschew[s] venture capital'; testnet-app op app-testnet.afx.xyz", "url": "https://www.theblock.co/press-releases/396526/afx-launches-high-performance-sovereign-l1-testnet-a-community-first-revolution-in-on-chain-derivatives", "date": "2026-04-07" },
+      { "claim": "Mainnet Points Program in drie seizoenen; punten 'redeemed together at a unified rate during TGE'; Season 1 van 25 mei tot 20 juli 2026; punten via trading, de 'AFX LP Vault' en de 'Guild League'", "url": "https://www.eqs-news.com/news/corporate/afx-launches-mainnet-points-program-to-reward-real-traders-liquidity-providers-and-communities/f52b6db3-0c15-475d-a8a7-f4bed1735e18_en", "date": "2026-05-25" }
+    ],
+    "hypotheses": [
+      "De bewijzen zijn ouder dan deze week. Ze staan hier omdat het project nog niet in de dossiers zit. Na Season 1 is de huidige status (Season 2/3, TGE-datum) onbekend.",
+      "Beide bronnen zijn betaalde persberichten. Er is geen onafhankelijke bevestiging van volume of TVL."
+    ],
+    "website": "https://app-testnet.afx.xyz",
+    "nextSignals": [
+      "aankondiging Season 2/3 of TGE-datum",
+      "chain ID of explorer van het mainnet",
+      "listing op DefiLlama"
+    ]
+  },
+  {
+    "name": "Ault Blockchain",
+    "aliases": ["Ault", "AULT"],
+    "org": "Ault Capital Group / Ault DAO",
+    "architecture": "Cosmos-SDK L1 met volledige EVM-compatibiliteit",
+    "stage": "testnet",
+    "confidence": "C",
+    "why": "Nieuw voor het systeem: een L1 van een beursgenoteerde Amerikaanse groep, met een publiek testnet en explorer en een native AULT-token zonder publieke sale. Het mainnet volgt na 'additional testing milestones'.",
+    "facts": [
+      { "claim": "'a Layer 1 network designed for trading, settlement, and institutional-grade onchain infrastructure'; 'a Cosmos-based Layer 1 with full Ethereum Virtual Machine compatibility'; native AULT, 'no public token sale', distributie via protocol-emissies; B-Harvest bouwt, Xangle doet de explorer, QuickNode de RPC; mainnet na 'additional testing milestones'", "url": "https://www.theblock.co/press-releases/389438/ault-capital-group-unveils-ault-blockchain-public-testnet", "date": "2026-02-11" }
+    ],
+    "hypotheses": [
+      "Er is geen publieke sale en distributie loopt via 'Licensed Mining Nodes'/emissies. Testnet-deelname levert mogelijk niets op. Niet bevestigd.",
+      "Het bewijs is oud (februari), maar het project ontbreekt in de dossiers. Controleer of het testnet nog actief is."
+    ],
+    "explorer": "https://ault-evm-testnet.explorer.xangle.io/home",
+    "nextSignals": [
+      "chain-ID-aanvraag (testnet of mainnet)",
+      "mainnetdatum",
+      "eerste DEX op de EVM-kant"
+    ]
+  },
+  {
+    "name": "Kaspa ownerless prediction market",
+    "aliases": ["Argent (Kaspa)", "Manyfest prediction market"],
+    "org": "Manyfest (Sivan Helfer) met Bit Cat",
+    "architecture": "App op Kaspa L1 · UTXO-covenants · KCC20-token",
+    "stage": "development",
+    "confidence": "D",
+    "why": "Nieuwe techniek: een 'eigenaarloze' prediction market direct op de Kaspa-base-layer via covenants, dus zonder L2 als Igra of Kasplex. Het mainnet is gericht op eind 2026.",
+    "facts": [
+      { "claim": "Ontwikkelaar 'Manyfest' (Sivan Helfer) en 'Bit Cat' bouwen een prediction market 'on the network's base layer' met 'a fungible KCC20 token' en UTXO-covenants; 'a mainnet release targeted for the end of 2026', beschreven als 'a development plan'; Helfer: 'Inevitably, people would lose money in this social experiment'", "url": "https://crypto.news/kaspa-ownerless-prediction-market-2026/", "date": "2026-11-11" }
+    ],
+    "hypotheses": [
+      "Dit is geen nieuwe chain maar een signaal dat Kaspa-covenants apps op L1 mogelijk maken. Het kan een vroeg launchpad- of DEX-patroon op Kaspa L1 aankondigen.",
+      "De ontwikkelaar noemt het zelf een 'social experiment'. Hoog risico."
+    ],
+    "expectedLaunch": "eind 2026 (ontwikkelplan, volgens crypto.news)",
+    "nextSignals": [
+      "forumpost of repo met covenant-contracten",
+      "KCC20-tokenregistratie",
+      "eerste markt op Kaspa-mainnet"
+    ]
+  }
+]
