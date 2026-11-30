@@ -50,6 +50,17 @@
    "website": "https://www.asentum.com"
   },
   {
+   "id": "bnbchainnewl1",
+   "name": "BNB Chain NewL1",
+   "score": 5,
+   "why": [
+    "points/airdrop genoemd",
+    "nog geen mainnet (devnet)"
+   ],
+   "stage": "devnet",
+   "website": "https://forum.bnbchain.org/t/about-the-bnbchain-newl1-category/5437"
+  },
+  {
    "id": "bulk",
    "name": "Bulk",
    "score": 5,
@@ -66,9 +77,9 @@
    "score": 5,
    "why": [
     "points/airdrop genoemd",
-    "nog geen mainnet (devnet)"
+    "nog geen mainnet (testnet)"
    ],
-   "stage": "devnet",
+   "stage": "testnet",
    "website": "https://x.com/flop_labs"
   },
   {
