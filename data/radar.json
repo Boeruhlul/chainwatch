@@ -10648,6 +10648,18 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/ercs#2257",
+   "title": "Update ERC-8517: Address comments created after the PR creating the ERC was merged.",
+   "url": "https://github.com/ethereum/ERCs/pull/2257",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#745",
    "title": "withdraw SIMD-0602",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/745",
@@ -12247,6 +12259,7 @@
    "pr:ethereum/ercs#2254",
    "pr:ethereum/ercs#2255",
    "pr:ethereum/ercs#2256",
+   "pr:ethereum/ercs#2257",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
