@@ -13162,7 +13162,7 @@
     "n:lighterevm"
    ],
    "firstSeen": "2026-11-16",
-   "lastActivity": "2026-11-23",
+   "lastActivity": "2026-12-01",
    "stage": "devnet",
    "stageHistory": [
     {
@@ -13190,6 +13190,15 @@
      "url": "https://crypto.news/lighter-evm-devnet-smart-contract-trading/",
      "stage": "devnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/LighterFun/lightfun",
+     "strength": "technical"
     }
    ],
    "architecture": "EVM-equivalente rollup op OpenVM naast Lighter Core · gedeelde ZK-proof naar Et…",
@@ -13223,13 +13232,13 @@
     "file": "2026-11-23-weekly.json"
    },
    "org": "Lighter (met Axiom)",
-   "confidence": "C",
+   "confidence": "B",
    "reasons": [
-    "alleen onderzoek",
-    "onderzoeksoordeel C"
+    "2 onafhankelijke bronfamilies: onderzoek, github"
    ],
    "families": [
-    "onderzoek"
+    "onderzoek",
+    "github"
    ],
    "chainIds": [
     "19529"
