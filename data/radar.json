@@ -10742,6 +10742,30 @@
    "dossier": "finalchain"
   },
   {
+   "key": "pr:ethereum/eips#12784",
+   "title": "Update EIP-8437: eth/75 aggregate-only propagation",
+   "url": "https://github.com/ethereum/EIPs/pull/12784",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/eips#12785",
+   "title": "Update EIP-8282: correct top-up credential wording in Rationale",
+   "url": "https://github.com/ethereum/EIPs/pull/12785",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
    "key": "pr:ethereum/ercs#2251",
    "title": "Update ERC-8049: Require ERC-165, define unset keys, rename the interface",
    "url": "https://github.com/ethereum/ERCs/pull/2251",
@@ -10823,6 +10847,18 @@
    "key": "pr:ethereum/ercs#2257",
    "title": "Update ERC-8517: Address comments created after the PR creating the ERC was merged.",
    "url": "https://github.com/ethereum/ERCs/pull/2257",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/ercs#2258",
+   "title": "Update ERC-8001: Fix reference implementation errata",
+   "url": "https://github.com/ethereum/ERCs/pull/2258",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-01"
@@ -12326,6 +12362,8 @@
    "pr:ethereum/eips#12781",
    "pr:ethereum/eips#12782",
    "pr:ethereum/eips#12783",
+   "pr:ethereum/eips#12784",
+   "pr:ethereum/eips#12785",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -12474,6 +12512,7 @@
    "pr:ethereum/ercs#2255",
    "pr:ethereum/ercs#2256",
    "pr:ethereum/ercs#2257",
+   "pr:ethereum/ercs#2258",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
