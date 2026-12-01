@@ -10671,6 +10671,34 @@
    "src": "proposals",
    "date": "2026-12-01",
    "dossier": "withdraw"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0x41244affa54406daf4016ba43be315312b092342",
+   "title": "AnchorStateRegistry geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x41244afFA54406daf4016BA43BE315312b092342",
+   "meta": {
+    "name": "AnchorStateRegistry",
+    "chain": "eth",
+    "addr": "0x41244afFA54406daf4016BA43BE315312b092342",
+    "verified": "2026-12-01"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0xe5e4ac08f8d111deaff8117dd459ba60a3a6ec5b",
+   "title": "OptimismPortal2 geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0xe5E4Ac08f8d111dEaFf8117dd459BA60A3A6eC5b",
+   "meta": {
+    "name": "OptimismPortal2",
+    "chain": "eth",
+    "addr": "0xe5E4Ac08f8d111dEaFf8117dd459BA60A3A6eC5b",
+    "verified": "2026-12-01"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-01"
   }
  ],
  "seen": {
@@ -12293,6 +12321,7 @@
    "vc:eth.blockscout.com:0x32d8ce2d6b94658050c18963637d74ac296c653d",
    "vc:eth.blockscout.com:0x346aa678208f56e4c126462a0b722653b1ae44a4",
    "vc:eth.blockscout.com:0x3fdbe48f21e9509f815c7482ab213c16403cd414",
+   "vc:eth.blockscout.com:0x41244affa54406daf4016ba43be315312b092342",
    "vc:eth.blockscout.com:0x452b9b61a5810f1f9fddf5f14bfc6d78a49f9b84",
    "vc:eth.blockscout.com:0x4ade7a13b55c7e06c80046003ebab147270ead2d",
    "vc:eth.blockscout.com:0x4fd44c320f28e9cdb7cf0f5490434494fbd4c7b4",
@@ -12320,6 +12349,7 @@
    "vc:eth.blockscout.com:0xc6dda12f4c504351cfcae34c0d5de4df40569acd",
    "vc:eth.blockscout.com:0xcd63c6beaaedaf7e354a144aa15734aa9c38fccc",
    "vc:eth.blockscout.com:0xd2acabdfc4632e2622790ef953752530a92aa1d9",
+   "vc:eth.blockscout.com:0xe5e4ac08f8d111deaff8117dd459ba60a3a6ec5b",
    "vc:eth.blockscout.com:0xf8370b53df6e16a6c4c4bba86d271355cd1930f3",
    "vc:eth.blockscout.com:0xfb12a09b53dd2f5e214ffc7e90b89e356877fd94",
    "vc:eth.blockscout.com:0xfd452acf277ba58af290cdc9450929afb3c63cb1"
