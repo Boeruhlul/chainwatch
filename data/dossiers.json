@@ -20250,6 +20250,54 @@
     "register"
    ]
   },
+  "oysbiochain": {
+   "id": "oysbiochain",
+   "name": "OysBio Chain",
+   "aliases": [
+    "OysBio Chain"
+   ],
+   "keys": [
+    "d:oys.bio",
+    "id:69797",
+    "n:oysbiochain"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastActivity": "2026-12-01",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-01"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 69797",
+     "url": "https://github.com/ethereum-lists/chains/pull/9191",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "69797"
+   ],
+   "website": "https://oys.bio",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.oys.bio"
+   ],
+   "explorer": "https://explorer.oys.bio",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "ozone": {
    "id": "ozone",
    "name": "ozone",

@@ -3428,6 +3428,7 @@
   "oxinchain:main",
   "oychain:main",
   "oychain:test",
+  "oysbiochain:pre",
   "ozeanposeidon:test",
   "ozeki:test",
   "ozone:main",
