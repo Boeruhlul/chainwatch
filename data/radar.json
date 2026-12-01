@@ -10413,6 +10413,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-01"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#745",
+   "title": "withdraw SIMD-0602",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/745",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
   }
  ],
  "seen": {
@@ -12002,7 +12014,8 @@
    "pr:solana-foundation/solana-improvement-documents#740",
    "pr:solana-foundation/solana-improvement-documents#741",
    "pr:solana-foundation/solana-improvement-documents#742",
-   "pr:solana-foundation/solana-improvement-documents#743"
+   "pr:solana-foundation/solana-improvement-documents#743",
+   "pr:solana-foundation/solana-improvement-documents#745"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
