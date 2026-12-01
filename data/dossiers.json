@@ -15158,7 +15158,7 @@
     "n:mirasmandauat"
    ],
    "firstSeen": "2026-11-10",
-   "lastActivity": "2026-11-19",
+   "lastActivity": "2026-12-01",
    "stage": "draait",
    "stageHistory": [
     {
@@ -15206,6 +15206,15 @@
      "what": "ethlists-commit: testnet · ID 1215655279",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1215655279.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Algebra-fork) 0x10253594…",
+     "url": "https://blockscout-uat.evm.mirasmanda.uz/address/0x10253594a832f967994b44f33411940533302acb",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -15219,12 +15228,24 @@
    "explorer": "https://blockscout-uat.evm.mirasmanda.uz",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 1215655279)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 1215655279)",
+    "DEX op de chain gevonden"
    ],
    "families": [
-    "register"
+    "register",
+    "onchain"
    ],
-   "liveRpc": "https://rpc-uat.evm.mirasmanda.uz"
+   "liveRpc": "https://rpc-uat.evm.mirasmanda.uz",
+   "eco": {
+    "dex": [
+     {
+      "addr": "0x10253594a832f967994b44f33411940533302acb",
+      "type": "Algebra-fork",
+      "date": "2026-12-01"
+     }
+    ],
+    "launchpad": []
+   }
   },
   "mitchuskicaesura": {
    "id": "mitchuskicaesura",
