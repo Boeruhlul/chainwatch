@@ -10392,6 +10392,126 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:qom:0x0f2b1a6a8449de639d9249413be1db0095600fc9",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "IncrementalDomainRoutingIsmFactory op QOM",
+   "url": "https://scan.qomx.io/address/0x0f2b1a6a8449de639d9249413be1db0095600fc9",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0x0f2b1a6a8449de639d9249413be1db0095600fc9"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0x1504f6f14dabc5f359db1ce6996d972e036b1834",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StaticMerkleRootMultisigIsmFactory op QOM",
+   "url": "https://scan.qomx.io/address/0x1504f6f14dabc5f359db1ce6996d972e036b1834",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0x1504f6f14dabc5f359db1ce6996d972e036b1834"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0x3232d13c144dd42bdd79d24c1930c62121bd26ca",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "DomainRoutingIsmFactory op QOM",
+   "url": "https://scan.qomx.io/address/0x3232d13c144dd42bdd79d24c1930c62121bd26ca",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0x3232d13c144dd42bdd79d24c1930c62121bd26ca"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0x53f0e3b471fb0b2afe403aaa3c1d381844168456",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "InterchainAccountRouter op QOM",
+   "url": "https://scan.qomx.io/address/0x53f0e3b471fb0b2afe403aaa3c1d381844168456",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0x53f0e3b471fb0b2afe403aaa3c1d381844168456"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0x5c7287cadd2bfb9ec0cd2a5f801e0b9bc3a90ec8",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StaticAggregationHookFactory op QOM",
+   "url": "https://scan.qomx.io/address/0x5c7287cadd2bfb9ec0cd2a5f801e0b9bc3a90ec8",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0x5c7287cadd2bfb9ec0cd2a5f801e0b9bc3a90ec8"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0x9c8e43a5dd52dc62c057de89c6f66a781e31a556",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StaticMessageIdWeightedMultisigIsmFactory op QOM",
+   "url": "https://scan.qomx.io/address/0x9c8e43a5dd52dc62c057de89c6f66a781e31a556",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0x9c8e43a5dd52dc62c057de89c6f66a781e31a556"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0xa1930c17af1ce5f4438278eb72549a5b0fdc7af2",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StaticMessageIdMultisigIsmFactory op QOM",
+   "url": "https://scan.qomx.io/address/0xa1930c17af1ce5f4438278eb72549a5b0fdc7af2",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0xa1930c17af1ce5f4438278eb72549a5b0fdc7af2"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0xa3c0d343bf08b0528f863fc71f2cdbda499041e5",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StaticMerkleRootWeightedMultisigIsmFactory op QOM",
+   "url": "https://scan.qomx.io/address/0xa3c0d343bf08b0528f863fc71f2cdbda499041e5",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0xa3c0d343bf08b0528f863fc71f2cdbda499041e5"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0xae0900e4f943632e61126f56baa4c34cd1b199ab",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StaticAggregationIsmFactory op QOM",
+   "url": "https://scan.qomx.io/address/0xae0900e4f943632e61126f56baa4c34cd1b199ab",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0xae0900e4f943632e61126f56baa4c34cd1b199ab"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:qom:0xb0c81585fc1b322daf6222e421e680c8b3345aa6",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StaticMessageIdMultisigIsmFactory op QOM",
+   "url": "https://scan.qomx.io/address/0xb0c81585fc1b322daf6222e421e680c8b3345aa6",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0xb0c81585fc1b322daf6222e421e680c8b3345aa6"
+   },
+   "date": "2026-12-01"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30564",
    "title": "AI Agents in DAOs: What Should Be the Boundary of Agent Authority..?",
    "url": "https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564",
@@ -11272,11 +11392,21 @@
    "chaincontract:qms:0xf8168839705f80fa628f484d59b477924124eaea",
    "chaincontract:qms:0xf989ef931cb05d912140f636d812dad2af1b506e",
    "chaincontract:qms:0xfa4eaa0c403e55d70aba03fc9c0066732aff3d33",
+   "chaincontract:qom:0x0f2b1a6a8449de639d9249413be1db0095600fc9",
+   "chaincontract:qom:0x1504f6f14dabc5f359db1ce6996d972e036b1834",
    "chaincontract:qom:0x167b8eea92bcc02ccb386647a02f59afee8066ac",
    "chaincontract:qom:0x1cc5ceeaf98a3b4e2bb2731f960d63cbe0ba8bfc",
+   "chaincontract:qom:0x3232d13c144dd42bdd79d24c1930c62121bd26ca",
    "chaincontract:qom:0x35e759b084d97919138ac8cbc8182fe68dcf69c3",
+   "chaincontract:qom:0x53f0e3b471fb0b2afe403aaa3c1d381844168456",
+   "chaincontract:qom:0x5c7287cadd2bfb9ec0cd2a5f801e0b9bc3a90ec8",
    "chaincontract:qom:0x69d5f5cd1dc0479e8aa3e6e6cd1fc47346a45d1d",
    "chaincontract:qom:0x6d114d36f04941dcf5dd26445ab975bf7a4f1a34",
+   "chaincontract:qom:0x9c8e43a5dd52dc62c057de89c6f66a781e31a556",
+   "chaincontract:qom:0xa1930c17af1ce5f4438278eb72549a5b0fdc7af2",
+   "chaincontract:qom:0xa3c0d343bf08b0528f863fc71f2cdbda499041e5",
+   "chaincontract:qom:0xae0900e4f943632e61126f56baa4c34cd1b199ab",
+   "chaincontract:qom:0xb0c81585fc1b322daf6222e421e680c8b3345aa6",
    "chaincontract:qom:0xc6a414f7541868da9098f48ca82c553c9d2be8df",
    "chaincontract:qom:0xc990d86012dc21e4a5438a12881f97a2966732d8",
    "chaincontract:qom:0xd0199c4ea87e4cfcc221f2efbc9f161a1331b1f4",
