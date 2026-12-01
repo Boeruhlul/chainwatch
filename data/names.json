@@ -2534,6 +2534,8 @@
   "kujira:test",
   "kula:test",
   "kusama:main",
+  "kuspin:test",
+  "kuspinchain:main",
   "kuspinchain:pre",
   "kwala:main",
   "kwala:test",
