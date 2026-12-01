@@ -10476,6 +10476,18 @@
    "date": "2026-12-01"
   },
   {
+   "key": "chaincontract:giwasepolia:0x844f5407287924507478bf7604aa04526c95657e",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GiwaBridgeFun op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x844f5407287924507478bf7604aa04526c95657e",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x844f5407287924507478bf7604aa04526c95657e"
+   },
+   "date": "2026-12-01"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x94c974b39cfa53e7f5fcdde45787be93153bd2dd",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11241,6 +11253,7 @@
    "chaincontract:giwasepolia:0x832eae154831929b2ed50198e5a7a01b898d5078",
    "chaincontract:giwasepolia:0x8380d591d4c7f9c41745aefb1901080a4f1bd876",
    "chaincontract:giwasepolia:0x838b495310df9889df68ad5d2fa9a95dd871a040",
+   "chaincontract:giwasepolia:0x844f5407287924507478bf7604aa04526c95657e",
    "chaincontract:giwasepolia:0x85b0de9bd837b4c5803c2b9d4aab8e087dcbdab3",
    "chaincontract:giwasepolia:0x85fc65e10d99e9468bed72da9aea866ce84a3d23",
    "chaincontract:giwasepolia:0x862ab00ba6da4081d518230c6e58fb9c255fdb3a",
