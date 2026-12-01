@@ -129,6 +129,24 @@
     },
     {
      "date": "2026-12-01",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 122776",
+     "url": "https://chainlist.org/chain/122776",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 122766",
+     "url": "https://chainlist.org/chain/122766",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-01",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -9422,6 +9440,54 @@
    "confidence": "A",
    "reasons": [
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 20261005)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
+  "fortyxnetwork": {
+   "id": "fortyxnetwork",
+   "name": "FORTYX Network",
+   "aliases": [
+    "FORTYX Network"
+   ],
+   "keys": [
+    "id:913702",
+    "n:fortyxnetwork"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastActivity": "2026-12-01",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-01"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 913702",
+     "url": "https://github.com/ethereum-lists/chains/pull/9189",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "913702"
+   ],
+   "website": "https://workers.dev",
+   "architecture": "EVM",
+   "github": "https://github.com/cloudflare",
+   "rpc": [
+    "https://fortyx-dashboard.zerolayer-tools-01.workers.dev/api/evm/rpc"
+   ],
+   "explorer": "https://fortyx-explorer.zerolayer-tools-01.workers.dev",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
    ],
    "families": [
     "register"
@@ -23618,6 +23684,15 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 3303",
      "url": "https://github.com/ethereum-lists/chains/pull/9112",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 3303",
+     "url": "https://chainlist.org/chain/3303",
      "strength": "running"
     },
     {
