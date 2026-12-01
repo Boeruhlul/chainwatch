@@ -11343,6 +11343,43 @@
     "github"
    ]
   },
+  "independentflop": {
+   "id": "independentflop",
+   "name": "Independent FLOP",
+   "aliases": [
+    "Independent FLOP"
+   ],
+   "keys": [
+    "n:independentflop"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastActivity": "2026-12-01",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-01"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/Blindripper/flop-testnet-qwen3-1-7b-miner",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "inspectstellar": {
    "id": "inspectstellar",
    "name": "Inspect Stellar",
@@ -15727,6 +15764,43 @@
    ],
    "families": [
     "markt"
+   ]
+  },
+  "mst": {
+   "id": "mst",
+   "name": "MST",
+   "aliases": [
+    "MST"
+   ],
+   "keys": [
+    "n:mst"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastActivity": "2026-12-01",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-01"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/singhritik62/universal-did",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "mstcoral": {
@@ -31265,10 +31339,14 @@
    ],
    "firstSeen": "2026-12-01",
    "lastActivity": "2026-12-01",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-01"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-01"
     }
    ],
@@ -31281,6 +31359,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 99899",
      "url": "https://github.com/ethereum-lists/chains/pull/9190",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 99899",
+     "url": "https://github.com/ethereum-lists/chains/pull/9190",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -31291,13 +31378,14 @@
    "rpc": [
     "https://rpc.xfanss.com"
    ],
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 99899)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.xfanss.com"
   },
   "xode": {
    "id": "xode",
