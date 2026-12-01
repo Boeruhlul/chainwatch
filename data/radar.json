@@ -10670,6 +10670,20 @@
    "date": "2026-12-01"
   },
   {
+   "key": "forum:delvingbitcoin.org:3146",
+   "title": "Stratum Local: A Binary Local Mining Protocol for Home Miners and LANs",
+   "url": "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30564",
    "title": "AI Agents in DAOs: What Should Be the Boundary of Agent Authority..?",
    "url": "https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564",
@@ -10708,6 +10722,20 @@
     "created": "2026-12-01",
     "posts": 1,
     "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "forum:forum.arbitrum.foundation:31798",
+   "title": "Rewarding Active Delegates - November 2026 Results",
+   "url": "https://forum.arbitrum.foundation/t/rewarding-active-delegates-november-2026-results/31798",
+   "meta": {
+    "forum": "forum.arbitrum.foundation",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 6
    },
    "cat": "techniek",
    "src": "forums",
@@ -11788,6 +11816,7 @@
    "forum:delvingbitcoin.org:3133",
    "forum:delvingbitcoin.org:3139",
    "forum:delvingbitcoin.org:3144",
+   "forum:delvingbitcoin.org:3146",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -11973,6 +12002,7 @@
    "forum:forum.arbitrum.foundation:31775",
    "forum:forum.arbitrum.foundation:31780",
    "forum:forum.arbitrum.foundation:31797",
+   "forum:forum.arbitrum.foundation:31798",
    "forum:forum.celestia.org:2324",
    "forum:forum.celestia.org:2328",
    "forum:forum.celestia.org:2340",
