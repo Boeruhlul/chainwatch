@@ -10921,6 +10921,20 @@
    "dossier": "withdraw"
   },
   {
+   "key": "vc:eth.blockscout.com:0x2de73bb739840f900a30007e7e144734217a0ac4",
+   "title": "AnchorStateRegistry geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x2de73bB739840F900a30007E7E144734217A0Ac4",
+   "meta": {
+    "name": "AnchorStateRegistry",
+    "chain": "eth",
+    "addr": "0x2de73bB739840F900a30007E7E144734217A0Ac4",
+    "verified": "2026-12-01"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-01"
+  },
+  {
    "key": "vc:eth.blockscout.com:0x41244affa54406daf4016ba43be315312b092342",
    "title": "AnchorStateRegistry geverifieerd op eth",
    "url": "https://eth.blockscout.com/address/0x41244afFA54406daf4016BA43BE315312b092342",
@@ -12586,6 +12600,7 @@
    "vc:eth.blockscout.com:0x1ef14c4afbd73b2faf8a1f1bc31f088d4ce1d548",
    "vc:eth.blockscout.com:0x24e6733438bc532b30ad7fbce14f7b6e9d210de6",
    "vc:eth.blockscout.com:0x2d2ab4274508463ce8afc29fd200259cf41f2087",
+   "vc:eth.blockscout.com:0x2de73bb739840f900a30007e7e144734217a0ac4",
    "vc:eth.blockscout.com:0x32d8ce2d6b94658050c18963637d74ac296c653d",
    "vc:eth.blockscout.com:0x346aa678208f56e4c126462a0b722653b1ae44a4",
    "vc:eth.blockscout.com:0x3fdbe48f21e9509f815c7482ab213c16403cd414",
