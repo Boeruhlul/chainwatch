@@ -4354,6 +4354,43 @@
     "register"
    ]
   },
+  "calibratedflop": {
+   "id": "calibratedflop",
+   "name": "Calibrated FLOP",
+   "aliases": [
+    "Calibrated FLOP"
+   ],
+   "keys": [
+    "n:calibratedflop"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastActivity": "2026-12-01",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-01"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/ozzchain1/flop-testnet-miners",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "candychain": {
    "id": "candychain",
    "name": "CandyChain",
