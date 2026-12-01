@@ -10351,6 +10351,34 @@
    "date": "2026-11-30"
   },
   {
+   "key": "forum:ethresear.ch:26316",
+   "title": "Some non-consensus optimistic predictions on the future of FHE (and obfuscation) given recent lattice news",
+   "url": "https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 228
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "forum:forum.polygon.technology:22680",
+   "title": "Bor v2.13.0-beta2 for Amoy",
+   "url": "https://forum.polygon.technology/t/bor-v2-13-0-beta2-for-amoy/22680",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
    "key": "pr:ethereum/ercs#2251",
    "title": "Update ERC-8049: Require ERC-165, define unset keys, rename the interface",
    "url": "https://github.com/ethereum/ERCs/pull/2251",
@@ -11407,6 +11435,7 @@
    "forum:ethresear.ch:26313",
    "forum:ethresear.ch:26314",
    "forum:ethresear.ch:26315",
+   "forum:ethresear.ch:26316",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -11495,6 +11524,7 @@
    "forum:forum.polygon.technology:22625",
    "forum:forum.polygon.technology:22630",
    "forum:forum.polygon.technology:22647",
+   "forum:forum.polygon.technology:22680",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
