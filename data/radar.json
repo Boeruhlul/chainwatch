@@ -11110,6 +11110,18 @@
    "date": "2026-12-01"
   },
   {
+   "key": "pr:ethereum/ercs#2260",
+   "title": "Update ERC-8498: Use plain-text author name for lanhubiji",
+   "url": "https://github.com/ethereum/ERCs/pull/2260",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#745",
    "title": "withdraw SIMD-0602",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/745",
@@ -12788,6 +12800,7 @@
    "pr:ethereum/ercs#2257",
    "pr:ethereum/ercs#2258",
    "pr:ethereum/ercs#2259",
+   "pr:ethereum/ercs#2260",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
