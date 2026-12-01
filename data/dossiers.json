@@ -87,11 +87,12 @@
    "keys": [
     "d:acechain.io",
     "id:122766",
+    "id:122776",
     "n:acechain"
    ],
    "firstSeen": "2026-11-19",
-   "lastActivity": "2026-11-19",
-   "stage": "testnet",
+   "lastActivity": "2026-12-01",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -100,6 +101,10 @@
     {
      "stage": "testnet",
      "date": "2026-11-19"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-01"
     }
    ],
    "evidence": [
@@ -121,15 +126,35 @@
      "url": "https://github.com/ethereum-lists/chains/pull/9111",
      "testnetName": true,
      "strength": "running"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 122776",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-122776.json",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 122766",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-122766.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
-    "122766"
+    "122766",
+    "122776"
    ],
    "website": "https://acechain.io",
    "architecture": "EVM",
    "rpc": [
-    "https://testnet.acechain.io/rpc"
+    "https://testnet.acechain.io/rpc",
+    "https://rpc.acechain.io"
    ],
    "confidence": "A",
    "reasons": [
@@ -138,7 +163,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://testnet.acechain.io/rpc"
+   "liveRpc": "https://testnet.acechain.io/rpc",
+   "mainnetSince": "2026-12-01"
   },
   "acinetwork": {
    "id": "acinetwork",
@@ -23559,8 +23585,8 @@
     "n:quantumaiblockchain"
    ],
    "firstSeen": "2026-11-19",
-   "lastActivity": "2026-11-19",
-   "stage": "draait",
+   "lastActivity": "2026-12-01",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -23569,6 +23595,10 @@
     {
      "stage": "draait",
      "date": "2026-11-19"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-01"
     }
    ],
    "evidence": [
@@ -23589,6 +23619,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 3303",
      "url": "https://github.com/ethereum-lists/chains/pull/9112",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 3303",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-3303.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -23608,7 +23647,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://qvm.qbc.network/jsonrpc"
+   "liveRpc": "https://qvm.qbc.network/jsonrpc",
+   "mainnetSince": "2026-12-01"
   },
   "quantusnetwork": {
    "id": "quantusnetwork",
