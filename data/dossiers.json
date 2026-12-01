@@ -26326,6 +26326,15 @@
     },
     {
      "date": "2026-12-01",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 7599",
+     "url": "https://chainlist.org/chain/7599",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-01",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
