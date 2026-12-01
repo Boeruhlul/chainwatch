@@ -10392,6 +10392,54 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0x140e6de2996df5961396c5136f3cd47093ca122f",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GordOneClickRouter op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x140e6de2996df5961396c5136f3cd47093ca122f",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x140e6de2996df5961396c5136f3cd47093ca122f"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0x4314c194eeeeb54fb725dd2b7500c705a4e47e41",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "LaunchpadFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x4314c194eeeeb54fb725dd2b7500c705a4e47e41",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x4314c194eeeeb54fb725dd2b7500c705a4e47e41"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0x5c541997d03e60dc6741bb1cfa70129c11cd3a8b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SocialTokenAllocationFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x5c541997d03e60dc6741bb1cfa70129c11cd3a8b",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x5c541997d03e60dc6741bb1cfa70129c11cd3a8b"
+   },
+   "date": "2026-12-01"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0xa19f0866b610bc1db92251bcf70d447b119af031",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "FdvLockVault op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xa19f0866b610bc1db92251bcf70d447b119af031",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xa19f0866b610bc1db92251bcf70d447b119af031"
+   },
+   "date": "2026-12-01"
+  },
+  {
    "key": "chaincontract:qms:0x2654735749d263ae355565a448d75c7d4184646b",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10536,6 +10584,20 @@
    "date": "2026-12-01"
   },
   {
+   "key": "forum:delvingbitcoin.org:3144",
+   "title": "Exnode: a Bitcoin Full Node in Elixir/OTP",
+   "url": "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-01",
+    "posts": 3,
+    "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30564",
    "title": "AI Agents in DAOs: What Should Be the Boundary of Agent Authority..?",
    "url": "https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564",
@@ -10564,6 +10626,20 @@
    "src": "forums",
    "date": "2026-12-01",
    "dossier": "lattice"
+  },
+  {
+   "key": "forum:forum.arbitrum.foundation:31797",
+   "title": "December 1, 2026 - Open Discussion of Proposals Governance Call",
+   "url": "https://forum.arbitrum.foundation/t/december-1-2026-open-discussion-of-proposals-governance-call/31797",
+   "meta": {
+    "forum": "forum.arbitrum.foundation",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
   },
   {
    "key": "forum:forum.polygon.technology:22680",
@@ -10799,6 +10875,7 @@
    "chaincontract:giwasepolia:0x124c9d3e198684a1bce02a09dc74391ae5fd321e",
    "chaincontract:giwasepolia:0x12c30773aa06f305264fa5d3ffd7cf926257ea34",
    "chaincontract:giwasepolia:0x140cf30fe3c4e43ddc8f5d64a5e5119c8d418324",
+   "chaincontract:giwasepolia:0x140e6de2996df5961396c5136f3cd47093ca122f",
    "chaincontract:giwasepolia:0x143eb9d273228d0505fdb816c69ac448fd4a08ea",
    "chaincontract:giwasepolia:0x14d94aa7bbeaf8082564557df9fc19c145776940",
    "chaincontract:giwasepolia:0x1502d6572b863ad3e35dd9db0105dda27fbcbe6a",
@@ -10906,6 +10983,7 @@
    "chaincontract:giwasepolia:0x42772874a454b069b26f8830b51df8f2630108bd",
    "chaincontract:giwasepolia:0x42864a1bfbbad39ea127433bb3cad317484a96f8",
    "chaincontract:giwasepolia:0x42d276e70aec7d5a921b9a9c696404f2b722fea5",
+   "chaincontract:giwasepolia:0x4314c194eeeeb54fb725dd2b7500c705a4e47e41",
    "chaincontract:giwasepolia:0x439f5ce2287cf15f1e8f183937395723c60a1672",
    "chaincontract:giwasepolia:0x43bf339a5b791587a5419aa1d3f88508d5a97c9f",
    "chaincontract:giwasepolia:0x43ccda15c2fd90b887566ffbfb6157c6f63d0d6b",
@@ -10944,6 +11022,7 @@
    "chaincontract:giwasepolia:0x59c69f13e42c3214744a259a9aaf3a58c98139f4",
    "chaincontract:giwasepolia:0x5ab504c82b4c03b31b661af4bc91efe2c0f6cb29",
    "chaincontract:giwasepolia:0x5c4e3321435698ab280d14de7e64c8bfb7ae4fb8",
+   "chaincontract:giwasepolia:0x5c541997d03e60dc6741bb1cfa70129c11cd3a8b",
    "chaincontract:giwasepolia:0x5ca34b12f68f3ecdad7ea861370e2eb4a0cb1548",
    "chaincontract:giwasepolia:0x5f1fe9e18a2beee8bb4ec6f15571d6ba4bbc19f6",
    "chaincontract:giwasepolia:0x5fc6154086bea250736f3950cb5ff47a007a2c7f",
@@ -11079,6 +11158,7 @@
    "chaincontract:giwasepolia:0xa0d6454c23d012e1292ec7990742a80e768fbb6e",
    "chaincontract:giwasepolia:0xa13a8ab1523b175f8ac5e618d831bdfa0eabb089",
    "chaincontract:giwasepolia:0xa16c57dc50c585d0779c27c0c823336117e942b9",
+   "chaincontract:giwasepolia:0xa19f0866b610bc1db92251bcf70d447b119af031",
    "chaincontract:giwasepolia:0xa1c3e61941c24184922c29d6cbfb659faa8c5c45",
    "chaincontract:giwasepolia:0xa1e2288f19780f15663d2e977dfe87bdd006f41b",
    "chaincontract:giwasepolia:0xa20728af77f48b1cabea5a95de770ec405334e50",
@@ -11593,6 +11673,7 @@
    "forum:delvingbitcoin.org:3128",
    "forum:delvingbitcoin.org:3133",
    "forum:delvingbitcoin.org:3139",
+   "forum:delvingbitcoin.org:3144",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -11777,6 +11858,7 @@
    "forum:forum.arbitrum.foundation:31774",
    "forum:forum.arbitrum.foundation:31775",
    "forum:forum.arbitrum.foundation:31780",
+   "forum:forum.arbitrum.foundation:31797",
    "forum:forum.celestia.org:2324",
    "forum:forum.celestia.org:2328",
    "forum:forum.celestia.org:2340",
