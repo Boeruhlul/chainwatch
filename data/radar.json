@@ -10349,6 +10349,42 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-11-30"
+  },
+  {
+   "key": "pr:ethereum/ercs#2251",
+   "title": "Update ERC-8049: Require ERC-165, define unset keys, rename the interface",
+   "url": "https://github.com/ethereum/ERCs/pull/2251",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-11-30"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/ercs#2252",
+   "title": "Update ERC-8330: Move to Final",
+   "url": "https://github.com/ethereum/ERCs/pull/2252",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/ercs#2253",
+   "title": "Update ERC-8048: Define unset keys and emit MetadataSet on every change",
+   "url": "https://github.com/ethereum/ERCs/pull/2253",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
   }
  ],
  "seen": {
@@ -11917,6 +11953,9 @@
    "pr:ethereum/ercs#2248",
    "pr:ethereum/ercs#2249",
    "pr:ethereum/ercs#2250",
+   "pr:ethereum/ercs#2251",
+   "pr:ethereum/ercs#2252",
+   "pr:ethereum/ercs#2253",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
