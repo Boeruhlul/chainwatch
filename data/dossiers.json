@@ -9457,10 +9457,14 @@
    ],
    "firstSeen": "2026-12-01",
    "lastActivity": "2026-12-01",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-01"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-01"
     }
    ],
@@ -9473,6 +9477,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 913702",
      "url": "https://github.com/ethereum-lists/chains/pull/9189",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 913702",
+     "url": "https://github.com/ethereum-lists/chains/pull/9189",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -9485,13 +9498,14 @@
     "https://fortyx-dashboard.zerolayer-tools-01.workers.dev/api/evm/rpc"
    ],
    "explorer": "https://fortyx-explorer.zerolayer-tools-01.workers.dev",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 913702)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://fortyx-dashboard.zerolayer-tools-01.workers.dev/api/evm/rpc"
   },
   "fractalai": {
    "id": "fractalai",
@@ -31236,6 +31250,53 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "xfansschain": {
+   "id": "xfansschain",
+   "name": "Xfanss Chain",
+   "aliases": [
+    "Xfanss Chain"
+   ],
+   "keys": [
+    "d:xfanss.com",
+    "id:99899",
+    "n:xfansschain"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastActivity": "2026-12-01",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-01"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 99899",
+     "url": "https://github.com/ethereum-lists/chains/pull/9190",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "99899"
+   ],
+   "website": "https://xfanss.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.xfanss.com"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "xode": {
