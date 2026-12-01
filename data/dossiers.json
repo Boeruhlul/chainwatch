@@ -9826,6 +9826,54 @@
     "launchpad": []
    }
   },
+  "gensyn": {
+   "id": "gensyn",
+   "name": "Gensyn",
+   "aliases": [
+    "Gensyn"
+   ],
+   "keys": [
+    "d:gensyn.network",
+    "id:28482",
+    "n:gensyn"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastActivity": "2026-12-01",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-01"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 28482",
+     "url": "https://github.com/ethereum-lists/chains/pull/9192",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "28482"
+   ],
+   "website": "https://gensyn.network",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.testnet.gensyn.ai"
+   ],
+   "explorer": "https://explorer.testnet.gensyn.ai",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "giwasepolia": {
    "id": "giwasepolia",
    "name": "GIWA Sepolia",
@@ -20263,10 +20311,14 @@
    ],
    "firstSeen": "2026-12-01",
    "lastActivity": "2026-12-01",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-01"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-01"
     }
    ],
@@ -20279,6 +20331,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 69797",
      "url": "https://github.com/ethereum-lists/chains/pull/9191",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 69797",
+     "url": "https://github.com/ethereum-lists/chains/pull/9191",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -20290,13 +20351,14 @@
     "https://rpc.oys.bio"
    ],
    "explorer": "https://explorer.oys.bio",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 69797)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.oys.bio"
   },
   "ozone": {
    "id": "ozone",

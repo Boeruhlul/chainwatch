@@ -1945,6 +1945,7 @@
   "genlayer:test",
   "genshiro:main",
   "gensyn:main",
+  "gensyn:pre",
   "gensyn:test",
   "geogenesis:main",
   "gesotenverse:test",
