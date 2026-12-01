@@ -10392,6 +10392,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:collect:0x2b34c73d674db007ec0991fd024c2d39e526726b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "FixedPriceMarket op Collect",
+   "url": "https://collectscan.com/address/0x2b34c73d674db007ec0991fd024c2d39e526726b",
+   "meta": {
+    "chain": "Collect",
+    "addr": "0x2b34c73d674db007ec0991fd024c2d39e526726b"
+   },
+   "date": "2026-12-01"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x140e6de2996df5961396c5136f3cd47093ca122f",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10813,6 +10825,7 @@
    "chaincontract:blenonetwork:0x03e74f5cf51a8c5ed87d60f2ebb1da96b66ec427",
    "chaincontract:blenonetwork:0x25e981bceb057875f050d8ccf3e053479a5d2bd6",
    "chaincontract:blenonetwork:0xdf8bf9a78e76fe08dfd96029218546b830d21ceb",
+   "chaincontract:collect:0x2b34c73d674db007ec0991fd024c2d39e526726b",
    "chaincontract:collect:0x2e7a93286e723f4d115b81f787b55fe6c4f9231e",
    "chaincontract:collect:0xe243fb51d91c5de62afabe44f7ed2d4dc51668c6",
    "chaincontract:dogeos:0x00000000001594c61dd8a6804da9ab58ed2483ce",
