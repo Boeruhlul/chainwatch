@@ -10392,6 +10392,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:alpen:0xe7b84d8846c96bb83155da5537625c75e42d6e42",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "Create2Factory op Alpen",
+   "url": "https://explorer.mainnet.alpen.org/address/0xe7b84d8846c96bb83155da5537625c75e42d6e42",
+   "meta": {
+    "chain": "Alpen",
+    "addr": "0xe7b84d8846c96bb83155da5537625c75e42d6e42"
+   },
+   "date": "2026-12-01"
+  },
+  {
    "key": "chaincontract:collect:0x2b34c73d674db007ec0991fd024c2d39e526726b",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11185,6 +11197,7 @@
   "chain-contracts": [
    "chaincontract:alpen:0x3a3bc9444e70a7a035103047912318a9acca4f4e",
    "chaincontract:alpen:0x5f75067851e085c04690daa11ffbc4c09c6009fd",
+   "chaincontract:alpen:0xe7b84d8846c96bb83155da5537625c75e42d6e42",
    "chaincontract:alpen:0xe89573812135f6aba945a63b13cd98ce761caefc",
    "chaincontract:blenonetwork:0x03e74f5cf51a8c5ed87d60f2ebb1da96b66ec427",
    "chaincontract:blenonetwork:0x25e981bceb057875f050d8ccf3e053479a5d2bd6",
