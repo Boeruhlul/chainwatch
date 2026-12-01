@@ -10807,6 +10807,20 @@
    "dossier": null
   },
   {
+   "key": "forum:ethereum-magicians.org:30574",
+   "title": "Encrypt The Mempool #13, December 9, 2026",
+   "url": "https://ethereum-magicians.org/t/encrypt-the-mempool-13-december-9-2026/30574",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
    "key": "forum:ethresear.ch:26316",
    "title": "Some non-consensus optimistic predictions on the future of FHE (and obfuscation) given recent lattice news",
    "url": "https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316",
@@ -10844,6 +10858,20 @@
     "created": "2026-12-01",
     "posts": 1,
     "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "forum:forum.celestia.org:2345",
+   "title": "Foundation Delegation Cohort 9 is live",
+   "url": "https://forum.celestia.org/t/foundation-delegation-cohort-9-is-live/2345",
+   "meta": {
+    "forum": "forum.celestia.org",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 8
    },
    "cat": "techniek",
    "src": "forums",
@@ -10893,6 +10921,30 @@
    "key": "pr:ethereum/eips#12785",
    "title": "Update EIP-8282: correct top-up credential wording in Rationale",
    "url": "https://github.com/ethereum/EIPs/pull/12785",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/eips#12786",
+   "title": "Update EIP-8282: Use GitHub handles for co-authors",
+   "url": "https://github.com/ethereum/EIPs/pull/12786",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/eips#12787",
+   "title": "Update EIP-8288: aggregate leanSPHINCS proof frames",
+   "url": "https://github.com/ethereum/EIPs/pull/12787",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-01"
@@ -10995,6 +11047,18 @@
    "key": "pr:ethereum/ercs#2258",
    "title": "Update ERC-8001: Fix reference implementation errata",
    "url": "https://github.com/ethereum/ERCs/pull/2258",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/ercs#2259",
+   "title": "Update ERC-8048: Add optional onchain image metadata profile extension",
+   "url": "https://github.com/ethereum/ERCs/pull/2259",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-01"
@@ -12064,6 +12128,7 @@
    "forum:ethereum-magicians.org:30557",
    "forum:ethereum-magicians.org:30560",
    "forum:ethereum-magicians.org:30564",
+   "forum:ethereum-magicians.org:30574",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -12140,6 +12205,7 @@
    "forum:forum.celestia.org:2342",
    "forum:forum.celestia.org:2343",
    "forum:forum.celestia.org:2344",
+   "forum:forum.celestia.org:2345",
    "forum:forum.cosmos.network:17496",
    "forum:forum.cosmos.network:17498",
    "forum:forum.cosmos.network:17505",
@@ -12525,6 +12591,8 @@
    "pr:ethereum/eips#12783",
    "pr:ethereum/eips#12784",
    "pr:ethereum/eips#12785",
+   "pr:ethereum/eips#12786",
+   "pr:ethereum/eips#12787",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -12674,6 +12742,7 @@
    "pr:ethereum/ercs#2256",
    "pr:ethereum/ercs#2257",
    "pr:ethereum/ercs#2258",
+   "pr:ethereum/ercs#2259",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
