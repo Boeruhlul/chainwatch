@@ -10864,6 +10864,20 @@
    "date": "2026-12-01"
   },
   {
+   "key": "forum:forum.arbitrum.foundation:31799",
+   "title": "OpCo Update November 2026",
+   "url": "https://forum.arbitrum.foundation/t/opco-update-november-2026/31799",
+   "meta": {
+    "forum": "forum.arbitrum.foundation",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
    "key": "forum:forum.celestia.org:2345",
    "title": "Foundation Delegation Cohort 9 is live",
    "url": "https://forum.celestia.org/t/foundation-delegation-cohort-9-is-live/2345",
@@ -10872,6 +10886,20 @@
     "created": "2026-12-01",
     "posts": 1,
     "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17681",
+   "title": "Anyone used Base44 for a small app? Pricing vs what you get?",
+   "url": "https://forum.cosmos.network/t/anyone-used-base44-for-a-small-app-pricing-vs-what-you-get/17681",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 6
    },
    "cat": "techniek",
    "src": "forums",
@@ -10891,6 +10919,20 @@
    "src": "forums",
    "date": "2026-12-01",
    "dossier": null
+  },
+  {
+   "key": "forum:gov.optimism.io:11012",
+   "title": "Upgrade 22: Lagoon, Interop and ZK Proofs",
+   "url": "https://gov.optimism.io/t/upgrade-22-lagoon-interop-and-zk-proofs/11012",
+   "meta": {
+    "forum": "gov.optimism.io",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
   },
   {
    "key": "pr:ethereum/eips#12783",
@@ -12199,6 +12241,7 @@
    "forum:forum.arbitrum.foundation:31780",
    "forum:forum.arbitrum.foundation:31797",
    "forum:forum.arbitrum.foundation:31798",
+   "forum:forum.arbitrum.foundation:31799",
    "forum:forum.celestia.org:2324",
    "forum:forum.celestia.org:2328",
    "forum:forum.celestia.org:2340",
@@ -12243,6 +12286,7 @@
    "forum:forum.cosmos.network:17656",
    "forum:forum.cosmos.network:17663",
    "forum:forum.cosmos.network:17664",
+   "forum:forum.cosmos.network:17681",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -12311,7 +12355,8 @@
    "forum:gov.optimism.io:10992",
    "forum:gov.optimism.io:10993",
    "forum:gov.optimism.io:10994",
-   "forum:gov.optimism.io:10995"
+   "forum:gov.optimism.io:10995",
+   "forum:gov.optimism.io:11012"
   ],
   "immunefi": [
    "immunefi:audit-comp-base-everest",
