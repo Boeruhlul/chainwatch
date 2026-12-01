@@ -10351,6 +10351,20 @@
    "date": "2026-11-30"
   },
   {
+   "key": "forum:ethereum-magicians.org:30564",
+   "title": "AI Agents in DAOs: What Should Be the Boundary of Agent Authority..?",
+   "url": "https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-01",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
    "key": "forum:ethresear.ch:26316",
    "title": "Some non-consensus optimistic predictions on the future of FHE (and obfuscation) given recent lattice news",
    "url": "https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316",
@@ -10376,6 +10390,18 @@
    },
    "cat": "techniek",
    "src": "forums",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/eips#12783",
+   "title": "Update EIP-8252: forbid -38006 between last finalized block and head",
+   "url": "https://github.com/ethereum/EIPs/pull/12783",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
    "date": "2026-12-01"
   },
   {
@@ -10406,6 +10432,42 @@
    "key": "pr:ethereum/ercs#2253",
    "title": "Update ERC-8048: Define unset keys and emit MetadataSet on every change",
    "url": "https://github.com/ethereum/ERCs/pull/2253",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/ercs#2254",
+   "title": "Update ERC-8436: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2254",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/ercs#2255",
+   "title": "Update ERC-8338: Define burned token id semantics",
+   "url": "https://github.com/ethereum/ERCs/pull/2255",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-01"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/ercs#2256",
+   "title": "Update ERC-8498: Add four co-authors",
+   "url": "https://github.com/ethereum/ERCs/pull/2256",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-01"
@@ -11398,6 +11460,7 @@
    "forum:ethereum-magicians.org:30554",
    "forum:ethereum-magicians.org:30557",
    "forum:ethereum-magicians.org:30560",
+   "forum:ethereum-magicians.org:30564",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -11854,6 +11917,7 @@
    "pr:ethereum/eips#12780",
    "pr:ethereum/eips#12781",
    "pr:ethereum/eips#12782",
+   "pr:ethereum/eips#12783",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -11998,6 +12062,9 @@
    "pr:ethereum/ercs#2251",
    "pr:ethereum/ercs#2252",
    "pr:ethereum/ercs#2253",
+   "pr:ethereum/ercs#2254",
+   "pr:ethereum/ercs#2255",
+   "pr:ethereum/ercs#2256",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
