@@ -26280,8 +26280,8 @@
     "n:skyxnetwork"
    ],
    "firstSeen": "2026-11-17",
-   "lastActivity": "2026-11-22",
-   "stage": "draait",
+   "lastActivity": "2026-12-01",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -26290,6 +26290,10 @@
     {
      "stage": "draait",
      "date": "2026-11-17"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-01"
     }
    ],
    "evidence": [
@@ -26318,6 +26322,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v2-fork) 0x1e489c50…",
      "url": null,
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 7599",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7599.json",
      "strength": "running"
     }
    ],
@@ -26348,7 +26361,8 @@
      }
     ],
     "launchpad": []
-   }
+   },
+   "mainnetSince": "2026-12-01"
   },
   "slavenftlemonbrothers": {
    "id": "slavenftlemonbrothers",
