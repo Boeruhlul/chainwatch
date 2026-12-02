@@ -3947,6 +3947,15 @@
     },
     {
      "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 41234",
+     "url": "https://chainlist.org/chain/41234",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-02",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
