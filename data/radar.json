@@ -10961,6 +10961,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2264",
+   "title": "Update ERC-8471: whole windows for every review round",
+   "url": "https://github.com/ethereum/ERCs/pull/2264",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
   }
  ],
  "seen": {
@@ -12607,6 +12619,7 @@
    "pr:ethereum/ercs#2261",
    "pr:ethereum/ercs#2262",
    "pr:ethereum/ercs#2263",
+   "pr:ethereum/ercs#2264",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
