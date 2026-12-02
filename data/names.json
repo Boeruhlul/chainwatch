@@ -2518,6 +2518,7 @@
   "kortho:main",
   "korthotest:main",
   "kpasmartchain:test",
+  "krain:lead",
   "krestnetwork:main",
   "kriptoaman:main",
   "kriptoamanmainnet22028:pre",
