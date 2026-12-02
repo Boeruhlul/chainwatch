@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-01",
+ "lastSent": "2026-12-02",
  "health": {
   "verified-contracts": {
    "ok": true
@@ -9880,7 +9880,8 @@
     "chain": "Alpen",
     "addr": "0xe7b84d8846c96bb83155da5537625c75e42d6e42"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": "alpen"
   },
   {
    "key": "chaincontract:collect:0x2b34c73d674db007ec0991fd024c2d39e526726b",
@@ -9892,7 +9893,8 @@
     "chain": "Collect",
     "addr": "0x2b34c73d674db007ec0991fd024c2d39e526726b"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": "collect"
   },
   {
    "key": "chaincontract:giwasepolia:0x01c0d3436341b85ed3ab2559495cd777a8e996d6",
@@ -9904,7 +9906,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x01c0d3436341b85ed3ab2559495cd777a8e996d6"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x05cfb55c5b165d9ea09771b78740909c656b11fd",
@@ -9916,7 +9919,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x05cfb55c5b165d9ea09771b78740909c656b11fd"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x140e6de2996df5961396c5136f3cd47093ca122f",
@@ -9928,7 +9932,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x140e6de2996df5961396c5136f3cd47093ca122f"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x3eb7b48d4d94ede84564727230be97710fc2e5b4",
@@ -9940,7 +9945,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x3eb7b48d4d94ede84564727230be97710fc2e5b4"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x4314c194eeeeb54fb725dd2b7500c705a4e47e41",
@@ -9952,7 +9958,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x4314c194eeeeb54fb725dd2b7500c705a4e47e41"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x444899b67e6b833615c70729d5f5d1b703e5d512",
@@ -9964,7 +9971,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x444899b67e6b833615c70729d5f5d1b703e5d512"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x495fd6fa01f1e99f055c33ac4ee9851db4ed8376",
@@ -9976,7 +9984,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x495fd6fa01f1e99f055c33ac4ee9851db4ed8376"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x5c541997d03e60dc6741bb1cfa70129c11cd3a8b",
@@ -9988,7 +9997,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x5c541997d03e60dc6741bb1cfa70129c11cd3a8b"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x844f5407287924507478bf7604aa04526c95657e",
@@ -10000,7 +10010,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x844f5407287924507478bf7604aa04526c95657e"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x94c974b39cfa53e7f5fcdde45787be93153bd2dd",
@@ -10012,7 +10023,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x94c974b39cfa53e7f5fcdde45787be93153bd2dd"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x986d10930305036e5018c66123341d02cb073ee7",
@@ -10024,7 +10036,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x986d10930305036e5018c66123341d02cb073ee7"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xa0b00025cdb75cf3429517d3a7cb3a4d58318090",
@@ -10036,7 +10049,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xa0b00025cdb75cf3429517d3a7cb3a4d58318090"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xa19f0866b610bc1db92251bcf70d447b119af031",
@@ -10048,7 +10062,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xa19f0866b610bc1db92251bcf70d447b119af031"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xc136a7fbe7e5da4ddd788e5dc2e4bb8fd8ca4393",
@@ -10060,7 +10075,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xc136a7fbe7e5da4ddd788e5dc2e4bb8fd8ca4393"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xcf6957616b376e17bf3409fce88eb1ade649d1fd",
@@ -10072,7 +10088,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xcf6957616b376e17bf3409fce88eb1ade649d1fd"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xd1089032cb3695ecc3ff4a4ebb6fa86e085347f1",
@@ -10084,7 +10101,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xd1089032cb3695ecc3ff4a4ebb6fa86e085347f1"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xdf1698c66359353f599acbcb8750212df79af94f",
@@ -10096,7 +10114,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xdf1698c66359353f599acbcb8750212df79af94f"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xfbb5cbb6d6a9b544a14b023ffb2c7ec828a8f480",
@@ -10108,7 +10127,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xfbb5cbb6d6a9b544a14b023ffb2c7ec828a8f480"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qms:0x2654735749d263ae355565a448d75c7d4184646b",
@@ -10120,7 +10140,8 @@
     "chain": "QMS",
     "addr": "0x2654735749d263ae355565a448d75c7d4184646b"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qms:0x59ca63b6c1e0b42377edb27d93aa9c1a211f1cb1",
@@ -10132,7 +10153,8 @@
     "chain": "QMS",
     "addr": "0x59ca63b6c1e0b42377edb27d93aa9c1a211f1cb1"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0x0f2b1a6a8449de639d9249413be1db0095600fc9",
@@ -10144,7 +10166,8 @@
     "chain": "QOM",
     "addr": "0x0f2b1a6a8449de639d9249413be1db0095600fc9"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0x1504f6f14dabc5f359db1ce6996d972e036b1834",
@@ -10156,7 +10179,8 @@
     "chain": "QOM",
     "addr": "0x1504f6f14dabc5f359db1ce6996d972e036b1834"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0x3232d13c144dd42bdd79d24c1930c62121bd26ca",
@@ -10168,7 +10192,8 @@
     "chain": "QOM",
     "addr": "0x3232d13c144dd42bdd79d24c1930c62121bd26ca"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0x53f0e3b471fb0b2afe403aaa3c1d381844168456",
@@ -10180,7 +10205,8 @@
     "chain": "QOM",
     "addr": "0x53f0e3b471fb0b2afe403aaa3c1d381844168456"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0x5c7287cadd2bfb9ec0cd2a5f801e0b9bc3a90ec8",
@@ -10192,7 +10218,8 @@
     "chain": "QOM",
     "addr": "0x5c7287cadd2bfb9ec0cd2a5f801e0b9bc3a90ec8"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0x9c8e43a5dd52dc62c057de89c6f66a781e31a556",
@@ -10204,7 +10231,8 @@
     "chain": "QOM",
     "addr": "0x9c8e43a5dd52dc62c057de89c6f66a781e31a556"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0xa1930c17af1ce5f4438278eb72549a5b0fdc7af2",
@@ -10216,7 +10244,8 @@
     "chain": "QOM",
     "addr": "0xa1930c17af1ce5f4438278eb72549a5b0fdc7af2"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0xa3c0d343bf08b0528f863fc71f2cdbda499041e5",
@@ -10228,7 +10257,8 @@
     "chain": "QOM",
     "addr": "0xa3c0d343bf08b0528f863fc71f2cdbda499041e5"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0xae0900e4f943632e61126f56baa4c34cd1b199ab",
@@ -10240,7 +10270,8 @@
     "chain": "QOM",
     "addr": "0xae0900e4f943632e61126f56baa4c34cd1b199ab"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:qom:0xb0c81585fc1b322daf6222e421e680c8b3345aa6",
@@ -10252,7 +10283,8 @@
     "chain": "QOM",
     "addr": "0xb0c81585fc1b322daf6222e421e680c8b3345aa6"
    },
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3144",
@@ -10266,7 +10298,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3146",
@@ -10280,7 +10313,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30564",
@@ -10309,7 +10343,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26316",
@@ -10338,7 +10373,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:forum.arbitrum.foundation:31798",
@@ -10352,7 +10388,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:forum.arbitrum.foundation:31799",
@@ -10366,7 +10403,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:forum.celestia.org:2345",
@@ -10380,7 +10418,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:forum.cosmos.network:17681",
@@ -10394,7 +10433,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22680",
@@ -10423,7 +10463,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#12783",
@@ -10448,7 +10489,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#12785",
@@ -10460,7 +10502,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#12786",
@@ -10472,7 +10515,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#12787",
@@ -10484,7 +10528,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": "frame"
   },
   {
    "key": "pr:ethereum/ercs#2251",
@@ -10574,7 +10619,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2258",
@@ -10586,7 +10632,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2259",
@@ -10598,7 +10645,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2260",
@@ -10610,7 +10658,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "pr:solana-foundation/solana-improvement-documents#745",
@@ -10637,7 +10686,8 @@
    },
    "cat": "contracten",
    "src": "verified-contracts",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "vc:eth.blockscout.com:0x41244affa54406daf4016ba43be315312b092342",
@@ -10651,7 +10701,8 @@
    },
    "cat": "contracten",
    "src": "verified-contracts",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "vc:eth.blockscout.com:0xe5e4ac08f8d111deaff8117dd459ba60a3a6ec5b",
@@ -10665,7 +10716,8 @@
    },
    "cat": "contracten",
    "src": "verified-contracts",
-   "date": "2026-12-01"
+   "date": "2026-12-01",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x2132b4621c6643862f8b83da9debb9b153e78f76",
@@ -10677,7 +10729,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x2132b4621c6643862f8b83da9debb9b153e78f76"
    },
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x3676e4b766678d06c32937f29fe85f4f2422498b",
@@ -10689,7 +10742,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x3676e4b766678d06c32937f29fe85f4f2422498b"
    },
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x58a59c7d6f9f5c00f9707abb2a4c15e861fa55af",
@@ -10701,7 +10755,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x58a59c7d6f9f5c00f9707abb2a4c15e861fa55af"
    },
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x894a101502daf3660d6143d2c54baf5600ba20df",
@@ -10713,7 +10768,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x894a101502daf3660d6143d2c54baf5600ba20df"
    },
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xa9c332eb13f38db9018e7c4988fae0136efebc7e",
@@ -10725,7 +10781,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xa9c332eb13f38db9018e7c4988fae0136efebc7e"
    },
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xd6b19ade29f82a9ba0b49899f679dba3e45e1607",
@@ -10737,7 +10794,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xd6b19ade29f82a9ba0b49899f679dba3e45e1607"
    },
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "forum:forum.celestia.org:2346",
@@ -10751,7 +10809,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "forum:gov.optimism.io:11014",
@@ -10765,7 +10824,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": "withdraw"
   },
   {
    "key": "pr:ethereum/eips#12788",
@@ -10777,7 +10837,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2261",
@@ -10789,7 +10850,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2262",
@@ -10801,7 +10863,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-02"
+   "date": "2026-12-02",
+   "dossier": null
   }
  ],
  "seen": {
