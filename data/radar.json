@@ -10897,6 +10897,48 @@
    "dossier": null
   },
   {
+   "key": "forum:forum.cosmos.network:17685",
+   "title": "Introducing vATOM, zero-fee liquid staking right on the Hub",
+   "url": "https://forum.cosmos.network/t/introducing-vatom-zero-fee-liquid-staking-right-on-the-hub/17685",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-02",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17686",
+   "title": "Go.skip.build swap failed, discord ticket closed with no resolution",
+   "url": "https://forum.cosmos.network/t/go-skip-build-swap-failed-discord-ticket-closed-with-no-resolution/17686",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-02",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "forum:forum.polygon.technology:22690",
+   "title": "In-House vs Outsourced Logistics Management Software Development in 2027",
+   "url": "https://forum.polygon.technology/t/in-house-vs-outsourced-logistics-management-software-development-in-2027/22690",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-02",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-02"
+  },
+  {
    "key": "forum:gov.optimism.io:11014",
    "title": "Withdrawing from OP Mainnet to Ethereum: the 7-day route and the alternatives",
    "url": "https://gov.optimism.io/t/withdrawing-from-op-mainnet-to-ethereum-the-7-day-route-and-the-alternatives/11014",
@@ -12112,6 +12154,8 @@
    "forum:forum.cosmos.network:17663",
    "forum:forum.cosmos.network:17664",
    "forum:forum.cosmos.network:17681",
+   "forum:forum.cosmos.network:17685",
+   "forum:forum.cosmos.network:17686",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -12140,6 +12184,7 @@
    "forum:forum.polygon.technology:22630",
    "forum:forum.polygon.technology:22647",
    "forum:forum.polygon.technology:22680",
+   "forum:forum.polygon.technology:22690",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
