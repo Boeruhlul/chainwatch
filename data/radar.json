@@ -11261,6 +11261,30 @@
    "date": "2026-12-02"
   },
   {
+   "key": "pr:ethereum/eips#12792",
+   "title": "Add EIP: Fast leanVM Proof Broadcast (WOOF)",
+   "url": "https://github.com/ethereum/EIPs/pull/12792",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/eips#12793",
+   "title": "Update EIP-8298: state what a syncing node must fetch for an adopted code hash",
+   "url": "https://github.com/ethereum/EIPs/pull/12793",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
    "key": "pr:ethereum/ercs#2261",
    "title": "Update ERC-8404: Clarify canonical JSON input escapes",
    "url": "https://github.com/ethereum/ERCs/pull/2261",
@@ -11376,6 +11400,162 @@
    "url": "https://github.com/ethereum/ERCs/pull/2270",
    "meta": {
     "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2271",
+   "title": "Update ERC-8299: a distinct validator key is not an independent validator",
+   "url": "https://github.com/ethereum/ERCs/pull/2271",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2272",
+   "title": "Update ERC-8467: a delegate is one the owner named, as in ERC-8460",
+   "url": "https://github.com/ethereum/ERCs/pull/2272",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2273",
+   "title": "Update ERC-8458: review fixes and the reference implementation in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2273",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2274",
+   "title": "Update ERC-8459: review fixes, fee-rule changes and the reference implementation in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2274",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2275",
+   "title": "Update ERC-8460: review edits, quote and repay rules, reference code in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2275",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2276",
+   "title": "Update ERC-8461: review edits, recordDefault and loanRef rules, reference code in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2276",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2277",
+   "title": "Update ERC-8462: review edits, venue and signature rules, reference code in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2277",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2278",
+   "title": "Update ERC-8463: review fixes, lapsed locks as the reference treats them, and the reference code in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2278",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2279",
+   "title": "Update ERC-8464: review fixes, a holders token listed as a creditor, and the reference code in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2279",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2280",
+   "title": "Update ERC-8465: answer the review of PR #2109, with the reference code in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2280",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2281",
+   "title": "Update ERC-8466: answer the review of PR #2110",
+   "url": "https://github.com/ethereum/ERCs/pull/2281",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2282",
+   "title": "Update ERC-8299: validator independence, descriptive wording and the rerun case",
+   "url": "https://github.com/ethereum/ERCs/pull/2282",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#746",
+   "title": "VoteStateV5: clarifications on when deserialization must fail",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/746",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
     "created": "2026-12-02"
    },
    "cat": "techniek",
@@ -12900,6 +13080,8 @@
    "pr:ethereum/eips#12789",
    "pr:ethereum/eips#12790",
    "pr:ethereum/eips#12791",
+   "pr:ethereum/eips#12792",
+   "pr:ethereum/eips#12793",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13061,6 +13243,18 @@
    "pr:ethereum/ercs#2268",
    "pr:ethereum/ercs#2269",
    "pr:ethereum/ercs#2270",
+   "pr:ethereum/ercs#2271",
+   "pr:ethereum/ercs#2272",
+   "pr:ethereum/ercs#2273",
+   "pr:ethereum/ercs#2274",
+   "pr:ethereum/ercs#2275",
+   "pr:ethereum/ercs#2276",
+   "pr:ethereum/ercs#2277",
+   "pr:ethereum/ercs#2278",
+   "pr:ethereum/ercs#2279",
+   "pr:ethereum/ercs#2280",
+   "pr:ethereum/ercs#2281",
+   "pr:ethereum/ercs#2282",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -13078,7 +13272,8 @@
    "pr:solana-foundation/solana-improvement-documents#741",
    "pr:solana-foundation/solana-improvement-documents#742",
    "pr:solana-foundation/solana-improvement-documents#743",
-   "pr:solana-foundation/solana-improvement-documents#745"
+   "pr:solana-foundation/solana-improvement-documents#745",
+   "pr:solana-foundation/solana-improvement-documents#746"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
