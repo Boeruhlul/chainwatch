@@ -11098,6 +11098,20 @@
    "date": "2026-12-02"
   },
   {
+   "key": "forum:delvingbitcoin.org:3154",
+   "title": "The lightning-dev mailing list as readable threads, 2015 to 2024",
+   "url": "https://delvingbitcoin.org/t/the-lightning-dev-mailing-list-as-readable-threads-2015-to-2024/3154",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-02",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-02"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30585",
    "title": "EIP-1930: Strict gas semantics for CALL variant",
    "url": "https://ethereum-magicians.org/t/eip-1930-strict-gas-semantics-for-call-variant/30585",
@@ -11106,6 +11120,20 @@
     "created": "2026-12-02",
     "posts": 4,
     "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "forum:ethresear.ch:26324",
+   "title": "Quantum Recoverability, Formally Verified in Lean",
+   "url": "https://ethresear.ch/t/quantum-recoverability-formally-verified-in-lean/26324",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-02",
+    "posts": 2,
+    "views": 55
    },
    "cat": "techniek",
    "src": "forums",
@@ -12276,6 +12304,7 @@
    "forum:delvingbitcoin.org:3139",
    "forum:delvingbitcoin.org:3144",
    "forum:delvingbitcoin.org:3146",
+   "forum:delvingbitcoin.org:3154",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -12444,6 +12473,7 @@
    "forum:ethresear.ch:26314",
    "forum:ethresear.ch:26315",
    "forum:ethresear.ch:26316",
+   "forum:ethresear.ch:26324",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
