@@ -1252,8 +1252,8 @@
     "n:antchain"
    ],
    "firstSeen": "2026-11-24",
-   "lastActivity": "2026-11-24",
-   "stage": "draait",
+   "lastActivity": "2026-12-02",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -1262,6 +1262,10 @@
     {
      "stage": "draait",
      "date": "2026-11-24"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-02"
     }
    ],
    "evidence": [
@@ -1290,6 +1294,15 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 26800",
      "url": "https://github.com/ethereum-lists/chains/pull/9133",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 26800",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-26800.json",
      "strength": "running"
     }
    ],
@@ -1322,7 +1335,8 @@
      }
     ],
     "launchpad": []
-   }
+   },
+   "mainnetSince": "2026-12-02"
   },
   "antonnnnnnn666kinetiqelysiummainnet": {
    "id": "antonnnnnnn666kinetiqelysiummainnet",
