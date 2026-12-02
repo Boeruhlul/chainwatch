@@ -11062,6 +11062,18 @@
    "date": "2026-12-02"
   },
   {
+   "key": "chaincontract:qms:0xc86ce1f0193942bd32854077b2a58a1b03ed948c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QuboMarket op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xc86ce1f0193942bd32854077b2a58a1b03ed948c",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xc86ce1f0193942bd32854077b2a58a1b03ed948c"
+   },
+   "date": "2026-12-02"
+  },
+  {
    "key": "forum:forum.celestia.org:2346",
    "title": "Moving TIA between Celestia, Osmosis and an exchange: which network to pick",
    "url": "https://forum.celestia.org/t/moving-tia-between-celestia-osmosis-and-an-exchange-which-network-to-pick/2346",
@@ -12036,6 +12048,7 @@
    "chaincontract:qms:0xb7d4a0f9ed64c717d7f5b28f405bc6636c8f2115",
    "chaincontract:qms:0xc169996ad1d41f29e04654b255b190c8f1f0ded1",
    "chaincontract:qms:0xc443b86882c67f42eafc136591964ffc82997154",
+   "chaincontract:qms:0xc86ce1f0193942bd32854077b2a58a1b03ed948c",
    "chaincontract:qms:0xc92ae54a4bf3ebab9bcc88cdff3b6b4f77b50bc4",
    "chaincontract:qms:0xc9bd3a95efa7448bd3b1ddb5a814c0d6013eb5b7",
    "chaincontract:qms:0xce8c258fdc41b794aaa7927caba2b1ec39f339ad",
