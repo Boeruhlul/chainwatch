@@ -6708,6 +6708,43 @@
     "register"
    ]
   },
+  "diana": {
+   "id": "diana",
+   "name": "Diana",
+   "aliases": [
+    "Diana"
+   ],
+   "keys": [
+    "n:diana"
+   ],
+   "firstSeen": "2026-12-02",
+   "lastActivity": "2026-12-02",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-02"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-02",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/ztc3660507/cipher-brief",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "dianabclibccontracts": {
    "id": "dianabclibccontracts",
    "name": "dianab-cl/ibc-contracts",
