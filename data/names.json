@@ -457,6 +457,7 @@
   "basesolbridge:main",
   "battlechain:main",
   "battlechain:test",
+  "bav:pre",
   "bb84:main",
   "bb84:pre",
   "bcflabinnovation:test",

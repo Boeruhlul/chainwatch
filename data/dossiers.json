@@ -2922,6 +2922,54 @@
     "register"
    ]
   },
+  "bav": {
+   "id": "bav",
+   "name": "BAV",
+   "aliases": [
+    "BAV"
+   ],
+   "keys": [
+    "id:19890",
+    "n:bav"
+   ],
+   "firstSeen": "2026-12-02",
+   "lastActivity": "2026-12-02",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-02"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 19890",
+     "url": "https://github.com/ethereum-lists/chains/pull/9197",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "19890"
+   ],
+   "website": "https://workers.dev",
+   "architecture": "EVM",
+   "github": "https://github.com/cloudflare",
+   "rpc": [
+    "https://bav-scan.infobabe09.workers.dev/rpc"
+   ],
+   "explorer": "https://bav-scan.infobabe09.workers.dev",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "bb84": {
    "id": "bb84",
    "name": "BB84",
