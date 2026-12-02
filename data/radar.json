@@ -10718,6 +10718,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2262",
+   "title": "Update ERC-8480: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2262",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
   }
  ],
  "seen": {
@@ -12349,6 +12361,7 @@
    "pr:ethereum/ercs#2259",
    "pr:ethereum/ercs#2260",
    "pr:ethereum/ercs#2261",
+   "pr:ethereum/ercs#2262",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
