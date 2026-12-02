@@ -10949,6 +10949,18 @@
    "src": "proposals",
    "date": "2026-12-02",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2263",
+   "title": "Update ERC-8226: Add a refilling rate limit to each limit",
+   "url": "https://github.com/ethereum/ERCs/pull/2263",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
   }
  ],
  "seen": {
@@ -12594,6 +12606,7 @@
    "pr:ethereum/ercs#2260",
    "pr:ethereum/ercs#2261",
    "pr:ethereum/ercs#2262",
+   "pr:ethereum/ercs#2263",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
