@@ -11087,6 +11087,30 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/eips#12789",
+   "title": "Update EIP-7805: Split the IL size check into EL and CL checks",
+   "url": "https://github.com/ethereum/EIPs/pull/12789",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/eips#12790",
+   "title": "Update EIP-8298: define the BAL form in SETCODEFROM",
+   "url": "https://github.com/ethereum/EIPs/pull/12790",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
    "key": "pr:ethereum/ercs#2261",
    "title": "Update ERC-8404: Clarify canonical JSON input escapes",
    "url": "https://github.com/ethereum/ERCs/pull/2261",
@@ -11128,6 +11152,42 @@
    "key": "pr:ethereum/ercs#2264",
    "title": "Update ERC-8471: whole windows for every review round",
    "url": "https://github.com/ethereum/ERCs/pull/2264",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2265",
+   "title": "Update ERC-8468: a released record starts afresh",
+   "url": "https://github.com/ethereum/ERCs/pull/2265",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2266",
+   "title": "Update ERC-8373: signature verification, member formats, recovery (D2, D3, D5)",
+   "url": "https://github.com/ethereum/ERCs/pull/2266",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2267",
+   "title": "Update ERC-8299: link ERC-8281 for recording commitmentHash",
+   "url": "https://github.com/ethereum/ERCs/pull/2267",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-02"
@@ -12640,6 +12700,8 @@
    "pr:ethereum/eips#12786",
    "pr:ethereum/eips#12787",
    "pr:ethereum/eips#12788",
+   "pr:ethereum/eips#12789",
+   "pr:ethereum/eips#12790",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -12795,6 +12857,9 @@
    "pr:ethereum/ercs#2262",
    "pr:ethereum/ercs#2263",
    "pr:ethereum/ercs#2264",
+   "pr:ethereum/ercs#2265",
+   "pr:ethereum/ercs#2266",
+   "pr:ethereum/ercs#2267",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
