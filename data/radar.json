@@ -10668,6 +10668,18 @@
    "date": "2026-12-01"
   },
   {
+   "key": "chaincontract:giwasepolia:0x2132b4621c6643862f8b83da9debb9b153e78f76",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "NamuRouter op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x2132b4621c6643862f8b83da9debb9b153e78f76",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x2132b4621c6643862f8b83da9debb9b153e78f76"
+   },
+   "date": "2026-12-02"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x3676e4b766678d06c32937f29fe85f4f2422498b",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10676,6 +10688,18 @@
    "meta": {
     "chain": "GIWA Sepolia",
     "addr": "0x3676e4b766678d06c32937f29fe85f4f2422498b"
+   },
+   "date": "2026-12-02"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0x58a59c7d6f9f5c00f9707abb2a4c15e861fa55af",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "NamuFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x58a59c7d6f9f5c00f9707abb2a4c15e861fa55af",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x58a59c7d6f9f5c00f9707abb2a4c15e861fa55af"
    },
    "date": "2026-12-02"
   },
@@ -10741,6 +10765,18 @@
    },
    "cat": "techniek",
    "src": "forums",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/eips#12788",
+   "title": "Update EIP-7928: tighten recording rules wording",
+   "url": "https://github.com/ethereum/EIPs/pull/12788",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
    "date": "2026-12-02"
   },
   {
@@ -10881,6 +10917,7 @@
    "chaincontract:giwasepolia:0x1fbc3782b7f03f32eb6624d8faa44dd84e42e0f4",
    "chaincontract:giwasepolia:0x200e48ecc83335193a2bc17ba5b38e141529d130",
    "chaincontract:giwasepolia:0x2109cb4cdfc2749998f91a185bd880eb97036293",
+   "chaincontract:giwasepolia:0x2132b4621c6643862f8b83da9debb9b153e78f76",
    "chaincontract:giwasepolia:0x21ebb829cd7e67ddbd3f78b5bedea2ed9b520a1b",
    "chaincontract:giwasepolia:0x2241bf6a52c7f9204e28c54b74360a086523d9ef",
    "chaincontract:giwasepolia:0x22a623e1ed59f7cc39234b9c3451b08ea46a60cc",
@@ -10992,6 +11029,7 @@
    "chaincontract:giwasepolia:0x567521b49b791add859fd6a49d5189fc0d9412ff",
    "chaincontract:giwasepolia:0x56c0b0828024d09a3a2386340a284a60cf081d0b",
    "chaincontract:giwasepolia:0x57a5042be394727d5a9bfbaef1f98ac37791d01f",
+   "chaincontract:giwasepolia:0x58a59c7d6f9f5c00f9707abb2a4c15e861fa55af",
    "chaincontract:giwasepolia:0x58fb4d3da82f5d610ad36e6e39e674c17b32ffd1",
    "chaincontract:giwasepolia:0x595f49080d3fc9d6f79fb185aaa9deede2ab26a2",
    "chaincontract:giwasepolia:0x59c69f13e42c3214744a259a9aaf3a58c98139f4",
@@ -12248,6 +12286,7 @@
    "pr:ethereum/eips#12785",
    "pr:ethereum/eips#12786",
    "pr:ethereum/eips#12787",
+   "pr:ethereum/eips#12788",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
