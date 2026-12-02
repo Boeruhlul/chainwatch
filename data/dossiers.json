@@ -31437,6 +31437,53 @@
     "register"
    ]
   },
+  "w328": {
+   "id": "w328",
+   "name": "W328",
+   "aliases": [
+    "W328"
+   ],
+   "keys": [
+    "d:wallet328.com",
+    "id:w328-mainnet-1",
+    "n:w328"
+   ],
+   "firstSeen": "2026-12-02",
+   "lastActivity": "2026-12-02",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-02"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-02",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "keplr-pr: chain-ID-aanvraag · ID w328-mainnet-1",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1616",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "w328-mainnet-1"
+   ],
+   "website": "https://wallet328.com",
+   "architecture": "Cosmos",
+   "rpc": [
+    "https://coin.wallet328.com"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "walrus": {
    "id": "walrus",
    "name": "Walrus",
