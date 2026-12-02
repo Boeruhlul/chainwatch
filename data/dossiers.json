@@ -29914,6 +29914,43 @@
     "github"
    ]
   },
+  "tracnetwork": {
+   "id": "tracnetwork",
+   "name": "Trac Network",
+   "aliases": [
+    "Trac Network"
+   ],
+   "keys": [
+    "n:tracnetwork"
+   ],
+   "firstSeen": "2026-12-02",
+   "lastActivity": "2026-12-02",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-02"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-02",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/Shak002/trac-testnet-challenge",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "tractsafe": {
    "id": "tractsafe",
    "name": "TractSafe",
