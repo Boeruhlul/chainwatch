@@ -10668,6 +10668,18 @@
    "date": "2026-12-01"
   },
   {
+   "key": "chaincontract:giwasepolia:0xa9c332eb13f38db9018e7c4988fae0136efebc7e",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xa9c332eb13f38db9018e7c4988fae0136efebc7e",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xa9c332eb13f38db9018e7c4988fae0136efebc7e"
+   },
+   "date": "2026-12-02"
+  },
+  {
    "key": "pr:ethereum/ercs#2261",
    "title": "Update ERC-8404: Clarify canonical JSON input escapes",
    "url": "https://github.com/ethereum/ERCs/pull/2261",
@@ -11066,6 +11078,7 @@
    "chaincontract:giwasepolia:0xa7c097fdc7d9a83c05b42e4cd047c026c2a5ba6a",
    "chaincontract:giwasepolia:0xa8497a5a09a9ea5c3cbd25bc33467787b8d66805",
    "chaincontract:giwasepolia:0xa873d48312092d82b07686277ef0ad253424bb70",
+   "chaincontract:giwasepolia:0xa9c332eb13f38db9018e7c4988fae0136efebc7e",
    "chaincontract:giwasepolia:0xa9ca0c10cd6b6398679b578dce192cb4caa5bc71",
    "chaincontract:giwasepolia:0xaa1ac19b2287b1f1fcb8217b76b365f96234786e",
    "chaincontract:giwasepolia:0xaa72ff0d454d16f522ef56f3cb082a1a97fe4ca6",
