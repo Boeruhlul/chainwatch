@@ -13944,6 +13944,43 @@
     "github"
    ]
   },
+  "livesolana": {
+   "id": "livesolana",
+   "name": "Live Solana",
+   "aliases": [
+    "Live Solana"
+   ],
+   "keys": [
+    "n:livesolana"
+   ],
+   "firstSeen": "2026-12-02",
+   "lastActivity": "2026-12-02",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-02"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-02",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/duybao01/solyield-lab",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "longyul2longyul2": {
    "id": "longyul2longyul2",
    "name": "Longyu-L2/LongyuL2",
@@ -14647,8 +14684,8 @@
     "n:mcnblockchain"
    ],
    "firstSeen": "2026-11-24",
-   "lastActivity": "2026-11-24",
-   "stage": "draait",
+   "lastActivity": "2026-12-02",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -14657,6 +14694,10 @@
     {
      "stage": "draait",
      "date": "2026-11-24"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-02"
     }
    ],
    "evidence": [
@@ -14677,6 +14718,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 2325",
      "url": "https://github.com/ethereum-lists/chains/pull/9154",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 2325",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2325.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -14696,7 +14746,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.mcnblockchain.com"
+   "liveRpc": "https://rpc.mcnblockchain.com",
+   "mainnetSince": "2026-12-02"
   },
   "memento": {
    "id": "memento",
