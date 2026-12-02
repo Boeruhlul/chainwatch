@@ -15705,6 +15705,33 @@
     },
     {
      "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 200934",
+     "url": "https://chainlist.org/chain/200934",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 200955",
+     "url": "https://chainlist.org/chain/200955",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 200989",
+     "url": "https://chainlist.org/chain/200989",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "devnet",
@@ -32120,6 +32147,24 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 299",
      "url": "https://github.com/ethereum-lists/chains/pull/9153",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 299",
+     "url": "https://chainlist.org/chain/299",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 2990",
+     "url": "https://chainlist.org/chain/2990",
      "strength": "technical"
     },
     {
