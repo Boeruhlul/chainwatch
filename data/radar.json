@@ -11037,6 +11037,18 @@
    "date": "2026-12-02"
   },
   {
+   "key": "chaincontract:giwasepolia:0xd522ea4c750ea853859756b63d068f0582467f44",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xd522ea4c750ea853859756b63d068f0582467f44",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xd522ea4c750ea853859756b63d068f0582467f44"
+   },
+   "date": "2026-12-02"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xd6b19ade29f82a9ba0b49899f679dba3e45e1607",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11071,6 +11083,20 @@
     "chain": "QMS",
     "addr": "0xc86ce1f0193942bd32854077b2a58a1b03ed948c"
    },
+   "date": "2026-12-02"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30585",
+   "title": "EIP-1930: Strict gas semantics for CALL variant",
+   "url": "https://ethereum-magicians.org/t/eip-1930-strict-gas-semantics-for-call-variant/30585",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-02",
+    "posts": 4,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
    "date": "2026-12-02"
   },
   {
@@ -11795,6 +11821,7 @@
    "chaincontract:giwasepolia:0xd4ecf7bb001554f7d312036c86699dc2d6218224",
    "chaincontract:giwasepolia:0xd4fb2ba5e0fbe03f9c9a67ebf64d72babca37a31",
    "chaincontract:giwasepolia:0xd5005ccb436c0479206cd0757740cf249144c9e7",
+   "chaincontract:giwasepolia:0xd522ea4c750ea853859756b63d068f0582467f44",
    "chaincontract:giwasepolia:0xd5dc6e7c647fad7a9cc120259e80f338ad0bef56",
    "chaincontract:giwasepolia:0xd5e15c7ac6dd9beaa9dfe511037a06ab30df1ee9",
    "chaincontract:giwasepolia:0xd6b19ade29f82a9ba0b49899f679dba3e45e1607",
@@ -12317,6 +12344,7 @@
    "forum:ethereum-magicians.org:30560",
    "forum:ethereum-magicians.org:30564",
    "forum:ethereum-magicians.org:30574",
+   "forum:ethereum-magicians.org:30585",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
