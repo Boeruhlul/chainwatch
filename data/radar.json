@@ -11195,6 +11195,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2268",
+   "title": "Update ERC-8299: the commitment timestamp comes from the receipt's block",
+   "url": "https://github.com/ethereum/ERCs/pull/2268",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
   }
  ],
  "seen": {
@@ -12860,6 +12872,7 @@
    "pr:ethereum/ercs#2265",
    "pr:ethereum/ercs#2266",
    "pr:ethereum/ercs#2267",
+   "pr:ethereum/ercs#2268",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
