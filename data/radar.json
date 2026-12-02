@@ -10720,6 +10720,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:collect:0x14f2982d601c9458f93bd70b218933a6f8165e7b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SafeProxyFactory op Collect",
+   "url": "https://collectscan.com/address/0x14f2982d601c9458f93bd70b218933a6f8165e7b",
+   "meta": {
+    "chain": "Collect",
+    "addr": "0x14f2982d601c9458f93bd70b218933a6f8165e7b"
+   },
+   "date": "2026-12-02"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x110700689c9e2947b46a4635158349f5e1e5cb6c",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11030,6 +11042,7 @@
    "chaincontract:blenonetwork:0x03e74f5cf51a8c5ed87d60f2ebb1da96b66ec427",
    "chaincontract:blenonetwork:0x25e981bceb057875f050d8ccf3e053479a5d2bd6",
    "chaincontract:blenonetwork:0xdf8bf9a78e76fe08dfd96029218546b830d21ceb",
+   "chaincontract:collect:0x14f2982d601c9458f93bd70b218933a6f8165e7b",
    "chaincontract:collect:0x2b34c73d674db007ec0991fd024c2d39e526726b",
    "chaincontract:collect:0x2e7a93286e723f4d115b81f787b55fe6c4f9231e",
    "chaincontract:collect:0xe243fb51d91c5de62afabe44f7ed2d4dc51668c6",
