@@ -15676,15 +15676,21 @@
    "keys": [
     "d:mmix.io",
     "id:200934",
+    "id:200955",
+    "id:200989",
     "n:mmix"
    ],
    "firstSeen": "2026-11-25",
-   "lastActivity": "2026-11-25",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-02",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-11-25"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-02"
     }
    ],
    "evidence": [
@@ -15696,10 +15702,42 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 200934",
      "url": "https://github.com/ethereum-lists/chains/pull/9162",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "devnet",
+     "what": "ethlists-commit: devnet · ID 200934",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-200934.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 200989",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-200989.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 200955",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-200955.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "200934"
+    "200934",
+    "200955",
+    "200989"
    ],
    "website": "https://mmix.io",
    "architecture": "EVM",
@@ -15709,7 +15747,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-02"
   },
   "mobilenodechain": {
    "id": "mobilenodechain",
@@ -28670,6 +28709,24 @@
     },
     {
      "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 469",
+     "url": "https://chainlist.org/chain/469",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 9969",
+     "url": "https://chainlist.org/chain/9969",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -32039,15 +32096,20 @@
    "keys": [
     "d:yoa.network",
     "id:299",
+    "id:2990",
     "n:yoa"
    ],
    "firstSeen": "2026-11-24",
-   "lastActivity": "2026-11-24",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-02",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-11-24"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-02"
     }
    ],
    "evidence": [
@@ -32059,10 +32121,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 299",
      "url": "https://github.com/ethereum-lists/chains/pull/9153",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 299",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-299.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 2990",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2990.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "299"
+    "299",
+    "2990"
    ],
    "website": "https://yoa.network",
    "architecture": "EVM",
@@ -32072,7 +32155,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-02"
   },
   "yochain": {
    "id": "yochain",
