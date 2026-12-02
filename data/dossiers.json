@@ -1298,6 +1298,15 @@
     },
     {
      "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 26800",
+     "url": "https://chainlist.org/chain/26800",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-02",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -8836,6 +8845,24 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 444777",
      "url": "https://github.com/ethereum-lists/chains/pull/9131",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 444777",
+     "url": "https://chainlist.org/chain/444777",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 44477701",
+     "url": "https://chainlist.org/chain/44477701",
      "strength": "technical"
     },
     {
@@ -28608,20 +28635,27 @@
    "id": "synergymainnetbeta",
    "name": "Synergy Mainnet-beta",
    "aliases": [
-    "Synergy Mainnet-beta"
+    "Synergy Mainnet-beta",
+    "Synergy"
    ],
    "keys": [
     "d:synergy-network.io",
     "id:469",
+    "id:9969",
+    "n:synergy",
     "n:synergymainnetbeta"
    ],
    "firstSeen": "2026-11-24",
-   "lastActivity": "2026-11-24",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-02",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-11-24"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-02"
     }
    ],
    "evidence": [
@@ -28633,10 +28667,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 469",
      "url": "https://github.com/ethereum-lists/chains/pull/9148",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 469",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-469.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 9969",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-9969.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "469"
+    "469",
+    "9969"
    ],
    "website": "https://synergy-network.io",
    "architecture": "EVM",
@@ -28647,7 +28702,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-02"
   },
   "syraxchain": {
    "id": "syraxchain",
