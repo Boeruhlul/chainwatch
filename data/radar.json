@@ -11221,6 +11221,18 @@
    "date": "2026-12-02"
   },
   {
+   "key": "pr:ethereum/eips#12791",
+   "title": "Update EIP-1930: Move to Draft",
+   "url": "https://github.com/ethereum/EIPs/pull/12791",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
    "key": "pr:ethereum/ercs#2261",
    "title": "Update ERC-8404: Clarify canonical JSON input escapes",
    "url": "https://github.com/ethereum/ERCs/pull/2261",
@@ -11310,6 +11322,30 @@
    "key": "pr:ethereum/ercs#2268",
    "title": "Update ERC-8299: the commitment timestamp comes from the receipt's block",
    "url": "https://github.com/ethereum/ERCs/pull/2268",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2269",
+   "title": "Update ERC-8323: re-evaluate validity on an agent-token Transfer too",
+   "url": "https://github.com/ethereum/ERCs/pull/2269",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
+  },
+  {
+   "key": "pr:ethereum/ercs#2270",
+   "title": "Update ERC-7730: release 2.1.1 clarifying metadata.maps key matching",
+   "url": "https://github.com/ethereum/ERCs/pull/2270",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-02"
@@ -12833,6 +12869,7 @@
    "pr:ethereum/eips#12788",
    "pr:ethereum/eips#12789",
    "pr:ethereum/eips#12790",
+   "pr:ethereum/eips#12791",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -12992,6 +13029,8 @@
    "pr:ethereum/ercs#2266",
    "pr:ethereum/ercs#2267",
    "pr:ethereum/ercs#2268",
+   "pr:ethereum/ercs#2269",
+   "pr:ethereum/ercs#2270",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
