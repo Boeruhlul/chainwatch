@@ -10666,6 +10666,18 @@
    "cat": "contracten",
    "src": "verified-contracts",
    "date": "2026-12-01"
+  },
+  {
+   "key": "pr:ethereum/ercs#2261",
+   "title": "Update ERC-8404: Clarify canonical JSON input escapes",
+   "url": "https://github.com/ethereum/ERCs/pull/2261",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-02"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-02"
   }
  ],
  "seen": {
@@ -12293,6 +12305,7 @@
    "pr:ethereum/ercs#2258",
    "pr:ethereum/ercs#2259",
    "pr:ethereum/ercs#2260",
+   "pr:ethereum/ercs#2261",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
