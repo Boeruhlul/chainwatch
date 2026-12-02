@@ -8798,15 +8798,20 @@
    "keys": [
     "d:entelekron.org",
     "id:444777",
+    "id:44477701",
     "n:entelekron"
    ],
    "firstSeen": "2026-11-23",
-   "lastActivity": "2026-11-23",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-02",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-11-23"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-02"
     }
    ],
    "evidence": [
@@ -8818,10 +8823,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 444777",
      "url": "https://github.com/ethereum-lists/chains/pull/9131",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 444777",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-444777.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 44477701",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-44477701.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "444777"
+    "444777",
+    "44477701"
    ],
    "website": "https://entelekron.org",
    "architecture": "EVM",
@@ -8831,7 +8857,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-02"
   },
   "enygmapublic": {
    "id": "enygmapublic",
@@ -11969,15 +11996,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: launchpad-kandidaat 0xe4e8ad12…",
-     "url": "https://testnet.elysium.kinetiq.xyz/address/0xe4e8ad129a4a22ba99e6050353c1a90e66c294e7",
-     "strength": "running"
-    },
-    {
-     "date": "2026-11-16",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0xf08b50b4…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0xf08b50b49f11535db19e145f65b9c0f5e04e2990",
      "strength": "running"
@@ -12223,6 +12241,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0x9020046e…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0x9020046ecaada091d32d03cb720a16db3f6fd000",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0x7d1cffd0…",
+     "url": "https://testnet.elysium.kinetiq.xyz/address/0x7d1cffd0678ea0255df0703c36dbf22b45826003",
      "strength": "running"
     }
    ],
