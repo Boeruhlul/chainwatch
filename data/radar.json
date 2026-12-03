@@ -11509,6 +11509,20 @@
    "dossier": null
   },
   {
+   "key": "forum:forum.cosmos.network:17687",
+   "title": "Sorry because i prefer to speak french",
+   "url": "https://forum.cosmos.network/t/sorry-because-i-prefer-to-speak-french/17687",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-03",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-03"
+  },
+  {
    "key": "pr:bitcoin/bips#2376",
    "title": "bip360: fix PQC lightning vector, run PQC vectors, fix typos",
    "url": "https://github.com/bitcoin/bips/pull/2376",
@@ -12869,6 +12883,7 @@
    "forum:forum.cosmos.network:17681",
    "forum:forum.cosmos.network:17685",
    "forum:forum.cosmos.network:17686",
+   "forum:forum.cosmos.network:17687",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
