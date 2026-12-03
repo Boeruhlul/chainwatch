@@ -11317,6 +11317,20 @@
    "date": "2026-12-03"
   },
   {
+   "key": "forum:ethresear.ch:26328",
+   "title": "How faithful is an integer LLM? Pre-registered measurements on TinyLlama-1.1B with shift-only integer arithmetic",
+   "url": "https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-03",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-03"
+  },
+  {
    "key": "pr:bitcoin/bips#2376",
    "title": "bip360: fix PQC lightning vector, run PQC vectors, fix typos",
    "url": "https://github.com/bitcoin/bips/pull/2376",
@@ -12540,6 +12554,7 @@
    "forum:ethresear.ch:26315",
    "forum:ethresear.ch:26316",
    "forum:ethresear.ch:26324",
+   "forum:ethresear.ch:26328",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
