@@ -1048,8 +1048,8 @@
     "n:alpen"
    ],
    "firstSeen": "2026-11-26",
-   "lastActivity": "2026-11-26",
-   "stage": "draait",
+   "lastActivity": "2026-12-03",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -1058,6 +1058,10 @@
     {
      "stage": "draait",
      "date": "2026-11-26"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-03"
     }
    ],
    "evidence": [
@@ -1078,6 +1082,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 29032",
      "url": "https://github.com/ethereum-lists/chains/pull/9170",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 29032",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-29032.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -1097,7 +1110,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://alpen.mainnet.alpen.org"
+   "liveRpc": "https://alpen.mainnet.alpen.org",
+   "mainnetSince": "2026-12-03"
   },
   "alta": {
    "id": "alta",
@@ -2537,16 +2551,19 @@
    "id": "azore",
    "name": "Azore",
    "aliases": [
-    "Azore"
+    "Azore",
+    "Azore Testnet Floripa"
    ],
    "keys": [
     "d:azorescan.com",
     "id:8800",
-    "n:azore"
+    "id:88001",
+    "n:azore",
+    "n:azoretestnetfloripa"
    ],
    "firstSeen": "2026-11-26",
-   "lastActivity": "2026-11-26",
-   "stage": "draait",
+   "lastActivity": "2026-12-03",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -2555,6 +2572,10 @@
     {
      "stage": "draait",
      "date": "2026-11-26"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-03"
     }
    ],
    "evidence": [
@@ -2584,15 +2605,35 @@
      "what": "ethlists-pr: RPC antwoordt · ID 8800",
      "url": "https://github.com/ethereum-lists/chains/pull/9167",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 8800",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-8800.json",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 88001",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-88001.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
-    "8800"
+    "8800",
+    "88001"
    ],
    "website": "https://azorescan.com",
    "architecture": "EVM",
    "rpc": [
-    "https://rpc-mainnet.azore.technology"
+    "https://rpc-mainnet.azore.technology",
+    "https://rpc-testnet.azore.technology"
    ],
    "explorer": "https://azorescan.com",
    "confidence": "A",
@@ -2614,7 +2655,8 @@
      }
     ],
     "launchpad": []
-   }
+   },
+   "mainnetSince": "2026-12-03"
   },
   "aztecnetworkv6": {
    "id": "aztecnetworkv6",
@@ -7544,15 +7586,20 @@
    "keys": [
     "d:cefa.app",
     "id:535618",
+    "id:77770",
     "n:ecefachain"
    ],
    "firstSeen": "2026-11-27",
-   "lastActivity": "2026-11-27",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-03",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-11-27"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-03"
     }
    ],
    "evidence": [
@@ -7564,10 +7611,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 535618",
      "url": "https://github.com/ethereum-lists/chains/pull/9171",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 77770",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-77770.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 535618",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-535618.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "535618"
+    "535618",
+    "77770"
    ],
    "website": "https://cefa.app",
    "architecture": "EVM",
@@ -7577,7 +7645,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-03"
   },
   "eezrollupx": {
    "id": "eezrollupx",
