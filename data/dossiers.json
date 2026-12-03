@@ -24241,7 +24241,7 @@
     "n:qdayaevum"
    ],
    "firstSeen": "2026-11-04",
-   "lastActivity": "2026-11-16",
+   "lastActivity": "2026-12-03",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -24343,6 +24343,15 @@
      "what": "ethlists-commit: testnet · ID 44005",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-44005.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/yahyaibr/QDay-TrustPay",
+     "strength": "technical"
     }
    ],
    "chainIds": [
