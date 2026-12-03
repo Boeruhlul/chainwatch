@@ -11786,6 +11786,18 @@
    "date": "2026-12-03"
   },
   {
+   "key": "pr:bitcoin/bips#2382",
+   "title": "bip360: follow-ups to the spend-path test vectors",
+   "url": "https://github.com/bitcoin/bips/pull/2382",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
    "key": "pr:ethereum/eips#12794",
    "title": "Update EIP-8298: lock to a delegation indicator with a key hash",
    "url": "https://github.com/ethereum/EIPs/pull/12794",
@@ -11899,6 +11911,18 @@
    "date": "2026-12-03"
   },
   {
+   "key": "pr:ethereum/eips#12803",
+   "title": "Update EIP-8141: retire the ECDSA key from the default code",
+   "url": "https://github.com/ethereum/EIPs/pull/12803",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
    "key": "pr:ethereum/ercs#2283",
    "title": "Update ERC-8466: revokedBy records the caller, no reference reader in the text",
    "url": "https://github.com/ethereum/ERCs/pull/2283",
@@ -11992,6 +12016,18 @@
    "url": "https://github.com/ethereum/ERCs/pull/2291",
    "meta": {
     "repo": "ethereum/ERCs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#752",
+   "title": "feat: add SIMD-0744 Quantum-Resistant Token (QRT) ",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/752",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
     "created": "2026-12-03"
    },
    "cat": "techniek",
@@ -13371,6 +13407,7 @@
    "pr:bitcoin/bips#2379",
    "pr:bitcoin/bips#2380",
    "pr:bitcoin/bips#2381",
+   "pr:bitcoin/bips#2382",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13585,6 +13622,7 @@
    "pr:ethereum/eips#12800",
    "pr:ethereum/eips#12801",
    "pr:ethereum/eips#12802",
+   "pr:ethereum/eips#12803",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13784,7 +13822,8 @@
    "pr:solana-foundation/solana-improvement-documents#742",
    "pr:solana-foundation/solana-improvement-documents#743",
    "pr:solana-foundation/solana-improvement-documents#745",
-   "pr:solana-foundation/solana-improvement-documents#746"
+   "pr:solana-foundation/solana-improvement-documents#746",
+   "pr:solana-foundation/solana-improvement-documents#752"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
