@@ -11614,6 +11614,20 @@
    "date": "2026-12-03"
   },
   {
+   "key": "forum:delvingbitcoin.org:3166",
+   "title": "Joint statement on post-quantum signature prioritization",
+   "url": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-03",
+    "posts": 1,
+    "views": 274
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-03"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30592",
    "title": "EIP-8530: Post-Quantum Consensus Signatures",
    "url": "https://ethereum-magicians.org/t/eip-8530-post-quantum-consensus-signatures/30592",
@@ -11679,6 +11693,20 @@
     "created": "2026-12-03",
     "posts": 1,
     "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17689",
+   "title": "Hub Weekly Update #26: December 3, 2026",
+   "url": "https://forum.cosmos.network/t/hub-weekly-update-26-december-3-2026/17689",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-03",
+    "posts": 1,
+    "views": 20
    },
    "cat": "techniek",
    "src": "forums",
@@ -13002,6 +13030,7 @@
    "forum:delvingbitcoin.org:3144",
    "forum:delvingbitcoin.org:3146",
    "forum:delvingbitcoin.org:3154",
+   "forum:delvingbitcoin.org:3166",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13245,6 +13274,7 @@
    "forum:forum.cosmos.network:17685",
    "forum:forum.cosmos.network:17686",
    "forum:forum.cosmos.network:17687",
+   "forum:forum.cosmos.network:17689",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
