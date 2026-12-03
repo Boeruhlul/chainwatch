@@ -20077,17 +20077,19 @@
    "id": "numen",
    "name": "Numen",
    "aliases": [
-    "Numen"
+    "Numen",
+    "Numen Network"
    ],
    "keys": [
     "d:numen-network.org",
     "gh:numen-network",
     "id:32026",
     "id:320261",
-    "n:numen"
+    "n:numen",
+    "n:numennetwork"
    ],
    "firstSeen": "2026-09-21",
-   "lastActivity": "2026-09-23",
+   "lastActivity": "2026-12-03",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -20140,6 +20142,16 @@
      "what": "ethlists-commit: testnet · ID 320261",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-320261.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "coingecko",
+     "family": "markt",
+     "kind": "mainnet",
+     "what": "coingecko: mainnet · ID 32026",
+     "url": "https://www.coingecko.com/en/chains/numen-network",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -20160,7 +20172,8 @@
     "draaiend netwerk aangetoond (chainlist: mainnet · ID 32026)"
    ],
    "families": [
-    "register"
+    "register",
+    "markt"
    ]
   },
   "nuthatchorgaztecstakingnest": {
