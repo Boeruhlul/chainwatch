@@ -11329,6 +11329,66 @@
    "date": "2026-12-03"
   },
   {
+   "key": "pr:ethereum/eips#12794",
+   "title": "Update EIP-8298: lock to a delegation indicator with a key hash",
+   "url": "https://github.com/ethereum/EIPs/pull/12794",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/eips#12795",
+   "title": "Update EIP-7997: Say short calldata halts out of gas",
+   "url": "https://github.com/ethereum/EIPs/pull/12795",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/eips#12796",
+   "title": "Update EIP-8282: Use the EIP-8037 system call gas limit",
+   "url": "https://github.com/ethereum/EIPs/pull/12796",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/eips#12797",
+   "title": "Update EIP-7851: add a key hash to the ECDSA-disabled delegation",
+   "url": "https://github.com/ethereum/EIPs/pull/12797",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/eips#12798",
+   "title": "Update EIP-8298: clarify code availability at and past the block",
+   "url": "https://github.com/ethereum/EIPs/pull/12798",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
    "key": "pr:ethereum/ercs#2283",
    "title": "Update ERC-8466: revokedBy records the caller, no reference reader in the text",
    "url": "https://github.com/ethereum/ERCs/pull/2283",
@@ -12909,6 +12969,11 @@
    "pr:ethereum/eips#12791",
    "pr:ethereum/eips#12792",
    "pr:ethereum/eips#12793",
+   "pr:ethereum/eips#12794",
+   "pr:ethereum/eips#12795",
+   "pr:ethereum/eips#12796",
+   "pr:ethereum/eips#12797",
+   "pr:ethereum/eips#12798",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
