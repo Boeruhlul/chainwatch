@@ -11183,6 +11183,54 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/ercs#2283",
+   "title": "Update ERC-8466: revokedBy records the caller, no reference reader in the text",
+   "url": "https://github.com/ethereum/ERCs/pull/2283",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/ercs#2284",
+   "title": "Update ERC-8461: say how it relates to ERC-8466",
+   "url": "https://github.com/ethereum/ERCs/pull/2284",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/ercs#2285",
+   "title": "Update ERC-8458: link ERC-8466 where it relates to credit history",
+   "url": "https://github.com/ethereum/ERCs/pull/2285",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/ercs#2286",
+   "title": "Update ERC-8462: name ERC-8459 and ERC-8463 for the fee and lock contracts",
+   "url": "https://github.com/ethereum/ERCs/pull/2286",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
   }
  ],
  "seen": {
@@ -12878,6 +12926,10 @@
    "pr:ethereum/ercs#2280",
    "pr:ethereum/ercs#2281",
    "pr:ethereum/ercs#2282",
+   "pr:ethereum/ercs#2283",
+   "pr:ethereum/ercs#2284",
+   "pr:ethereum/ercs#2285",
+   "pr:ethereum/ercs#2286",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
