@@ -9642,7 +9642,8 @@
     "FLOP Network",
     "Flop Labs",
     "FLOP",
-    "Flop Network"
+    "Flop Network",
+    "FLOP Labs"
    ],
    "keys": [
     "d:flop.finance",
@@ -9651,7 +9652,7 @@
     "n:flopnetwork"
    ],
    "firstSeen": "2026-10-28",
-   "lastActivity": "2026-11-30",
+   "lastActivity": "2026-12-03",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -9735,6 +9736,15 @@
      "url": "https://www.coingabbar.com/en/flop-network-testnet-launch-today-agents-can-join-free",
      "stage": "testnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/ruinogenesis/flop-testnet-toolkit",
+     "strength": "technical"
     }
    ],
    "website": "https://x.com/flop_labs",
