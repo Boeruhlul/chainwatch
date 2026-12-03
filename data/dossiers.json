@@ -33030,11 +33030,12 @@
    ],
    "keys": [
     "d:zebvixchain.com",
+    "id:1502",
     "id:728989",
     "n:zebvix"
    ],
    "firstSeen": "2026-11-19",
-   "lastActivity": "2026-11-24",
+   "lastActivity": "2026-12-03",
    "stage": "draait",
    "stageHistory": [
     {
@@ -33073,10 +33074,20 @@
      "what": "ecosystem: DEX (Uniswap v2-fork) 0x6c1b3e71…",
      "url": "https://scan.zebvixchain.com/address/0x6c1b3e7107a28adfda5b23e13f119c8d48eaf775",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 1502",
+     "url": "https://github.com/ethereum-lists/chains/pull/9198",
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "728989"
+    "728989",
+    "1502"
    ],
    "website": "https://zebvixchain.com",
    "architecture": "EVM",
