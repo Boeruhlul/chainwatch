@@ -11602,6 +11602,18 @@
    "date": "2026-12-03"
   },
   {
+   "key": "chaincontract:giwasepolia:0xf97337de1c118af0098a5cf7cf2a3297df9a249c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "OnggiPlatformLaunch op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xf97337de1c118af0098a5cf7cf2a3297df9a249c",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xf97337de1c118af0098a5cf7cf2a3297df9a249c"
+   },
+   "date": "2026-12-03"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30592",
    "title": "EIP-8530: Post-Quantum Consensus Signatures",
    "url": "https://ethereum-magicians.org/t/eip-8530-post-quantum-consensus-signatures/30592",
@@ -12623,6 +12635,7 @@
    "chaincontract:giwasepolia:0xf852e1def3c77ff6dcd75ab4b7f1ac9635be45a3",
    "chaincontract:giwasepolia:0xf8d89b174b53c2bd94aae23dd3894abd32c409b3",
    "chaincontract:giwasepolia:0xf962ac9d8596908bca96494ea44991ae3c8508c9",
+   "chaincontract:giwasepolia:0xf97337de1c118af0098a5cf7cf2a3297df9a249c",
    "chaincontract:giwasepolia:0xf9be7cf7a6ca186a4bf22c5ce1de91c8b859ccf5",
    "chaincontract:giwasepolia:0xfa7d3027d1f844c307ecea2c506a81166fa37a2c",
    "chaincontract:giwasepolia:0xfaabd31cadff163b0ec09c61f9504d4aea01c27e",
