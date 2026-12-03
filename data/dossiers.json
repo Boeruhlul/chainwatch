@@ -6233,15 +6233,20 @@
    "keys": [
     "d:dagrex.net",
     "id:4747",
+    "id:47470",
     "n:dagrex"
    ],
    "firstSeen": "2026-11-20",
-   "lastActivity": "2026-11-20",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-03",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-11-20"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-03"
     }
    ],
    "evidence": [
@@ -6253,10 +6258,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 4747",
      "url": "https://github.com/ethereum-lists/chains/pull/9122",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 4747",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-4747.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 47470",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-47470.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "4747"
+    "4747",
+    "47470"
    ],
    "website": "https://dagrex.net",
    "architecture": "EVM",
@@ -6266,7 +6292,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-03"
   },
   "dancore": {
    "id": "dancore",
