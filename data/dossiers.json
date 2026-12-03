@@ -11710,11 +11710,12 @@
    "keys": [
     "d:incentium.org",
     "id:20261118",
+    "id:428428",
     "n:incentium"
    ],
    "firstSeen": "2026-11-23",
-   "lastActivity": "2026-11-23",
-   "stage": "testnet",
+   "lastActivity": "2026-12-03",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -11723,6 +11724,10 @@
     {
      "stage": "testnet",
      "date": "2026-11-23"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-03"
     }
    ],
    "evidence": [
@@ -11744,16 +11749,36 @@
      "url": "https://github.com/ethereum-lists/chains/pull/9129",
      "testnetName": true,
      "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 428428",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-428428.json",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 20261118",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-20261118.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
-    "20261118"
+    "20261118",
+    "428428"
    ],
    "website": "https://incentium.org",
    "architecture": "EVM",
    "github": "https://github.com/Doncoin1999",
    "rpc": [
-    "https://evm-testnet.incentium.org"
+    "https://evm-testnet.incentium.org",
+    "https://evm.incentium.org"
    ],
    "confidence": "A",
    "reasons": [
@@ -11762,7 +11787,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://evm-testnet.incentium.org"
+   "liveRpc": "https://evm-testnet.incentium.org",
+   "mainnetSince": "2026-12-03"
   },
   "incentiv": {
    "id": "incentiv",
@@ -12331,15 +12357,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v4) 0x7bd7b6f4…",
-     "url": "https://testnet.elysium.kinetiq.xyz/address/0x7bd7b6f4154358608d1c7c6d203847e710cbd2c1",
-     "strength": "running"
-    },
-    {
-     "date": "2026-11-25",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0xd3b65d20…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0xd3b65d20e991a732af81c2f42c86d2c1619e56f8",
      "strength": "running"
@@ -12576,6 +12593,15 @@
      "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0xf01334a0…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0xf01334a02109ceaeccfda2cab739600658e23bdf",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0x0a47f680…",
+     "url": "https://testnet.elysium.kinetiq.xyz/address/0x0a47f680e4123a9d77946de9efa710d18d7aa782",
      "strength": "running"
     },
     {
