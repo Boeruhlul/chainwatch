@@ -11482,6 +11482,18 @@
    "date": "2026-12-03"
   },
   {
+   "key": "chaincontract:giwasepolia:0xcde639f73203fc4f322860fa21f5280b29fd7ca7",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xcde639f73203fc4f322860fa21f5280b29fd7ca7",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xcde639f73203fc4f322860fa21f5280b29fd7ca7"
+   },
+   "date": "2026-12-03"
+  },
+  {
    "key": "forum:ethresear.ch:26328",
    "title": "How faithful is an integer LLM? Pre-registered measurements on TinyLlama-1.1B with shift-only integer arithmetic",
    "url": "https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328",
@@ -12194,6 +12206,7 @@
    "chaincontract:giwasepolia:0xcc91eb9e5082d8c2002f203f71c82cde6f54bcfc",
    "chaincontract:giwasepolia:0xccb801839d3cd14480b33319264903fd86c2c499",
    "chaincontract:giwasepolia:0xccc441a65a9942a0f62ff642d55434cc8e155f16",
+   "chaincontract:giwasepolia:0xcde639f73203fc4f322860fa21f5280b29fd7ca7",
    "chaincontract:giwasepolia:0xce551f23e0669d0175c411a1295345d947ea3f75",
    "chaincontract:giwasepolia:0xcf20a8ceff996da9be878997106babe7d0a84ed3",
    "chaincontract:giwasepolia:0xcf31bfddf7fe77ed62d239a06a4fef8ab81440d8",
