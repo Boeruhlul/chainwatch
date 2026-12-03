@@ -1085,6 +1085,15 @@
     },
     {
      "date": "2026-12-03",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 29032",
+     "url": "https://chainlist.org/chain/29032",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -2604,6 +2613,24 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 8800",
      "url": "https://github.com/ethereum-lists/chains/pull/9167",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 8800",
+     "url": "https://chainlist.org/chain/8800",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 88001",
+     "url": "https://chainlist.org/chain/88001",
      "strength": "running"
     },
     {
