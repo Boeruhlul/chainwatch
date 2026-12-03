@@ -11523,6 +11523,20 @@
    "date": "2026-12-03"
   },
   {
+   "key": "forum:forum.polygon.technology:22715",
+   "title": "Looking for a Magaya Alternative? Consider Custom Logistics Management Software in 2027",
+   "url": "https://forum.polygon.technology/t/looking-for-a-magaya-alternative-consider-custom-logistics-management-software-in-2027/22715",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-03",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-03"
+  },
+  {
    "key": "pr:bitcoin/bips#2376",
    "title": "bip360: fix PQC lightning vector, run PQC vectors, fix typos",
    "url": "https://github.com/bitcoin/bips/pull/2376",
@@ -11692,6 +11706,18 @@
    "key": "pr:ethereum/ercs#2287",
    "title": "Update ERC-8520: Describe non-final prior art without numbers",
    "url": "https://github.com/ethereum/ERCs/pull/2287",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-03"
+  },
+  {
+   "key": "pr:ethereum/ercs#2289",
+   "title": "Update ERC-7730: show the amount threshold example as All ETH",
+   "url": "https://github.com/ethereum/ERCs/pull/2289",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-03"
@@ -12913,6 +12939,7 @@
    "forum:forum.polygon.technology:22647",
    "forum:forum.polygon.technology:22680",
    "forum:forum.polygon.technology:22690",
+   "forum:forum.polygon.technology:22715",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
@@ -13430,6 +13457,7 @@
    "pr:ethereum/ercs#2285",
    "pr:ethereum/ercs#2286",
    "pr:ethereum/ercs#2287",
+   "pr:ethereum/ercs#2289",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
