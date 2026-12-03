@@ -33083,6 +33083,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 1502",
      "url": "https://github.com/ethereum-lists/chains/pull/9198",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 1502",
+     "url": "https://github.com/ethereum-lists/chains/pull/9198",
+     "strength": "running"
     }
    ],
    "chainIds": [
