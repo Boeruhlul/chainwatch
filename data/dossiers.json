@@ -11444,6 +11444,44 @@
     "register"
    ]
   },
+  "ibal3233evidencerecoveryartifact": {
+   "id": "ibal3233evidencerecoveryartifact",
+   "name": "ibal3233/evidence-recovery-artifact",
+   "aliases": [
+    "ibal3233/evidence-recovery-artifact"
+   ],
+   "keys": [
+    "gh:ibal3233"
+   ],
+   "firstSeen": "2026-12-03",
+   "lastActivity": "2026-12-03",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-03"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-03",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/ibal3233/evidence-recovery-artifact",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "igranetwork": {
    "id": "igranetwork",
    "name": "Igra Network",

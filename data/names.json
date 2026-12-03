@@ -2225,6 +2225,7 @@
   "hyve:main",
   "hyvechain:main",
   "hyvechain:pre",
+  "ibal3233evidencerecoveryartifact:lead",
   "icb:test",
   "icbnetwork:main",
   "ichain:test",
