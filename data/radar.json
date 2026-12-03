@@ -11537,6 +11537,20 @@
    "date": "2026-12-03"
   },
   {
+   "key": "forum:ethresear.ch:26330",
+   "title": "Separating identity from algorithm: ACE-GF and cryptographic agility for the post-quantum era",
+   "url": "https://ethresear.ch/t/separating-identity-from-algorithm-ace-gf-and-cryptographic-agility-for-the-post-quantum-era/26330",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-03",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-03"
+  },
+  {
    "key": "forum:forum.cosmos.network:17687",
    "title": "Sorry because i prefer to speak french",
    "url": "https://forum.cosmos.network/t/sorry-because-i-prefer-to-speak-french/17687",
@@ -12906,6 +12920,7 @@
    "forum:ethresear.ch:26324",
    "forum:ethresear.ch:26328",
    "forum:ethresear.ch:26329",
+   "forum:ethresear.ch:26330",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
