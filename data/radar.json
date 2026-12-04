@@ -11544,6 +11544,118 @@
    "cat": "contracten",
    "src": "verified-contracts",
    "date": "2026-12-03"
+  },
+  {
+   "key": "immunefi:rysk-finance",
+   "title": "Rysk Finance",
+   "url": "https://immunefi.com/bug-bounty/rysk-finance/",
+   "meta": {
+    "launched": "2026-12-03",
+    "ecosystem": "",
+    "type": "",
+    "max": 150000,
+    "website": "https://rysk.finance"
+   },
+   "cat": "bounty",
+   "src": "immunefi",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "job:greenhouse:ripple:8443661",
+   "title": "Ripple: Director of Treasury Investments & Stablecoin",
+   "url": "https://ripple.com/careers/all-jobs/job/8443661?gh_jid=8443661",
+   "meta": {
+    "company": "Ripple",
+    "location": "New York, NY, United States"
+   },
+   "cat": "vacature",
+   "src": "jobs",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "npm:@johnmorrisdotca/kazoku-ui",
+   "title": "@johnmorrisdotca/kazoku-ui",
+   "url": "https://www.npmjs.com/package/@johnmorrisdotca/kazoku-ui",
+   "meta": {
+    "version": "1.0.0",
+    "about": "Kazoku UI 家族, the family's shared interface parts as their own versioned package: view controls for any 3D or zoomable view (angle, tilt, auto-turn, zoom about…",
+    "keyword": "orbit"
+   },
+   "cat": "sdk",
+   "src": "npm-sdk",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:bitcoin/bips#2383",
+   "title": "BIP78: Remove BTCPay Server from implementations",
+   "url": "https://github.com/bitcoin/bips/pull/2383",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/eips#12805",
+   "title": "Fix formatting issues in README attention note",
+   "url": "https://github.com/ethereum/EIPs/pull/12805",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-03"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/ercs#2292",
+   "title": "Update ERC-8467: an owner with code consents only through ERC-1271",
+   "url": "https://github.com/ethereum/ERCs/pull/2292",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/ercs#2293",
+   "title": "Update ERC-8462: a creator with code authorizes by signature only through ERC-1271",
+   "url": "https://github.com/ethereum/ERCs/pull/2293",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/ercs#2294",
+   "title": "Update ERC-8466: without a manifest, a full rebuild scans each source from block 0",
+   "url": "https://github.com/ethereum/ERCs/pull/2294",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#754",
+   "title": "SAFU (SIMD-0580) — Quantum-Resistant Token",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/754",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
   }
  ],
  "seen": {
@@ -12824,7 +12936,8 @@
    "immunefi:lido-lend",
    "immunefi:metric",
    "immunefi:paxos-labs",
-   "immunefi:plether"
+   "immunefi:plether",
+   "immunefi:rysk-finance"
   ],
   "jobs": [
    "job:ashby:uniswap:9a047e27-54dd-44df-9c0c-4ca6bc2d57bf",
@@ -12842,6 +12955,7 @@
    "job:greenhouse:okx:7990958003",
    "job:greenhouse:okx:8157974003",
    "job:greenhouse:ripple:8206128",
+   "job:greenhouse:ripple:8443661",
    "job:greenhouse:robinhood:8189213",
    "job:greenhouse:stripe:7120766",
    "job:greenhouse:stripe:7456716",
@@ -12860,6 +12974,7 @@
    "npm:@gitlab/orbit",
    "npm:@hardkas/bridge-local",
    "npm:@hardkas/cli",
+   "npm:@johnmorrisdotca/kazoku-ui",
    "npm:@superstables/client",
    "npm:fund-agent",
    "npm:tryflop"
@@ -12907,6 +13022,7 @@
    "pr:bitcoin/bips#2380",
    "pr:bitcoin/bips#2381",
    "pr:bitcoin/bips#2382",
+   "pr:bitcoin/bips#2383",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13122,6 +13238,7 @@
    "pr:ethereum/eips#12801",
    "pr:ethereum/eips#12802",
    "pr:ethereum/eips#12803",
+   "pr:ethereum/eips#12805",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13303,6 +13420,9 @@
    "pr:ethereum/ercs#2289",
    "pr:ethereum/ercs#2290",
    "pr:ethereum/ercs#2291",
+   "pr:ethereum/ercs#2292",
+   "pr:ethereum/ercs#2293",
+   "pr:ethereum/ercs#2294",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -13322,7 +13442,8 @@
    "pr:solana-foundation/solana-improvement-documents#743",
    "pr:solana-foundation/solana-improvement-documents#745",
    "pr:solana-foundation/solana-improvement-documents#746",
-   "pr:solana-foundation/solana-improvement-documents#752"
+   "pr:solana-foundation/solana-improvement-documents#752",
+   "pr:solana-foundation/solana-improvement-documents#754"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
