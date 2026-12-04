@@ -11602,6 +11602,20 @@
    "date": "2026-12-04"
   },
   {
+   "key": "forum:community.starknet.io:116517",
+   "title": "[Showcase] Starknet L1 Countdown — a community tracker for the public testnet",
+   "url": "https://community.starknet.io/t/showcase-starknet-l1-countdown-a-community-tracker-for-the-public-testnet/116517",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3173",
    "title": "Ownership-continuity attestations for post-quantum migration (hash-based, no consensus changes)",
    "url": "https://delvingbitcoin.org/t/ownership-continuity-attestations-for-post-quantum-migration-hash-based-no-consensus-changes/3173",
@@ -11624,6 +11638,20 @@
     "created": "2026-12-04",
     "posts": 1,
     "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30603",
+   "title": "EIP-8531: EL-Triggered Validator Voluntary Exits",
+   "url": "https://ethereum-magicians.org/t/eip-8531-el-triggered-validator-voluntary-exits/30603",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 11
    },
    "cat": "techniek",
    "src": "forums",
@@ -12788,6 +12816,7 @@
    "forum:community.starknet.io:116475",
    "forum:community.starknet.io:116483",
    "forum:community.starknet.io:116484",
+   "forum:community.starknet.io:116517",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
@@ -12952,6 +12981,7 @@
    "forum:ethereum-magicians.org:30585",
    "forum:ethereum-magicians.org:30592",
    "forum:ethereum-magicians.org:30598",
+   "forum:ethereum-magicians.org:30603",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
