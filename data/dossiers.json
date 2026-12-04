@@ -826,6 +826,46 @@
     "onderzoek"
    ]
   },
+  "agenticplacemarketspace": {
+   "id": "agenticplacemarketspace",
+   "name": "AgenticPlace/marketspace",
+   "aliases": [
+    "AgenticPlace/marketspace"
+   ],
+   "keys": [
+    "d:pythai.net",
+    "gh:agenticplace"
+   ],
+   "firstSeen": "2026-12-04",
+   "lastActivity": "2026-12-04",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-04"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-04",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/AgenticPlace/marketspace",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://agenticplace.pythai.net",
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "aimanmalibarus": {
    "id": "aimanmalibarus",
    "name": "aimanmalib/arus",
