@@ -11686,6 +11686,20 @@
    "date": "2026-12-04"
   },
   {
+   "key": "forum:ethereum-magicians.org:30609",
+   "title": "[Draft ERC] Swarm Task Recruitment — calls, rounds, assents and placement receipts that bind a task version to the seats of a swarm",
+   "url": "https://ethereum-magicians.org/t/draft-erc-swarm-task-recruitment-calls-rounds-assents-and-placement-receipts-that-bind-a-task-version-to-the-seats-of-a-swarm/30609",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
    "key": "forum:ethresear.ch:26337",
    "title": "Post-quantum stealth payments after Glamsterdam: measured ERC-8441 costs and a one-slot registry commitment",
    "url": "https://ethresear.ch/t/post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment/26337",
@@ -11694,6 +11708,20 @@
     "created": "2026-12-04",
     "posts": 1,
     "views": 32
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "forum:ethresear.ch:26341",
+   "title": "Empirical Tests of Width-Based Reversible-Circuit Obfuscation: The Width Paradox, Adaptive Dependency-Cone Slicing, and Why Median Expansion Is a Mirage",
+   "url": "https://ethresear.ch/t/empirical-tests-of-width-based-reversible-circuit-obfuscation-the-width-paradox-adaptive-dependency-cone-slicing-and-why-median-expansion-is-a-mirage/26341",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 43
    },
    "cat": "techniek",
    "src": "forums",
@@ -13160,6 +13188,7 @@
    "forum:ethereum-magicians.org:30598",
    "forum:ethereum-magicians.org:30603",
    "forum:ethereum-magicians.org:30606",
+   "forum:ethereum-magicians.org:30609",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13215,6 +13244,7 @@
    "forum:ethresear.ch:26329",
    "forum:ethresear.ch:26330",
    "forum:ethresear.ch:26337",
+   "forum:ethresear.ch:26341",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
