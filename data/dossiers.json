@@ -15423,15 +15423,20 @@
    "keys": [
     "d:mementoblockchain.com",
     "id:88288",
+    "id:886229927",
     "n:memento"
    ],
    "firstSeen": "2026-11-20",
-   "lastActivity": "2026-11-20",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-04",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-11-20"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-04"
     }
    ],
    "evidence": [
@@ -15443,10 +15448,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 88288",
      "url": "https://github.com/ethereum-lists/chains/pull/9116",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 886229927",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-886229927.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 88288",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-88288.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "88288"
+    "88288",
+    "886229927"
    ],
    "website": "https://mementoblockchain.com",
    "architecture": "EVM",
@@ -15456,7 +15482,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-04"
   },
   "mersennet": {
    "id": "mersennet",
