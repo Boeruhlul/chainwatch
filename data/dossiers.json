@@ -24148,6 +24148,54 @@
     "register"
    ]
   },
+  "progamer": {
+   "id": "progamer",
+   "name": "ProGamer",
+   "aliases": [
+    "ProGamer"
+   ],
+   "keys": [
+    "d:pgrcoin.com",
+    "id:777077",
+    "n:progamer"
+   ],
+   "firstSeen": "2026-12-04",
+   "lastActivity": "2026-12-04",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-04"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 777077",
+     "url": "https://github.com/ethereum-lists/chains/pull/9204",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "777077"
+   ],
+   "website": "https://pgrcoin.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.pgrcoin.com"
+   ],
+   "explorer": "https://explorer.pgrcoin.com",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "psyrob": {
    "id": "psyrob",
    "name": "PSYROB",
