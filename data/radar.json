@@ -11630,6 +11630,20 @@
    "date": "2026-12-04"
   },
   {
+   "key": "forum:delvingbitcoin.org:3186",
+   "title": "On muscling the crypto-agility IQ of the community",
+   "url": "https://delvingbitcoin.org/t/on-muscling-the-crypto-agility-iq-of-the-community/3186",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 16
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30598",
    "title": "Draft ERC: Content-Addressed Proof Verifier Registry",
    "url": "https://ethereum-magicians.org/t/draft-erc-content-addressed-proof-verifier-registry/30598",
@@ -11652,6 +11666,34 @@
     "created": "2026-12-04",
     "posts": 1,
     "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30606",
+   "title": "EIP-0000: Finality participation cap",
+   "url": "https://ethereum-magicians.org/t/eip-0000-finality-participation-cap/30606",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "forum:ethresear.ch:26337",
+   "title": "Post-quantum stealth payments after Glamsterdam: measured ERC-8441 costs and a one-slot registry commitment",
+   "url": "https://ethresear.ch/t/post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment/26337",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 32
    },
    "cat": "techniek",
    "src": "forums",
@@ -11950,6 +11992,20 @@
    "src": "proposals",
    "date": "2026-12-04",
    "dossier": null
+  },
+  {
+   "key": "vc:eth.blockscout.com:0xda5d0fff65481bb2d0faaabbaf72039582c8bc40",
+   "title": "OptimismPortal2 geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0xdA5D0fFf65481bB2D0FAaaBbAF72039582C8bC40",
+   "meta": {
+    "name": "OptimismPortal2",
+    "chain": "eth",
+    "addr": "0xdA5D0fFf65481bB2D0FAaaBbAF72039582C8bC40",
+    "verified": "2026-12-04"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-04"
   }
  ],
  "seen": {
@@ -12909,6 +12965,7 @@
    "forum:delvingbitcoin.org:3154",
    "forum:delvingbitcoin.org:3166",
    "forum:delvingbitcoin.org:3173",
+   "forum:delvingbitcoin.org:3186",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13030,6 +13087,7 @@
    "forum:ethereum-magicians.org:30592",
    "forum:ethereum-magicians.org:30598",
    "forum:ethereum-magicians.org:30603",
+   "forum:ethereum-magicians.org:30606",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13084,6 +13142,7 @@
    "forum:ethresear.ch:26328",
    "forum:ethresear.ch:26329",
    "forum:ethresear.ch:26330",
+   "forum:ethresear.ch:26337",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13802,6 +13861,7 @@
    "vc:eth.blockscout.com:0xc6dda12f4c504351cfcae34c0d5de4df40569acd",
    "vc:eth.blockscout.com:0xcd63c6beaaedaf7e354a144aa15734aa9c38fccc",
    "vc:eth.blockscout.com:0xd2acabdfc4632e2622790ef953752530a92aa1d9",
+   "vc:eth.blockscout.com:0xda5d0fff65481bb2d0faaabbaf72039582c8bc40",
    "vc:eth.blockscout.com:0xe5e4ac08f8d111deaff8117dd459ba60a3a6ec5b",
    "vc:eth.blockscout.com:0xf8370b53df6e16a6c4c4bba86d271355cd1930f3",
    "vc:eth.blockscout.com:0xfb12a09b53dd2f5e214ffc7e90b89e356877fd94",
