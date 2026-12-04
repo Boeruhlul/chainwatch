@@ -11646,6 +11646,30 @@
    "date": "2026-12-04"
   },
   {
+   "key": "pr:ethereum/ercs#2295",
+   "title": "Add ERC: Redeemable Dual Nature Token Pair",
+   "url": "https://github.com/ethereum/ERCs/pull/2295",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/ercs#2296",
+   "title": "Update ERC-8444: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2296",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#754",
    "title": "SAFU (SIMD-0580) — Quantum-Resistant Token",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/754",
@@ -13423,6 +13447,8 @@
    "pr:ethereum/ercs#2292",
    "pr:ethereum/ercs#2293",
    "pr:ethereum/ercs#2294",
+   "pr:ethereum/ercs#2295",
+   "pr:ethereum/ercs#2296",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
