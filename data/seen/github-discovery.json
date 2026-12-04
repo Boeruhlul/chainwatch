@@ -3010,6 +3010,7 @@
   "ghrepo:mainnet-pat/libauth-rs",
   "ghrepo:mainnet-pat/pq-wallet",
   "ghrepo:mainnet-pat/solidpool",
+  "ghrepo:mainnet-pat/sphincs-vault",
   "ghrepo:mainnet-pat/sphincsvault",
   "ghrepo:maitreya-ai/agentspay-sol",
   "ghrepo:maixuancanh/pactpay-near",
