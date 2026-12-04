@@ -11546,6 +11546,20 @@
    "date": "2026-12-03"
   },
   {
+   "key": "forum:forum.cosmos.network:17690",
+   "title": "Reviewing Validator Commission Changes and IBC Relayer Uptime Before Staking",
+   "url": "https://forum.cosmos.network/t/reviewing-validator-commission-changes-and-ibc-relayer-uptime-before-staking/17690",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
    "key": "immunefi:rysk-finance",
    "title": "Rysk Finance",
    "url": "https://immunefi.com/bug-bounty/rysk-finance/",
@@ -12880,6 +12894,7 @@
    "forum:forum.cosmos.network:17686",
    "forum:forum.cosmos.network:17687",
    "forum:forum.cosmos.network:17689",
+   "forum:forum.cosmos.network:17690",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
