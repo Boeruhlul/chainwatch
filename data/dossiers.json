@@ -394,6 +394,24 @@
    "evidence": [
     {
      "date": "2026-12-04",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 200025",
+     "url": "https://chainlist.org/chain/200025",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 2000251",
+     "url": "https://chainlist.org/chain/2000251",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -435,7 +453,7 @@
    "confidence": "C",
    "reasons": [
     "⚠️ mogelijke imitatie van Aegis: domein wijkt af van het officiële",
-    "draaiend netwerk aangetoond (ethlists-commit: mainnet · ID 200025)"
+    "draaiend netwerk aangetoond (chainlist: mainnet · ID 200025)"
    ],
    "families": [
     "register"
