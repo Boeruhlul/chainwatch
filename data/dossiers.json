@@ -31565,6 +31565,15 @@
     },
     {
      "date": "2026-12-04",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 37332",
+     "url": "https://chainlist.org/chain/37332",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
