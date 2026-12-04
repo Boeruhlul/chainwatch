@@ -32434,17 +32434,19 @@
     "whitechain",
     "Whitechain",
     "Whitechain L2",
-    "WhiteBIT L2"
+    "WhiteBIT L2",
+    "Whitechain Sepolia"
    ],
    "keys": [
     "d:whitechain.io",
+    "id:1874",
     "id:1875",
     "n:whitebitl2",
     "n:whitechain",
     "n:whitechainl2"
    ],
    "firstSeen": "2026-11-03",
-   "lastActivity": "2026-12-01",
+   "lastActivity": "2026-12-04",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -32495,12 +32497,21 @@
      "url": "https://explorer.whitechain.io/",
      "noRpc": true,
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "superchain",
+     "family": "register",
+     "kind": "testnet",
+     "what": "superchain: testnet · ID 1874",
+     "url": "https://github.com/ethereum-optimism/superchain-registry/tree/main/superchain/configs/sepolia/wch-sepolia",
+     "strength": "running"
     }
    ],
    "architecture": "L2 / rollup",
-   "confidence": "B",
+   "confidence": "A",
    "reasons": [
-    "3 onafhankelijke bronfamilies: register, markt, onderzoek"
+    "draaiend netwerk aangetoond (superchain: testnet · ID 1874)"
    ],
    "families": [
     "register",
@@ -32508,7 +32519,8 @@
     "onderzoek"
    ],
    "chainIds": [
-    "1875"
+    "1875",
+    "1874"
    ],
    "mainnetSince": "2026-11-13",
    "research": {
@@ -32547,7 +32559,10 @@
    },
    "org": "WhiteBIT / W Group",
    "website": "https://whitechain.io/",
-   "explorer": "https://explorer.whitechain.io/"
+   "explorer": "https://explorer.whitechain.io/",
+   "rpc": [
+    "https://rpc.testnet.whitechain.io"
+   ]
   },
   "wirefluid": {
    "id": "wirefluid",
