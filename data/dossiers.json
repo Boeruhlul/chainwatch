@@ -14864,6 +14864,44 @@
    ],
    "liveRpc": "https://api.luxaecosystem.xyz"
   },
+  "luxdaogenesis": {
+   "id": "luxdaogenesis",
+   "name": "luxdao/genesis",
+   "aliases": [
+    "luxdao/genesis"
+   ],
+   "keys": [
+    "gh:luxdao"
+   ],
+   "firstSeen": "2026-12-04",
+   "lastActivity": "2026-12-04",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-04"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-04",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/luxdao/genesis",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "lwher200archeternanode": {
    "id": "lwher200archeternanode",
    "name": "lwher200-arch/eterna-node",
