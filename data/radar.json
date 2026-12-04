@@ -11590,6 +11590,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3173",
+   "title": "Ownership-continuity attestations for post-quantum migration (hash-based, no consensus changes)",
+   "url": "https://delvingbitcoin.org/t/ownership-continuity-attestations-for-post-quantum-migration-hash-based-no-consensus-changes/3173",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 28
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30598",
    "title": "Draft ERC: Content-Addressed Proof Verifier Registry",
    "url": "https://ethereum-magicians.org/t/draft-erc-content-addressed-proof-verifier-registry/30598",
@@ -12756,6 +12770,7 @@
    "forum:delvingbitcoin.org:3146",
    "forum:delvingbitcoin.org:3154",
    "forum:delvingbitcoin.org:3166",
+   "forum:delvingbitcoin.org:3173",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
