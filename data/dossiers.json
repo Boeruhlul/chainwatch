@@ -372,6 +372,75 @@
     "register"
    ]
   },
+  "aegis-2": {
+   "id": "aegis-2",
+   "name": "Aegis",
+   "aliases": [
+    "Aegis"
+   ],
+   "keys": [
+    "d:aegscan.com",
+    "id:2000251"
+   ],
+   "firstSeen": "2026-12-04",
+   "lastActivity": "2026-12-04",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-04"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 200025",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-200025.json",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 2000251",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2000251.json",
+     "strength": "running"
+    }
+   ],
+   "suspect": {
+    "type": "imitatie",
+    "other": "Aegis",
+    "official": [
+     "crywal.best"
+    ],
+    "own": [
+     "aegscan.com"
+    ]
+   },
+   "chainIds": [
+    "200025",
+    "2000251"
+   ],
+   "website": "https://aegscan.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.aegscan.com",
+    "https://rpc-testnet.aegscan.com"
+   ],
+   "mainnetSince": "2026-12-04",
+   "confidence": "C",
+   "reasons": [
+    "⚠️ mogelijke imitatie van Aegis: domein wijkt af van het officiële",
+    "draaiend netwerk aangetoond (ethlists-commit: mainnet · ID 200025)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "aequitaschain": {
    "id": "aequitaschain",
    "name": "Aequitas Chain",
@@ -31459,8 +31528,8 @@
     "n:unykornrecordchain"
    ],
    "firstSeen": "2026-11-27",
-   "lastActivity": "2026-11-27",
-   "stage": "draait",
+   "lastActivity": "2026-12-04",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -31469,6 +31538,10 @@
     {
      "stage": "draait",
      "date": "2026-11-27"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-04"
     }
    ],
    "evidence": [
@@ -31489,6 +31562,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 37332",
      "url": "https://github.com/ethereum-lists/chains/pull/9172",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 37332",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-37332.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -31507,7 +31589,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://proof.unykorn.org/api/evm"
+   "liveRpc": "https://proof.unykorn.org/api/evm",
+   "mainnetSince": "2026-12-04"
   },
   "upsidefoundationupside": {
    "id": "upsidefoundationupside",
