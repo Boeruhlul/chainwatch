@@ -457,7 +457,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.aegscan.com"
   },
   "aequitaschain": {
    "id": "aequitaschain",
