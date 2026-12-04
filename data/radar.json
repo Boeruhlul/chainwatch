@@ -11847,6 +11847,18 @@
    "date": "2026-12-04"
   },
   {
+   "key": "pr:bitcoin/bips#2388",
+   "title": "BIP 360: restore depth-zero Script execution",
+   "url": "https://github.com/bitcoin/bips/pull/2388",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
    "key": "pr:ethereum/eips#12805",
    "title": "Fix formatting issues in README attention note",
    "url": "https://github.com/ethereum/EIPs/pull/12805",
@@ -12072,6 +12084,30 @@
    "key": "pr:ethereum/ercs#2304",
    "title": "Update ERC-8373: fixed consumer cutoff and optional holder date",
    "url": "https://github.com/ethereum/ERCs/pull/2304",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/ercs#2305",
+   "title": "Add ERC: Swarm Task Recruitment",
+   "url": "https://github.com/ethereum/ERCs/pull/2305",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/ercs#2306",
+   "title": "Update ERC-8461: a reader that publishes counts names how it counted a loan whose records disagree",
+   "url": "https://github.com/ethereum/ERCs/pull/2306",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-04"
@@ -13488,6 +13524,7 @@
    "pr:bitcoin/bips#2385",
    "pr:bitcoin/bips#2386",
    "pr:bitcoin/bips#2387",
+   "pr:bitcoin/bips#2388",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13903,6 +13940,8 @@
    "pr:ethereum/ercs#2302",
    "pr:ethereum/ercs#2303",
    "pr:ethereum/ercs#2304",
+   "pr:ethereum/ercs#2305",
+   "pr:ethereum/ercs#2306",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
