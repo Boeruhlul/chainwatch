@@ -32546,6 +32546,15 @@
      "date": "2026-12-04",
      "source": "superchain",
      "family": "register",
+     "kind": "mainnet",
+     "what": "superchain: mainnet · ID 1875",
+     "url": "https://github.com/ethereum-optimism/superchain-registry/tree/main/superchain/configs/mainnet/whitechain",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "superchain",
+     "family": "register",
      "kind": "testnet",
      "what": "superchain: testnet · ID 1874",
      "url": "https://github.com/ethereum-optimism/superchain-registry/tree/main/superchain/configs/sepolia/wch-sepolia",
@@ -32555,7 +32564,7 @@
    "architecture": "L2 / rollup",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (superchain: testnet · ID 1874)"
+    "draaiend netwerk aangetoond (superchain: mainnet · ID 1875)"
    ],
    "families": [
     "register",
@@ -32605,7 +32614,8 @@
    "website": "https://whitechain.io/",
    "explorer": "https://explorer.whitechain.io/",
    "rpc": [
-    "https://rpc.testnet.whitechain.io"
+    "https://rpc.testnet.whitechain.io",
+    "https://rpc.whitechain.io"
    ]
   },
   "wirefluid": {
