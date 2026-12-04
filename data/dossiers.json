@@ -24924,8 +24924,8 @@
     "n:qom"
    ],
    "firstSeen": "2026-11-20",
-   "lastActivity": "2026-11-24",
-   "stage": "draait",
+   "lastActivity": "2026-12-04",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -24934,6 +24934,10 @@
     {
      "stage": "draait",
      "date": "2026-11-20"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-04"
     }
    ],
    "evidence": [
@@ -24962,6 +24966,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v2-fork) 0x35e759b0…",
      "url": "https://scan.qomx.io/address/0x35e759b084d97919138ac8cbc8182fe68dcf69c3",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 33303",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-33303.json",
      "strength": "running"
     }
    ],
@@ -24993,7 +25006,8 @@
      }
     ],
     "launchpad": []
-   }
+   },
+   "mainnetSince": "2026-12-04"
   },
   "qorechaindiana": {
    "id": "qorechaindiana",

@@ -3831,6 +3831,7 @@
   "qms:lead",
   "qms:pre",
   "qms:test",
+  "qom:main",
   "qom:pre",
   "qomone:main",
   "qorechain9801andqorechaintestnet9800:pre",
