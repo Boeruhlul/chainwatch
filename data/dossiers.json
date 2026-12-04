@@ -21610,15 +21610,17 @@
    "id": "oysbiochain",
    "name": "OysBio Chain",
    "aliases": [
-    "OysBio Chain"
+    "OysBio Chain",
+    "OYSBIOCHAIN/OYS-BIO-CHAIN"
    ],
    "keys": [
     "d:oys.bio",
+    "gh:oysbiochain",
     "id:69797",
     "n:oysbiochain"
    ],
    "firstSeen": "2026-12-01",
-   "lastActivity": "2026-12-01",
+   "lastActivity": "2026-12-04",
    "stage": "draait",
    "stageHistory": [
     {
@@ -21648,6 +21650,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 69797",
      "url": "https://github.com/ethereum-lists/chains/pull/9191",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/OYSBIOCHAIN/OYS-BIO-CHAIN",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -21664,7 +21675,8 @@
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 69797)"
    ],
    "families": [
-    "register"
+    "register",
+    "github"
    ],
    "liveRpc": "https://rpc.oys.bio"
   },
