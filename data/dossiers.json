@@ -14777,6 +14777,15 @@
     },
     {
      "date": "2026-12-04",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 76857769",
+     "url": "https://chainlist.org/chain/76857769",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-04",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -14796,12 +14805,13 @@
    ],
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-commit: mainnet · ID 76857769)"
+    "draaiend netwerk aangetoond (chainlist: mainnet · ID 76857769)"
    ],
    "families": [
     "register"
    ],
-   "mainnetSince": "2026-12-04"
+   "mainnetSince": "2026-12-04",
+   "liveRpc": "https://evm-rpc.lumera.io"
   },
   "luxa": {
    "id": "luxa",
