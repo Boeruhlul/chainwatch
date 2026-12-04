@@ -12270,6 +12270,50 @@
     "register"
    ]
   },
+  "iotexbunkernet": {
+   "id": "iotexbunkernet",
+   "name": "IoTeX BunkerNet",
+   "aliases": [
+    "IoTeX BunkerNet"
+   ],
+   "keys": [
+    "gh:iotexproject",
+    "id:4691",
+    "n:iotexbunkernet"
+   ],
+   "firstSeen": "2026-12-04",
+   "lastActivity": "2026-12-04",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-04"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 4691",
+     "url": "https://github.com/ethereum-lists/chains/pull/9202",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "4691"
+   ],
+   "website": "https://github.com/iotexproject/iips/pull/95",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "irisnet1": {
    "id": "irisnet1",
    "name": "irisnet1",
