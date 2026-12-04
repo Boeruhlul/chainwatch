@@ -11590,6 +11590,20 @@
    "dossier": null
   },
   {
+   "key": "forum:ethereum-magicians.org:30598",
+   "title": "Draft ERC: Content-Addressed Proof Verifier Registry",
+   "url": "https://ethereum-magicians.org/t/draft-erc-content-addressed-proof-verifier-registry/30598",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
    "key": "forum:forum.cosmos.network:17690",
    "title": "Reviewing Validator Commission Changes and IBC Relayer Uptime Before Staking",
    "url": "https://forum.cosmos.network/t/reviewing-validator-commission-changes-and-ibc-relayer-uptime-before-staking/17690",
@@ -12825,6 +12839,7 @@
    "forum:ethereum-magicians.org:30574",
    "forum:ethereum-magicians.org:30585",
    "forum:ethereum-magicians.org:30592",
+   "forum:ethereum-magicians.org:30598",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
