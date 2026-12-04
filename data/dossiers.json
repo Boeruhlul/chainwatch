@@ -24161,10 +24161,14 @@
    ],
    "firstSeen": "2026-12-04",
    "lastActivity": "2026-12-04",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-04"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-04"
     }
    ],
@@ -24177,6 +24181,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 777077",
      "url": "https://github.com/ethereum-lists/chains/pull/9204",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 777077",
+     "url": "https://github.com/ethereum-lists/chains/pull/9204",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -24188,13 +24201,14 @@
     "https://rpc.pgrcoin.com"
    ],
    "explorer": "https://explorer.pgrcoin.com",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 777077)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.pgrcoin.com"
   },
   "psyrob": {
    "id": "psyrob",
