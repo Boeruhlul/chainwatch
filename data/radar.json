@@ -11590,6 +11590,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0x1050e1544c914c5deac6b1bc13d8f548bcdeafae",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "LaunchFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x1050e1544c914c5deac6b1bc13d8f548bcdeafae",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x1050e1544c914c5deac6b1bc13d8f548bcdeafae"
+   },
+   "date": "2026-12-04"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3173",
    "title": "Ownership-continuity attestations for post-quantum migration (hash-based, no consensus changes)",
    "url": "https://delvingbitcoin.org/t/ownership-continuity-attestations-for-post-quantum-migration-hash-based-no-consensus-changes/3173",
@@ -11891,6 +11903,7 @@
    "chaincontract:giwasepolia:0x101b093eec73ecd50ea1c865cb19ea119a042fa4",
    "chaincontract:giwasepolia:0x10258af3865203188c421713a0891845d19ce105",
    "chaincontract:giwasepolia:0x1031dfd0d2270918e3ecaba37329ecbc5286e002",
+   "chaincontract:giwasepolia:0x1050e1544c914c5deac6b1bc13d8f548bcdeafae",
    "chaincontract:giwasepolia:0x110700689c9e2947b46a4635158349f5e1e5cb6c",
    "chaincontract:giwasepolia:0x1154297e742fc56fdb92e98cf0345f4ff7fe6b3d",
    "chaincontract:giwasepolia:0x11e53cb5591436a2e66ccdb4b9231caa9d505f79",
