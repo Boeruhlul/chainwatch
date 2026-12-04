@@ -11778,6 +11778,30 @@
    "date": "2026-12-04"
   },
   {
+   "key": "pr:ethereum/eips#12807",
+   "title": "Config: EL-Triggered Validator Voluntary Exits",
+   "url": "https://github.com/ethereum/EIPs/pull/12807",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/eips#12808",
+   "title": "Config: add execution-apis as allowed URLs",
+   "url": "https://github.com/ethereum/EIPs/pull/12808",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
    "key": "pr:ethereum/ercs#2292",
    "title": "Update ERC-8467: an owner with code consents only through ERC-1271",
    "url": "https://github.com/ethereum/ERCs/pull/2292",
@@ -11882,6 +11906,30 @@
    "key": "pr:ethereum/ercs#2300",
    "title": "Update ERC-8274: Note incomplete checks and add a gas-budget caller example",
    "url": "https://github.com/ethereum/ERCs/pull/2300",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/ercs#2301",
+   "title": "Update ERC-8468: every intervener on a record holds it",
+   "url": "https://github.com/ethereum/ERCs/pull/2301",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-04"
+  },
+  {
+   "key": "pr:ethereum/ercs#2302",
+   "title": "Update ERC-8471: one record whichever call closes",
+   "url": "https://github.com/ethereum/ERCs/pull/2302",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-04"
@@ -13494,6 +13542,8 @@
    "pr:ethereum/eips#12803",
    "pr:ethereum/eips#12805",
    "pr:ethereum/eips#12806",
+   "pr:ethereum/eips#12807",
+   "pr:ethereum/eips#12808",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13684,6 +13734,8 @@
    "pr:ethereum/ercs#2298",
    "pr:ethereum/ercs#2299",
    "pr:ethereum/ercs#2300",
+   "pr:ethereum/ercs#2301",
+   "pr:ethereum/ercs#2302",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
