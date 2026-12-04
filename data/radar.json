@@ -11700,6 +11700,20 @@
    "date": "2026-12-04"
   },
   {
+   "key": "forum:ethereum-magicians.org:30611",
+   "title": "Draft ERC: Custodied Physical Asset Redemption (ERC721Custodied)",
+   "url": "https://ethereum-magicians.org/t/draft-erc-custodied-physical-asset-redemption-erc721custodied/30611",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-04",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-04"
+  },
+  {
    "key": "forum:ethresear.ch:26337",
    "title": "Post-quantum stealth payments after Glamsterdam: measured ERC-8441 costs and a one-slot registry commitment",
    "url": "https://ethresear.ch/t/post-quantum-stealth-payments-after-glamsterdam-measured-erc-8441-costs-and-a-one-slot-registry-commitment/26337",
@@ -13225,6 +13239,7 @@
    "forum:ethereum-magicians.org:30603",
    "forum:ethereum-magicians.org:30606",
    "forum:ethereum-magicians.org:30609",
+   "forum:ethereum-magicians.org:30611",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
