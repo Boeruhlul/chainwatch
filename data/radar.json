@@ -11645,6 +11645,18 @@
    "date": "2026-12-05"
   },
   {
+   "key": "pr:bitcoin/bips#2389",
+   "title": "BIP-375: allow SIGHASH_DEFAULT, harden validator, regenerate vectors",
+   "url": "https://github.com/bitcoin/bips/pull/2389",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
    "key": "pr:ethereum/eips#12811",
    "title": "Add EIP: Remove P256VERIFY Precompile",
    "url": "https://github.com/ethereum/EIPs/pull/12811",
@@ -13045,6 +13057,7 @@
    "pr:bitcoin/bips#2386",
    "pr:bitcoin/bips#2387",
    "pr:bitcoin/bips#2388",
+   "pr:bitcoin/bips#2389",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
