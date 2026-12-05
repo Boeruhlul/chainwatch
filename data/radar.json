@@ -11904,6 +11904,48 @@
    "date": "2026-12-05"
   },
   {
+   "key": "forum:ethereum-magicians.org:30634",
+   "title": "ERC-TBA: Typed Regulatory Uniformity for Security Tokens",
+   "url": "https://ethereum-magicians.org/t/erc-tba-typed-regulatory-uniformity-for-security-tokens/30634",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-05",
+    "posts": 2,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30639",
+   "title": "ERC-8534: Redeemable Dual Nature Token Pair",
+   "url": "https://ethereum-magicians.org/t/erc-8534-redeemable-dual-nature-token-pair/30639",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "forum:ethresear.ch:26345",
+   "title": "State of stealth payment readiness across 22 Ethereum wallets",
+   "url": "https://ethresear.ch/t/state-of-stealth-payment-readiness-across-22-ethereum-wallets/26345",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 15
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
    "key": "forum:forum.celestia.org:2347",
    "title": "Post quantum - urgent updates building on 2027 roadmap",
    "url": "https://forum.celestia.org/t/post-quantum-urgent-updates-building-on-2027-roadmap/2347",
@@ -13262,6 +13304,8 @@
    "forum:ethereum-magicians.org:30625",
    "forum:ethereum-magicians.org:30626",
    "forum:ethereum-magicians.org:30631",
+   "forum:ethereum-magicians.org:30634",
+   "forum:ethereum-magicians.org:30639",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13318,6 +13362,7 @@
    "forum:ethresear.ch:26330",
    "forum:ethresear.ch:26337",
    "forum:ethresear.ch:26341",
+   "forum:ethresear.ch:26345",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
