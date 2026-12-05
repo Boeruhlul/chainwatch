@@ -11737,6 +11737,34 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3225",
+   "title": "Missing a migration deadline should not cost you your Bitcoin",
+   "url": "https://delvingbitcoin.org/t/missing-a-migration-deadline-should-not-cost-you-your-bitcoin/3225",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 30
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3228",
+   "title": "Practical Quantum Safe Bitcoin",
+   "url": "https://delvingbitcoin.org/t/practical-quantum-safe-bitcoin/3228",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30619",
    "title": "Draft ERC: Agent Coevolution: verifiable records of how agents derive, review and select successive candidate solutions",
    "url": "https://ethereum-magicians.org/t/draft-erc-agent-coevolution-verifiable-records-of-how-agents-derive-review-and-select-successive-candidate-solutions/30619",
@@ -11844,6 +11872,20 @@
     "created": "2026-12-05",
     "posts": 1,
     "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30631",
+   "title": "Draft ERC: Restricted Cold Storage Vault — non-transferable claims, one signature per lifecycle",
+   "url": "https://ethereum-magicians.org/t/draft-erc-restricted-cold-storage-vault-non-transferable-claims-one-signature-per-lifecycle/30631",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 13
    },
    "cat": "techniek",
    "src": "forums",
@@ -12070,6 +12112,18 @@
    "key": "pr:ethereum/ercs#2314",
    "title": "Update ERC-8004: Recommend binding validation requests to agentId",
    "url": "https://github.com/ethereum/ERCs/pull/2314",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2315",
+   "title": "Add ERC: Custodied Physical Asset Redemption",
+   "url": "https://github.com/ethereum/ERCs/pull/2315",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-05"
@@ -13048,6 +13102,8 @@
    "forum:delvingbitcoin.org:3186",
    "forum:delvingbitcoin.org:3197",
    "forum:delvingbitcoin.org:3199",
+   "forum:delvingbitcoin.org:3225",
+   "forum:delvingbitcoin.org:3228",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13180,6 +13236,7 @@
    "forum:ethereum-magicians.org:30624",
    "forum:ethereum-magicians.org:30625",
    "forum:ethereum-magicians.org:30626",
+   "forum:ethereum-magicians.org:30631",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13915,6 +13972,7 @@
    "pr:ethereum/ercs#2312",
    "pr:ethereum/ercs#2313",
    "pr:ethereum/ercs#2314",
+   "pr:ethereum/ercs#2315",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
