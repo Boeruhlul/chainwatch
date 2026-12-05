@@ -19072,6 +19072,43 @@
     "onchain"
    ]
   },
+  "naamlozerollup0xa9a8dd50": {
+   "id": "naamlozerollup0xa9a8dd50",
+   "name": "Naamloze rollup 0xa9a8dd50…",
+   "aliases": [],
+   "keys": [
+    "a:0xa9a8dd50310f61cef721a839afc9959ec19e1768"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastActivity": "2026-12-05",
+   "stage": "draait",
+   "stageHistory": [
+    {
+     "stage": "draait",
+     "date": "2026-12-05"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-05",
+     "source": "blob-submitters",
+     "family": "onchain",
+     "kind": "stealth",
+     "what": "blob-submitters: onaangekondigd · blob",
+     "url": "https://blobscan.com/address/0xa9a8dd50310f61cef721a839afc9959ec19e1768",
+     "stealthKind": "blob",
+     "strength": "onchain"
+    }
+   ],
+   "architecture": "EVM (rollup op Ethereum)",
+   "confidence": "B",
+   "reasons": [
+    "on-chain activiteit zonder bekende naam"
+   ],
+   "families": [
+    "onchain"
+   ]
+  },
   "naamlozerollup0xb335e34e": {
    "id": "naamlozerollup0xb335e34e",
    "name": "Naamloze rollup 0xb335e34e…",
