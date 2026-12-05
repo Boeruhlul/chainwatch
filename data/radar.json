@@ -11933,6 +11933,18 @@
    "dossier": null
   },
   {
+   "key": "pr:bitcoin/bips#2392",
+   "title": "Change copyright status to private domain",
+   "url": "https://github.com/bitcoin/bips/pull/2392",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
    "key": "pr:ethereum/eips#12811",
    "title": "Add EIP: Remove P256VERIFY Precompile",
    "url": "https://github.com/ethereum/EIPs/pull/12811",
@@ -11949,6 +11961,18 @@
    "key": "pr:ethereum/eips#12812",
    "title": "Add EIP: Precompiles for SLH-DSA Verification",
    "url": "https://github.com/ethereum/EIPs/pull/12812",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12813",
+   "title": "Update EIP-8526: Match remerkleable notation and strict compatibility",
+   "url": "https://github.com/ethereum/EIPs/pull/12813",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-05"
@@ -12034,6 +12058,18 @@
    "key": "pr:ethereum/ercs#2313",
    "title": "Add ERC: Post-Quantum Recovery Registry",
    "url": "https://github.com/ethereum/ERCs/pull/2313",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2314",
+   "title": "Update ERC-8004: Recommend binding validation requests to agentId",
+   "url": "https://github.com/ethereum/ERCs/pull/2314",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-05"
@@ -13450,6 +13486,7 @@
    "pr:bitcoin/bips#2389",
    "pr:bitcoin/bips#2390",
    "pr:bitcoin/bips#2391",
+   "pr:bitcoin/bips#2392",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13673,6 +13710,7 @@
    "pr:ethereum/eips#12810",
    "pr:ethereum/eips#12811",
    "pr:ethereum/eips#12812",
+   "pr:ethereum/eips#12813",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13876,6 +13914,7 @@
    "pr:ethereum/ercs#2311",
    "pr:ethereum/ercs#2312",
    "pr:ethereum/ercs#2313",
+   "pr:ethereum/ercs#2314",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
