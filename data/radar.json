@@ -11738,6 +11738,34 @@
    "date": "2026-12-05"
   },
   {
+   "key": "forum:ethereum-magicians.org:30625",
+   "title": "All Core Devs - Execution (ACDE) #251, December 17, 2026",
+   "url": "https://ethereum-magicians.org/t/all-core-devs-execution-acde-251-december-17-2026/30625",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30626",
+   "title": "ERC-8810: Post-Quantum Recovery Registry",
+   "url": "https://ethereum-magicians.org/t/erc-8810-post-quantum-recovery-registry/30626",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
    "key": "immunefi:aleo",
    "title": "Aleo",
    "url": "https://immunefi.com/bug-bounty/aleo/",
@@ -13009,6 +13037,8 @@
    "forum:ethereum-magicians.org:30622",
    "forum:ethereum-magicians.org:30623",
    "forum:ethereum-magicians.org:30624",
+   "forum:ethereum-magicians.org:30625",
+   "forum:ethereum-magicians.org:30626",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
