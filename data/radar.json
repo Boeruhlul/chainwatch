@@ -11565,6 +11565,30 @@
    "date": "2026-12-04"
   },
   {
+   "key": "chaincontract:qom:0x6f7df014286dbaa3707d1f086b1ab3a0bf068d67",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QomSwapV2SwapAdapter op QOM",
+   "url": "https://scan.qomx.io/address/0x6f7df014286dbaa3707d1f086b1ab3a0bf068d67",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0x6f7df014286dbaa3707d1f086b1ab3a0bf068d67"
+   },
+   "date": "2026-12-05"
+  },
+  {
+   "key": "chaincontract:qom:0xcb905f0ee3c588a20f9c37006ab406bed564ce2a",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SwapGuard op QOM",
+   "url": "https://scan.qomx.io/address/0xcb905f0ee3c588a20f9c37006ab406bed564ce2a",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0xcb905f0ee3c588a20f9c37006ab406bed564ce2a"
+   },
+   "date": "2026-12-05"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3197",
    "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
    "url": "https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197",
@@ -12459,6 +12483,7 @@
    "chaincontract:qom:0x5c7287cadd2bfb9ec0cd2a5f801e0b9bc3a90ec8",
    "chaincontract:qom:0x69d5f5cd1dc0479e8aa3e6e6cd1fc47346a45d1d",
    "chaincontract:qom:0x6d114d36f04941dcf5dd26445ab975bf7a4f1a34",
+   "chaincontract:qom:0x6f7df014286dbaa3707d1f086b1ab3a0bf068d67",
    "chaincontract:qom:0x9c8e43a5dd52dc62c057de89c6f66a781e31a556",
    "chaincontract:qom:0xa1930c17af1ce5f4438278eb72549a5b0fdc7af2",
    "chaincontract:qom:0xa3c0d343bf08b0528f863fc71f2cdbda499041e5",
@@ -12466,6 +12491,7 @@
    "chaincontract:qom:0xb0c81585fc1b322daf6222e421e680c8b3345aa6",
    "chaincontract:qom:0xc6a414f7541868da9098f48ca82c553c9d2be8df",
    "chaincontract:qom:0xc990d86012dc21e4a5438a12881f97a2966732d8",
+   "chaincontract:qom:0xcb905f0ee3c588a20f9c37006ab406bed564ce2a",
    "chaincontract:qom:0xd0199c4ea87e4cfcc221f2efbc9f161a1331b1f4",
    "chaincontract:qom:0xeb50ef7d5f15c4e2601893f3a6390e08166bb90f",
    "chaincontract:rabbitchain:0x3455ff1c81b8fc1d8229019766495cd2a9a6c577",
