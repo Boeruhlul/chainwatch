@@ -12041,6 +12041,42 @@
    "date": "2026-12-05"
   },
   {
+   "key": "pr:bitcoin/bips#2393",
+   "title": "BIP360: Fix incorrect CompactSize boundary comment",
+   "url": "https://github.com/bitcoin/bips/pull/2393",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:bitcoin/bips#2394",
+   "title": "bip360: validate leafVersion and path bounds in p2mr.py",
+   "url": "https://github.com/bitcoin/bips/pull/2394",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:bitcoin/bips#2395",
+   "title": "bip360: Improvement proposal - P2MR with Post-Quantum Signatures",
+   "url": "https://github.com/bitcoin/bips/pull/2395",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
    "key": "pr:ethereum/eips#12811",
    "title": "Add EIP: Remove P256VERIFY Precompile",
    "url": "https://github.com/ethereum/EIPs/pull/12811",
@@ -12081,6 +12117,126 @@
    "key": "pr:ethereum/eips#12814",
    "title": "Update EIP-8250: reject keyed transactions without the nonce manager code",
    "url": "https://github.com/ethereum/EIPs/pull/12814",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12815",
+   "title": "Update EIP-8483: use request types 0x05 and 0x06",
+   "url": "https://github.com/ethereum/EIPs/pull/12815",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12816",
+   "title": "Update EIP-8530: use the leanXMSS sizes of one tree of height 32",
+   "url": "https://github.com/ethereum/EIPs/pull/12816",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12817",
+   "title": "Update EIP-8530: top up with a legacy deposit only on matching credentials",
+   "url": "https://github.com/ethereum/EIPs/pull/12817",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12818",
+   "title": "Update EIP-8530: state that registrations in the last pre-fork payload are dropped",
+   "url": "https://github.com/ethereum/EIPs/pull/12818",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12819",
+   "title": "Update EIP-8141: treat SETCODEFROM code as mutable in the CALL trace rule",
+   "url": "https://github.com/ethereum/EIPs/pull/12819",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12820",
+   "title": "Update EIP-8141: fix the data efficiency tables",
+   "url": "https://github.com/ethereum/EIPs/pull/12820",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12821",
+   "title": "Update EIP-8141: use the defined APPROVE_NONE constant",
+   "url": "https://github.com/ethereum/EIPs/pull/12821",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12822",
+   "title": "Update EIP-8272: place the recent root verifier frame after the proof frames",
+   "url": "https://github.com/ethereum/EIPs/pull/12822",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12823",
+   "title": "Update EIP-4758: send to the beneficiary and halt",
+   "url": "https://github.com/ethereum/EIPs/pull/12823",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12824",
+   "title": "Update EIP-8253: list only pre-execution system calls",
+   "url": "https://github.com/ethereum/EIPs/pull/12824",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-05"
@@ -12190,6 +12346,54 @@
    "key": "pr:ethereum/ercs#2315",
    "title": "Add ERC: Custodied Physical Asset Redemption",
    "url": "https://github.com/ethereum/ERCs/pull/2315",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2316",
+   "title": "Add ERC-8811: Restricted Cold Storage Vault",
+   "url": "https://github.com/ethereum/ERCs/pull/2316",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2317",
+   "title": "Update ERC-8373: R >= B for revocations, recovery leaf key length",
+   "url": "https://github.com/ethereum/ERCs/pull/2317",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2318",
+   "title": "Add ERC: TRUST - Typed Regulatory Uniformity",
+   "url": "https://github.com/ethereum/ERCs/pull/2318",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2319",
+   "title": "Add ERC: Post-Quantum Agent Attestations",
+   "url": "https://github.com/ethereum/ERCs/pull/2319",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-05"
@@ -13614,6 +13818,9 @@
    "pr:bitcoin/bips#2390",
    "pr:bitcoin/bips#2391",
    "pr:bitcoin/bips#2392",
+   "pr:bitcoin/bips#2393",
+   "pr:bitcoin/bips#2394",
+   "pr:bitcoin/bips#2395",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13839,6 +14046,16 @@
    "pr:ethereum/eips#12812",
    "pr:ethereum/eips#12813",
    "pr:ethereum/eips#12814",
+   "pr:ethereum/eips#12815",
+   "pr:ethereum/eips#12816",
+   "pr:ethereum/eips#12817",
+   "pr:ethereum/eips#12818",
+   "pr:ethereum/eips#12819",
+   "pr:ethereum/eips#12820",
+   "pr:ethereum/eips#12821",
+   "pr:ethereum/eips#12822",
+   "pr:ethereum/eips#12823",
+   "pr:ethereum/eips#12824",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14044,6 +14261,10 @@
    "pr:ethereum/ercs#2313",
    "pr:ethereum/ercs#2314",
    "pr:ethereum/ercs#2315",
+   "pr:ethereum/ercs#2316",
+   "pr:ethereum/ercs#2317",
+   "pr:ethereum/ercs#2318",
+   "pr:ethereum/ercs#2319",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
