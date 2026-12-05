@@ -12024,6 +12024,18 @@
    "date": "2026-12-05"
   },
   {
+   "key": "pr:ethereum/eips#12814",
+   "title": "Update EIP-8250: reject keyed transactions without the nonce manager code",
+   "url": "https://github.com/ethereum/EIPs/pull/12814",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
    "key": "pr:ethereum/ercs#2307",
    "title": "Add ERC: Agent Coevolution",
    "url": "https://github.com/ethereum/ERCs/pull/2307",
@@ -13768,6 +13780,7 @@
    "pr:ethereum/eips#12811",
    "pr:ethereum/eips#12812",
    "pr:ethereum/eips#12813",
+   "pr:ethereum/eips#12814",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
