@@ -11946,6 +11946,20 @@
    "date": "2026-12-05"
   },
   {
+   "key": "forum:ethresear.ch:26347",
+   "title": "A standalone SLH-DSA verifier and a dormant post-quantum reserve for Ethereum accounts",
+   "url": "https://ethresear.ch/t/a-standalone-slh-dsa-verifier-and-a-dormant-post-quantum-reserve-for-ethereum-accounts/26347",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
    "key": "forum:forum.celestia.org:2347",
    "title": "Post quantum - urgent updates building on 2027 roadmap",
    "url": "https://forum.celestia.org/t/post-quantum-urgent-updates-building-on-2027-roadmap/2347",
@@ -13579,6 +13593,7 @@
    "forum:ethresear.ch:26337",
    "forum:ethresear.ch:26341",
    "forum:ethresear.ch:26345",
+   "forum:ethresear.ch:26347",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
