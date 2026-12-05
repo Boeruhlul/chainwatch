@@ -11565,6 +11565,20 @@
    "date": "2026-12-04"
   },
   {
+   "key": "forum:delvingbitcoin.org:3197",
+   "title": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+   "url": "https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 18
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
    "key": "immunefi:aleo",
    "title": "Aleo",
    "url": "https://immunefi.com/bug-bounty/aleo/",
@@ -12563,6 +12577,7 @@
    "forum:delvingbitcoin.org:3166",
    "forum:delvingbitcoin.org:3173",
    "forum:delvingbitcoin.org:3186",
+   "forum:delvingbitcoin.org:3197",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
