@@ -11820,6 +11820,18 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/eips#12812",
+   "title": "Add EIP: Precompiles for SLH-DSA Verification",
+   "url": "https://github.com/ethereum/EIPs/pull/12812",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
    "key": "pr:ethereum/ercs#2307",
    "title": "Add ERC: Agent Coevolution",
    "url": "https://github.com/ethereum/ERCs/pull/2307",
@@ -11831,6 +11843,78 @@
    "src": "proposals",
    "date": "2026-12-05",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2308",
+   "title": "Add ERC: Post-Quantum Account",
+   "url": "https://github.com/ethereum/ERCs/pull/2308",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2309",
+   "title": "Add ERC: Post-Quantum Typed Data Signatures",
+   "url": "https://github.com/ethereum/ERCs/pull/2309",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2310",
+   "title": "Add ERC: Post-Quantum Encryption to an Account",
+   "url": "https://github.com/ethereum/ERCs/pull/2310",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2311",
+   "title": "Add ERC: Cryptographic Capability Declaration",
+   "url": "https://github.com/ethereum/ERCs/pull/2311",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2312",
+   "title": "Update ERC-8274: a false is evidence against the presented proof, not the claim",
+   "url": "https://github.com/ethereum/ERCs/pull/2312",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2313",
+   "title": "Add ERC: Post-Quantum Recovery Registry",
+   "url": "https://github.com/ethereum/ERCs/pull/2313",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
   }
  ],
  "seen": {
@@ -13452,6 +13536,7 @@
    "pr:ethereum/eips#12809",
    "pr:ethereum/eips#12810",
    "pr:ethereum/eips#12811",
+   "pr:ethereum/eips#12812",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13649,6 +13734,12 @@
    "pr:ethereum/ercs#2305",
    "pr:ethereum/ercs#2306",
    "pr:ethereum/ercs#2307",
+   "pr:ethereum/ercs#2308",
+   "pr:ethereum/ercs#2309",
+   "pr:ethereum/ercs#2310",
+   "pr:ethereum/ercs#2311",
+   "pr:ethereum/ercs#2312",
+   "pr:ethereum/ercs#2313",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
