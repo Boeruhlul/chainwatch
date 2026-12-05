@@ -11563,6 +11563,46 @@
    "cat": "contracten",
    "src": "verified-contracts",
    "date": "2026-12-04"
+  },
+  {
+   "key": "immunefi:aleo",
+   "title": "Aleo",
+   "url": "https://immunefi.com/bug-bounty/aleo/",
+   "meta": {
+    "launched": "2026-12-04",
+    "ecosystem": "",
+    "type": "",
+    "max": 30000,
+    "website": "https://aleo.org/"
+   },
+   "cat": "bounty",
+   "src": "immunefi",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "npm:@johnmorrisdotca/wakusei-planets",
+   "title": "@johnmorrisdotca/wakusei-planets",
+   "url": "https://www.npmjs.com/package/@johnmorrisdotca/wakusei-planets",
+   "meta": {
+    "version": "1.0.0",
+    "about": "Wakusei Planets 惑星 — The Sun, planets and moons for the web: each as a clean line drawing, a realistic surface map or the same pictures as a painted look, with…",
+    "keyword": "orbit"
+   },
+   "cat": "sdk",
+   "src": "npm-sdk",
+   "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/eips#12811",
+   "title": "Add EIP: Remove P256VERIFY Precompile",
+   "url": "https://github.com/ethereum/EIPs/pull/12811",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-04"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
   }
  ],
  "seen": {
@@ -12851,6 +12891,7 @@
    "forum:gov.optimism.io:11014"
   ],
   "immunefi": [
+   "immunefi:aleo",
    "immunefi:audit-comp-base-everest",
    "immunefi:lido-lend",
    "immunefi:metric",
@@ -12894,6 +12935,7 @@
    "npm:@hardkas/bridge-local",
    "npm:@hardkas/cli",
    "npm:@johnmorrisdotca/kazoku-ui",
+   "npm:@johnmorrisdotca/wakusei-planets",
    "npm:@superstables/client",
    "npm:fund-agent",
    "npm:tryflop"
@@ -13168,6 +13210,7 @@
    "pr:ethereum/eips#12808",
    "pr:ethereum/eips#12809",
    "pr:ethereum/eips#12810",
+   "pr:ethereum/eips#12811",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
