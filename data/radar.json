@@ -12401,6 +12401,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-05"
+  },
+  {
+   "key": "pr:ethereum/ercs#2320",
+   "title": "Update ERC-8515: Describe GPU cluster readiness evidence",
+   "url": "https://github.com/ethereum/ERCs/pull/2320",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-05"
   }
  ],
  "seen": {
@@ -14265,6 +14277,7 @@
    "pr:ethereum/ercs#2317",
    "pr:ethereum/ercs#2318",
    "pr:ethereum/ercs#2319",
+   "pr:ethereum/ercs#2320",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
