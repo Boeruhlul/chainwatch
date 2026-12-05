@@ -11597,6 +11597,90 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:qms:0x0ed0ac67cf71d62b0a0e1757102ae23906d65a31",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "TokenFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x0ed0ac67cf71d62b0a0e1757102ae23906d65a31",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x0ed0ac67cf71d62b0a0e1757102ae23906d65a31"
+   },
+   "date": "2026-12-05"
+  },
+  {
+   "key": "chaincontract:qms:0x3603e860bd6adbf0504430a66d9fdb158c118cd0",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "LaunchFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x3603e860bd6adbf0504430a66d9fdb158c118cd0",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x3603e860bd6adbf0504430a66d9fdb158c118cd0"
+   },
+   "date": "2026-12-05"
+  },
+  {
+   "key": "chaincontract:qms:0x51097afed597b1bb7774406705cd39e91296818d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "FairLaunch op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x51097afed597b1bb7774406705cd39e91296818d",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x51097afed597b1bb7774406705cd39e91296818d"
+   },
+   "date": "2026-12-05"
+  },
+  {
+   "key": "chaincontract:qms:0xb8d3f08c49018d8302d868077c5a1dc72620d717",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "FixedPriceSale op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xb8d3f08c49018d8302d868077c5a1dc72620d717",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xb8d3f08c49018d8302d868077c5a1dc72620d717"
+   },
+   "date": "2026-12-05"
+  },
+  {
+   "key": "chaincontract:qms:0xcf29b64c57d18bb063b807e2143706a4f447f0a2",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "FairLaunchDeployer op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xcf29b64c57d18bb063b807e2143706a4f447f0a2",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xcf29b64c57d18bb063b807e2143706a4f447f0a2"
+   },
+   "date": "2026-12-05"
+  },
+  {
+   "key": "chaincontract:qms:0xe5ff488733d316636e488a606e12aa07987c2bdd",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "ClaimManager op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xe5ff488733d316636e488a606e12aa07987c2bdd",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xe5ff488733d316636e488a606e12aa07987c2bdd"
+   },
+   "date": "2026-12-05"
+  },
+  {
+   "key": "chaincontract:qms:0xe68c013072db502958de9db40298827d83c40385",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "FairLaunch op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xe68c013072db502958de9db40298827d83c40385",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xe68c013072db502958de9db40298827d83c40385"
+   },
+   "date": "2026-12-05"
+  },
+  {
    "key": "chaincontract:qom:0x6f7df014286dbaa3707d1f086b1ab3a0bf068d67",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12708,6 +12792,7 @@
    "chaincontract:qms:0x007a9a26b4d05353d66551dd4bb3f5ed44fc851f",
    "chaincontract:qms:0x0b6bf556915d1acd775deb7e0c01a328dc007e26",
    "chaincontract:qms:0x0ebd9c9523fbd5f4dacc7c46ec56e7e4a215792a",
+   "chaincontract:qms:0x0ed0ac67cf71d62b0a0e1757102ae23906d65a31",
    "chaincontract:qms:0x10641e7bef6d36ce4edf7779db5334433b0dfd81",
    "chaincontract:qms:0x15774af5f344d5770e234a5d4e76a9f86d4ab59a",
    "chaincontract:qms:0x2654735749d263ae355565a448d75c7d4184646b",
@@ -12717,11 +12802,13 @@
    "chaincontract:qms:0x3185aaaaae5b9f162a46dd430424011eea54cd2a",
    "chaincontract:qms:0x331e64aaf8456322d2ef45bb861aa5b60095dd27",
    "chaincontract:qms:0x343d8ab2434e24be5fa10850590ca5fa417cf29e",
+   "chaincontract:qms:0x3603e860bd6adbf0504430a66d9fdb158c118cd0",
    "chaincontract:qms:0x36f6fbf1bb5d1c7e91b69cc34c394a2b239af898",
    "chaincontract:qms:0x3a153e8bcde02f4cf6c5eeecd9c83bc0296ffbd3",
    "chaincontract:qms:0x3bfb3a99cfc498b33c876e00151df3582ce03e2c",
    "chaincontract:qms:0x487d7051845d4fe6d6c4b2055ef7d6e2d3e142df",
    "chaincontract:qms:0x4bc0aa13d92f52175ed9e18d9f1e6bf80f331f6b",
+   "chaincontract:qms:0x51097afed597b1bb7774406705cd39e91296818d",
    "chaincontract:qms:0x51aaa29f6015eba7418ad15135aa94966e887cb0",
    "chaincontract:qms:0x55b2d4821f835f0f6342b36fe34fb5193a3b58e3",
    "chaincontract:qms:0x59ca63b6c1e0b42377edb27d93aa9c1a211f1cb1",
@@ -12744,15 +12831,19 @@
    "chaincontract:qms:0xb0835ad460270c89dd621a9d29775e01ee89e83e",
    "chaincontract:qms:0xb6530355d0f8c18d41b29443bc0deff3be7e65f2",
    "chaincontract:qms:0xb7d4a0f9ed64c717d7f5b28f405bc6636c8f2115",
+   "chaincontract:qms:0xb8d3f08c49018d8302d868077c5a1dc72620d717",
    "chaincontract:qms:0xc169996ad1d41f29e04654b255b190c8f1f0ded1",
    "chaincontract:qms:0xc443b86882c67f42eafc136591964ffc82997154",
    "chaincontract:qms:0xc86ce1f0193942bd32854077b2a58a1b03ed948c",
    "chaincontract:qms:0xc92ae54a4bf3ebab9bcc88cdff3b6b4f77b50bc4",
    "chaincontract:qms:0xc9bd3a95efa7448bd3b1ddb5a814c0d6013eb5b7",
    "chaincontract:qms:0xce8c258fdc41b794aaa7927caba2b1ec39f339ad",
+   "chaincontract:qms:0xcf29b64c57d18bb063b807e2143706a4f447f0a2",
    "chaincontract:qms:0xcf334c593e23d1bb0accaccb89a7bc122880f331",
    "chaincontract:qms:0xdf7ed9c0a8eef6eadf1fbb90ba118130db5bf9ff",
    "chaincontract:qms:0xe22c54dfed544a0c5731ed67b8f80dac5e989e90",
+   "chaincontract:qms:0xe5ff488733d316636e488a606e12aa07987c2bdd",
+   "chaincontract:qms:0xe68c013072db502958de9db40298827d83c40385",
    "chaincontract:qms:0xe93120786dfd0056a6dac6a919d924e1aa63c1d1",
    "chaincontract:qms:0xeb79d4cdc34e2f18ab5b9652d2e876f8e47595ff",
    "chaincontract:qms:0xf441ac8112bfe5cdf03da829f571a1b6522628af",
