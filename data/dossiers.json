@@ -26797,6 +26797,44 @@
    "liveRpc": "https://app.riverbit.io/api/rpc?chainId=12588",
    "mainnetSince": "2026-11-21"
   },
+  "rjchaingrouprjchain": {
+   "id": "rjchaingrouprjchain",
+   "name": "rjchaingroup/rj-chain",
+   "aliases": [
+    "rjchaingroup/rj-chain"
+   ],
+   "keys": [
+    "gh:rjchaingroup"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastActivity": "2026-12-05",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-05"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-05",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/rjchaingroup/rj-chain",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "robinhoodchain": {
    "id": "robinhoodchain",
    "name": "Robinhood Chain",
