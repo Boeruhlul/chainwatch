@@ -11850,6 +11850,20 @@
    "date": "2026-12-05"
   },
   {
+   "key": "forum:forum.celestia.org:2347",
+   "title": "Post quantum - urgent updates building on 2027 roadmap",
+   "url": "https://forum.celestia.org/t/post-quantum-urgent-updates-building-on-2027-roadmap/2347",
+   "meta": {
+    "forum": "forum.celestia.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
    "key": "immunefi:aleo",
    "title": "Aleo",
    "url": "https://immunefi.com/bug-bounty/aleo/",
@@ -13215,6 +13229,7 @@
    "forum:forum.celestia.org:2344",
    "forum:forum.celestia.org:2345",
    "forum:forum.celestia.org:2346",
+   "forum:forum.celestia.org:2347",
    "forum:forum.cosmos.network:17496",
    "forum:forum.cosmos.network:17498",
    "forum:forum.cosmos.network:17505",
