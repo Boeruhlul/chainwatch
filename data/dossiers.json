@@ -14806,7 +14806,7 @@
     "n:longyu"
    ],
    "firstSeen": "2026-11-19",
-   "lastActivity": "2026-11-22",
+   "lastActivity": "2026-12-05",
    "stage": "draait",
    "stageHistory": [
     {
@@ -14863,6 +14863,15 @@
      "what": "ecosystem: DEX (Uniswap v2-fork) 0xfe5372ca…",
      "url": "https://scan-testnet.longyu.network/address/0xfe5372ca129113bf12ec70d1ee4a7cbb14f172b0",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-05",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/cracksteady/longyu-name-service",
+     "strength": "technical"
     }
    ],
    "website": "https://longyu.network",
@@ -27055,6 +27064,43 @@
     "register"
    ],
    "liveRpc": "https://rudaexplorer.org/rpc"
+  },
+  "rustbitcoin": {
+   "id": "rustbitcoin",
+   "name": "Rust Bitcoin",
+   "aliases": [
+    "Rust Bitcoin"
+   ],
+   "keys": [
+    "n:rustbitcoin"
+   ],
+   "firstSeen": "2026-12-05",
+   "lastActivity": "2026-12-05",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-05"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-05",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/kumalalalala/btc_stratum_engine_rs",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "rwachain": {
    "id": "rwachain",
