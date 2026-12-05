@@ -11579,6 +11579,20 @@
    "date": "2026-12-05"
   },
   {
+   "key": "forum:delvingbitcoin.org:3199",
+   "title": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+   "url": "https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-05",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-05"
+  },
+  {
    "key": "immunefi:aleo",
    "title": "Aleo",
    "url": "https://immunefi.com/bug-bounty/aleo/",
@@ -12578,6 +12592,7 @@
    "forum:delvingbitcoin.org:3173",
    "forum:delvingbitcoin.org:3186",
    "forum:delvingbitcoin.org:3197",
+   "forum:delvingbitcoin.org:3199",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
