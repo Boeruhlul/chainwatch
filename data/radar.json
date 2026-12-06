@@ -12104,6 +12104,20 @@
    "date": "2026-12-06"
   },
   {
+   "key": "forum:ethereum-magicians.org:30651",
+   "title": "Unlabeled EIP-7702 address-poisoning infrastructure: 26,687 delegated look-alike accounts, two delegates",
+   "url": "https://ethereum-magicians.org/t/unlabeled-eip-7702-address-poisoning-infrastructure-26-687-delegated-look-alike-accounts-two-delegates/30651",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 26
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
    "key": "forum:ethresear.ch:26352",
    "title": "Protocol One: Interop without added trust assumptions",
    "url": "https://ethresear.ch/t/protocol-one-interop-without-added-trust-assumptions/26352",
@@ -13488,6 +13502,7 @@
    "forum:ethereum-magicians.org:30639",
    "forum:ethereum-magicians.org:30640",
    "forum:ethereum-magicians.org:30650",
+   "forum:ethereum-magicians.org:30651",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
