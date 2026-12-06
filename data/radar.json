@@ -12232,6 +12232,18 @@
    "date": "2026-12-06"
   },
   {
+   "key": "pr:ethereum/ercs#2322",
+   "title": "Update ERC-8323: note burning an agent whose canonical account holds its source",
+   "url": "https://github.com/ethereum/ERCs/pull/2322",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-06"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
    "key": "vc:eth.blockscout.com:0xa20891d3670f39aad6291c1cd5261bdc8a70261f",
    "title": "OptimismPortal geverifieerd op eth",
    "url": "https://eth.blockscout.com/address/0xa20891D3670f39aAd6291c1cd5261BDc8a70261F",
@@ -14129,6 +14141,7 @@
    "pr:ethereum/ercs#2319",
    "pr:ethereum/ercs#2320",
    "pr:ethereum/ercs#2321",
+   "pr:ethereum/ercs#2322",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
