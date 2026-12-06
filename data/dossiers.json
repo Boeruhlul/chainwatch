@@ -11224,7 +11224,7 @@
    ],
    "firstSeen": "2026-11-28",
    "lastActivity": "2026-12-06",
-   "stage": "draait",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -11232,6 +11232,10 @@
     },
     {
      "stage": "draait",
+     "date": "2026-12-06"
+    },
+    {
+     "stage": "mainnet",
      "date": "2026-12-06"
     }
    ],
@@ -11244,6 +11248,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 716777",
      "url": "https://github.com/ethereum-lists/chains/pull/9176",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 716777",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-716777.json",
+     "strength": "running"
     },
     {
      "date": "2026-12-06",
@@ -11266,12 +11279,14 @@
    ],
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 716777)"
+    "draaiend netwerk aangetoond (ethlists-commit: mainnet · ID 716777)"
    ],
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.goalmanager.io"
+   "liveRpc": "https://rpc.goalmanager.io",
+   "explorer": "https://scan.goalmanager.io",
+   "mainnetSince": "2026-12-06"
   },
   "googleclouduniversalledger": {
    "id": "googleclouduniversalledger",
