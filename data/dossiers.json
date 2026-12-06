@@ -10416,10 +10416,14 @@
    ],
    "firstSeen": "2026-12-06",
    "lastActivity": "2026-12-06",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-06"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-06"
     }
    ],
@@ -10432,6 +10436,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 51025",
      "url": "https://github.com/ethereum-lists/chains/pull/9207",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 51025",
+     "url": "https://github.com/ethereum-lists/chains/pull/9207",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -10444,13 +10457,14 @@
     "https://frostbit.io/rpc"
    ],
    "explorer": "https://frostbit.io",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 51025)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://frostbit.io/rpc"
   },
   "genlayer": {
    "id": "genlayer",
