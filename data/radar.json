@@ -12118,6 +12118,20 @@
    "date": "2026-12-06"
   },
   {
+   "key": "forum:ethereum-magicians.org:30653",
+   "title": "A look-alike \"USDC\" on Base today: 1.3 million transfers in six hours, and three checks wallets can make",
+   "url": "https://ethereum-magicians.org/t/a-look-alike-usdc-on-base-today-1-3-million-transfers-in-six-hours-and-three-checks-wallets-can-make/30653",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
    "key": "forum:ethresear.ch:26352",
    "title": "Protocol One: Interop without added trust assumptions",
    "url": "https://ethresear.ch/t/protocol-one-interop-without-added-trust-assumptions/26352",
@@ -12140,6 +12154,20 @@
     "created": "2026-12-06",
     "posts": 1,
     "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "forum:ethresear.ch:26356",
+   "title": "A plausible, much faster path towards PQ-EL key rotation exists. And here's what it'll cost us",
+   "url": "https://ethresear.ch/t/a-plausible-much-faster-path-towards-pq-el-key-rotation-exists-and-heres-what-itll-cost-us/26356",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 2
    },
    "cat": "techniek",
    "src": "forums",
@@ -12315,6 +12343,30 @@
    "key": "pr:ethereum/eips#12835",
    "title": "Fix EIP-8015 activation condition for Fulu networks",
    "url": "https://github.com/ethereum/EIPs/pull/12835",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-06"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "pr:ethereum/eips#12836",
+   "title": "Update EIP-8310: Add XMSS leaf state to the interchange",
+   "url": "https://github.com/ethereum/EIPs/pull/12836",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-06"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "pr:ethereum/eips#12837",
+   "title": "Update EIP-8317: Storage references, bitfields, context binding and layout fixes",
+   "url": "https://github.com/ethereum/EIPs/pull/12837",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-06"
@@ -13503,6 +13555,7 @@
    "forum:ethereum-magicians.org:30640",
    "forum:ethereum-magicians.org:30650",
    "forum:ethereum-magicians.org:30651",
+   "forum:ethereum-magicians.org:30653",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13563,6 +13616,7 @@
    "forum:ethresear.ch:26347",
    "forum:ethresear.ch:26352",
    "forum:ethresear.ch:26353",
+   "forum:ethresear.ch:26356",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -14066,6 +14120,8 @@
    "pr:ethereum/eips#12833",
    "pr:ethereum/eips#12834",
    "pr:ethereum/eips#12835",
+   "pr:ethereum/eips#12836",
+   "pr:ethereum/eips#12837",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
