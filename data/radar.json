@@ -12033,6 +12033,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3261",
+   "title": "Post-quantum succession for outputs that cannot migrate: heirs, delegates and the BIP-361 cutoff",
+   "url": "https://delvingbitcoin.org/t/post-quantum-succession-for-outputs-that-cannot-migrate-heirs-delegates-and-the-bip-361-cutoff/3261",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30640",
    "title": "HashChain - A Smart Wallet Hash Based Key Chain",
    "url": "https://ethereum-magicians.org/t/hashchain-a-smart-wallet-hash-based-key-chain/30640",
@@ -13154,6 +13168,7 @@
    "forum:delvingbitcoin.org:3225",
    "forum:delvingbitcoin.org:3228",
    "forum:delvingbitcoin.org:3255",
+   "forum:delvingbitcoin.org:3261",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
