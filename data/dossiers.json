@@ -10797,15 +10797,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v3-fork) 0x05d2d644…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x05d2d644d2d1f2678f72cc3f6610444201ce09fc",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-01",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v3-fork) 0x768803f8…",
      "url": "https://sepolia-explorer.giwa.io/address/0x768803f8859ac8db6ddb159e3fa3b12c3e22116d",
      "strength": "running"
@@ -11051,6 +11042,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0x44786900…",
      "url": "https://sepolia-explorer.giwa.io/address/0x4478690027887ee73c82888e0af24285552f25b0",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0xfd9ba2b5…",
+     "url": "https://sepolia-explorer.giwa.io/address/0xfd9ba2b542c30a94f541e3c739da71bb70398b5f",
      "strength": "running"
     }
    ],
