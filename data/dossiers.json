@@ -1780,6 +1780,15 @@
     },
     {
      "date": "2026-12-06",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 5452",
+     "url": "https://chainlist.org/chain/5452",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-06",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
