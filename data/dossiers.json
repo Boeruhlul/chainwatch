@@ -21802,6 +21802,15 @@
      "what": "ecosystem: DEX (Uniswap v2-fork) 0xb3a6651b…",
      "url": "https://ostia.devnet.romeprotocol.xyz/address/0xb3a6651b091d2426814e16b1fe6fa07197595e3c",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0xd38a8b8f…",
+     "url": "https://ostia.devnet.romeprotocol.xyz/address/0xd38a8b8f4622b36781e13b8e4d86c99f035d2abc",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -21838,6 +21847,11 @@
      },
      {
       "addr": "0xb3a6651b091d2426814e16b1fe6fa07197595e3c",
+      "type": "Uniswap v2-fork",
+      "date": "2026-12-06"
+     },
+     {
+      "addr": "0xd38a8b8f4622b36781e13b8e4d86c99f035d2abc",
       "type": "Uniswap v2-fork",
       "date": "2026-12-06"
      }
