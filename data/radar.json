@@ -12012,6 +12012,30 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-06"
+  },
+  {
+   "key": "pr:ethereum/eips#12829",
+   "title": "Update EIP-8530: specify the key migration hash",
+   "url": "https://github.com/ethereum/EIPs/pull/12829",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-06"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "pr:ethereum/eips#12830",
+   "title": "Update EIP-6493: Support Keccak-256 signing hashes",
+   "url": "https://github.com/ethereum/EIPs/pull/12830",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-06"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
   }
  ],
  "seen": {
@@ -13675,6 +13699,8 @@
    "pr:ethereum/eips#12826",
    "pr:ethereum/eips#12827",
    "pr:ethereum/eips#12828",
+   "pr:ethereum/eips#12829",
+   "pr:ethereum/eips#12830",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
