@@ -12087,6 +12087,20 @@
    "date": "2026-12-06"
   },
   {
+   "key": "forum:delvingbitcoin.org:3288",
+   "title": "Separate leaf types for ECC and PQC scripts",
+   "url": "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30640",
    "title": "HashChain - A Smart Wallet Hash Based Key Chain",
    "url": "https://ethereum-magicians.org/t/hashchain-a-smart-wallet-hash-based-key-chain/30640",
@@ -12194,6 +12208,20 @@
     "created": "2026-12-06",
     "posts": 1,
     "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "forum:ethresear.ch:26357",
+   "title": "Does smart contracts concept still make sense?",
+   "url": "https://ethresear.ch/t/does-smart-contracts-concept-still-make-sense/26357",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 26
    },
    "cat": "techniek",
    "src": "forums",
@@ -13456,6 +13484,7 @@
    "forum:delvingbitcoin.org:3261",
    "forum:delvingbitcoin.org:3265",
    "forum:delvingbitcoin.org:3266",
+   "forum:delvingbitcoin.org:3288",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13657,6 +13686,7 @@
    "forum:ethresear.ch:26352",
    "forum:ethresear.ch:26353",
    "forum:ethresear.ch:26356",
+   "forum:ethresear.ch:26357",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
