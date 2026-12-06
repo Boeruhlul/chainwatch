@@ -12390,6 +12390,18 @@
    "date": "2026-12-06"
   },
   {
+   "key": "pr:ethereum/eips#12838",
+   "title": "Update EIP-8141: add a set-code operation to the default code",
+   "url": "https://github.com/ethereum/EIPs/pull/12838",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-06"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
    "key": "pr:ethereum/ercs#2321",
    "title": "Update ERC-8468: no suspension narrows a record",
    "url": "https://github.com/ethereum/ERCs/pull/2321",
@@ -14137,6 +14149,7 @@
    "pr:ethereum/eips#12835",
    "pr:ethereum/eips#12836",
    "pr:ethereum/eips#12837",
+   "pr:ethereum/eips#12838",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
