@@ -11251,6 +11251,15 @@
     },
     {
      "date": "2026-12-06",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 716777",
+     "url": "https://chainlist.org/chain/716777",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-06",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -11279,7 +11288,7 @@
    ],
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-commit: mainnet · ID 716777)"
+    "draaiend netwerk aangetoond (chainlist: mainnet · ID 716777)"
    ],
    "families": [
     "register"
