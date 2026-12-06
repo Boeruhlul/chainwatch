@@ -11940,6 +11940,20 @@
    "date": "2026-12-06"
   },
   {
+   "key": "forum:ethereum-magicians.org:30640",
+   "title": "HashChain - A Smart Wallet Hash Based Key Chain",
+   "url": "https://ethereum-magicians.org/t/hashchain-a-smart-wallet-hash-based-key-chain/30640",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 44
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
    "key": "pr:bitcoin/bips#2396",
    "title": "bip360: run the spend-path vectors in p2mr.py",
    "url": "https://github.com/bitcoin/bips/pull/2396",
@@ -13108,6 +13122,7 @@
    "forum:ethereum-magicians.org:30631",
    "forum:ethereum-magicians.org:30634",
    "forum:ethereum-magicians.org:30639",
+   "forum:ethereum-magicians.org:30640",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
