@@ -27654,6 +27654,43 @@
     "register"
    ]
   },
+  "sdk": {
+   "id": "sdk",
+   "name": "SDK",
+   "aliases": [
+    "SDK"
+   ],
+   "keys": [
+    "n:sdk"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastActivity": "2026-12-06",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-06"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-06",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/xgbtxy/pi-solohost-costguard",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "seismic": {
    "id": "seismic",
    "name": "Seismic",
