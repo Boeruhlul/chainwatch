@@ -1689,8 +1689,8 @@
     "n:arfi"
    ],
    "firstSeen": "2026-11-24",
-   "lastActivity": "2026-11-27",
-   "stage": "draait",
+   "lastActivity": "2026-12-06",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -1699,6 +1699,10 @@
     {
      "stage": "draait",
      "date": "2026-11-24"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-06"
     }
    ],
    "evidence": [
@@ -1773,6 +1777,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 5452",
      "url": "https://github.com/ethereum-lists/chains/pull/9173",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 5452",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-5452.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -1809,7 +1822,9 @@
      }
     ],
     "launchpad": []
-   }
+   },
+   "github": "https://github.com/arficoin",
+   "mainnetSince": "2026-12-06"
   },
   "armchain": {
    "id": "armchain",
@@ -12785,15 +12800,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: launchpad-kandidaat 0xe0da2a57…",
-     "url": "https://testnet.elysium.kinetiq.xyz/address/0xe0da2a57d6692f55f8d4eb781a497dab1b0441b5",
-     "strength": "running"
-    },
-    {
-     "date": "2026-11-27",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0xe5e96fa4…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0xe5e96fa4072ebd13db5fbf26e4298717ffeb866c",
      "strength": "running"
@@ -13039,6 +13045,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v3-fork) 0x8d80fa70…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0x8d80fa70001d771cde882fd43d3afbecb6d7380a",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-06",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0x13ee6013…",
+     "url": "https://testnet.elysium.kinetiq.xyz/address/0x13ee6013a278002c438472800246bf3002041f3f",
      "strength": "running"
     }
    ],
