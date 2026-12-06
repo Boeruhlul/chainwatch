@@ -14106,6 +14106,50 @@
     "register"
    ]
   },
+  "lemniscate": {
+   "id": "lemniscate",
+   "name": "Lemniscate",
+   "aliases": [
+    "Lemniscate"
+   ],
+   "keys": [
+    "d:lemniscate.network",
+    "id:800000",
+    "n:lemniscate"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastActivity": "2026-12-06",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-06"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-06",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 800000",
+     "url": "https://github.com/ethereum-lists/chains/pull/9209",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "800000"
+   ],
+   "website": "https://lemniscate.network",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "lgelectronicsadchain": {
    "id": "lgelectronicsadchain",
    "name": "LG Electronics ad-chain",
