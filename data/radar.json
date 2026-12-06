@@ -12090,6 +12090,48 @@
    "dossier": null
   },
   {
+   "key": "forum:ethereum-magicians.org:30650",
+   "title": "Draft ERC: Agent Trial Balance (ATB) - trial balances, ledgers and reproducible financial statements for AI economic units",
+   "url": "https://ethereum-magicians.org/t/draft-erc-agent-trial-balance-atb-trial-balances-ledgers-and-reproducible-financial-statements-for-ai-economic-units/30650",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "forum:ethresear.ch:26352",
+   "title": "Protocol One: Interop without added trust assumptions",
+   "url": "https://ethresear.ch/t/protocol-one-interop-without-added-trust-assumptions/26352",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 96
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "forum:ethresear.ch:26353",
+   "title": "Binding a one-time stealth address to a pre-registered PQ commitment: two constructions, and what an SLH-DSA backup path costs on a 7702 delegate",
+   "url": "https://ethresear.ch/t/binding-a-one-time-stealth-address-to-a-pre-registered-pq-commitment-two-constructions-and-what-an-slh-dsa-backup-path-costs-on-a-7702-delegate/26353",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-06",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-06"
+  },
+  {
    "key": "pr:bitcoin/bips#2396",
    "title": "bip360: run the spend-path vectors in p2mr.py",
    "url": "https://github.com/bitcoin/bips/pull/2396",
@@ -13373,6 +13415,7 @@
    "forum:ethereum-magicians.org:30634",
    "forum:ethereum-magicians.org:30639",
    "forum:ethereum-magicians.org:30640",
+   "forum:ethereum-magicians.org:30650",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13431,6 +13474,8 @@
    "forum:ethresear.ch:26341",
    "forum:ethresear.ch:26345",
    "forum:ethresear.ch:26347",
+   "forum:ethresear.ch:26352",
+   "forum:ethresear.ch:26353",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
