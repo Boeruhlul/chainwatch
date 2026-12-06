@@ -3878,6 +3878,7 @@
   "quadrans:main",
   "quadransblockchain:main",
   "quadransblockchain:test",
+  "quai:lead",
   "quai:main",
   "quai:test",
   "quainetwork:main",

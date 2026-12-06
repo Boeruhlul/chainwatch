@@ -25623,6 +25623,43 @@
     "register"
    ]
   },
+  "quai": {
+   "id": "quai",
+   "name": "Quai",
+   "aliases": [
+    "Quai"
+   ],
+   "keys": [
+    "n:quai"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastActivity": "2026-12-06",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-06"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-06",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/thecrackofdan/quai-public-miner",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "quantpaychain": {
    "id": "quantpaychain",
    "name": "QuantPay Chain",
