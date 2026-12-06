@@ -11981,6 +11981,30 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0xb2a90f2590fa91966078e13ec7dad2c242a33dab",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV2Pair op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xb2a90f2590fa91966078e13ec7dad2c242a33dab",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xb2a90f2590fa91966078e13ec7dad2c242a33dab"
+   },
+   "date": "2026-12-06"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0xf84faabbc71391e8bf29dfee3f128593e577d3e0",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "PumpToken op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xf84faabbc71391e8bf29dfee3f128593e577d3e0",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xf84faabbc71391e8bf29dfee3f128593e577d3e0"
+   },
+   "date": "2026-12-06"
+  },
+  {
    "key": "chaincontract:qms:0x6cb8eacf79acdf8ecf2d42852a032bc2081c32a2",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12602,6 +12626,7 @@
    "chaincontract:giwasepolia:0xb0895357d00b7f95a22d0f0273abd892259a14e2",
    "chaincontract:giwasepolia:0xb0dc7fc208d40eccdeae2f96d0cccefc3f84b13b",
    "chaincontract:giwasepolia:0xb122a3e00ba230968e927b44df0f717c2228aa8b",
+   "chaincontract:giwasepolia:0xb2a90f2590fa91966078e13ec7dad2c242a33dab",
    "chaincontract:giwasepolia:0xb2d02e7690a8df95ccc0253ed1ed1c60e74289fb",
    "chaincontract:giwasepolia:0xb330e15d333c6dfa49239670f4bce802a606454e",
    "chaincontract:giwasepolia:0xb3458e4fb2cb954c6cd5a867cef9910f3b8d0c21",
@@ -12775,6 +12800,7 @@
    "chaincontract:giwasepolia:0xf532a8ef63216c6db40db0d620535f69364b698b",
    "chaincontract:giwasepolia:0xf5597a472e08a4b63053a99d73ecb41ba07593b9",
    "chaincontract:giwasepolia:0xf7c4a2052d121813cd8fa6c9a6ac567e8f62d6e9",
+   "chaincontract:giwasepolia:0xf84faabbc71391e8bf29dfee3f128593e577d3e0",
    "chaincontract:giwasepolia:0xf852e1def3c77ff6dcd75ab4b7f1ac9635be45a3",
    "chaincontract:giwasepolia:0xf8d89b174b53c2bd94aae23dd3894abd32c409b3",
    "chaincontract:giwasepolia:0xf962ac9d8596908bca96494ea44991ae3c8508c9",
