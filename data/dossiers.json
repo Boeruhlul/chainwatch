@@ -10403,6 +10403,55 @@
     "onderzoek"
    ]
   },
+  "frostbit": {
+   "id": "frostbit",
+   "name": "FrostBit",
+   "aliases": [
+    "FrostBit"
+   ],
+   "keys": [
+    "d:frostbit.io",
+    "id:51025",
+    "n:frostbit"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastActivity": "2026-12-06",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-06"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-06",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 51025",
+     "url": "https://github.com/ethereum-lists/chains/pull/9207",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "51025"
+   ],
+   "website": "https://frostbit.io",
+   "architecture": "EVM",
+   "github": "https://github.com/commonstate-labs",
+   "rpc": [
+    "https://frostbit.io/rpc"
+   ],
+   "explorer": "https://frostbit.io",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "genlayer": {
    "id": "genlayer",
    "name": "GenLayer",
