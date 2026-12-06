@@ -11981,6 +11981,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0xaa64e272f044c54cd931eb727b85bd27e748937b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GiwaRouter op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xaa64e272f044c54cd931eb727b85bd27e748937b",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xaa64e272f044c54cd931eb727b85bd27e748937b"
+   },
+   "date": "2026-12-06"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xb2a90f2590fa91966078e13ec7dad2c242a33dab",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12894,6 +12906,7 @@
    "chaincontract:giwasepolia:0xa9c332eb13f38db9018e7c4988fae0136efebc7e",
    "chaincontract:giwasepolia:0xa9ca0c10cd6b6398679b578dce192cb4caa5bc71",
    "chaincontract:giwasepolia:0xaa1ac19b2287b1f1fcb8217b76b365f96234786e",
+   "chaincontract:giwasepolia:0xaa64e272f044c54cd931eb727b85bd27e748937b",
    "chaincontract:giwasepolia:0xaa72ff0d454d16f522ef56f3cb082a1a97fe4ca6",
    "chaincontract:giwasepolia:0xaa99962ca53580272bfd29402f41618718efe86d",
    "chaincontract:giwasepolia:0xaaa4b68458077f153ddc32b4ab3a52e7ecbfdf2c",
