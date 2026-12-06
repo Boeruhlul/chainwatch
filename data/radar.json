@@ -11926,6 +11926,66 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-05"
+  },
+  {
+   "key": "pr:bitcoin/bips#2396",
+   "title": "bip360: run the spend-path vectors in p2mr.py",
+   "url": "https://github.com/bitcoin/bips/pull/2396",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "pr:ethereum/eips#12825",
+   "title": "Update EIP-8530: accept a signature at any leaf",
+   "url": "https://github.com/ethereum/EIPs/pull/12825",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "pr:ethereum/eips#12826",
+   "title": "Update EIP-8141: specify leanSPHINCS by its leanVM crate",
+   "url": "https://github.com/ethereum/EIPs/pull/12826",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "pr:ethereum/eips#12827",
+   "title": "Update EIP-8141: halt APPROVE in a static context outside VERIFY frames",
+   "url": "https://github.com/ethereum/EIPs/pull/12827",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
+  },
+  {
+   "key": "pr:ethereum/eips#12828",
+   "title": "Update EIP-6404: Move native SSZ transactions from EIP-6493",
+   "url": "https://github.com/ethereum/EIPs/pull/12828",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-05"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-06"
   }
  ],
  "seen": {
@@ -13347,6 +13407,7 @@
    "pr:bitcoin/bips#2393",
    "pr:bitcoin/bips#2394",
    "pr:bitcoin/bips#2395",
+   "pr:bitcoin/bips#2396",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13582,6 +13643,10 @@
    "pr:ethereum/eips#12822",
    "pr:ethereum/eips#12823",
    "pr:ethereum/eips#12824",
+   "pr:ethereum/eips#12825",
+   "pr:ethereum/eips#12826",
+   "pr:ethereum/eips#12827",
+   "pr:ethereum/eips#12828",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
