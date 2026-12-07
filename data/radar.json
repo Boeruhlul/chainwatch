@@ -11493,6 +11493,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0x8af44ec05162b1aa2367ac0c26ef11fa22cd5f98",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "MapaeFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x8af44ec05162b1aa2367ac0c26ef11fa22cd5f98",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x8af44ec05162b1aa2367ac0c26ef11fa22cd5f98"
+   },
+   "date": "2026-12-07"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xcdbc19bb82a9ded751bb2c3035739f4b8823000a",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12266,6 +12278,7 @@
    "chaincontract:giwasepolia:0x8a0398c36fd13b86f5d444efdfc60218d91588da",
    "chaincontract:giwasepolia:0x8a4589e56d2c4a135903ed3a2e20555f81d99757",
    "chaincontract:giwasepolia:0x8a45f0cb01a4117e99efd0eb63f810700a6a0719",
+   "chaincontract:giwasepolia:0x8af44ec05162b1aa2367ac0c26ef11fa22cd5f98",
    "chaincontract:giwasepolia:0x8b0200b7e920a7fb06e94890d5efb6ab7d2c1378",
    "chaincontract:giwasepolia:0x8b05a92d7c18b79d6ffa73ab633c6b78f0a0783e",
    "chaincontract:giwasepolia:0x8b109f7c2f8045fc3444c61a572d37aaa12ba1b9",
