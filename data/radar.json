@@ -11926,6 +11926,102 @@
    "date": "2026-12-07"
   },
   {
+   "key": "pr:ethereum/eips#12846",
+   "title": "Update EIP-8141: adopt the EIP-8250 nonce envelope with keys disabled",
+   "url": "https://github.com/ethereum/EIPs/pull/12846",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12847",
+   "title": "Update EIP-8425: align freeze with EIP-8141 PROOF frames",
+   "url": "https://github.com/ethereum/EIPs/pull/12847",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12848",
+   "title": "Update EIP-8141: Remove PROOF_COMMIT_FLAG",
+   "url": "https://github.com/ethereum/EIPs/pull/12848",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12849",
+   "title": "Update EIP-8483: require compounding credentials to register",
+   "url": "https://github.com/ethereum/EIPs/pull/12849",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12850",
+   "title": "Add scheduled CI for open pull requests",
+   "url": "https://github.com/ethereum/EIPs/pull/12850",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12851",
+   "title": "Update EIP-8141: Reject a msg that is zero mod the curve order",
+   "url": "https://github.com/ethereum/EIPs/pull/12851",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12852",
+   "title": "Update EIP-8141: reserve nonce_keys in the payload",
+   "url": "https://github.com/ethereum/EIPs/pull/12852",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12853",
+   "title": "Update EIP-8141, EIP-7851: add a set-delegate operation to the defaul…",
+   "url": "https://github.com/ethereum/EIPs/pull/12853",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
    "key": "pr:ethereum/ercs#2325",
    "title": "Update ERC-7572: Fix reference implementation compilation and unreachable example code",
    "url": "https://github.com/ethereum/ERCs/pull/2325",
@@ -11992,6 +12088,42 @@
    "key": "pr:ethereum/ercs#2330",
    "title": "Update ERC-8373: state the evidence for cutoff rejections",
    "url": "https://github.com/ethereum/ERCs/pull/2330",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2331",
+   "title": "Update ERC-7992: Fix Solidity compile errors, quotes, and ERC-721 link",
+   "url": "https://github.com/ethereum/ERCs/pull/2331",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2332",
+   "title": "Update ERC-8373: companions as the fifth signature role",
+   "url": "https://github.com/ethereum/ERCs/pull/2332",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2333",
+   "title": "Update ERC-8444: admit both tender kernel interface ids",
+   "url": "https://github.com/ethereum/ERCs/pull/2333",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-07"
@@ -13739,6 +13871,14 @@
    "pr:ethereum/eips#12843",
    "pr:ethereum/eips#12844",
    "pr:ethereum/eips#12845",
+   "pr:ethereum/eips#12846",
+   "pr:ethereum/eips#12847",
+   "pr:ethereum/eips#12848",
+   "pr:ethereum/eips#12849",
+   "pr:ethereum/eips#12850",
+   "pr:ethereum/eips#12851",
+   "pr:ethereum/eips#12852",
+   "pr:ethereum/eips#12853",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13959,6 +14099,9 @@
    "pr:ethereum/ercs#2328",
    "pr:ethereum/ercs#2329",
    "pr:ethereum/ercs#2330",
+   "pr:ethereum/ercs#2331",
+   "pr:ethereum/ercs#2332",
+   "pr:ethereum/ercs#2333",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
