@@ -11632,6 +11632,20 @@
    "dossier": null
   },
   {
+   "key": "forum:ethresear.ch:26363",
+   "title": "Completeness of the participant set: how do you account for the ones who never submit?",
+   "url": "https://ethresear.ch/t/completeness-of-the-participant-set-how-do-you-account-for-the-ones-who-never-submit/26363",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
    "key": "forum:forum.cosmos.network:17700",
    "title": "Tokenomics : one staker incentive plan for the Hub",
    "url": "https://forum.cosmos.network/t/tokenomics-one-staker-incentive-plan-for-the-hub/17700",
@@ -11640,6 +11654,20 @@
     "created": "2026-12-07",
     "posts": 1,
     "views": 27
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17701",
+   "title": "Revenue streams that reduce inflation (updated design)",
+   "url": "https://forum.cosmos.network/t/revenue-streams-that-reduce-inflation-updated-design/17701",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 28
    },
    "cat": "techniek",
    "src": "forums",
@@ -11671,6 +11699,30 @@
    "src": "proposals",
    "date": "2026-12-07",
    "dossier": null
+  },
+  {
+   "key": "pr:bitcoin/bips#2400",
+   "title": "BIP 77: fix OH key identifier length and fragment parameter order",
+   "url": "https://github.com/bitcoin/bips/pull/2400",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:bitcoin/bips#2401",
+   "title": "BIP 77: senders ignore unknown fragment parameters",
+   "url": "https://github.com/bitcoin/bips/pull/2401",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
   },
   {
    "key": "pr:ethereum/eips#12839",
@@ -12984,6 +13036,7 @@
    "forum:ethresear.ch:26356",
    "forum:ethresear.ch:26357",
    "forum:ethresear.ch:26358",
+   "forum:ethresear.ch:26363",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13058,6 +13111,7 @@
    "forum:forum.cosmos.network:17689",
    "forum:forum.cosmos.network:17690",
    "forum:forum.cosmos.network:17700",
+   "forum:forum.cosmos.network:17701",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -13244,6 +13298,8 @@
    "pr:bitcoin/bips#2397",
    "pr:bitcoin/bips#2398",
    "pr:bitcoin/bips#2399",
+   "pr:bitcoin/bips#2400",
+   "pr:bitcoin/bips#2401",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
