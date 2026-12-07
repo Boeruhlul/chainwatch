@@ -11679,6 +11679,20 @@
    "src": "proposals",
    "date": "2026-12-07",
    "dossier": "postquantum"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0x04d71be16ee83dd961a267a90bd9feeab0c412eb",
+   "title": "OptimismPortal2 geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x04d71be16EE83dd961A267a90BD9FeEaB0C412Eb",
+   "meta": {
+    "name": "OptimismPortal2",
+    "chain": "eth",
+    "addr": "0x04d71be16EE83dd961A267a90BD9FeEaB0C412Eb",
+    "verified": "2026-12-07"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-07"
   }
  ],
  "seen": {
@@ -13624,6 +13638,7 @@
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
+   "vc:eth.blockscout.com:0x04d71be16ee83dd961a267a90bd9feeab0c412eb",
    "vc:eth.blockscout.com:0x0701c1f08380c22b53e0c56d71a0fe520ea22959",
    "vc:eth.blockscout.com:0x0721f0ea608d136de5c8eedd119120c9d13f3c72",
    "vc:eth.blockscout.com:0x09c2e7401c21177f463427775886220ac8536387",
