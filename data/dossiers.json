@@ -1043,10 +1043,14 @@
    ],
    "firstSeen": "2026-12-07",
    "lastActivity": "2026-12-07",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-07"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-07"
     }
    ],
@@ -1059,6 +1063,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 41570",
      "url": "https://github.com/ethereum-lists/chains/pull/9216",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-07",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 41570",
+     "url": "https://github.com/ethereum-lists/chains/pull/9216",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -1070,13 +1084,14 @@
     "https://rpc.aistchain.org"
    ],
    "explorer": "https://scan.aistchain.org",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 41570)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.aistchain.org"
   },
   "alchemyl2": {
    "id": "alchemyl2",
