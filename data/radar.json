@@ -12082,6 +12082,42 @@
    "date": "2026-12-07"
   },
   {
+   "key": "pr:ethereum/eips#12854",
+   "title": "Update EIP-8151: lower gas to fix possible hardcoded gas",
+   "url": "https://github.com/ethereum/EIPs/pull/12854",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12855",
+   "title": "Update EIP-8250: build on EIP-8141's nonce_keys field",
+   "url": "https://github.com/ethereum/EIPs/pull/12855",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12856",
+   "title": "Update EIP-8051: tr is 64 bytes, expanded public key is 20544 bytes",
+   "url": "https://github.com/ethereum/EIPs/pull/12856",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
    "key": "pr:ethereum/ercs#2325",
    "title": "Update ERC-7572: Fix reference implementation compilation and unreachable example code",
    "url": "https://github.com/ethereum/ERCs/pull/2325",
@@ -12184,6 +12220,30 @@
    "key": "pr:ethereum/ercs#2333",
    "title": "Update ERC-8444: admit both tender kernel interface ids",
    "url": "https://github.com/ethereum/ERCs/pull/2333",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2334",
+   "title": "Update ERC-8473: frozen amounts on forced movements",
+   "url": "https://github.com/ethereum/ERCs/pull/2334",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2335",
+   "title": "Update ERC-8373: a real companion vector and the caller's duty in verifyCompanion",
+   "url": "https://github.com/ethereum/ERCs/pull/2335",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-07"
@@ -13944,6 +14004,9 @@
    "pr:ethereum/eips#12851",
    "pr:ethereum/eips#12852",
    "pr:ethereum/eips#12853",
+   "pr:ethereum/eips#12854",
+   "pr:ethereum/eips#12855",
+   "pr:ethereum/eips#12856",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14167,6 +14230,8 @@
    "pr:ethereum/ercs#2331",
    "pr:ethereum/ercs#2332",
    "pr:ethereum/ercs#2333",
+   "pr:ethereum/ercs#2334",
+   "pr:ethereum/ercs#2335",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
