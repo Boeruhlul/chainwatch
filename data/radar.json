@@ -11501,6 +11501,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2325",
+   "title": "Update ERC-7572: Fix reference implementation compilation and unreachable example code",
+   "url": "https://github.com/ethereum/ERCs/pull/2325",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
   }
  ],
  "seen": {
@@ -13413,6 +13425,7 @@
    "pr:ethereum/ercs#2322",
    "pr:ethereum/ercs#2323",
    "pr:ethereum/ercs#2324",
+   "pr:ethereum/ercs#2325",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
