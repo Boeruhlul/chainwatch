@@ -29793,6 +29793,43 @@
     "github"
    ]
   },
+  "sol": {
+   "id": "sol",
+   "name": "SOL",
+   "aliases": [
+    "SOL"
+   ],
+   "keys": [
+    "n:sol"
+   ],
+   "firstSeen": "2026-12-07",
+   "lastActivity": "2026-12-07",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-07"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/janitestkr-collab/solspread",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "solanaclassiclabssolanaclassic": {
    "id": "solanaclassiclabssolanaclassic",
    "name": "solana-classic-labs/solana-classic",
