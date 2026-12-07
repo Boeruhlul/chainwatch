@@ -1,0 +1,299 @@
+[
+  {
+    "name": "Minerva",
+    "aliases": ["Minerva Network", "MRV", "MinervaQuantum/minerva-network"],
+    "org": "MinervaQuantum (team niet genoemd)",
+    "architecture": "EVM L1 · Ethash proof-of-work · ML-DSA-65 post-quantum accounts · CoreGeth-fork",
+    "stage": "mainnet",
+    "confidence": "B",
+    "why": "De bot had alleen de GitHub-repo (26 november, lead C). Op 4 december ging het mainnet live onder chain ID 77139. MRV bestond al als ERC-20 op Robinhood Chain en handelt op Uniswap, met een 1:1-bridge naar native MRV. Dit is een vroeg, klein project in het Robinhood Chain-ecosysteem.",
+    "facts": [
+      {
+        "claim": "'the mainnet became operational on December 4, 2026, under chain ID 77139'; 'The public testnet runs under chain ID 77138 and has been live since October 2026.'; 'MRV exists as an ERC-20 token on Robinhood Chain'; 'MRV trades on Uniswap, and liquidity there is limited.'",
+        "url": "https://cryptobriefing.com/minerva-post-quantum-chain-robinhood-chain/",
+        "date": "2026-12-06"
+      },
+      {
+        "claim": "'The launch was announced as a Robinhood Chain release.' maar 'Research into the project, however, describes Minerva as operating independently from Robinhood Markets.'",
+        "url": "https://cryptobriefing.com/minerva-post-quantum-chain-robinhood-chain/",
+        "date": "2026-12-06"
+      },
+      {
+        "claim": "'Launched 2026-12-04: public RPC, two explorers, the bridge from Robinhood Chain and a published genesis.'; 'Ethash Proof of Work. 1 MRV per block, halving every 10,500,000 blocks; 70 % of every base fee is burned.'; bridge-afrekening 'signed by two of three guardians'",
+        "url": "https://minervachain.org/"
+      },
+      {
+        "claim": "'Holders can exchange Robinhood Chain MRV for native Minerva MRV at a 1:1 ratio through the bridge.'; 'Guardians attest to settlement between the two versions of the token.'",
+        "url": "https://www.tokenpost.com/news/technology/69717",
+        "date": "2026-12-06"
+      }
+    ],
+    "hypotheses": [
+      "Let op: de lancering werd gepresenteerd als 'Robinhood Chain release', terwijl het project los staat van Robinhood Markets. Er wordt geen team genoemd, de FDV is volgens Crypto Briefing laag en de bridge draait op 2-van-3 guardians. Zie het als een speculatief microproject en niet als een Robinhood-product.",
+      "Het eigen domein (minervachain.org) klopt met de GitHub-org die de bot zelf vond. Dit lijkt dus geen imitatie, maar een publieke RPC-URL staat niet in de gelezen tekst."
+    ],
+    "chainIds": [77139, 77138],
+    "website": "https://minervachain.org",
+    "explorer": "https://mainnet.minervachain.org/explorer",
+    "ecosystem": { "dex": "Uniswap op Robinhood Chain (ERC-20 MRV)", "bridge": "Minerva-bridge Robinhood Chain ↔ Minerva (1:1, 0,3% fee)" },
+    "nextSignals": [
+      "77139 in chainlist/ethereum-lists",
+      "eerste DEX of launchpad op Minerva zelf",
+      "naam van het team en een audit van de guardian-bridge"
+    ]
+  },
+  {
+    "name": "Starknet independent L1",
+    "aliases": ["Starknet L1", "StarkWare vault", "post-quantum Starknet"],
+    "org": "StarkWare",
+    "architecture": "post-quantum L1 met hash-based signatures als settlement-laag onder Starknet (vervangt Ethereum)",
+    "stage": "development",
+    "confidence": "B",
+    "why": "Nieuw bewijs bij een dossier dat sinds 2 november stil was. StarkWare heeft het plan officieel gemaakt: een quantumbestendige 'vault'-L1 als settlement-laag. Het testnet komt binnen 45 dagen (rond half januari) en het mainnet in Q1 2027. Er komt geen nieuwe token.",
+    "facts": [
+      {
+        "claim": "'The proposed Layer 1 would use hash-based signatures and let users set withdrawal delays and designate a guardian.'; 'there would be no new token, with STRK serving as the token on both layers.'; 'is aiming for a first-quarter 2027 launch for the new chain after a public testnet'",
+        "url": "https://theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+        "date": "2026-12-03"
+      },
+      {
+        "claim": "'The testnet is expected to launch within the next 45 days, with the mainnet targeted for Q1 2027.'",
+        "url": "https://www.kucoin.com/news/flash/starkware-announces-starknet-l1-roadmap-testnet-to-launch-within-45-days",
+        "date": "2026-12-04"
+      }
+    ],
+    "hypotheses": [
+      "Er komt geen nieuwe token, dus een airdrop van de chain zelf ligt niet voor de hand. Testnet-activiteit kan wel meetellen bij latere ecosysteemcampagnes.",
+      "Volgens The Block zou de eerste open-source code 'next week' verschijnen. Een nieuwe StarkWare-repo met chainconfig is het eerste technische signaal om op te letten."
+    ],
+    "expectedLaunch": "testnet binnen 45 dagen na 4 december, mainnet Q1 2027 (volgens The Block en KuCoin/BlockBeats)",
+    "nextSignals": [
+      "open-source repo van de L1-client",
+      "governance-stemming van STRK-houders",
+      "chain-ID-aanvraag voor het testnet"
+    ]
+  },
+  {
+    "name": "Bitcoin2x",
+    "aliases": ["Bitcoin2x testnet", "quantum-resistant Bitcoin testnet"],
+    "org": "Yoni Assia (CEO eToro), persoonlijk project",
+    "architecture": "Bitcoin Core v32.1-fork · BIP 360 (P2MR) · ML-DSA/SLH-DSA-signatures",
+    "stage": "testnet",
+    "confidence": "C",
+    "why": "Op 4 december ging een nieuw post-quantum Bitcoin-testnet live met een eigen genesis, van de CEO van eToro. Er is ook een uitgewerkte 'lifeboat'-mainnetfork. Er is geen token, dus het is vooral interessant als nieuwe techniek en als eToro-signaal.",
+    "facts": [
+      {
+        "claim": "'The testnet went live with a fresh genesis block on December 4, 2026.'; 'The testnet includes a block explorer, a faucet, and a one-line install script'; 'published Bitcoin2x under his personal GitHub account.'",
+        "url": "https://wisevoter.com/world/2026/12/05/bitcoin2x-post-quantum-bitcoin-testnet-launch",
+        "date": "2026-12-05"
+      },
+      {
+        "claim": "'It has no pre-sale, no premine and no token, while testnet coins carry no value.'; 'The lifeboat is a drafted mainnet fork' die 'would only activate if secp256k1 keys' gebroken worden; 'Bitcoin2x is independent of Bitcoin Core, BTQ and the BIP 360 authors.'",
+        "url": "https://hackernoon.com/etoro-ceo-yoni-assia-launches-quantum-resistant-bitcoin-testnet-as-69m-btc-sit-exposed",
+        "date": "2026-12-05"
+      }
+    ],
+    "hypotheses": [
+      "Een release 'testnet-20261205' onder github.com/btcqproof/bitcoin dook op in zoekresultaten, maar de pagina kon niet gelezen worden. Of dat hetzelfde project is (HackerNoon linkt naar github.com/yoniassia/Bitcoin2x) is niet bevestigd.",
+      "Let op imitaties: er is uitdrukkelijk geen token. Een 'Bitcoin2x'-token of presale is dus geen kans maar een waarschuwing."
+    ],
+    "website": "https://bitcoin2x.org/",
+    "nextSignals": [
+      "betrokkenheid van eToro als bedrijf",
+      "activiteit en forks van de repo",
+      "een mainnet-activatieplan voor de lifeboat-fork"
+    ]
+  },
+  {
+    "name": "Lighter EVM",
+    "aliases": ["LighterEVM", "lightercore"],
+    "org": "Lighter (met Axiom)",
+    "architecture": "EVM ZK-rollup op OpenVM · settled nu op een privé gedeployde L1",
+    "stage": "devnet",
+    "confidence": "B",
+    "why": "Op 24 november ging de devnet open voor alle ontwikkelaars, eerst alleen voor cohorten. Lighter is een grote perps-DEX zonder eigen chain, en een launchpad of DEX in het vroege ecosysteem is nu het eerste om op te letten.",
+    "facts": [
+      {
+        "claim": "'Lighter, the Ethereum perps exchange, opened its Lighter EVM devnet to everyone'; 'the devnet uses mocked ZK proofs and settles to a privately deployed L1'; 'hasn't given a testnet date'",
+        "url": "https://www.bankless.com/read/news/lighter-opens-its-evm-devnet-to-all-developers",
+        "date": "2026-11-25"
+      }
+    ],
+    "hypotheses": [
+      "De bot zag op 1 december een repo LighterFun/lightfun. Die naam wijst mogelijk op een eerste launchpad voor Lighter EVM, maar dat is niet bevestigd.",
+      "Er is geen testnetdatum. Een openbaar testnet met faucet zou het moment zijn waarop points of campagnes kunnen starten."
+    ],
+    "nextSignals": [
+      "aankondiging van een publiek testnet",
+      "eerste dApps of launchpad (LighterFun?) op de devnet",
+      "settlement naar Ethereum Sepolia in plaats van een privé-L1"
+    ]
+  },
+  {
+    "name": "BNB Smart Chain post-quantum (BEP-713)",
+    "aliases": ["BEP-713", "BEP-736", "BSC PQ testnet"],
+    "org": "BNB Chain",
+    "architecture": "upgrade van BSC: post-quantum signatuur-precompile (BEP-736), later hard forks voor PQ-keys en consensus",
+    "stage": "development",
+    "confidence": "C",
+    "why": "Nieuwe techniek: een roadmap in vier fases om BSC quantumbestendig te maken, met een testnet over 4 tot 8 weken (rond januari 2027). Dit staat los van de 'New L1', die pas in Q1 2027 een testnet krijgt.",
+    "facts": [
+      {
+        "claim": "BNB Chain: 'We're targeting testnet availability in 4 to 8 weeks,'; 'Phase 0 adds a signature verification precompile through BEP-736.'",
+        "url": "https://blockonomi.com/bnb-chain-bep-713-unveils-four-phase-post-quantum-roadmap-targets-january-2027-testnet/",
+        "date": "2026-12-03"
+      }
+    ],
+    "hypotheses": [
+      "Dit is geen nieuwe chain. Het telt als tech-signaal en mogelijk als eerste stap naar PQ-accounts op BNB's New L1."
+    ],
+    "expectedLaunch": "testnet rond januari 2027 (4-8 weken na 3 december, volgens Blockonomi)",
+    "nextSignals": [
+      "BEP-736 op het BSC-testnet",
+      "PQ-smart-accounts (ERC-4337) van wallets op BSC"
+    ]
+  },
+  {
+    "name": "Ethereum pq-devnet-2",
+    "aliases": ["pq-devnet-1", "Ethereum post-quantum devnet"],
+    "org": "Ethereum-kernontwikkelaars",
+    "architecture": "post-quantum devnet met nieuwe signatures vanaf het eerste blok",
+    "stage": "devnet",
+    "confidence": "C",
+    "why": "Nieuwe techniek: op 8 december staat een PQ-devnet met 65.536 validators gepland. Samen met Starknet, BNB, Minerva en Bitcoin2x laat dit zien dat 'post-quantum' het dominante nieuwe-chain-thema van december is.",
+    "facts": [
+      {
+        "claim": "'Ethereum developers are targeting Dec. 8 to launch pq-devnet-2, a 65,536-validator test network'; 'Its predecessor, pq-devnet-1, launched on Nov. 27 with 10,000 validators across 20 nodes.'",
+        "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
+        "date": "2026-12-04"
+      }
+    ],
+    "hypotheses": [
+      "Er is geen airdrop of kans voor gebruikers. Wel kunnen projecten die nu een 'post-quantum chain' claimen hiermee als marketinghaak meeliften: let dan scherper op scams."
+    ],
+    "expectedLaunch": "2026-12-08 (gepland, volgens Cointelegraph)",
+    "nextSignals": [
+      "verloop van pq-devnet-2",
+      "een EIP voor PQ-signatures op mainnet"
+    ]
+  },
+  {
+    "name": "Injective CypherOS",
+    "aliases": ["CypherOS"],
+    "org": "Injective",
+    "architecture": "privacylaag op Injective EVM · Groth16-ZK-proofs · relayer betaalt gas",
+    "stage": "testnet",
+    "confidence": "C",
+    "why": "Nieuwe techniek: het eerste publieke testnet van een native privacyplatform op een bestaande L1, voor private INJ- en USDC-transfers. Later volgen vertrouwelijke trading en perps.",
+    "facts": [
+      {
+        "claim": "'Injective has launched the first public testnet of CypherOS, a native privacy platform'; 'Injective plans to expand its privacy infrastructure to confidential trading, perpetual derivatives'",
+        "url": "https://crypto.news/injective-launches-cypheros-testnet-for-private-inj-and-usdc-transfers/",
+        "date": "2026-12-02"
+      }
+    ],
+    "hypotheses": [
+      "Geen nieuwe chain en geen nieuwe token. Een testnet-campagne of private perps-venue op CypherOS kan wel een vroege kans worden."
+    ],
+    "nextSignals": [
+      "mainnetdatum van CypherOS",
+      "eerste confidential-trading-app"
+    ]
+  },
+  {
+    "name": "Zilliqa Institutional Layer",
+    "aliases": ["Zilliqa L2", "ZIL Institutional Layer"],
+    "org": "Zilliqa",
+    "architecture": "L2 (gepland) · ZIL wordt ERC-20 op Ethereum",
+    "stage": "development",
+    "confidence": "C",
+    "why": "Nieuw bewijs bij een dossier dat sinds 9 november stil was. Zilliqa doet op 18 december de laatste L1-hard fork en migreert ZIL 1:1 naar Ethereum. De 'Institutional Layer' als L2 staat voor 2027.",
+    "facts": [
+      {
+        "claim": "'Zilliqa expects its final layer-1 hard fork on December 18 at block 42,940,800.'; 'Eligible ZIL holders can claim Ethereum-based tokens from around January 4, 2027.'; 'ZIL left in a contract isn't in the snapshot,'",
+        "url": "https://crypto.news/zilliqa-zil-ethereum-migration-december-hard-fork/",
+        "date": "2026-12-01"
+      }
+    ],
+    "hypotheses": [
+      "Na de migratie komt de L2 met ZIL als ERC-20 waarschijnlijk op een rollup-stack. Een chain-ID-aanvraag of RaaS-partner in 2027 is het volgende signaal.",
+      "Let op phishing: 'claim'-sites voor de ZIL-migratie die niet op zilliqa.com staan zijn een waarschuwing en geen kans."
+    ],
+    "website": "https://zilliqa.com",
+    "expectedLaunch": "laatste L1-fork 2026-12-18, claims vanaf ~2027-01-04, L2 in 2027 (volgens crypto.news)",
+    "nextSignals": [
+      "claimcontract (~17 december)",
+      "aankondiging van een rollup-stack of RaaS-partner voor de L2"
+    ]
+  },
+  {
+    "name": "X1 EcoChain",
+    "aliases": ["X1", "X1Nodes"],
+    "org": "X1 EcoChain",
+    "architecture": "EVM L1 · Proof of Nodes op energiezuinige X1Nodes (DePIN)",
+    "stage": "testnet",
+    "confidence": "D",
+    "why": "Op 4 december maakte X1 EcoChain een seedronde van $1,1 miljoen bekend. Het is een EVM-L1 zonder token, met mainnet en TGE nog in het verschiet. De ronde is klein en de bron is een betaald persbericht.",
+    "facts": [
+      {
+        "claim": "'X1 EcoChain, the energy-efficient Web4 Layer-1 blockchain, today announced the close of a $1.1 million Seed Round.'; 'The round was backed by Quantix Capital, Evolution DAO and Oddiyana Ventures.'; 'It is fully EVM-compatible'",
+        "url": "https://www.theblock.co/press-releases/x1-ecochain-secures-1-1-million-seed-round-from-quantix-capital-evolution-dao-and-oddiyana-ventures-450729",
+        "date": "2026-12-04"
+      }
+    ],
+    "hypotheses": [
+      "Er liep eerder al een Galxe-campagne (zie hackernoon over $5M builder grants). Nodes en quests kunnen dus een airdroproute zijn, maar dat is niet bevestigd. De fase 'testnet' is een aanname op basis van 'mainnet is a future step'.",
+      "Betaald persbericht met kleine investeerders: lage prioriteit tot er on-chain bewijs is."
+    ],
+    "nextSignals": [
+      "mainnetdatum en chain ID",
+      "TGE- of airdropaankondiging"
+    ]
+  },
+  {
+    "name": "BB84",
+    "aliases": ["QAddress", "BB84 QAddress"],
+    "org": "BB84",
+    "architecture": "post-quantum adressysteem op Solana · Falcon-512",
+    "stage": "mainnet",
+    "confidence": "C",
+    "why": "Nieuw bewijs bij een dossier dat sinds 19 oktober stil was. Er staat nu een bèta van QAddress op het Solana-mainnet: quantumbestendige 'Q…'-adressen op basis van Falcon-512.",
+    "facts": [
+      {
+        "claim": "'built on post-quantum Falcon-512 signatures'; 'The project announced the beta launch on Solana mainnet through its X account.'; 'QAddresses begin with the letter “Q” and are derived from Falcon-512 public keys'",
+        "url": "https://cryptobriefing.com/bb84-qaddress-quantum-resistant-solana-address",
+        "date": "2026-12-07"
+      }
+    ],
+    "hypotheses": [
+      "Of dit hetzelfde BB84 is als het dossier (bb84.com, chain ID 42069000) is alleen op naam gekoppeld. Lees de koppelregel."
+    ],
+    "nextSignals": [
+      "token- of points-aankondiging",
+      "uitbreiding naar een eigen chain"
+    ]
+  },
+  {
+    "name": "Variational",
+    "aliases": ["VAR", "Variational Omni"],
+    "org": "Variational",
+    "architecture": "perps-DEX (Omni-app)",
+    "stage": "mainnet",
+    "confidence": "D",
+    "why": "Airdropkans met harde deadline: sinds 1 december loopt de registratie voor de genesis-airdrop (32% van VAR). Wie niet registreert, verliest zijn allocatie.",
+    "facts": [
+      {
+        "claim": "'Eligible users must register and sign the terms by February 27, 2027, at 00:00 UTC.'; 'Variational has earmarked 32% of the total VAR token supply for its genesis airdrop.'; 'Eligibility requires users to have accumulated at least one Variational reward point'",
+        "url": "https://crypto.news/variational-var-token-airdrop-registration-deadline/",
+        "date": "2026-12-02"
+      }
+    ],
+    "hypotheses": [
+      "Geen chain, maar het dossier bestond al. Let op phishing-'claim'-sites: registreren gaat alleen via de officiële Omni-app."
+    ],
+    "nextSignals": [
+      "TGE-datum",
+      "eerste cutoff voor points"
+    ]
+  }
+]
