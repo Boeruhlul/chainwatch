@@ -3107,6 +3107,7 @@
   "mst:lead",
   "mst:main",
   "mst:test",
+  "mstchainmstgenesiscontracts:lead",
   "mstcoral:pre",
   "mstcoral:test",
   "mtgbp:main",
