@@ -11800,6 +11800,30 @@
    "date": "2026-12-07"
   },
   {
+   "key": "pr:ethereum/eips#12844",
+   "title": "Update EIP-8037: Attribute the code-deposit hash cost to this EIP",
+   "url": "https://github.com/ethereum/EIPs/pull/12844",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/eips#12845",
+   "title": "Update EIP-8141: Use SSZ with Keccak-256 tree hashes",
+   "url": "https://github.com/ethereum/EIPs/pull/12845",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
    "key": "pr:ethereum/ercs#2325",
    "title": "Update ERC-7572: Fix reference implementation compilation and unreachable example code",
    "url": "https://github.com/ethereum/ERCs/pull/2325",
@@ -11842,6 +11866,30 @@
    "key": "pr:ethereum/ercs#2328",
    "title": "Update ERC-8373: Security Considerations -- genesis trust boundary; what an anchor dates",
    "url": "https://github.com/ethereum/ERCs/pull/2328",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2329",
+   "title": "Update ERC-8274: Link OCP and WYRIWE references",
+   "url": "https://github.com/ethereum/ERCs/pull/2329",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2330",
+   "title": "Update ERC-8373: state the evidence for cutoff rejections",
+   "url": "https://github.com/ethereum/ERCs/pull/2330",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-07"
@@ -13579,6 +13627,8 @@
    "pr:ethereum/eips#12840",
    "pr:ethereum/eips#12842",
    "pr:ethereum/eips#12843",
+   "pr:ethereum/eips#12844",
+   "pr:ethereum/eips#12845",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13797,6 +13847,8 @@
    "pr:ethereum/ercs#2326",
    "pr:ethereum/ercs#2327",
    "pr:ethereum/ercs#2328",
+   "pr:ethereum/ercs#2329",
+   "pr:ethereum/ercs#2330",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
