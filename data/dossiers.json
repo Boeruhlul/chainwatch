@@ -26067,10 +26067,14 @@
    ],
    "firstSeen": "2026-12-07",
    "lastActivity": "2026-12-07",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-07"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-07"
     }
    ],
@@ -26083,6 +26087,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 7217",
      "url": "https://github.com/ethereum-lists/chains/pull/9212",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-07",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 7217",
+     "url": "https://github.com/ethereum-lists/chains/pull/9212",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -26095,13 +26108,14 @@
     "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"
    ],
    "explorer": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 7217)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"
   },
   "quantusnetwork": {
    "id": "quantusnetwork",
