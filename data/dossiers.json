@@ -13278,15 +13278,6 @@
      "strength": "running"
     },
     {
-     "date": "2026-11-28",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: launchpad-kandidaat 0x94d5e4fc…",
-     "url": "https://testnet.elysium.kinetiq.xyz/address/0x94d5e4fc5a121634d71f44553341a9e49199e932",
-     "strength": "running"
-    },
-    {
      "date": "2026-11-30",
      "source": "ecosystem",
      "family": "onchain",
@@ -13536,6 +13527,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0xf8630ed9…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0xf8630ed9d985b44ae3ec33917fe6622140ab3a9e",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-07",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0xcadfde8d…",
+     "url": "https://testnet.elysium.kinetiq.xyz/address/0xcadfde8df9b82566fc9639cec8e2f2f10a5d7558",
      "strength": "running"
     }
    ],
@@ -36699,6 +36699,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-06"
+  "lastSent": "2026-12-07"
  }
 }
