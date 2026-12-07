@@ -2666,6 +2666,7 @@
   "librachain:main",
   "libre:main",
   "libyablockchainnetwork:test",
+  "lidexblockchain:pre",
   "lido:main",
   "lif3:main",
   "lif3:test",
