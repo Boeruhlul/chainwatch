@@ -11506,6 +11506,30 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:kuspinchain:0x8dfa56a19956a0c464acf3f8b06393660d677adb",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "KuSpinFarmVault op KuSpin Chain",
+   "url": "https://explorer.kuspin.app/address/0x8dfa56a19956a0c464acf3f8b06393660d677adb",
+   "meta": {
+    "chain": "KuSpin Chain",
+    "addr": "0x8dfa56a19956a0c464acf3f8b06393660d677adb"
+   },
+   "date": "2026-12-07"
+  },
+  {
+   "key": "chaincontract:kuspinchain:0xa12a6a6543bb607bb6993af6fcac216937ffb2e1",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "KuSpinFarmRouter op KuSpin Chain",
+   "url": "https://explorer.kuspin.app/address/0xa12a6a6543bb607bb6993af6fcac216937ffb2e1",
+   "meta": {
+    "chain": "KuSpin Chain",
+    "addr": "0xa12a6a6543bb607bb6993af6fcac216937ffb2e1"
+   },
+   "date": "2026-12-07"
+  },
+  {
    "key": "chaincontract:qms:0x20d23fc1e87525c529e622fd0461a639390d9ef9",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12508,6 +12532,8 @@
    "chaincontract:incentiv:0x7060c22f52ac8d8e93d484cc7e93c4dbc9c02182",
    "chaincontract:kuspinchain:0x2f9298ce20e04c0aadcc57e40d4dfd4a2c64224b",
    "chaincontract:kuspinchain:0x8727bb27d054724fd465a2c0a905232115819488",
+   "chaincontract:kuspinchain:0x8dfa56a19956a0c464acf3f8b06393660d677adb",
+   "chaincontract:kuspinchain:0xa12a6a6543bb607bb6993af6fcac216937ffb2e1",
    "chaincontract:kuspinchain:0xde6ae0890fd2a94267cec23abb6e899f905992b2",
    "chaincontract:latheon:0x0000000000000000000000000000000000000068",
    "chaincontract:midas:0x3a89e725ad72659cd3134d78da1979514721b7ba",
