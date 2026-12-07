@@ -11623,6 +11623,20 @@
    "date": "2026-12-07"
   },
   {
+   "key": "forum:community.starknet.io:116531",
+   "title": "AI-assisted contributions: QSB tooling reliability and Starknet PQ backup compatibility",
+   "url": "https://community.starknet.io/t/ai-assisted-contributions-qsb-tooling-reliability-and-starknet-pq-backup-compatibility/116531",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3306",
    "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
    "url": "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
@@ -11704,6 +11718,34 @@
     "created": "2026-12-07",
     "posts": 1,
     "views": 28
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17702",
+   "title": "[PROPOSAL] Make CosmWasm Code Upload on the Cosmos Hub Permissioned Again",
+   "url": "https://forum.cosmos.network/t/proposal-make-cosmwasm-code-upload-on-the-cosmos-hub-permissioned-again/17702",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-07",
+    "posts": 2,
+    "views": 28
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17703",
+   "title": "Stargaze Names on Mintscan account pages and search",
+   "url": "https://forum.cosmos.network/t/stargaze-names-on-mintscan-account-pages-and-search/17703",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 5
    },
    "cat": "techniek",
    "src": "forums",
@@ -12864,6 +12906,7 @@
    "forum:community.starknet.io:116527",
    "forum:community.starknet.io:116528",
    "forum:community.starknet.io:116530",
+   "forum:community.starknet.io:116531",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
@@ -13199,6 +13242,8 @@
    "forum:forum.cosmos.network:17690",
    "forum:forum.cosmos.network:17700",
    "forum:forum.cosmos.network:17701",
+   "forum:forum.cosmos.network:17702",
+   "forum:forum.cosmos.network:17703",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
