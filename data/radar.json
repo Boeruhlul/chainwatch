@@ -11453,6 +11453,18 @@
    "date": "2026-12-07"
   },
   {
+   "key": "chaincontract:qms:0x20d23fc1e87525c529e622fd0461a639390d9ef9",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "Factory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x20d23fc1e87525c529e622fd0461a639390d9ef9",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x20d23fc1e87525c529e622fd0461a639390d9ef9"
+   },
+   "date": "2026-12-07"
+  },
+  {
    "key": "chaincontract:qms:0x9336195c9f85275626278db30f508e676669b57b",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12312,6 +12324,7 @@
    "chaincontract:qms:0x0ed0ac67cf71d62b0a0e1757102ae23906d65a31",
    "chaincontract:qms:0x10641e7bef6d36ce4edf7779db5334433b0dfd81",
    "chaincontract:qms:0x15774af5f344d5770e234a5d4e76a9f86d4ab59a",
+   "chaincontract:qms:0x20d23fc1e87525c529e622fd0461a639390d9ef9",
    "chaincontract:qms:0x2654735749d263ae355565a448d75c7d4184646b",
    "chaincontract:qms:0x28ca750aa1bbbe841061f4f1e391e2d94b26ce88",
    "chaincontract:qms:0x2e92ef19943c1de797a673ee466adda1cf6b0eeb",
