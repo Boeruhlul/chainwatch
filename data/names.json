@@ -3122,6 +3122,7 @@
   "myria:main",
   "myrx:main",
   "myrxnetwork:main",
+  "myrxpqc:pre",
   "mythicalchain:main",
   "mythos:main",
   "naga:test",
