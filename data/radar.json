@@ -28,6 +28,18 @@
  },
  "airdrops": [
   {
+   "id": "variational",
+   "name": "Variational",
+   "score": 6,
+   "why": [
+    "verse funding",
+    "points/airdrop genoemd",
+    "mainnet < 30 dagen"
+   ],
+   "stage": "mainnet",
+   "website": null
+  },
+  {
    "id": "alta",
    "name": "Alta",
    "score": 5,
@@ -81,6 +93,17 @@
    ],
    "stage": "testnet",
    "website": "https://x.com/flop_labs"
+  },
+  {
+   "id": "lighterevm",
+   "name": "Lighter EVM",
+   "score": 5,
+   "why": [
+    "points/airdrop genoemd",
+    "nog geen mainnet (devnet)"
+   ],
+   "stage": "devnet",
+   "website": null
   },
   {
    "id": "polyesterchain",
