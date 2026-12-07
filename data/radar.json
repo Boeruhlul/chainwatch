@@ -11642,6 +11642,18 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/eips#12843",
+   "title": "Update EIP-8298: Restrict delegated SETCODEFROM to self-calls",
+   "url": "https://github.com/ethereum/EIPs/pull/12843",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
    "key": "pr:ethereum/ercs#2325",
    "title": "Update ERC-7572: Fix reference implementation compilation and unreachable example code",
    "url": "https://github.com/ethereum/ERCs/pull/2325",
@@ -11679,6 +11691,18 @@
    "src": "proposals",
    "date": "2026-12-07",
    "dossier": "postquantum"
+  },
+  {
+   "key": "pr:ethereum/ercs#2328",
+   "title": "Update ERC-8373: Security Considerations -- genesis trust boundary; what an anchor dates",
+   "url": "https://github.com/ethereum/ERCs/pull/2328",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
   },
   {
    "key": "vc:eth.blockscout.com:0x04d71be16ee83dd961a267a90bd9feeab0c412eb",
@@ -13397,6 +13421,7 @@
    "pr:ethereum/eips#12839",
    "pr:ethereum/eips#12840",
    "pr:ethereum/eips#12842",
+   "pr:ethereum/eips#12843",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13614,6 +13639,7 @@
    "pr:ethereum/ercs#2325",
    "pr:ethereum/ercs#2326",
    "pr:ethereum/ercs#2327",
+   "pr:ethereum/ercs#2328",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
