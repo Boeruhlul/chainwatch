@@ -2331,6 +2331,43 @@
    ],
    "liveRpc": "https://rpc-lab.aton-chain.com/public"
   },
+  "atlantic": {
+   "id": "atlantic",
+   "name": "Atlantic",
+   "aliases": [
+    "Atlantic"
+   ],
+   "keys": [
+    "n:atlantic"
+   ],
+   "firstSeen": "2026-12-07",
+   "lastActivity": "2026-12-07",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-07"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/alpertungax1/pharos-quotashield",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "atlantischain": {
    "id": "atlantischain",
    "name": "AtlantisChain",
