@@ -11512,6 +11512,34 @@
    "date": "2026-12-07"
   },
   {
+   "key": "forum:delvingbitcoin.org:3306",
+   "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
+   "url": "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30661",
+   "title": "Add ERC: Post-Quantum Account Facts",
+   "url": "https://ethereum-magicians.org/t/add-erc-post-quantum-account-facts/30661",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-07",
+    "posts": 2,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
    "key": "forum:ethresear.ch:26358",
    "title": "In-place account migration leaves ECDSA authority alive in tokens, Seaport and Safe: a behavioral census",
    "url": "https://ethresear.ch/t/in-place-account-migration-leaves-ecdsa-authority-alive-in-tokens-seaport-and-safe-a-behavioral-census/26358",
@@ -11562,9 +11590,45 @@
    "date": "2026-12-07"
   },
   {
+   "key": "pr:ethereum/eips#12842",
+   "title": "Update EIP-8298: scope the shared created set of protocol calls",
+   "url": "https://github.com/ethereum/EIPs/pull/12842",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
    "key": "pr:ethereum/ercs#2325",
    "title": "Update ERC-7572: Fix reference implementation compilation and unreachable example code",
    "url": "https://github.com/ethereum/ERCs/pull/2325",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2326",
+   "title": "Update ERC-8373: v2 holder date in the Solidity consumer",
+   "url": "https://github.com/ethereum/ERCs/pull/2326",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "pr:ethereum/ercs#2327",
+   "title": "Add ERC: Post-Quantum Account Facts",
+   "url": "https://github.com/ethereum/ERCs/pull/2327",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-07"
@@ -12561,6 +12625,7 @@
    "forum:delvingbitcoin.org:3265",
    "forum:delvingbitcoin.org:3266",
    "forum:delvingbitcoin.org:3288",
+   "forum:delvingbitcoin.org:3306",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -12701,6 +12766,7 @@
    "forum:ethereum-magicians.org:30651",
    "forum:ethereum-magicians.org:30653",
    "forum:ethereum-magicians.org:30655",
+   "forum:ethereum-magicians.org:30661",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13273,6 +13339,7 @@
    "pr:ethereum/eips#12838",
    "pr:ethereum/eips#12839",
    "pr:ethereum/eips#12840",
+   "pr:ethereum/eips#12842",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13488,6 +13555,8 @@
    "pr:ethereum/ercs#2323",
    "pr:ethereum/ercs#2324",
    "pr:ethereum/ercs#2325",
+   "pr:ethereum/ercs#2326",
+   "pr:ethereum/ercs#2327",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
