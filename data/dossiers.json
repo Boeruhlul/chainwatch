@@ -1030,6 +1030,54 @@
     "github"
    ]
   },
+  "aist": {
+   "id": "aist",
+   "name": "AIST",
+   "aliases": [
+    "AIST"
+   ],
+   "keys": [
+    "d:aistchain.org",
+    "id:41570",
+    "n:aist"
+   ],
+   "firstSeen": "2026-12-07",
+   "lastActivity": "2026-12-07",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-07"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 41570",
+     "url": "https://github.com/ethereum-lists/chains/pull/9216",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "41570"
+   ],
+   "website": "https://aistchain.org",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.aistchain.org"
+   ],
+   "explorer": "https://scan.aistchain.org",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "alchemyl2": {
    "id": "alchemyl2",
    "name": "Alchemy L2",
