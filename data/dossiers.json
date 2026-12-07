@@ -2025,6 +2025,43 @@
     "launchpad": []
    }
   },
+  "aronetwork": {
+   "id": "aronetwork",
+   "name": "ARO Network",
+   "aliases": [
+    "ARO Network"
+   ],
+   "keys": [
+    "n:aronetwork"
+   ],
+   "firstSeen": "2026-12-07",
+   "lastActivity": "2026-12-07",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-07"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/claracare101-prog/aro-testnet-s2-guide",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "arunjot12nila": {
    "id": "arunjot12nila",
    "name": "arunjot12/Nila",
