@@ -11545,6 +11545,48 @@
    "dossier": null
   },
   {
+   "key": "forum:community.starknet.io:116527",
+   "title": "Internal Memorial",
+   "url": "https://community.starknet.io/t/internal-memorial/116527",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "forum:community.starknet.io:116528",
+   "title": "Mainnet rejects all DECLAREs with \"not allowed to declare contracts\" (UnauthorizedDeclare). How do we get declare access?",
+   "url": "https://community.starknet.io/t/mainnet-rejects-all-declares-with-not-allowed-to-declare-contracts-unauthorizeddeclare-how-do-we-get-declare-access/116528",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "forum:community.starknet.io:116530",
+   "title": "L1 Guardian: Open-Source Alarm, Risk Engine & Cancel-Only Guardian Prototype for Starknet L1 (Live on Sepolia)",
+   "url": "https://community.starknet.io/t/l1-guardian-open-source-alarm-risk-engine-cancel-only-guardian-prototype-for-starknet-l1-live-on-sepolia/116530",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3306",
    "title": "PQOP: Preserving Historical Bitcoin Ownership Through Confidential Pre-Quantum Commitments",
    "url": "https://delvingbitcoin.org/t/pqop-preserving-historical-bitcoin-ownership-through-confidential-pre-quantum-commitments/3306",
@@ -11588,6 +11630,34 @@
    "src": "forums",
    "date": "2026-12-07",
    "dossier": null
+  },
+  {
+   "key": "forum:forum.cosmos.network:17700",
+   "title": "Tokenomics : one staker incentive plan for the Hub",
+   "url": "https://forum.cosmos.network/t/tokenomics-one-staker-incentive-plan-for-the-hub/17700",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 27
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
+  },
+  {
+   "key": "forum:forum.polygon.technology:22752",
+   "title": "Hidden Factors That Affect Logistics App Development Cost in 2027",
+   "url": "https://forum.polygon.technology/t/hidden-factors-that-affect-logistics-app-development-cost-in-2027/22752",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-07",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-07"
   },
   {
    "key": "pr:bitcoin/bips#2399",
@@ -12652,6 +12722,9 @@
    "forum:community.starknet.io:116483",
    "forum:community.starknet.io:116484",
    "forum:community.starknet.io:116517",
+   "forum:community.starknet.io:116527",
+   "forum:community.starknet.io:116528",
+   "forum:community.starknet.io:116530",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
@@ -12984,6 +13057,7 @@
    "forum:forum.cosmos.network:17687",
    "forum:forum.cosmos.network:17689",
    "forum:forum.cosmos.network:17690",
+   "forum:forum.cosmos.network:17700",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -13014,6 +13088,7 @@
    "forum:forum.polygon.technology:22680",
    "forum:forum.polygon.technology:22690",
    "forum:forum.polygon.technology:22715",
+   "forum:forum.polygon.technology:22752",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
