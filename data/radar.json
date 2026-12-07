@@ -11566,6 +11566,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0xf7a438070edf066d82abd97cdf4160cd43f08232",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "Omega Swap op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xf7a438070edf066d82abd97cdf4160cd43f08232",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xf7a438070edf066d82abd97cdf4160cd43f08232"
+   },
+   "date": "2026-12-07"
+  },
+  {
    "key": "chaincontract:kuspinchain:0x8dfa56a19956a0c464acf3f8b06393660d677adb",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12777,6 +12789,7 @@
    "chaincontract:giwasepolia:0xf4f40d8f137492729dcda2d82c727a425f5ef824",
    "chaincontract:giwasepolia:0xf532a8ef63216c6db40db0d620535f69364b698b",
    "chaincontract:giwasepolia:0xf5597a472e08a4b63053a99d73ecb41ba07593b9",
+   "chaincontract:giwasepolia:0xf7a438070edf066d82abd97cdf4160cd43f08232",
    "chaincontract:giwasepolia:0xf7c4a2052d121813cd8fa6c9a6ac567e8f62d6e9",
    "chaincontract:giwasepolia:0xf84faabbc71391e8bf29dfee3f128593e577d3e0",
    "chaincontract:giwasepolia:0xf852e1def3c77ff6dcd75ab4b7f1ac9635be45a3",
