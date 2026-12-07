@@ -26018,6 +26018,54 @@
    "liveRpc": "https://qvm.qbc.network/jsonrpc",
    "mainnetSince": "2026-12-01"
   },
+  "quantumsolutioncoin": {
+   "id": "quantumsolutioncoin",
+   "name": "Quantum Solution Coin",
+   "aliases": [
+    "Quantum Solution Coin"
+   ],
+   "keys": [
+    "id:7217",
+    "n:quantumsolutioncoin"
+   ],
+   "firstSeen": "2026-12-07",
+   "lastActivity": "2026-12-07",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-07"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 7217",
+     "url": "https://github.com/ethereum-lists/chains/pull/9212",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "7217"
+   ],
+   "website": "https://workers.dev",
+   "architecture": "EVM",
+   "github": "https://github.com/cloudflare",
+   "rpc": [
+    "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"
+   ],
+   "explorer": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "quantusnetwork": {
    "id": "quantusnetwork",
    "name": "Quantus Network",
