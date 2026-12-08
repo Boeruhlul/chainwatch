@@ -29007,6 +29007,43 @@
     "github"
    ]
   },
+  "savannapublic": {
+   "id": "savannapublic",
+   "name": "Savanna Public",
+   "aliases": [
+    "Savanna Public"
+   ],
+   "keys": [
+    "n:savannapublic"
+   ],
+   "firstSeen": "2026-12-08",
+   "lastActivity": "2026-12-08",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-08"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/quantum-sp8de/sp8de-testnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "scdoshard0": {
    "id": "scdoshard0",
    "name": "SCDO Shard 0",
