@@ -3711,6 +3711,15 @@
     },
     {
      "date": "2026-12-08",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 2453",
+     "url": "https://chainlist.org/chain/2453",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
