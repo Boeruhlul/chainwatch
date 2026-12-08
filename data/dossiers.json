@@ -13239,6 +13239,54 @@
     "github"
    ]
   },
+  "kaptra": {
+   "id": "kaptra",
+   "name": "Kaptra",
+   "aliases": [
+    "Kaptra"
+   ],
+   "keys": [
+    "d:kaptra.xyz",
+    "id:kaptra-testnet-1",
+    "n:kaptra"
+   ],
+   "firstSeen": "2026-12-08",
+   "lastActivity": "2026-12-08",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-08"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "keplr-pr: chain-ID-aanvraag · ID kaptra-testnet-1",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1618",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "kaptra-testnet-1"
+   ],
+   "website": "https://kaptra.xyz",
+   "architecture": "Cosmos",
+   "github": "https://github.com/bjarnifridrik01-wq",
+   "rpc": [
+    "https://api.kaptra.xyz"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "kaspa": {
    "id": "kaspa",
    "name": "Kaspa",
