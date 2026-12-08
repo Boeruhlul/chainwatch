@@ -11812,6 +11812,20 @@
    "date": "2026-12-08"
   },
   {
+   "key": "forum:ethereum-magicians.org:30693",
+   "title": "Add ERC: Chained Winternitz One-Time Keys",
+   "url": "https://ethereum-magicians.org/t/add-erc-chained-winternitz-one-time-keys/30693",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
+  },
+  {
    "key": "forum:forum.polygon.technology:22757",
    "title": "Bor v2.13.0 (Salvador hardfork)",
    "url": "https://forum.polygon.technology/t/bor-v2-13-0-salvador-hardfork/22757",
@@ -12069,6 +12083,18 @@
    "date": "2026-12-08"
   },
   {
+   "key": "pr:ethereum/eips#12870",
+   "title": "Update EIP-8141: advise against detecting a frame transaction",
+   "url": "https://github.com/ethereum/EIPs/pull/12870",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:ethereum/ercs#2336",
    "title": "Update ERC-8319: non-dispositive review status",
    "url": "https://github.com/ethereum/ERCs/pull/2336",
@@ -12178,6 +12204,42 @@
    "date": "2026-12-08"
   },
   {
+   "key": "pr:ethereum/ercs#2345",
+   "title": "Update ERC-8506: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2345",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/ercs#2346",
+   "title": "Update ERC-8048: 721T keys may be exposed through metadata_contract",
+   "url": "https://github.com/ethereum/ERCs/pull/2346",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/ercs#2347",
+   "title": "Add ERC: Chained Winternitz One-Time Keys",
+   "url": "https://github.com/ethereum/ERCs/pull/2347",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#759",
    "title": "SIMD-0759: Typed Transaction Signers",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/759",
@@ -12194,6 +12256,18 @@
    "key": "pr:solana-foundation/solana-improvement-documents#760",
    "title": "Experimental Quantum Vault Documentation",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/760",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#761",
+   "title": "SIMD-0761: Poseidon Syscall for BLS12-381 Scalar Field",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/761",
    "meta": {
     "repo": "solana-foundation/solana-improvement-documents",
     "created": "2026-12-08"
@@ -13396,6 +13470,7 @@
    "forum:ethereum-magicians.org:30661",
    "forum:ethereum-magicians.org:30687",
    "forum:ethereum-magicians.org:30689",
+   "forum:ethereum-magicians.org:30693",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -14011,6 +14086,7 @@
    "pr:ethereum/eips#12867",
    "pr:ethereum/eips#12868",
    "pr:ethereum/eips#12869",
+   "pr:ethereum/eips#12870",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14245,6 +14321,9 @@
    "pr:ethereum/ercs#2342",
    "pr:ethereum/ercs#2343",
    "pr:ethereum/ercs#2344",
+   "pr:ethereum/ercs#2345",
+   "pr:ethereum/ercs#2346",
+   "pr:ethereum/ercs#2347",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -14267,7 +14346,8 @@
    "pr:solana-foundation/solana-improvement-documents#752",
    "pr:solana-foundation/solana-improvement-documents#754",
    "pr:solana-foundation/solana-improvement-documents#759",
-   "pr:solana-foundation/solana-improvement-documents#760"
+   "pr:solana-foundation/solana-improvement-documents#760",
+   "pr:solana-foundation/solana-improvement-documents#761"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
