@@ -11798,6 +11798,20 @@
    "date": "2026-12-08"
   },
   {
+   "key": "forum:ethereum-magicians.org:30689",
+   "title": "EIP-XXXX: Common Signature Representations",
+   "url": "https://ethereum-magicians.org/t/eip-xxxx-common-signature-representations/30689",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
+  },
+  {
    "key": "forum:forum.polygon.technology:22757",
    "title": "Bor v2.13.0 (Salvador hardfork)",
    "url": "https://forum.polygon.technology/t/bor-v2-13-0-salvador-hardfork/22757",
@@ -11826,6 +11840,20 @@
    "src": "forums",
    "date": "2026-12-08",
    "dossier": "readonly"
+  },
+  {
+   "key": "forum:forum.solana.com:5477",
+   "title": "Need help choosing between the Braun i·Expert Pro 7 IPL device and older versions?",
+   "url": "https://forum.solana.com/t/need-help-choosing-between-the-braun-i-expert-pro-7-ipl-device-and-older-versions/5477",
+   "meta": {
+    "forum": "forum.solana.com",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
   },
   {
    "key": "immunefi:audit-comp-intmax-v3",
@@ -13367,6 +13395,7 @@
    "forum:ethereum-magicians.org:30655",
    "forum:ethereum-magicians.org:30661",
    "forum:ethereum-magicians.org:30687",
+   "forum:ethereum-magicians.org:30689",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13546,6 +13575,7 @@
    "forum:forum.solana.com:5369",
    "forum:forum.solana.com:5461",
    "forum:forum.solana.com:5475",
+   "forum:forum.solana.com:5477",
    "forum:forum.zknation.io:1224",
    "forum:forum.zknation.io:1225",
    "forum:forum.zknation.io:1231",
