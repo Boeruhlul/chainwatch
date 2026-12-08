@@ -11882,6 +11882,18 @@
    "date": "2026-12-08"
   },
   {
+   "key": "pr:bitcoin/bips#2405",
+   "title": "bip69: match the Python 3 output to the examples",
+   "url": "https://github.com/bitcoin/bips/pull/2405",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:ethereum/eips#12857",
    "title": "Update EIP-8052: inclusive norm bound, Keccak-PRNG pseudo-code as a stream",
    "url": "https://github.com/ethereum/EIPs/pull/12857",
@@ -11981,6 +11993,54 @@
    "date": "2026-12-08"
   },
   {
+   "key": "pr:ethereum/eips#12866",
+   "title": "Update EIP-8317: Review fixes for the storage model",
+   "url": "https://github.com/ethereum/EIPs/pull/12866",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12867",
+   "title": "Update EIP-8141: verifier-defined claims, claim/witness split",
+   "url": "https://github.com/ethereum/EIPs/pull/12867",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12868",
+   "title": "Add EIP: Common Signature Representations",
+   "url": "https://github.com/ethereum/EIPs/pull/12868",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12869",
+   "title": "Update EIP-8209: move COMMIT and REVEAL to modes 0x06 and 0x07",
+   "url": "https://github.com/ethereum/EIPs/pull/12869",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:ethereum/ercs#2336",
    "title": "Update ERC-8319: non-dispositive review status",
    "url": "https://github.com/ethereum/ERCs/pull/2336",
@@ -12018,6 +12078,66 @@
    "date": "2026-12-08"
   },
   {
+   "key": "pr:ethereum/ercs#2339",
+   "title": "Update ERC-8373: transfers of the identity and terminal-record authority",
+   "url": "https://github.com/ethereum/ERCs/pull/2339",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/ercs#2340",
+   "title": "Add ERC: Verifiable Inference and Action Gating",
+   "url": "https://github.com/ethereum/ERCs/pull/2340",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/ercs#2341",
+   "title": "Update ERC-8319: correct ERC-3643 coverage and rejected transfers",
+   "url": "https://github.com/ethereum/ERCs/pull/2341",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/ercs#2342",
+   "title": "Add ERC: Winner-Only Weighted Voting",
+   "url": "https://github.com/ethereum/ERCs/pull/2342",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/ercs#2343",
+   "title": "Update ERC-8468: lifting a stop and resuming a record",
+   "url": "https://github.com/ethereum/ERCs/pull/2343",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#759",
    "title": "SIMD-0759: Typed Transaction Signers",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/759",
@@ -12029,6 +12149,18 @@
    "src": "proposals",
    "date": "2026-12-08",
    "dossier": null
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#760",
+   "title": "Experimental Quantum Vault Documentation",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/760",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
   },
   {
    "key": "vc:eth.blockscout.com:0x2821fd41b22218119a22c93e0fed3eb755de978f",
@@ -13558,6 +13690,7 @@
    "pr:bitcoin/bips#2402",
    "pr:bitcoin/bips#2403",
    "pr:bitcoin/bips#2404",
+   "pr:bitcoin/bips#2405",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13832,6 +13965,10 @@
    "pr:ethereum/eips#12863",
    "pr:ethereum/eips#12864",
    "pr:ethereum/eips#12865",
+   "pr:ethereum/eips#12866",
+   "pr:ethereum/eips#12867",
+   "pr:ethereum/eips#12868",
+   "pr:ethereum/eips#12869",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14060,6 +14197,11 @@
    "pr:ethereum/ercs#2336",
    "pr:ethereum/ercs#2337",
    "pr:ethereum/ercs#2338",
+   "pr:ethereum/ercs#2339",
+   "pr:ethereum/ercs#2340",
+   "pr:ethereum/ercs#2341",
+   "pr:ethereum/ercs#2342",
+   "pr:ethereum/ercs#2343",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -14081,7 +14223,8 @@
    "pr:solana-foundation/solana-improvement-documents#746",
    "pr:solana-foundation/solana-improvement-documents#752",
    "pr:solana-foundation/solana-improvement-documents#754",
-   "pr:solana-foundation/solana-improvement-documents#759"
+   "pr:solana-foundation/solana-improvement-documents#759",
+   "pr:solana-foundation/solana-improvement-documents#760"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
