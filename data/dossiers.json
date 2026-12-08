@@ -13497,10 +13497,14 @@
    ],
    "firstSeen": "2026-12-08",
    "lastActivity": "2026-12-08",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-08"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-08"
     }
    ],
@@ -13513,6 +13517,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 1262764370",
      "url": "https://github.com/ethereum-lists/chains/pull/9220",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 1262764370",
+     "url": "https://github.com/ethereum-lists/chains/pull/9220",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -13524,13 +13537,14 @@
     "https://rpc.kdartechnologies.io"
    ],
    "explorer": "https://scan.kdartechnologies.io",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 1262764370)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.kdartechnologies.io"
   },
   "kinetiqelysium": {
    "id": "kinetiqelysium",
@@ -23020,10 +23034,14 @@
    ],
    "firstSeen": "2026-12-08",
    "lastActivity": "2026-12-08",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-08"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-08"
     }
    ],
@@ -23036,6 +23054,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 5200207",
      "url": "https://github.com/ethereum-lists/chains/pull/9219",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 5200207",
+     "url": "https://github.com/ethereum-lists/chains/pull/9219",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -23047,13 +23074,14 @@
     "https://rpc.oyonetwork.com"
    ],
    "explorer": "https://scan.oyonetwork.com",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 5200207)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.oyonetwork.com"
   },
   "oysbiochain": {
    "id": "oysbiochain",
