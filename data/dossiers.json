@@ -27130,6 +27130,46 @@
    ],
    "liveRpc": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"
   },
+  "quantumsp8desp8detestnet": {
+   "id": "quantumsp8desp8detestnet",
+   "name": "quantum-sp8de/sp8de-testnet",
+   "aliases": [
+    "quantum-sp8de/sp8de-testnet"
+   ],
+   "keys": [
+    "d:sp8de.com",
+    "gh:quantum-sp8de"
+   ],
+   "firstSeen": "2026-12-08",
+   "lastActivity": "2026-12-08",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-08"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/quantum-sp8de/sp8de-testnet",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://testnet.sp8de.com",
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "quantusnetwork": {
    "id": "quantusnetwork",
    "name": "Quantus Network",
