@@ -12123,6 +12123,30 @@
    "date": "2026-12-08"
   },
   {
+   "key": "pr:ethereum/eips#12871",
+   "title": "Update EIP-7851: assign opcode 0xA7 to SETSELFDELEGATE",
+   "url": "https://github.com/ethereum/EIPs/pull/12871",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12872",
+   "title": "EIP-8141: DO NOT MERGE - I asked Claude for a plain-English summary and it gave me this PR.",
+   "url": "https://github.com/ethereum/EIPs/pull/12872",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:ethereum/ercs#2336",
    "title": "Update ERC-8319: non-dispositive review status",
    "url": "https://github.com/ethereum/ERCs/pull/2336",
@@ -14117,6 +14141,8 @@
    "pr:ethereum/eips#12868",
    "pr:ethereum/eips#12869",
    "pr:ethereum/eips#12870",
+   "pr:ethereum/eips#12871",
+   "pr:ethereum/eips#12872",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
