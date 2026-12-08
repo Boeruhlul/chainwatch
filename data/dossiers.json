@@ -13484,6 +13484,54 @@
     "onderzoek"
    ]
   },
+  "kdarnetwork": {
+   "id": "kdarnetwork",
+   "name": "KDAR Network",
+   "aliases": [
+    "KDAR Network"
+   ],
+   "keys": [
+    "d:kdartechnologies.io",
+    "id:1262764370",
+    "n:kdarnetwork"
+   ],
+   "firstSeen": "2026-12-08",
+   "lastActivity": "2026-12-08",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-08"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 1262764370",
+     "url": "https://github.com/ethereum-lists/chains/pull/9220",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "1262764370"
+   ],
+   "website": "https://kdartechnologies.io",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.kdartechnologies.io"
+   ],
+   "explorer": "https://scan.kdartechnologies.io",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "kinetiqelysium": {
    "id": "kinetiqelysium",
    "name": "Kinetiq Elysium",
@@ -22954,6 +23002,54 @@
    "confidence": "A",
    "reasons": [
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 88991)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
+  "oyonetwork": {
+   "id": "oyonetwork",
+   "name": "OYO Network",
+   "aliases": [
+    "OYO Network"
+   ],
+   "keys": [
+    "d:oyonetwork.com",
+    "id:5200207",
+    "n:oyonetwork"
+   ],
+   "firstSeen": "2026-12-08",
+   "lastActivity": "2026-12-08",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-08"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 5200207",
+     "url": "https://github.com/ethereum-lists/chains/pull/9219",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "5200207"
+   ],
+   "website": "https://oyonetwork.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.oyonetwork.com"
+   ],
+   "explorer": "https://scan.oyonetwork.com",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
    ],
    "families": [
     "register"
