@@ -27677,6 +27677,43 @@
     "register"
    ]
   },
+  "qwen3flop": {
+   "id": "qwen3flop",
+   "name": "Qwen3 FLOP",
+   "aliases": [
+    "Qwen3 FLOP"
+   ],
+   "keys": [
+    "n:qwen3flop"
+   ],
+   "firstSeen": "2026-12-08",
+   "lastActivity": "2026-12-08",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-08"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/euinfer-stream/euinfer-mcp",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "rabbitchain": {
    "id": "rabbitchain",
    "name": "Rabbit Chain",
