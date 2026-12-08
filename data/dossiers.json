@@ -6023,6 +6023,43 @@
     "github"
    ]
   },
+  "controlledsolana": {
+   "id": "controlledsolana",
+   "name": "Controlled Solana",
+   "aliases": [
+    "Controlled Solana"
+   ],
+   "keys": [
+    "n:controlledsolana"
+   ],
+   "firstSeen": "2026-12-08",
+   "lastActivity": "2026-12-08",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-08"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/ppaksu/trustkit-attack-demo",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "cookchain": {
    "id": "cookchain",
    "name": "Cookchain",
