@@ -35686,6 +35686,24 @@
     },
     {
      "date": "2026-12-08",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 1502",
+     "url": "https://chainlist.org/chain/1502",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 1902",
+     "url": "https://chainlist.org/chain/1902",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
