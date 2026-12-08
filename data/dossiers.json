@@ -11187,6 +11187,15 @@
     },
     {
      "date": "2026-12-08",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 28482",
+     "url": "https://chainlist.org/chain/28482",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "testnet",
@@ -11206,7 +11215,7 @@
    "explorer": "https://explorer.testnet.gensyn.ai",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-commit: testnet · ID 28482)"
+    "draaiend netwerk aangetoond (chainlist: testnet · ID 28482)"
    ],
    "families": [
     "register"
