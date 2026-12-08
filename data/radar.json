@@ -11558,6 +11558,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0x09bc8587ce80cef606b11567f2f868aa15f3c19e",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GordOneClickRouter op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x09bc8587ce80cef606b11567f2f868aa15f3c19e",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x09bc8587ce80cef606b11567f2f868aa15f3c19e"
+   },
+   "date": "2026-12-08"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x0de1569817cf32de4f6511f68ab7f2d3c87ae6b6",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11578,6 +11590,18 @@
    "meta": {
     "chain": "GIWA Sepolia",
     "addr": "0x23622c321ce8a2e3ce2303d782e9ecc23ae37c5c"
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0x2e900e1e6da8b3f8973387d229818e1f02e7769c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x2e900e1e6da8b3f8973387d229818e1f02e7769c",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x2e900e1e6da8b3f8973387d229818e1f02e7769c"
    },
    "date": "2026-12-08"
   },
@@ -11627,6 +11651,18 @@
    "meta": {
     "chain": "GIWA Sepolia",
     "addr": "0x931324f4a53e56bc3df188f54d72334c09717a12"
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0x9caf0009e4d83405b8cca2a0a57e43ffebcf4135",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "LaunchpadFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x9caf0009e4d83405b8cca2a0a57e43ffebcf4135",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x9caf0009e4d83405b8cca2a0a57e43ffebcf4135"
    },
    "date": "2026-12-08"
   },
@@ -11706,6 +11742,20 @@
     "created": "2026-12-08",
     "posts": 1,
     "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30687",
+   "title": "ERC-TBD: Verifiable Inference and Action Gating",
+   "url": "https://ethereum-magicians.org/t/erc-tbd-verifiable-inference-and-action-gating/30687",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 4
    },
    "cat": "techniek",
    "src": "forums",
@@ -12040,6 +12090,7 @@
    "chaincontract:giwasepolia:0x08d1ff22b90fe55697cb373444cc57780b7b7771",
    "chaincontract:giwasepolia:0x0903258485741df1cb4397cffd400d02c3f40f51",
    "chaincontract:giwasepolia:0x0975055630ce244a15bd3dcbd4b8181973a4b54c",
+   "chaincontract:giwasepolia:0x09bc8587ce80cef606b11567f2f868aa15f3c19e",
    "chaincontract:giwasepolia:0x09edf64926169aab0468e786987bab876f5476e3",
    "chaincontract:giwasepolia:0x0a51f6f7c7bcff989ac67d25f9bd831a33314374",
    "chaincontract:giwasepolia:0x0b76ef1bab24268c66d81fce057102ead6e237bf",
@@ -12128,6 +12179,7 @@
    "chaincontract:giwasepolia:0x2cb2b4b152b342d1cf04fee22115d48f201991d9",
    "chaincontract:giwasepolia:0x2cf5563c1981b7821cd4fda73bc69756b231528a",
    "chaincontract:giwasepolia:0x2e31d8e872f0d24aae43f4355dbcf7e3b07ed530",
+   "chaincontract:giwasepolia:0x2e900e1e6da8b3f8973387d229818e1f02e7769c",
    "chaincontract:giwasepolia:0x2e91522890f41f5422e1aefdf986e03dbefc75f1",
    "chaincontract:giwasepolia:0x2eb42ff26c1a399d0c019eb20148873ca2cd57df",
    "chaincontract:giwasepolia:0x2ec15b48a85f1d469a68b46f74d48523fccf0a1e",
@@ -12382,6 +12434,7 @@
    "chaincontract:giwasepolia:0x9b8155c39cdb912557d8588157fc11e8d989e652",
    "chaincontract:giwasepolia:0x9c0127d5caedcd6c6cb16666e66a84568162d8bd",
    "chaincontract:giwasepolia:0x9c3e1a84bd7f9f74f211d214c40f47f8a5f41ac6",
+   "chaincontract:giwasepolia:0x9caf0009e4d83405b8cca2a0a57e43ffebcf4135",
    "chaincontract:giwasepolia:0x9d18e8009977eda227cd621c465d36666a3435e0",
    "chaincontract:giwasepolia:0x9d19cb7a5230edd54ba029247163b7421d0467e9",
    "chaincontract:giwasepolia:0x9df45ee9700bb1239bf77431804bf01f25458b45",
@@ -13130,6 +13183,7 @@
    "forum:ethereum-magicians.org:30653",
    "forum:ethereum-magicians.org:30655",
    "forum:ethereum-magicians.org:30661",
+   "forum:ethereum-magicians.org:30687",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
