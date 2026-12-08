@@ -11561,6 +11561,20 @@
    "date": "2026-12-08"
   },
   {
+   "key": "forum:forum.polygon.technology:22757",
+   "title": "Bor v2.13.0 (Salvador hardfork)",
+   "url": "https://forum.polygon.technology/t/bor-v2-13-0-salvador-hardfork/22757",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
+  },
+  {
    "key": "forum:forum.solana.com:5475",
    "title": "SolPerp Radar — read-only perp risk radar decoding Velocity markets on-chain (prototype, feedback wanted)",
    "url": "https://forum.solana.com/t/solperp-radar-read-only-perp-risk-radar-decoding-velocity-markets-on-chain-prototype-feedback-wanted/5475",
@@ -11632,6 +11646,30 @@
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-07"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12860",
+   "title": "Update EIP-8151: apply the account code check in HASCLAIM",
+   "url": "https://github.com/ethereum/EIPs/pull/12860",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/ercs#2336",
+   "title": "Update ERC-8319: non-dispositive review status",
+   "url": "https://github.com/ethereum/ERCs/pull/2336",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
    },
    "cat": "techniek",
    "src": "proposals",
@@ -12971,6 +13009,7 @@
    "forum:forum.polygon.technology:22690",
    "forum:forum.polygon.technology:22715",
    "forum:forum.polygon.technology:22752",
+   "forum:forum.polygon.technology:22757",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
@@ -13400,6 +13439,7 @@
    "pr:ethereum/eips#12856",
    "pr:ethereum/eips#12857",
    "pr:ethereum/eips#12858",
+   "pr:ethereum/eips#12860",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13625,6 +13665,7 @@
    "pr:ethereum/ercs#2333",
    "pr:ethereum/ercs#2334",
    "pr:ethereum/ercs#2335",
+   "pr:ethereum/ercs#2336",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
