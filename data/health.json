@@ -2,6 +2,9 @@
   "github-discovery": {
     "ok": true
   },
+  "funding-rss": {
+    "ok": true
+  },
   "rollup-factory": {
     "ok": true
   },
@@ -13,9 +16,7 @@
     "lastNotifiedAt": "2026-11-23T12:45:50.151Z"
   },
   "blob-submitters": {
-    "ok": false,
-    "error": "HTTP 503 voor https://api.blobscan.com/transactions?ps=100",
-    "failingSince": "2026-12-08T09:10:53.525Z",
+    "ok": true,
     "lastNotifiedAt": "2026-12-08T09:10:53.525Z"
   },
   "ethlists-pr": {
@@ -63,9 +64,6 @@
   "coingecko": {
     "ok": true,
     "lastNotifiedAt": "2026-10-21T13:40:42.834Z"
-  },
-  "funding-rss": {
-    "ok": true
   },
   "research": {
     "ok": true
