@@ -13224,6 +13224,50 @@
     "github"
    ]
   },
+  "jmdt": {
+   "id": "jmdt",
+   "name": "JMDT",
+   "aliases": [
+    "JMDT"
+   ],
+   "keys": [
+    "id:7000700",
+    "n:jmdt"
+   ],
+   "firstSeen": "2026-12-08",
+   "lastActivity": "2026-12-08",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-08"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-08",
+     "source": "coingecko",
+     "family": "markt",
+     "kind": "mainnet",
+     "what": "coingecko: mainnet · ID 7000700",
+     "url": "https://www.coingecko.com/en/chains/jmdt",
+     "noRpc": true,
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "7000700"
+   ],
+   "architecture": "EVM",
+   "mainnetSince": "2026-12-08",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (markt)"
+   ],
+   "families": [
+    "markt"
+   ]
+  },
   "kamikazechasercel2node": {
    "id": "kamikazechasercel2node",
    "name": "kamikazechaser/cel2-node",
@@ -22903,11 +22947,12 @@
     "d:oys.bio",
     "gh:oysbiochain",
     "id:69797",
+    "id:69798",
     "n:oysbiochain"
    ],
    "firstSeen": "2026-12-01",
-   "lastActivity": "2026-12-04",
-   "stage": "draait",
+   "lastActivity": "2026-12-08",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -22916,6 +22961,10 @@
     {
      "stage": "draait",
      "date": "2026-12-01"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-08"
     }
    ],
    "evidence": [
@@ -22945,15 +22994,35 @@
      "what": "github-discovery: aanwijzing · github-config",
      "url": "https://github.com/OYSBIOCHAIN/OYS-BIO-CHAIN",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 69797",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-69797.json",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 69798",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-69798.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
-    "69797"
+    "69797",
+    "69798"
    ],
    "website": "https://oys.bio",
    "architecture": "EVM",
    "rpc": [
-    "https://rpc.oys.bio"
+    "https://rpc.oys.bio",
+    "https://testnet-rpc.oys.bio"
    ],
    "explorer": "https://explorer.oys.bio",
    "confidence": "A",
@@ -22964,7 +23033,8 @@
     "register",
     "github"
    ],
-   "liveRpc": "https://rpc.oys.bio"
+   "liveRpc": "https://rpc.oys.bio",
+   "mainnetSince": "2026-12-08"
   },
   "ozone": {
    "id": "ozone",
