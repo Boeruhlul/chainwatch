@@ -11163,12 +11163,16 @@
     "n:gensyn"
    ],
    "firstSeen": "2026-12-01",
-   "lastActivity": "2026-12-01",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-08",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-01"
+    },
+    {
+     "stage": "testnet",
+     "date": "2026-12-08"
     }
    ],
    "evidence": [
@@ -11180,6 +11184,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 28482",
      "url": "https://github.com/ethereum-lists/chains/pull/9192",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 28482",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-28482.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -11191,9 +11204,9 @@
     "https://rpc.testnet.gensyn.ai"
    ],
    "explorer": "https://explorer.testnet.gensyn.ai",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-commit: testnet · ID 28482)"
    ],
    "families": [
     "register"
