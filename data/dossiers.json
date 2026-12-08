@@ -4484,7 +4484,7 @@
    ],
    "firstSeen": "2026-11-29",
    "lastActivity": "2026-12-08",
-   "stage": "testnet",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -4493,6 +4493,10 @@
     {
      "stage": "testnet",
      "date": "2026-11-29"
+    },
+    {
+     "stage": "draait",
+     "date": "2026-12-08"
     }
    ],
    "evidence": [
@@ -4551,6 +4555,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 202612",
      "url": "https://github.com/ethereum-lists/chains/pull/9224",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 202612",
+     "url": "https://github.com/ethereum-lists/chains/pull/9224",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -4572,7 +4585,7 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://testnet-rpc.bloclabs.io"
+   "liveRpc": "https://rpc.bloclabs.io"
   },
   "bluewolfchain": {
    "id": "bluewolfchain",
