@@ -4472,15 +4472,18 @@
    "id": "bloclabs",
    "name": "blocLabs",
    "aliases": [
-    "blocLabs"
+    "blocLabs",
+    "blocLabs Network"
    ],
    "keys": [
     "d:bloclabs.io",
     "id:202611",
-    "n:bloclabs"
+    "id:202612",
+    "n:bloclabs",
+    "n:bloclabsnetwork"
    ],
    "firstSeen": "2026-11-29",
-   "lastActivity": "2026-12-06",
+   "lastActivity": "2026-12-08",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -4539,16 +4542,27 @@
      "what": "ethlists-commit: testnet · ID 202611",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-202611.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 202612",
+     "url": "https://github.com/ethereum-lists/chains/pull/9224",
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "202611"
+    "202611",
+    "202612"
    ],
    "website": "https://bloclabs.io",
    "architecture": "EVM",
    "rpc": [
     "https://testnet.bloclabs.io",
-    "https://testnet-rpc.bloclabs.io"
+    "https://testnet-rpc.bloclabs.io",
+    "https://rpc.bloclabs.io"
    ],
    "explorer": "https://explorer.bloclabs.io",
    "confidence": "A",
