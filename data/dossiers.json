@@ -22997,6 +22997,24 @@
     },
     {
      "date": "2026-12-08",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 69797",
+     "url": "https://chainlist.org/chain/69797",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 69798",
+     "url": "https://chainlist.org/chain/69798",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
