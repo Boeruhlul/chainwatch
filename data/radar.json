@@ -11624,6 +11624,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-08"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#759",
+   "title": "SIMD-0759: Typed Transaction Signers",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/759",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
   }
  ],
  "seen": {
@@ -13620,7 +13632,8 @@
    "pr:solana-foundation/solana-improvement-documents#745",
    "pr:solana-foundation/solana-improvement-documents#746",
    "pr:solana-foundation/solana-improvement-documents#752",
-   "pr:solana-foundation/solana-improvement-documents#754"
+   "pr:solana-foundation/solana-improvement-documents#754",
+   "pr:solana-foundation/solana-improvement-documents#759"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
