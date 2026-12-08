@@ -11219,7 +11219,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.testnet.gensyn.ai"
   },
   "giwasepolia": {
    "id": "giwasepolia",
