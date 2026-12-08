@@ -3674,8 +3674,8 @@
     "n:bilo"
    ],
    "firstSeen": "2026-11-29",
-   "lastActivity": "2026-11-29",
-   "stage": "draait",
+   "lastActivity": "2026-12-08",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -3684,6 +3684,10 @@
     {
      "stage": "draait",
      "date": "2026-11-29"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-08"
     }
    ],
    "evidence": [
@@ -3704,6 +3708,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 2453",
      "url": "https://github.com/ethereum-lists/chains/pull/9182",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 2453",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2453.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -3722,7 +3735,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.bilo.network"
+   "liveRpc": "https://rpc.bilo.network",
+   "mainnetSince": "2026-12-08"
   },
   "binance": {
    "id": "binance",
