@@ -11826,6 +11826,20 @@
    "date": "2026-12-08"
   },
   {
+   "key": "forum:forum.arbitrum.foundation:31808",
+   "title": "Entropy Advisors Monthly Update: November 2026",
+   "url": "https://forum.arbitrum.foundation/t/entropy-advisors-monthly-update-november-2026/31808",
+   "meta": {
+    "forum": "forum.arbitrum.foundation",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
+  },
+  {
    "key": "forum:forum.polygon.technology:22757",
    "title": "Bor v2.13.0 (Salvador hardfork)",
    "url": "https://forum.polygon.technology/t/bor-v2-13-0-salvador-hardfork/22757",
@@ -11864,6 +11878,20 @@
     "created": "2026-12-08",
     "posts": 1,
     "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "forum:forum.solana.com:5483",
+   "title": "PerpGuard Markets — prediction markets with TWAP settlement that resists last-minute manipulation (devnet demo, feedback wanted)",
+   "url": "https://forum.solana.com/t/perpguard-markets-prediction-markets-with-twap-settlement-that-resists-last-minute-manipulation-devnet-demo-feedback-wanted/5483",
+   "meta": {
+    "forum": "forum.solana.com",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 2
    },
    "cat": "techniek",
    "src": "forums",
@@ -13556,6 +13584,7 @@
    "forum:forum.arbitrum.foundation:31797",
    "forum:forum.arbitrum.foundation:31798",
    "forum:forum.arbitrum.foundation:31799",
+   "forum:forum.arbitrum.foundation:31808",
    "forum:forum.celestia.org:2324",
    "forum:forum.celestia.org:2328",
    "forum:forum.celestia.org:2340",
@@ -13651,6 +13680,7 @@
    "forum:forum.solana.com:5461",
    "forum:forum.solana.com:5475",
    "forum:forum.solana.com:5477",
+   "forum:forum.solana.com:5483",
    "forum:forum.zknation.io:1224",
    "forum:forum.zknation.io:1225",
    "forum:forum.zknation.io:1231",
