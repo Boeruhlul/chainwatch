@@ -12138,6 +12138,18 @@
    "date": "2026-12-08"
   },
   {
+   "key": "pr:ethereum/ercs#2344",
+   "title": "Update ERC-8319: scope RECOVER to returns from another holder",
+   "url": "https://github.com/ethereum/ERCs/pull/2344",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#759",
    "title": "SIMD-0759: Typed Transaction Signers",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/759",
@@ -14202,6 +14214,7 @@
    "pr:ethereum/ercs#2341",
    "pr:ethereum/ercs#2342",
    "pr:ethereum/ercs#2343",
+   "pr:ethereum/ercs#2344",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
