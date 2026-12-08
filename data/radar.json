@@ -11612,6 +11612,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3368",
+   "title": "End-to-End Encrypted Payer Notes for LNURL-pay and BOLT12",
+   "url": "https://delvingbitcoin.org/t/end-to-end-encrypted-payer-notes-for-lnurl-pay-and-bolt12/3368",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
+  },
+  {
    "key": "forum:forum.polygon.technology:22757",
    "title": "Bor v2.13.0 (Salvador hardfork)",
    "url": "https://forum.polygon.technology/t/bor-v2-13-0-salvador-hardfork/22757",
@@ -12833,6 +12847,7 @@
    "forum:delvingbitcoin.org:3288",
    "forum:delvingbitcoin.org:3306",
    "forum:delvingbitcoin.org:3338",
+   "forum:delvingbitcoin.org:3368",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
