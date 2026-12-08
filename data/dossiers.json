@@ -35608,12 +35608,13 @@
    "keys": [
     "d:zebvixchain.com",
     "id:1502",
+    "id:1902",
     "id:728989",
     "n:zebvix"
    ],
    "firstSeen": "2026-11-19",
-   "lastActivity": "2026-12-03",
-   "stage": "draait",
+   "lastActivity": "2026-12-08",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -35622,6 +35623,10 @@
     {
      "stage": "draait",
      "date": "2026-11-19"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-08"
     }
    ],
    "evidence": [
@@ -35669,16 +35674,36 @@
      "what": "ethlists-pr: RPC antwoordt · ID 1502",
      "url": "https://github.com/ethereum-lists/chains/pull/9198",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 1502",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1502.json",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-08",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 1902",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1902.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
     "728989",
-    "1502"
+    "1502",
+    "1902"
    ],
    "website": "https://zebvixchain.com",
    "architecture": "EVM",
    "rpc": [
-    "https://rpc.zebvixchain.com/"
+    "https://rpc.zebvixchain.com/",
+    "https://rpc-testnet.zebvixchain.com/"
    ],
    "explorer": "https://scan.zebvixchain.com",
    "confidence": "A",
@@ -35700,7 +35725,9 @@
      }
     ],
     "launchpad": []
-   }
+   },
+   "github": "https://github.com/bnb-chain",
+   "mainnetSince": "2026-12-08"
   },
   "zenith": {
    "id": "zenith",
