@@ -11698,6 +11698,20 @@
    "date": "2026-12-08"
   },
   {
+   "key": "forum:delvingbitcoin.org:3374",
+   "title": "Contested Recovery: Protecting Vulnerable Bitcoin Without Freezing It",
+   "url": "https://delvingbitcoin.org/t/contested-recovery-protecting-vulnerable-bitcoin-without-freezing-it/3374",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-08",
+    "posts": 1,
+    "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-08"
+  },
+  {
    "key": "forum:forum.polygon.technology:22757",
    "title": "Bor v2.13.0 (Salvador hardfork)",
    "url": "https://forum.polygon.technology/t/bor-v2-13-0-salvador-hardfork/22757",
@@ -11770,6 +11784,18 @@
    "dossier": null
   },
   {
+   "key": "pr:bitcoin/bips#2404",
+   "title": "bip340: exit nonzero when a test vector fails",
+   "url": "https://github.com/bitcoin/bips/pull/2404",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:ethereum/eips#12857",
    "title": "Update EIP-8052: inclusive norm bound, Keccak-PRNG pseudo-code as a stream",
    "url": "https://github.com/ethereum/EIPs/pull/12857",
@@ -11824,6 +11850,42 @@
    "key": "pr:ethereum/eips#12862",
    "title": "Update EIP-8151: let a rejected account vouch for single signatures",
    "url": "https://github.com/ethereum/EIPs/pull/12862",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12863",
+   "title": "Update EIP-8141: cap fee fields at 2**128",
+   "url": "https://github.com/ethereum/EIPs/pull/12863",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12864",
+   "title": "Update EIP-8141: check nonce overflow in APPROVE",
+   "url": "https://github.com/ethereum/EIPs/pull/12864",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12865",
+   "title": "Update EIP-8298: Require ALLOWSETCODE for SETCODEFROM",
+   "url": "https://github.com/ethereum/EIPs/pull/12865",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-08"
@@ -12926,6 +12988,7 @@
    "forum:delvingbitcoin.org:3306",
    "forum:delvingbitcoin.org:3338",
    "forum:delvingbitcoin.org:3368",
+   "forum:delvingbitcoin.org:3374",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13401,6 +13464,7 @@
    "pr:bitcoin/bips#2401",
    "pr:bitcoin/bips#2402",
    "pr:bitcoin/bips#2403",
+   "pr:bitcoin/bips#2404",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13672,6 +13736,9 @@
    "pr:ethereum/eips#12860",
    "pr:ethereum/eips#12861",
    "pr:ethereum/eips#12862",
+   "pr:ethereum/eips#12863",
+   "pr:ethereum/eips#12864",
+   "pr:ethereum/eips#12865",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
