@@ -11723,6 +11723,30 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/eips#12861",
+   "title": "Update EIP-8483: note requests from validators without 0x02 credentials",
+   "url": "https://github.com/ethereum/EIPs/pull/12861",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/eips#12862",
+   "title": "Update EIP-8151: let a rejected account vouch for single signatures",
+   "url": "https://github.com/ethereum/EIPs/pull/12862",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
    "key": "pr:ethereum/ercs#2336",
    "title": "Update ERC-8319: non-dispositive review status",
    "url": "https://github.com/ethereum/ERCs/pull/2336",
@@ -11734,6 +11758,30 @@
    "src": "proposals",
    "date": "2026-12-08",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2337",
+   "title": "Update ERC-8373: as-of whole_chain_v1 annotations follow live v1",
+   "url": "https://github.com/ethereum/ERCs/pull/2337",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
+  },
+  {
+   "key": "pr:ethereum/ercs#2338",
+   "title": "Update ERC-8373: ownership changes clause and custody vectors",
+   "url": "https://github.com/ethereum/ERCs/pull/2338",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-08"
   },
   {
    "key": "pr:solana-foundation/solana-improvement-documents#759",
@@ -13529,6 +13577,8 @@
    "pr:ethereum/eips#12857",
    "pr:ethereum/eips#12858",
    "pr:ethereum/eips#12860",
+   "pr:ethereum/eips#12861",
+   "pr:ethereum/eips#12862",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13755,6 +13805,8 @@
    "pr:ethereum/ercs#2334",
    "pr:ethereum/ercs#2335",
    "pr:ethereum/ercs#2336",
+   "pr:ethereum/ercs#2337",
+   "pr:ethereum/ercs#2338",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
