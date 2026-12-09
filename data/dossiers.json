@@ -13308,12 +13308,16 @@
     "n:iotexbunkernet"
    ],
    "firstSeen": "2026-12-04",
-   "lastActivity": "2026-12-04",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-09",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-04"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-09"
     }
    ],
    "evidence": [
@@ -13324,6 +13328,16 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 4691",
      "url": "https://github.com/ethereum-lists/chains/pull/9202",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 4691",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-4691.json",
+     "noRpc": true,
      "strength": "technical"
     }
    ],
@@ -13338,7 +13352,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-09"
   },
   "irisnet1": {
    "id": "irisnet1",

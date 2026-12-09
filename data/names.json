@@ -2374,6 +2374,7 @@
   "iotaevm:test",
   "iotex:main",
   "iotex:test",
+  "iotexbunkernet:main",
   "iotexbunkernet:pre",
   "iotexnetwork:main",
   "iotexnetwork:test",

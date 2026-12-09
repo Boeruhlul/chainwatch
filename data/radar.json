@@ -10797,6 +10797,18 @@
    "date": "2026-12-09"
   },
   {
+   "key": "chaincontract:giwasepolia:0x86902f9a062acb2d2f1792d26553d7fbc9ae4f6c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x86902f9a062acb2d2f1792d26553d7fbc9ae4f6c",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x86902f9a062acb2d2f1792d26553d7fbc9ae4f6c"
+   },
+   "date": "2026-12-09"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x9282b05a710ff3e6c9d185cf070a3bcd06fe13a7",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10889,6 +10901,18 @@
    "date": "2026-12-09"
   },
   {
+   "key": "pr:ethereum/eips#12873",
+   "title": "Update EIP-7851: make SETSELFDELEGATE end the call frame",
+   "url": "https://github.com/ethereum/EIPs/pull/12873",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
    "key": "pr:ethereum/ercs#2348",
    "title": "Update ERC-8119: Use the bracket form only",
    "url": "https://github.com/ethereum/ERCs/pull/2348",
@@ -10940,6 +10964,42 @@
    "key": "pr:ethereum/ercs#2352",
    "title": "Update ERC-8048: Remove the optional key parameters section",
    "url": "https://github.com/ethereum/ERCs/pull/2352",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2353",
+   "title": "Update ERC-8122: Move to Withdrawn",
+   "url": "https://github.com/ethereum/ERCs/pull/2353",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2354",
+   "title": "Update ERC-8143: Move to Withdrawn",
+   "url": "https://github.com/ethereum/ERCs/pull/2354",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2355",
+   "title": "Update ERC-8127: Move to Withdrawn",
+   "url": "https://github.com/ethereum/ERCs/pull/2355",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-09"
@@ -11310,6 +11370,7 @@
    "chaincontract:giwasepolia:0x85fc65e10d99e9468bed72da9aea866ce84a3d23",
    "chaincontract:giwasepolia:0x860c8c74c708a649a5ec88e95e6e840bf84dca8a",
    "chaincontract:giwasepolia:0x862ab00ba6da4081d518230c6e58fb9c255fdb3a",
+   "chaincontract:giwasepolia:0x86902f9a062acb2d2f1792d26553d7fbc9ae4f6c",
    "chaincontract:giwasepolia:0x8874c7aab39f4c06c9b5c6489341b52bbf988058",
    "chaincontract:giwasepolia:0x88aaad6c041423d23cd827bc6dbc2f04aaca6c93",
    "chaincontract:giwasepolia:0x88b96d6c8c678e0db64b9c77fd97a1ce558c7a65",
@@ -12744,6 +12805,7 @@
    "pr:ethereum/eips#12870",
    "pr:ethereum/eips#12871",
    "pr:ethereum/eips#12872",
+   "pr:ethereum/eips#12873",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -12986,6 +13048,9 @@
    "pr:ethereum/ercs#2350",
    "pr:ethereum/ercs#2351",
    "pr:ethereum/ercs#2352",
+   "pr:ethereum/ercs#2353",
+   "pr:ethereum/ercs#2354",
+   "pr:ethereum/ercs#2355",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
