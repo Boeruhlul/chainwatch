@@ -11222,6 +11222,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3446",
+   "title": "Empirical Block-Space & Latency Benchmarks for Post-Quantum Signatures Under BIP-360 Depth-1 P2MR (Reproducible Offline Rust CLI)",
+   "url": "https://delvingbitcoin.org/t/empirical-block-space-latency-benchmarks-for-post-quantum-signatures-under-bip-360-depth-1-p2mr-reproducible-offline-rust-cli/3446",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30705",
    "title": "EIP-8291: Post-Quantum Privacy Pool for Ethereum",
    "url": "https://ethereum-magicians.org/t/eip-8291-post-quantum-privacy-pool-for-ethereum/30705",
@@ -12662,6 +12676,7 @@
    "forum:delvingbitcoin.org:3338",
    "forum:delvingbitcoin.org:3368",
    "forum:delvingbitcoin.org:3374",
+   "forum:delvingbitcoin.org:3446",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
