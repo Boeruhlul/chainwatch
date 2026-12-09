@@ -11336,6 +11336,20 @@
    "date": "2026-12-09"
   },
   {
+   "key": "forum:ethresear.ch:26388",
+   "title": "Addressing the self-fulfilling manipulation attack against futarchy",
+   "url": "https://ethresear.ch/t/addressing-the-self-fulfilling-manipulation-attack-against-futarchy/26388",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
    "key": "forum:forum.cosmos.network:17708",
    "title": "Cosmos Hub Validator Call: Recap - Dec 9, 2026",
    "url": "https://forum.cosmos.network/t/cosmos-hub-validator-call-recap-dec-9-2026/17708",
@@ -11344,6 +11358,20 @@
     "created": "2026-12-09",
     "posts": 2,
     "views": 13
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17709",
+   "title": "Cordless stick vacuum for pet hair on low-pile carpet and hard floors?",
+   "url": "https://forum.cosmos.network/t/cordless-stick-vacuum-for-pet-hair-on-low-pile-carpet-and-hard-floors/17709",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-09",
+    "posts": 2,
+    "views": 7
    },
    "cat": "techniek",
    "src": "forums",
@@ -12996,6 +13024,7 @@
    "forum:ethresear.ch:26380",
    "forum:ethresear.ch:26382",
    "forum:ethresear.ch:26386",
+   "forum:ethresear.ch:26388",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13075,6 +13104,7 @@
    "forum:forum.cosmos.network:17702",
    "forum:forum.cosmos.network:17703",
    "forum:forum.cosmos.network:17708",
+   "forum:forum.cosmos.network:17709",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
