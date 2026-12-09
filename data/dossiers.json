@@ -16538,6 +16538,44 @@
    ],
    "liveRpc": "https://rpc.lxon.in"
   },
+  "maiyasahmedamino": {
+   "id": "maiyasahmedamino",
+   "name": "Maiyas-Ahmed/amino",
+   "aliases": [
+    "Maiyas-Ahmed/amino"
+   ],
+   "keys": [
+    "gh:maiyas-ahmed"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastActivity": "2026-12-09",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-09"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-09",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Maiyas-Ahmed/amino",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "maroo": {
    "id": "maroo",
    "name": "Maroo",
