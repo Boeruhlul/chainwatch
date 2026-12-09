@@ -10845,6 +10845,20 @@
    "date": "2026-12-09"
   },
   {
+   "key": "forum:ethereum-magicians.org:30705",
+   "title": "EIP-8291: Post-Quantum Privacy Pool for Ethereum",
+   "url": "https://ethereum-magicians.org/t/eip-8291-post-quantum-privacy-pool-for-ethereum/30705",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
    "key": "forum:ethresear.ch:26380",
    "title": "Empirical Tests of Width-Based Reversible-Circuit Obfuscation (Part 2): From Ancilla-Only Cayley Expanders to Structural Share-Collapse",
    "url": "https://ethresear.ch/t/empirical-tests-of-width-based-reversible-circuit-obfuscation-part-2-from-ancilla-only-cayley-expanders-to-structural-share-collapse/26380",
@@ -10904,6 +10918,54 @@
    "key": "pr:ethereum/eips#12873",
    "title": "Update EIP-7851: make SETSELFDELEGATE end the call frame",
    "url": "https://github.com/ethereum/EIPs/pull/12873",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/eips#12874",
+   "title": "Update EIP-8173: static and balanced control flow",
+   "url": "https://github.com/ethereum/EIPs/pull/12874",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/eips#12875",
+   "title": "Update EIP-7979: balanced control flow",
+   "url": "https://github.com/ethereum/EIPs/pull/12875",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/eips#12876",
+   "title": "Update EIP-8452: assets follow 8337's rename; charge PUSH0 and memory",
+   "url": "https://github.com/ethereum/EIPs/pull/12876",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/eips#12877",
+   "title": "Update EIP-8337: the top level as a subroutine; one stack offset",
+   "url": "https://github.com/ethereum/EIPs/pull/12877",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-09"
@@ -11000,6 +11062,18 @@
    "key": "pr:ethereum/ercs#2355",
    "title": "Update ERC-8127: Move to Withdrawn",
    "url": "https://github.com/ethereum/ERCs/pull/2355",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2356",
+   "title": "Update ERC-8448: clarify enforcement points and observable values",
+   "url": "https://github.com/ethereum/ERCs/pull/2356",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-09"
@@ -12181,6 +12255,7 @@
    "forum:ethereum-magicians.org:30687",
    "forum:ethereum-magicians.org:30689",
    "forum:ethereum-magicians.org:30693",
+   "forum:ethereum-magicians.org:30705",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -12806,6 +12881,10 @@
    "pr:ethereum/eips#12871",
    "pr:ethereum/eips#12872",
    "pr:ethereum/eips#12873",
+   "pr:ethereum/eips#12874",
+   "pr:ethereum/eips#12875",
+   "pr:ethereum/eips#12876",
+   "pr:ethereum/eips#12877",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13051,6 +13130,7 @@
    "pr:ethereum/ercs#2353",
    "pr:ethereum/ercs#2354",
    "pr:ethereum/ercs#2355",
+   "pr:ethereum/ercs#2356",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
