@@ -13332,6 +13332,15 @@
     },
     {
      "date": "2026-12-09",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 4691",
+     "url": "https://chainlist.org/chain/4691",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-09",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
