@@ -10771,6 +10771,122 @@
    "cat": "contracten",
    "src": "verified-contracts",
    "date": "2026-12-08"
+  },
+  {
+   "key": "forum:ethresear.ch:26380",
+   "title": "Empirical Tests of Width-Based Reversible-Circuit Obfuscation (Part 2): From Ancilla-Only Cayley Expanders to Structural Share-Collapse",
+   "url": "https://ethresear.ch/t/empirical-tests-of-width-based-reversible-circuit-obfuscation-part-2-from-ancilla-only-cayley-expanders-to-structural-share-collapse/26380",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "immunefi:audit-comp-polyester",
+   "title": "Audit Comp | Polyester",
+   "url": "https://immunefi.com/bug-bounty/audit-comp-polyester/",
+   "meta": {
+    "launched": "2026-12-08",
+    "ecosystem": "",
+    "type": "Bridge",
+    "max": 25000,
+    "website": "https://polyester.com"
+   },
+   "cat": "bounty",
+   "src": "immunefi",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "immunefi:zama",
+   "title": "Zama",
+   "url": "https://immunefi.com/bug-bounty/zama/",
+   "meta": {
+    "launched": "2026-12-08",
+    "ecosystem": "ETH",
+    "type": "Services",
+    "max": 250000,
+    "website": "https://www.zama.org/"
+   },
+   "cat": "bounty",
+   "src": "immunefi",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "job:greenhouse:coinbase:8433712",
+   "title": "Coinbase: Staff Software Engineer, Cash & Stablecoin",
+   "url": "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712",
+   "meta": {
+    "company": "Coinbase",
+    "location": "Remote - USA"
+   },
+   "cat": "vacature",
+   "src": "jobs",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2348",
+   "title": "Update ERC-8119: Use the bracket form only",
+   "url": "https://github.com/ethereum/ERCs/pull/2348",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2349",
+   "title": "Update ERC-8119: Add James MacWhyte as an author",
+   "url": "https://github.com/ethereum/ERCs/pull/2349",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-08"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2350",
+   "title": "Update ERC-8041: Use the ERC-8119 bracket form",
+   "url": "https://github.com/ethereum/ERCs/pull/2350",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2351",
+   "title": "Update ERC-8049: Remove the optional key parameters section",
+   "url": "https://github.com/ethereum/ERCs/pull/2351",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2352",
+   "title": "Update ERC-8048: Remove the optional key parameters section",
+   "url": "https://github.com/ethereum/ERCs/pull/2352",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
   }
  ],
  "seen": {
@@ -12003,6 +12119,7 @@
    "forum:ethresear.ch:26357",
    "forum:ethresear.ch:26358",
    "forum:ethresear.ch:26363",
+   "forum:ethresear.ch:26380",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -12165,11 +12282,13 @@
    "immunefi:aleo",
    "immunefi:audit-comp-base-everest",
    "immunefi:audit-comp-intmax-v3",
+   "immunefi:audit-comp-polyester",
    "immunefi:lido-lend",
    "immunefi:metric",
    "immunefi:paxos-labs",
    "immunefi:plether",
-   "immunefi:rysk-finance"
+   "immunefi:rysk-finance",
+   "immunefi:zama"
   ],
   "jobs": [
    "job:ashby:uniswap:9a047e27-54dd-44df-9c0c-4ca6bc2d57bf",
@@ -12184,6 +12303,7 @@
    "job:greenhouse:coinbase:8234278",
    "job:greenhouse:coinbase:8396806",
    "job:greenhouse:coinbase:8397873",
+   "job:greenhouse:coinbase:8433712",
    "job:greenhouse:okx:7990958003",
    "job:greenhouse:okx:8157974003",
    "job:greenhouse:ripple:8206128",
@@ -12796,6 +12916,11 @@
    "pr:ethereum/ercs#2345",
    "pr:ethereum/ercs#2346",
    "pr:ethereum/ercs#2347",
+   "pr:ethereum/ercs#2348",
+   "pr:ethereum/ercs#2349",
+   "pr:ethereum/ercs#2350",
+   "pr:ethereum/ercs#2351",
+   "pr:ethereum/ercs#2352",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
