@@ -11237,6 +11237,20 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:ethereum-magicians.org:30711",
+   "title": "All Core Devs - Testing (ACDT) #107, December 14, 2026",
+   "url": "https://ethereum-magicians.org/t/all-core-devs-testing-acdt-107-december-14-2026/30711",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
    "key": "forum:ethresear.ch:26380",
    "title": "Empirical Tests of Width-Based Reversible-Circuit Obfuscation (Part 2): From Ancilla-Only Cayley Expanders to Structural Share-Collapse",
    "url": "https://ethresear.ch/t/empirical-tests-of-width-based-reversible-circuit-obfuscation-part-2-from-ancilla-only-cayley-expanders-to-structural-share-collapse/26380",
@@ -12781,6 +12795,7 @@
    "forum:ethereum-magicians.org:30689",
    "forum:ethereum-magicians.org:30693",
    "forum:ethereum-magicians.org:30705",
+   "forum:ethereum-magicians.org:30711",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
