@@ -13842,24 +13842,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v4) 0xb2ff661c…",
-     "url": "https://testnet.elysium.kinetiq.xyz/address/0xb2ff661c01ad49655941160ee8073474f535ff69",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-02",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: launchpad-kandidaat 0x2065b61a…",
-     "url": "https://testnet.elysium.kinetiq.xyz/address/0x2065b61a482f74794885fd6c124c7b6a41cb7992",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-02",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0x2ada7d3d…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0x2ada7d3d57b35a36558cef133431dafeb5109503",
      "strength": "running"
@@ -14096,6 +14078,24 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0xe469f536…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0xe469f536c00b30fc8d7cc8d50bf4df9bd41a059c",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0xf1c974dc…",
+     "url": "https://testnet.elysium.kinetiq.xyz/address/0xf1c974dc8a0f7e4feaf0ac2894a06991611f47ee",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0xa7cb08b0…",
+     "url": "https://testnet.elysium.kinetiq.xyz/address/0xa7cb08b0496a8e59a0cc150cb435d944f84c28ec",
      "strength": "running"
     }
    ],
