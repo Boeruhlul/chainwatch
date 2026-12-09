@@ -10822,6 +10822,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0x168136b4ff65cecfee408439439d2e23695e2356",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniversalRouter op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x168136b4ff65cecfee408439439d2e23695e2356",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x168136b4ff65cecfee408439439d2e23695e2356"
+   },
+   "date": "2026-12-09"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x257c426e6c3c58bbd472e2974b11d9d2771bd948",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10873,6 +10885,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0x45601fee83db82fb4d0460ec61a60cc7ee90ed04",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BuybackVaultV2 op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x45601fee83db82fb4d0460ec61a60cc7ee90ed04",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x45601fee83db82fb4d0460ec61a60cc7ee90ed04"
+   },
+   "date": "2026-12-09"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x52e182cb1be49c682cf6b5f785f9c069cbcfcd5e",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -10894,6 +10918,30 @@
    "meta": {
     "chain": "GIWA Sepolia",
     "addr": "0x536cd751dd4bfde095605b073149de1ad2f8530b"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0x5e6d7c951bdf5ce78a10568c9e4e3b99beb4e02b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GordOneClickRouter op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x5e6d7c951bdf5ce78a10568c9e4e3b99beb4e02b",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x5e6d7c951bdf5ce78a10568c9e4e3b99beb4e02b"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0x61d2c24718f3299138d38336fb288eae1d9ce034",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x61d2c24718f3299138d38336fb288eae1d9ce034",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x61d2c24718f3299138d38336fb288eae1d9ce034"
    },
    "date": "2026-12-09"
   },
@@ -11076,6 +11124,42 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0xe993f1903700541c3cedd98bd921582f0546b1b0",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "FdvLockVault op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xe993f1903700541c3cedd98bd921582f0546b1b0",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xe993f1903700541c3cedd98bd921582f0546b1b0"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0xf1d673091da15d6224793aaf50f6c1816c3a953d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SocialTokenAllocationFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xf1d673091da15d6224793aaf50f6c1816c3a953d",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xf1d673091da15d6224793aaf50f6c1816c3a953d"
+   },
+   "date": "2026-12-09"
+  },
+  {
+   "key": "chaincontract:giwasepolia:0xf419b4a492fd7030778fdb233a55521a1c374617",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "LaunchpadFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xf419b4a492fd7030778fdb233a55521a1c374617",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xf419b4a492fd7030778fdb233a55521a1c374617"
+   },
+   "date": "2026-12-09"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xf58b373ca8859aef017f4f5bdaa4a8df1c5600c2",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11087,6 +11171,18 @@
    },
    "date": "2026-12-09",
    "dossier": null
+  },
+  {
+   "key": "chaincontract:giwasepolia:0xff1f7aae7a31061d5d6f3794c66f047b8d9b2d84",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "PoolManager op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xff1f7aae7a31061d5d6f3794c66f047b8d9b2d84",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xff1f7aae7a31061d5d6f3794c66f047b8d9b2d84"
+   },
+   "date": "2026-12-09"
   },
   {
    "key": "chaincontract:qms:0x5beed74362601874039ab23e52418ff591077dca",
@@ -11503,6 +11599,7 @@
    "chaincontract:giwasepolia:0x14d94aa7bbeaf8082564557df9fc19c145776940",
    "chaincontract:giwasepolia:0x1502d6572b863ad3e35dd9db0105dda27fbcbe6a",
    "chaincontract:giwasepolia:0x151b311c24aec109c2ca652c3327e7e58551de6f",
+   "chaincontract:giwasepolia:0x168136b4ff65cecfee408439439d2e23695e2356",
    "chaincontract:giwasepolia:0x1698b41f2026efb7f7d55a8513c33d68c4c09b0d",
    "chaincontract:giwasepolia:0x16ec08cf5f1b17fd949f3ee2e64cc5b12d830587",
    "chaincontract:giwasepolia:0x16f3d468685bbf4e081769fdb3c2620ed228723e",
@@ -11635,6 +11732,7 @@
    "chaincontract:giwasepolia:0x44544459af0425070ed30892d46e5c48757568c4",
    "chaincontract:giwasepolia:0x4478690027887ee73c82888e0af24285552f25b0",
    "chaincontract:giwasepolia:0x44c50ea4b37c6a363dda81dee1396d836b2d4545",
+   "chaincontract:giwasepolia:0x45601fee83db82fb4d0460ec61a60cc7ee90ed04",
    "chaincontract:giwasepolia:0x457f7ffe6fb877529d0ba16cc3eb3ed70e7fdf14",
    "chaincontract:giwasepolia:0x46255fb04b6bbc2e12036edc8314310b970f0f8c",
    "chaincontract:giwasepolia:0x4713b75096d584fd1a7828df1329f28960e50fa1",
@@ -11681,6 +11779,7 @@
    "chaincontract:giwasepolia:0x5c4e3321435698ab280d14de7e64c8bfb7ae4fb8",
    "chaincontract:giwasepolia:0x5c541997d03e60dc6741bb1cfa70129c11cd3a8b",
    "chaincontract:giwasepolia:0x5ca34b12f68f3ecdad7ea861370e2eb4a0cb1548",
+   "chaincontract:giwasepolia:0x5e6d7c951bdf5ce78a10568c9e4e3b99beb4e02b",
    "chaincontract:giwasepolia:0x5f1fe9e18a2beee8bb4ec6f15571d6ba4bbc19f6",
    "chaincontract:giwasepolia:0x5fc6154086bea250736f3950cb5ff47a007a2c7f",
    "chaincontract:giwasepolia:0x6000f1bb346af1bd6edb3f061e6a2bba15270756",
@@ -11688,6 +11787,7 @@
    "chaincontract:giwasepolia:0x60cfd21597dcc6b102c0919d526eee8699ed99f4",
    "chaincontract:giwasepolia:0x6163b145b1cde748e3be527df3085e708880f7f3",
    "chaincontract:giwasepolia:0x61ce8427cfc9947dae0ebc84e367d6e666f90285",
+   "chaincontract:giwasepolia:0x61d2c24718f3299138d38336fb288eae1d9ce034",
    "chaincontract:giwasepolia:0x61d5c94b0d6af7504db4bcac677e744cf659d609",
    "chaincontract:giwasepolia:0x6212a4f484a3e6898a233c8db7e1c12151a6a044",
    "chaincontract:giwasepolia:0x622d715ad7db4d5dec0554510b3379673c8561b1",
@@ -12049,6 +12149,7 @@
    "chaincontract:giwasepolia:0xe94e485dd32df6774b7a217792ff799da1db2179",
    "chaincontract:giwasepolia:0xe953bc87a2e74dcf2eee83c2f317ad9d0fde49ab",
    "chaincontract:giwasepolia:0xe958049fee2a61f1e96243239c4d76f91b9b19b5",
+   "chaincontract:giwasepolia:0xe993f1903700541c3cedd98bd921582f0546b1b0",
    "chaincontract:giwasepolia:0xe9b369fb2d2b19b67cf0bb4c2e7e3c4f28dea834",
    "chaincontract:giwasepolia:0xea3ec5d362d5599161e5bc4013103fb0b4758a95",
    "chaincontract:giwasepolia:0xeadc2b92a94536959dee87eede46fef2f6889b4d",
@@ -12068,10 +12169,12 @@
    "chaincontract:giwasepolia:0xefb4bfc2a2980416bf383fdfe6bf10e6c82123a2",
    "chaincontract:giwasepolia:0xf123d8308de27d0e91b85e0c4a81843ebff5ba2f",
    "chaincontract:giwasepolia:0xf1493ec22d047eb1404fa2acdbc9a0d43bde5a20",
+   "chaincontract:giwasepolia:0xf1d673091da15d6224793aaf50f6c1816c3a953d",
    "chaincontract:giwasepolia:0xf20b641596ac60bfc2c8b97be4336081a6bcb77f",
    "chaincontract:giwasepolia:0xf3013e46b7957879416c996ba3eef79bfe1a50fe",
    "chaincontract:giwasepolia:0xf3258f8d3594a844d4c116e2dfab03cd7241dfe7",
    "chaincontract:giwasepolia:0xf3d78735a0f71b7071935025a6d58887968bc198",
+   "chaincontract:giwasepolia:0xf419b4a492fd7030778fdb233a55521a1c374617",
    "chaincontract:giwasepolia:0xf42f50489e3b20a942758360f71bfc731de17a89",
    "chaincontract:giwasepolia:0xf46502d7e16b8f10e86d2d0c82380bb28a10e06a",
    "chaincontract:giwasepolia:0xf4e7bf1ace429400ac23e271e4409d212677e44f",
@@ -12104,6 +12207,7 @@
    "chaincontract:giwasepolia:0xfe447eae5aff1578e02215a010d1ab0f655f1744",
    "chaincontract:giwasepolia:0xfe51b4431b577c03fdce1c28e317ca5ab20a4a03",
    "chaincontract:giwasepolia:0xfefeb981b8c9d795bb906914efb642409147895d",
+   "chaincontract:giwasepolia:0xff1f7aae7a31061d5d6f3794c66f047b8d9b2d84",
    "chaincontract:gridmind:0x0492dae4d4f0608d4a8013ca57d77b505c113bb3",
    "chaincontract:gridmind:0x1452ab346d4aa3f18d4c79513ba535f3558f3a5d",
    "chaincontract:gridmind:0x23b3c3dd0c275e3cecee2d91a2aeccc60daba477",
