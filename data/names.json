@@ -783,6 +783,7 @@
   "brine:main",
   "brochain:main",
   "bron:main",
+  "bronknetwork:main",
   "bronknetwork:pre",
   "bronos:main",
   "bronos:test",
