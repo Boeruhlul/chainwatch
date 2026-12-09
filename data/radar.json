@@ -11613,6 +11613,18 @@
    "date": "2026-12-09"
   },
   {
+   "key": "pr:ethereum/eips#12885",
+   "title": "Update EIP-7979, EIP-8337: immediates under EIP-8024, the end of code…",
+   "url": "https://github.com/ethereum/EIPs/pull/12885",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
    "key": "pr:ethereum/ercs#2348",
    "title": "Update ERC-8119: Use the bracket form only",
    "url": "https://github.com/ethereum/ERCs/pull/2348",
@@ -11747,6 +11759,54 @@
    "url": "https://github.com/ethereum/ERCs/pull/2358",
    "meta": {
     "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2359",
+   "title": "Add ERC: SIWE-Gated NFT Media URI",
+   "url": "https://github.com/ethereum/ERCs/pull/2359",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2360",
+   "title": "Update ERC-8436: describe the clock interface without a cross-reference",
+   "url": "https://github.com/ethereum/ERCs/pull/2360",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2361",
+   "title": "Update ERC-8373: terminal records in resolution, registry-chain anchoring",
+   "url": "https://github.com/ethereum/ERCs/pull/2361",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#764",
+   "title": "Quantum Vault Documentation- #760",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/764",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
     "created": "2026-12-09"
    },
    "cat": "techniek",
@@ -13601,6 +13661,7 @@
    "pr:ethereum/eips#12882",
    "pr:ethereum/eips#12883",
    "pr:ethereum/eips#12884",
+   "pr:ethereum/eips#12885",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13849,6 +13910,9 @@
    "pr:ethereum/ercs#2356",
    "pr:ethereum/ercs#2357",
    "pr:ethereum/ercs#2358",
+   "pr:ethereum/ercs#2359",
+   "pr:ethereum/ercs#2360",
+   "pr:ethereum/ercs#2361",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -13872,7 +13936,8 @@
    "pr:solana-foundation/solana-improvement-documents#754",
    "pr:solana-foundation/solana-improvement-documents#759",
    "pr:solana-foundation/solana-improvement-documents#760",
-   "pr:solana-foundation/solana-improvement-documents#761"
+   "pr:solana-foundation/solana-improvement-documents#761",
+   "pr:solana-foundation/solana-improvement-documents#764"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
