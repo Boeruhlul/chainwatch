@@ -11264,6 +11264,20 @@
    "date": "2026-12-09"
   },
   {
+   "key": "forum:delvingbitcoin.org:3459",
+   "title": "Simply Modernized Bitcoin Cryptography",
+   "url": "https://delvingbitcoin.org/t/simply-modernized-bitcoin-cryptography/3459",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-09",
+    "posts": 2,
+    "views": 36
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30705",
    "title": "EIP-8291: Post-Quantum Privacy Pool for Ethereum",
    "url": "https://ethereum-magicians.org/t/eip-8291-post-quantum-privacy-pool-for-ethereum/30705",
@@ -12871,6 +12885,7 @@
    "forum:delvingbitcoin.org:3446",
    "forum:delvingbitcoin.org:3451",
    "forum:delvingbitcoin.org:3454",
+   "forum:delvingbitcoin.org:3459",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
