@@ -10846,6 +10846,18 @@
    "date": "2026-12-09"
   },
   {
+   "key": "chaincontract:giwasepolia:0x1e28dd7979f4dd908df17d3837f6298b7bbaa706",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "RakyadLaunchpad op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x1e28dd7979f4dd908df17d3837f6298b7bbaa706",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x1e28dd7979f4dd908df17d3837f6298b7bbaa706"
+   },
+   "date": "2026-12-09"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x257c426e6c3c58bbd472e2974b11d9d2771bd948",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11690,6 +11702,7 @@
    "chaincontract:giwasepolia:0x1c6dc6e28f59ccae5b7b86be6112452afec49811",
    "chaincontract:giwasepolia:0x1c8dd4cd64d49f94821cbe8cd1b7c591d2b6da5e",
    "chaincontract:giwasepolia:0x1cd6e10e66edde2498b88a8319bd43614bd7b272",
+   "chaincontract:giwasepolia:0x1e28dd7979f4dd908df17d3837f6298b7bbaa706",
    "chaincontract:giwasepolia:0x1f0d57a0f2ae2dffe0f153af7d26ff0710b7247d",
    "chaincontract:giwasepolia:0x1f8088286c9ecb75a4aece9300524c9b4f33cec4",
    "chaincontract:giwasepolia:0x1f845813e75c997c002cf9c46cfa037bee5e97df",
