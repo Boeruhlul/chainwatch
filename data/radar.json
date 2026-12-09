@@ -10975,6 +10975,18 @@
    "date": "2026-12-09"
   },
   {
+   "key": "pr:ethereum/eips#12878",
+   "title": "Add EIP-8291: Post-Quantum Privacy Pool for Ethereum",
+   "url": "https://github.com/ethereum/EIPs/pull/12878",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
    "key": "pr:ethereum/ercs#2348",
    "title": "Update ERC-8119: Use the bracket form only",
    "url": "https://github.com/ethereum/ERCs/pull/2348",
@@ -12885,6 +12897,7 @@
    "pr:ethereum/eips#12875",
    "pr:ethereum/eips#12876",
    "pr:ethereum/eips#12877",
+   "pr:ethereum/eips#12878",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
