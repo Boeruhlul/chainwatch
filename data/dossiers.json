@@ -3904,6 +3904,56 @@
     "github"
    ]
   },
+  "bitai": {
+   "id": "bitai",
+   "name": "BitAI",
+   "aliases": [
+    "BitAI"
+   ],
+   "keys": [
+    "d:bitai.one",
+    "id:2125",
+    "n:bitai"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastActivity": "2026-12-09",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-09"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-09",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 2125",
+     "url": "https://github.com/ethereum-lists/chains/pull/9227",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "2125"
+   ],
+   "website": "https://explorer.bitai.one",
+   "architecture": "EVM",
+   "rpc": [
+    "https://node.bitai.one",
+    "https://node2.bitai.one",
+    "https://node3.bitai.one"
+   ],
+   "explorer": "https://explorer.bitai.one",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "bitcoin2x": {
    "id": "bitcoin2x",
    "name": "Bitcoin2x",
