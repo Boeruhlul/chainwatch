@@ -10773,6 +10773,18 @@
    "date": "2026-12-08"
   },
   {
+   "key": "chaincontract:qms:0x5beed74362601874039ab23e52418ff591077dca",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x5beed74362601874039ab23e52418ff591077dca",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x5beed74362601874039ab23e52418ff591077dca"
+   },
+   "date": "2026-12-09"
+  },
+  {
    "key": "forum:ethresear.ch:26380",
    "title": "Empirical Tests of Width-Based Reversible-Circuit Obfuscation (Part 2): From Ancilla-Only Cayley Expanders to Structural Share-Collapse",
    "url": "https://ethresear.ch/t/empirical-tests-of-width-based-reversible-circuit-obfuscation-part-2-from-ancilla-only-cayley-expanders-to-structural-share-collapse/26380",
@@ -11706,6 +11718,7 @@
    "chaincontract:qms:0x51aaa29f6015eba7418ad15135aa94966e887cb0",
    "chaincontract:qms:0x55b2d4821f835f0f6342b36fe34fb5193a3b58e3",
    "chaincontract:qms:0x59ca63b6c1e0b42377edb27d93aa9c1a211f1cb1",
+   "chaincontract:qms:0x5beed74362601874039ab23e52418ff591077dca",
    "chaincontract:qms:0x5cef4936a15b8831027f447b18daededf8fd5817",
    "chaincontract:qms:0x60dd805d0af155dd34cbaee4cc9b9019832f83db",
    "chaincontract:qms:0x63f2f329e7d16c24a1e4c9cab5bb4fcd4a604f3a",
