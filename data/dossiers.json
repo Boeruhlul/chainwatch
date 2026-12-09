@@ -3917,10 +3917,14 @@
    ],
    "firstSeen": "2026-12-09",
    "lastActivity": "2026-12-09",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-09"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-09"
     }
    ],
@@ -3933,6 +3937,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 2125",
      "url": "https://github.com/ethereum-lists/chains/pull/9227",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-09",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 2125",
+     "url": "https://github.com/ethereum-lists/chains/pull/9227",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -3946,13 +3960,14 @@
     "https://node3.bitai.one"
    ],
    "explorer": "https://explorer.bitai.one",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 2125)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://node.bitai.one"
   },
   "bitcoin2x": {
    "id": "bitcoin2x",
