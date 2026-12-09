@@ -18716,6 +18716,43 @@
     "register"
    ]
   },
+  "multithreaded": {
+   "id": "multithreaded",
+   "name": "Multi-Threaded",
+   "aliases": [
+    "Multi-Threaded"
+   ],
+   "keys": [
+    "n:multithreaded"
+   ],
+   "firstSeen": "2026-12-09",
+   "lastActivity": "2026-12-09",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-09"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-09",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/Orstkhoy/the-coin-wallet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "myrxpqc": {
    "id": "myrxpqc",
    "name": "MyRx PQC",
