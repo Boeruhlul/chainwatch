@@ -11132,6 +11132,20 @@
    "dossier": "empirical"
   },
   {
+   "key": "forum:forum.polygon.technology:22771",
+   "title": "Custom Transportation Management Software vs Oracle TMS: Cost, Control and Scale in 2027",
+   "url": "https://forum.polygon.technology/t/custom-transportation-management-software-vs-oracle-tms-cost-control-and-scale-in-2027/22771",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
    "key": "immunefi:audit-comp-polyester",
    "title": "Audit Comp | Polyester",
    "url": "https://immunefi.com/bug-bounty/audit-comp-polyester/",
@@ -12736,6 +12750,7 @@
    "forum:forum.polygon.technology:22715",
    "forum:forum.polygon.technology:22752",
    "forum:forum.polygon.technology:22757",
+   "forum:forum.polygon.technology:22771",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
