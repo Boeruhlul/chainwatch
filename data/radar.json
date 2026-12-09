@@ -11240,6 +11240,20 @@
    "dossier": "empirical"
   },
   {
+   "key": "forum:ethresear.ch:26382",
+   "title": "Post-quantum soundness of leanVM: a 58-bit bound in a two-oracle QROM, and what is still open",
+   "url": "https://ethresear.ch/t/post-quantum-soundness-of-leanvm-a-58-bit-bound-in-a-two-oracle-qrom-and-what-is-still-open/26382",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
    "key": "forum:forum.polygon.technology:22771",
    "title": "Custom Transportation Management Software vs Oracle TMS: Cost, Control and Scale in 2027",
    "url": "https://forum.polygon.technology/t/custom-transportation-management-software-vs-oracle-tms-cost-control-and-scale-in-2027/22771",
@@ -11248,6 +11262,20 @@
     "created": "2026-12-09",
     "posts": 1,
     "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "forum:gov.optimism.io:11023",
+   "title": "Need collaborator",
+   "url": "https://gov.optimism.io/t/need-collaborator/11023",
+   "meta": {
+    "forum": "gov.optimism.io",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 3
    },
    "cat": "techniek",
    "src": "forums",
@@ -11392,6 +11420,30 @@
    "key": "pr:ethereum/eips#12880",
    "title": "Update EIP-7851: refuse precompile and same-transaction delegates in SETSELFDELEGATE",
    "url": "https://github.com/ethereum/EIPs/pull/12880",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/eips#12881",
+   "title": "Update EIP-8141: revert #12867 pending review",
+   "url": "https://github.com/ethereum/EIPs/pull/12881",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/eips#12882",
+   "title": "Update EIP-8141: verifier-defined claims, claim/witness split",
+   "url": "https://github.com/ethereum/EIPs/pull/12882",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-09"
@@ -12781,6 +12833,7 @@
    "forum:ethresear.ch:26358",
    "forum:ethresear.ch:26363",
    "forum:ethresear.ch:26380",
+   "forum:ethresear.ch:26382",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -12938,7 +12991,8 @@
    "forum:gov.optimism.io:10994",
    "forum:gov.optimism.io:10995",
    "forum:gov.optimism.io:11012",
-   "forum:gov.optimism.io:11014"
+   "forum:gov.optimism.io:11014",
+   "forum:gov.optimism.io:11023"
   ],
   "immunefi": [
    "immunefi:aleo",
@@ -13349,6 +13403,8 @@
    "pr:ethereum/eips#12878",
    "pr:ethereum/eips#12879",
    "pr:ethereum/eips#12880",
+   "pr:ethereum/eips#12881",
+   "pr:ethereum/eips#12882",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
