@@ -11236,6 +11236,34 @@
    "date": "2026-12-09"
   },
   {
+   "key": "forum:delvingbitcoin.org:3451",
+   "title": "RoundTable: a protocol for multisig coordination over public Nostr relays",
+   "url": "https://delvingbitcoin.org/t/roundtable-a-protocol-for-multisig-coordination-over-public-nostr-relays/3451",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 16
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3454",
+   "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+   "url": "https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30705",
    "title": "EIP-8291: Post-Quantum Privacy Pool for Ethereum",
    "url": "https://ethereum-magicians.org/t/eip-8291-post-quantum-privacy-pool-for-ethereum/30705",
@@ -11288,6 +11316,34 @@
     "created": "2026-12-09",
     "posts": 1,
     "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "forum:ethresear.ch:26386",
+   "title": "Identifying nodes with post-quantum keys:",
+   "url": "https://ethresear.ch/t/identifying-nodes-with-post-quantum-keys/26386",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-09",
+    "posts": 1,
+    "views": 46
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17708",
+   "title": "Cosmos Hub Validator Call: Recap - Dec 9, 2026",
+   "url": "https://forum.cosmos.network/t/cosmos-hub-validator-call-recap-dec-9-2026/17708",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-09",
+    "posts": 2,
+    "views": 13
    },
    "cat": "techniek",
    "src": "forums",
@@ -11365,6 +11421,18 @@
    "src": "jobs",
    "date": "2026-12-09",
    "dossier": null
+  },
+  {
+   "key": "pr:bitcoin/bips#2406",
+   "title": "BIP 360: Minor change to P2MR witness detail size explanation",
+   "url": "https://github.com/bitcoin/bips/pull/2406",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
   },
   {
    "key": "pr:ethereum/eips#12873",
@@ -11505,6 +11573,18 @@
    "date": "2026-12-09"
   },
   {
+   "key": "pr:ethereum/eips#12884",
+   "title": "Update EIP-7851: clarify stealth wallet migration",
+   "url": "https://github.com/ethereum/EIPs/pull/12884",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
    "key": "pr:ethereum/ercs#2348",
    "title": "Update ERC-8119: Use the bracket form only",
    "url": "https://github.com/ethereum/ERCs/pull/2348",
@@ -11620,6 +11700,30 @@
    "src": "proposals",
    "date": "2026-12-09",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2357",
+   "title": "Update ERC-8001: Align reference implementation with spec expiry and cancel rules",
+   "url": "https://github.com/ethereum/ERCs/pull/2357",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/ercs#2358",
+   "title": "Update ERC-8501: describe the clock interface without a cross-reference",
+   "url": "https://github.com/ethereum/ERCs/pull/2358",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-09"
   }
  ],
  "seen": {
@@ -12677,6 +12781,8 @@
    "forum:delvingbitcoin.org:3368",
    "forum:delvingbitcoin.org:3374",
    "forum:delvingbitcoin.org:3446",
+   "forum:delvingbitcoin.org:3451",
+   "forum:delvingbitcoin.org:3454",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -12889,6 +12995,7 @@
    "forum:ethresear.ch:26363",
    "forum:ethresear.ch:26380",
    "forum:ethresear.ch:26382",
+   "forum:ethresear.ch:26386",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -12967,6 +13074,7 @@
    "forum:forum.cosmos.network:17701",
    "forum:forum.cosmos.network:17702",
    "forum:forum.cosmos.network:17703",
+   "forum:forum.cosmos.network:17708",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -13169,6 +13277,7 @@
    "pr:bitcoin/bips#2403",
    "pr:bitcoin/bips#2404",
    "pr:bitcoin/bips#2405",
+   "pr:bitcoin/bips#2406",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13461,6 +13570,7 @@
    "pr:ethereum/eips#12881",
    "pr:ethereum/eips#12882",
    "pr:ethereum/eips#12883",
+   "pr:ethereum/eips#12884",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13707,6 +13817,8 @@
    "pr:ethereum/ercs#2354",
    "pr:ethereum/ercs#2355",
    "pr:ethereum/ercs#2356",
+   "pr:ethereum/ercs#2357",
+   "pr:ethereum/ercs#2358",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
