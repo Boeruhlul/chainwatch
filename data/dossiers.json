@@ -34109,6 +34109,54 @@
     "register"
    ]
   },
+  "ulejranetwork": {
+   "id": "ulejranetwork",
+   "name": "Ulejra Network",
+   "aliases": [
+    "Ulejra Network"
+   ],
+   "keys": [
+    "d:ulejra.ai",
+    "id:11415",
+    "n:ulejranetwork"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 11415",
+     "url": "https://github.com/ethereum-lists/chains/pull/9231",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "11415"
+   ],
+   "website": "https://ulejra.ai",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.ulejra.org"
+   ],
+   "explorer": "https://explorer-new.ulejra.org",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "unykornrecordchain": {
    "id": "unykornrecordchain",
    "name": "UnyKorn Record Chain",
