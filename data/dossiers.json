@@ -34913,6 +34913,56 @@
     "github"
    ]
   },
+  "vflow": {
+   "id": "vflow",
+   "name": "VFlow",
+   "aliases": [
+    "VFlow"
+   ],
+   "keys": [
+    "d:zkverify.io",
+    "id:1408",
+    "n:vflow"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 1408",
+     "url": "https://github.com/ethereum-lists/chains/pull/9233",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "1408"
+   ],
+   "website": "https://zkverify.io",
+   "architecture": "EVM",
+   "github": "https://github.com/zkverify",
+   "rpc": [
+    "https://vflow-rpc.zkverify.io",
+    "https://vflow-rpc.n.dwellir.com"
+   ],
+   "explorer": "https://vflow.subscan.io",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "vibevibe": {
    "id": "vibevibe",
    "name": "vibe/vibe",
