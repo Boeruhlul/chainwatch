@@ -11061,6 +11061,78 @@
    "date": "2026-12-09"
   },
   {
+   "key": "chaincontract:drooxchain:0x23c940dfa09c1510b21fd9a8f1a953dee74f99da",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "DrooxSwapRouter op Droox Chain",
+   "url": "https://scan.droox.app/address/0x23c940dfa09c1510b21fd9a8f1a953dee74f99da",
+   "meta": {
+    "chain": "Droox Chain",
+    "addr": "0x23c940dfa09c1510b21fd9a8f1a953dee74f99da"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:drooxchain:0x2f8a975c3be7f9faf4c9fe2a6025db653131bfe4",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "DrooxFarmVault op Droox Chain",
+   "url": "https://scan.droox.app/address/0x2f8a975c3be7f9faf4c9fe2a6025db653131bfe4",
+   "meta": {
+    "chain": "Droox Chain",
+    "addr": "0x2f8a975c3be7f9faf4c9fe2a6025db653131bfe4"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:drooxchain:0x3e723bc1a715e648367f3f57559679e34330160c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleSwapDEX op Droox Chain",
+   "url": "https://scan.droox.app/address/0x3e723bc1a715e648367f3f57559679e34330160c",
+   "meta": {
+    "chain": "Droox Chain",
+    "addr": "0x3e723bc1a715e648367f3f57559679e34330160c"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:drooxchain:0x92ed7a412fbc24a748f6cebbfaf3821a2e2712dd",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "PumpLaunchpad op Droox Chain",
+   "url": "https://scan.droox.app/address/0x92ed7a412fbc24a748f6cebbfaf3821a2e2712dd",
+   "meta": {
+    "chain": "Droox Chain",
+    "addr": "0x92ed7a412fbc24a748f6cebbfaf3821a2e2712dd"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:drooxchain:0xc9465c7e368e92e67459440f26479a1a5bd8360f",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "DrooxBridgeFactory op Droox Chain",
+   "url": "https://scan.droox.app/address/0xc9465c7e368e92e67459440f26479a1a5bd8360f",
+   "meta": {
+    "chain": "Droox Chain",
+    "addr": "0xc9465c7e368e92e67459440f26479a1a5bd8360f"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:drooxchain:0xee87623842fab48afb5c33e239154411d423115a",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "DrooxVestingVault op Droox Chain",
+   "url": "https://scan.droox.app/address/0xee87623842fab48afb5c33e239154411d423115a",
+   "meta": {
+    "chain": "Droox Chain",
+    "addr": "0xee87623842fab48afb5c33e239154411d423115a"
+   },
+   "date": "2026-12-10"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x6d2eb4831a92ea43c6d9a152bba1ca2f39ca3cfa",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11230,6 +11302,12 @@
    "chaincontract:dogeos:0x14f2982d601c9458f93bd70b218933a6f8165e7b",
    "chaincontract:dogeos:0x15ca00e44b6bbe19ff230f2e3294443a70bacdda",
    "chaincontract:dogeos:0x196134777200ef20efa99c79615bcee02ba7d63a",
+   "chaincontract:drooxchain:0x23c940dfa09c1510b21fd9a8f1a953dee74f99da",
+   "chaincontract:drooxchain:0x2f8a975c3be7f9faf4c9fe2a6025db653131bfe4",
+   "chaincontract:drooxchain:0x3e723bc1a715e648367f3f57559679e34330160c",
+   "chaincontract:drooxchain:0x92ed7a412fbc24a748f6cebbfaf3821a2e2712dd",
+   "chaincontract:drooxchain:0xc9465c7e368e92e67459440f26479a1a5bd8360f",
+   "chaincontract:drooxchain:0xee87623842fab48afb5c33e239154411d423115a",
    "chaincontract:efikchain:0x3a9a76315b562457891f994cb2ebc557ebc943b3",
    "chaincontract:efikchain:0xed9e857fc49705956d5f4336d855e6e986aa318f",
    "chaincontract:efikchain:0xf6b19745201b6bae8a260c94f80fe825422882f7",
