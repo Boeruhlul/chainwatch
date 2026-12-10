@@ -2144,6 +2144,7 @@
   "hauschain:test",
   "haust:main",
   "haust:test",
+  "haustnetwork:pre",
   "haustnetwork:test",
   "haven1:main",
   "haven1:test",

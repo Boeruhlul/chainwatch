@@ -12381,6 +12381,55 @@
     "github"
    ]
   },
+  "haustnetwork": {
+   "id": "haustnetwork",
+   "name": "Haust Network",
+   "aliases": [
+    "Haust Network"
+   ],
+   "keys": [
+    "d:haust.network",
+    "id:3864",
+    "n:haustnetwork"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 3864",
+     "url": "https://github.com/ethereum-lists/chains/pull/9230",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "3864"
+   ],
+   "website": "https://haust.network",
+   "architecture": "EVM",
+   "github": "https://github.com/HaustNet",
+   "rpc": [
+    "https://rpc.haust.gateway.fm"
+   ],
+   "explorer": "https://haustscan.com",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "hinkal": {
    "id": "hinkal",
    "name": "hinkal",
