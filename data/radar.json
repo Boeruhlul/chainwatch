@@ -11614,6 +11614,20 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:forum.cosmos.network:17712",
+   "title": "Yokefellow — Recruiting Founding Mainnet Validators | December 2026",
+   "url": "https://forum.cosmos.network/t/yokefellow-recruiting-founding-mainnet-validators-december-2026/17712",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "pr:ethereum/eips#12886",
    "title": "Update EIP-7870: Specify required CPU instruction sets",
    "url": "https://github.com/ethereum/EIPs/pull/12886",
@@ -13083,6 +13097,7 @@
    "forum:forum.cosmos.network:17703",
    "forum:forum.cosmos.network:17708",
    "forum:forum.cosmos.network:17709",
+   "forum:forum.cosmos.network:17712",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
