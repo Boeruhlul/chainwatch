@@ -11599,6 +11599,20 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:delvingbitcoin.org:3478",
+   "title": "New member checking in here margarette",
+   "url": "https://delvingbitcoin.org/t/new-member-checking-in-here-margarette/3478",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:ethresear.ch:26389",
    "title": "Sequential Unwrapped Permutation Combiners vs. Salted XOR for Post-Quantum Hash Signatures: Lean 4 Proofs and ARMv8 Hardware Benchmarks",
    "url": "https://ethresear.ch/t/sequential-unwrapped-permutation-combiners-vs-salted-xor-for-post-quantum-hash-signatures-lean-4-proofs-and-armv8-hardware-benchmarks/26389",
@@ -12802,6 +12816,7 @@
    "forum:delvingbitcoin.org:3454",
    "forum:delvingbitcoin.org:3459",
    "forum:delvingbitcoin.org:3473",
+   "forum:delvingbitcoin.org:3478",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
