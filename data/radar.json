@@ -11555,6 +11555,30 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/eips#12890",
+   "title": "Add EIP: Fast Beacon Block Broadcast",
+   "url": "https://github.com/ethereum/EIPs/pull/12890",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/eips#12891",
+   "title": "Update EIP-8476: specify ecrecover eligibility under EIP-8151",
+   "url": "https://github.com/ethereum/EIPs/pull/12891",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
   }
  ],
  "seen": {
@@ -13447,6 +13471,8 @@
    "pr:ethereum/eips#12887",
    "pr:ethereum/eips#12888",
    "pr:ethereum/eips#12889",
+   "pr:ethereum/eips#12890",
+   "pr:ethereum/eips#12891",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
