@@ -11964,6 +11964,18 @@
    "date": "2026-12-10"
   },
   {
+   "key": "pr:ethereum/eips#12896",
+   "title": "Update EIP-8483: increase validator pq_data to 72 bytes",
+   "url": "https://github.com/ethereum/EIPs/pull/12896",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
    "key": "pr:ethereum/ercs#2362",
    "title": "Add ERC-8291: Post-Quantum Privacy Pool",
    "url": "https://github.com/ethereum/ERCs/pull/2362",
@@ -11979,6 +11991,18 @@
    "key": "pr:ethereum/ercs#2363",
    "title": "Update ERC-8460: optional recovery extension, line authority, reference code in assets",
    "url": "https://github.com/ethereum/ERCs/pull/2363",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/ercs#2364",
+   "title": "ERC-8519: cover the public key with the checksum, add an optional tree cache",
+   "url": "https://github.com/ethereum/ERCs/pull/2364",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-10"
@@ -13915,6 +13939,7 @@
    "pr:ethereum/eips#12893",
    "pr:ethereum/eips#12894",
    "pr:ethereum/eips#12895",
+   "pr:ethereum/eips#12896",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14168,6 +14193,7 @@
    "pr:ethereum/ercs#2361",
    "pr:ethereum/ercs#2362",
    "pr:ethereum/ercs#2363",
+   "pr:ethereum/ercs#2364",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
