@@ -12832,6 +12832,44 @@
     "github"
    ]
   },
+  "identitymdlaunchesgoal3718buildpersonalf": {
+   "id": "identitymdlaunchesgoal3718buildpersonalf",
+   "name": "identity-md-launches/goal-3718-build-personal-flash-loan-arbitrage",
+   "aliases": [
+    "identity-md-launches/goal-3718-build-personal-flash-loan-arbitrage"
+   ],
+   "keys": [
+    "gh:identity-md-launches"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/identity-md-launches/goal-3718-build-personal-flash-loan-arbitrage",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "Cosmos chain.json",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "igranetwork": {
    "id": "igranetwork",
    "name": "Igra Network",
@@ -14005,15 +14043,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v4) 0x0a47f680…",
-     "url": "https://testnet.elysium.kinetiq.xyz/address/0x0a47f680e4123a9d77946de9efa710d18d7aa782",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-03",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0xfc64e9ed…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0xfc64e9eda88e58d74ab03c3b68846312160b1d16",
      "strength": "running"
@@ -14250,6 +14279,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v2-fork) 0x5b5442d4…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0x5b5442d4e570b9c779ad1baecf459dec2f375675",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-10",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0xc0cb50a5…",
+     "url": "https://testnet.elysium.kinetiq.xyz/address/0xc0cb50a5476a707d17a438d0f90a0ffbc3218a7c",
      "strength": "running"
     },
     {
