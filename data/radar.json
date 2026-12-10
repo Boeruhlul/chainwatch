@@ -11644,6 +11644,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:ulejranetwork:0x5a5e46d75971855b45abe89fdbe6f61ac4609a13",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "ProofSaleResolver op Ulejra Network",
+   "url": "https://explorer-new.ulejra.org/address/0x5a5e46d75971855b45abe89fdbe6f61ac4609a13",
+   "meta": {
+    "chain": "Ulejra Network",
+    "addr": "0x5a5e46d75971855b45abe89fdbe6f61ac4609a13"
+   },
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:community.starknet.io:116542",
    "title": "Metacube: Open-Source 3D Voxel Browser MMO on Starknet + Go Tooling (MIT)",
    "url": "https://community.starknet.io/t/metacube-open-source-3d-voxel-browser-mmo-on-starknet-go-tooling-mit/116542",
@@ -12939,6 +12951,7 @@
    "chaincontract:twotrader:0x41eba3cc73d07f3ea82e15b77b70a511c599113f",
    "chaincontract:twotrader:0x5902963acc81be695b7fac379295623e76071c4e",
    "chaincontract:twotrader:0x7583e62f438f701d6f3d2d339317c73dffd11542",
+   "chaincontract:ulejranetwork:0x5a5e46d75971855b45abe89fdbe6f61ac4609a13",
    "chaincontract:valuechain:0x09564fef02434434485156eb0aaa3f7f1684c469",
    "chaincontract:valuechain:0x0f5fd9fa943b94916c4dad5e731980f4d5c8c036",
    "chaincontract:valuechain:0x0ff60470b13886fdb2175877d684e91f26ffa631",
