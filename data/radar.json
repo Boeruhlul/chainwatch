@@ -11885,6 +11885,20 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:delvingbitcoin.org:3514",
+   "title": "Why users won’t migrate from secp256k1",
+   "url": "https://delvingbitcoin.org/t/why-users-won-t-migrate-from-secp256k1/3514",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 23
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30716",
    "title": "The Third Generation: An Open Letter to Builders, Skeptics, and Banks",
    "url": "https://ethereum-magicians.org/t/the-third-generation-an-open-letter-to-builders-skeptics-and-banks/30716",
@@ -11978,6 +11992,20 @@
     "created": "2026-12-10",
     "posts": 1,
     "views": 31
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:ethresear.ch:26397",
+   "title": "SHA3-384 vs. SHAKE256-384 and 40B vs. 48B for 100-Year Ethereum State Trees: Sponge Cliffs, EVM Spill, and Benchmarks",
+   "url": "https://ethresear.ch/t/sha3-384-vs-shake256-384-and-40b-vs-48b-for-100-year-ethereum-state-trees-sponge-cliffs-evm-spill-and-benchmarks/26397",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 4
    },
    "cat": "techniek",
    "src": "forums",
@@ -13404,6 +13432,7 @@
    "forum:delvingbitcoin.org:3493",
    "forum:delvingbitcoin.org:3495",
    "forum:delvingbitcoin.org:3508",
+   "forum:delvingbitcoin.org:3514",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13625,6 +13654,7 @@
    "forum:ethresear.ch:26389",
    "forum:ethresear.ch:26391",
    "forum:ethresear.ch:26395",
+   "forum:ethresear.ch:26397",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
