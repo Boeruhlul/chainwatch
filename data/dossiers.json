@@ -17817,6 +17817,43 @@
    "org": "MinervaQuantum (team niet genoemd)",
    "mainnetSince": "2026-12-07"
   },
+  "mintlayer": {
+   "id": "mintlayer",
+   "name": "Mintlayer",
+   "aliases": [
+    "Mintlayer"
+   ],
+   "keys": [
+    "n:mintlayer"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/TheFlyingHotDog/ml-poolops",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "mirasmandauat": {
    "id": "mirasmandauat",
    "name": "Mirasmanda UAT",
@@ -29781,13 +29818,14 @@
    "id": "seletreenhc",
    "name": "SELETREE/NHC",
    "aliases": [
-    "SELETREE/NHC"
+    "SELETREE/NHC",
+    "SELETREE/NAU-Coin"
    ],
    "keys": [
     "gh:seletree"
    ],
    "firstSeen": "2026-12-09",
-   "lastActivity": "2026-12-09",
+   "lastActivity": "2026-12-10",
    "stage": "lead",
    "stageHistory": [
     {
@@ -29803,6 +29841,15 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · github-config",
      "url": "https://github.com/SELETREE/NHC",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-10",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/SELETREE/NAU-Coin",
      "strength": "technical"
     }
    ],
