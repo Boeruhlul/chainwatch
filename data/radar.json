@@ -11181,6 +11181,30 @@
    "date": "2026-12-10"
   },
   {
+   "key": "chaincontract:qms:0x9433dbed821f51d69fcd0787747fd1c94505d08d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV2Pair op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x9433dbed821f51d69fcd0787747fd1c94505d08d",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x9433dbed821f51d69fcd0787747fd1c94505d08d"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:qms:0xcda89098e8fd7499e6918a39f1468b3beef0fb52",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV2Factory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xcda89098e8fd7499e6918a39f1468b3beef0fb52",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xcda89098e8fd7499e6918a39f1468b3beef0fb52"
+   },
+   "date": "2026-12-10"
+  },
+  {
    "key": "chaincontract:qms:0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11189,6 +11213,18 @@
    "meta": {
     "chain": "QMS",
     "addr": "0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:qms:0xfe2227969ac712128d588577cdf39815c0a41a5b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV2Router02 op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xfe2227969ac712128d588577cdf39815c0a41a5b",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xfe2227969ac712128d588577cdf39815c0a41a5b"
    },
    "date": "2026-12-10"
   },
@@ -12141,6 +12177,7 @@
    "chaincontract:qms:0x9336195c9f85275626278db30f508e676669b57b",
    "chaincontract:qms:0x93adf0ab244610878f4652fc545dba88d01da23d",
    "chaincontract:qms:0x9415135c0f7ad76d0f5a7206984cfd0bfa8a16bc",
+   "chaincontract:qms:0x9433dbed821f51d69fcd0787747fd1c94505d08d",
    "chaincontract:qms:0x97c305119f5d98afd11bcd19a1ba8c27d68f3546",
    "chaincontract:qms:0x9d7bb79d9c0e79949c1e98c1f5ef35f58439b4a8",
    "chaincontract:qms:0x9f3a527312402f84aa866f8bacfb385ee68c0070",
@@ -12156,6 +12193,7 @@
    "chaincontract:qms:0xc86ce1f0193942bd32854077b2a58a1b03ed948c",
    "chaincontract:qms:0xc92ae54a4bf3ebab9bcc88cdff3b6b4f77b50bc4",
    "chaincontract:qms:0xc9bd3a95efa7448bd3b1ddb5a814c0d6013eb5b7",
+   "chaincontract:qms:0xcda89098e8fd7499e6918a39f1468b3beef0fb52",
    "chaincontract:qms:0xce8c258fdc41b794aaa7927caba2b1ec39f339ad",
    "chaincontract:qms:0xcf29b64c57d18bb063b807e2143706a4f447f0a2",
    "chaincontract:qms:0xcf334c593e23d1bb0accaccb89a7bc122880f331",
@@ -12172,6 +12210,7 @@
    "chaincontract:qms:0xf8168839705f80fa628f484d59b477924124eaea",
    "chaincontract:qms:0xf989ef931cb05d912140f636d812dad2af1b506e",
    "chaincontract:qms:0xfa4eaa0c403e55d70aba03fc9c0066732aff3d33",
+   "chaincontract:qms:0xfe2227969ac712128d588577cdf39815c0a41a5b",
    "chaincontract:qom:0x0f2b1a6a8449de639d9249413be1db0095600fc9",
    "chaincontract:qom:0x1504f6f14dabc5f359db1ce6996d972e036b1834",
    "chaincontract:qom:0x167b8eea92bcc02ccb386647a02f59afee8066ac",
