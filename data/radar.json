@@ -11121,6 +11121,34 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:delvingbitcoin.org:3473",
+   "title": "Hybrid Post Quantum Onion Routing for Lightning Network",
+   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:ethresear.ch:26389",
+   "title": "Sequential Unwrapped Permutation Combiners vs. Salted XOR for Post-Quantum Hash Signatures: Lean 4 Proofs and ARMv8 Hardware Benchmarks",
+   "url": "https://ethresear.ch/t/sequential-unwrapped-permutation-combiners-vs-salted-xor-for-post-quantum-hash-signatures-lean-4-proofs-and-armv8-hardware-benchmarks/26389",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "pr:ethereum/eips#12886",
    "title": "Update EIP-7870: Specify required CPU instruction sets",
    "url": "https://github.com/ethereum/EIPs/pull/12886",
@@ -12232,6 +12260,7 @@
    "forum:delvingbitcoin.org:3451",
    "forum:delvingbitcoin.org:3454",
    "forum:delvingbitcoin.org:3459",
+   "forum:delvingbitcoin.org:3473",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -12446,6 +12475,7 @@
    "forum:ethresear.ch:26382",
    "forum:ethresear.ch:26386",
    "forum:ethresear.ch:26388",
+   "forum:ethresear.ch:26389",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",

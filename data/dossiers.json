@@ -8300,6 +8300,54 @@
     ]
    }
   },
+  "drooxchain": {
+   "id": "drooxchain",
+   "name": "Droox Chain",
+   "aliases": [
+    "Droox Chain"
+   ],
+   "keys": [
+    "d:droox.app",
+    "id:888999",
+    "n:drooxchain"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 888999",
+     "url": "https://github.com/ethereum-lists/chains/pull/9229",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "888999"
+   ],
+   "website": "https://droox.app",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.droox.app"
+   ],
+   "explorer": "https://scan.droox.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "eas": {
    "id": "eas",
    "name": "eas",
