@@ -11298,7 +11298,7 @@
     "n:nieuwerollupchainid42424242"
    ],
    "firstSeen": "2026-10-02",
-   "lastActivity": "2026-11-16",
+   "lastActivity": "2026-12-10",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -11406,6 +11406,16 @@
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/pz-human-owner/internet-court-mandate-demo",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-10",
+     "source": "coingecko",
+     "family": "markt",
+     "kind": "mainnet",
+     "what": "coingecko: mainnet · ID 42424242",
+     "url": "https://www.coingecko.com/en/chains/genlayer",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -11430,7 +11440,8 @@
     "register",
     "onchain",
     "overig",
-    "github"
+    "github",
+    "markt"
    ],
    "eco": {
     "dex": [
