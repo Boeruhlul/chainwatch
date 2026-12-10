@@ -16988,15 +16988,17 @@
    "id": "mayachain",
    "name": "MAYA CHAIN",
    "aliases": [
-    "MAYA CHAIN"
+    "MAYA CHAIN",
+    "Maya L2"
    ],
    "keys": [
     "d:mayachain.io",
     "id:6292",
-    "n:mayachain"
+    "n:mayachain",
+    "n:mayal2"
    ],
    "firstSeen": "2026-10-21",
-   "lastActivity": "2026-11-02",
+   "lastActivity": "2026-12-10",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -17041,6 +17043,16 @@
      "url": "https://scan.mayachain.io",
      "noRpc": true,
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-10",
+     "source": "defillama",
+     "family": "markt",
+     "kind": "mainnet",
+     "what": "defillama: mainnet · ID 6292",
+     "url": "https://defillama.com/chain/Maya%20L2",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -17058,7 +17070,8 @@
     "draaiend netwerk aangetoond (chainlist: mainnet · ID 6292)"
    ],
    "families": [
-    "register"
+    "register",
+    "markt"
    ],
    "liveRpc": "https://rpc.mayachain.io"
   },
