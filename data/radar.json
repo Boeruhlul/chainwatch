@@ -11755,6 +11755,20 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:delvingbitcoin.org:3485",
+   "title": "The need for an expectation of ECC disabling in new output types",
+   "url": "https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 3,
+    "views": 127
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30716",
    "title": "The Third Generation: An Open Letter to Builders, Skeptics, and Banks",
    "url": "https://ethereum-magicians.org/t/the-third-generation-an-open-letter-to-builders-skeptics-and-banks/30716",
@@ -11763,6 +11777,20 @@
     "created": "2026-12-10",
     "posts": 1,
     "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30718",
+   "title": "The fastest path to pqai consensus: pq-orbit",
+   "url": "https://ethereum-magicians.org/t/the-fastest-path-to-pqai-consensus-pq-orbit/30718",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-10",
+    "posts": 2,
+    "views": 69
    },
    "cat": "techniek",
    "src": "forums",
@@ -13068,6 +13096,7 @@
    "forum:delvingbitcoin.org:3478",
    "forum:delvingbitcoin.org:3480",
    "forum:delvingbitcoin.org:3483",
+   "forum:delvingbitcoin.org:3485",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13215,6 +13244,7 @@
    "forum:ethereum-magicians.org:30705",
    "forum:ethereum-magicians.org:30711",
    "forum:ethereum-magicians.org:30716",
+   "forum:ethereum-magicians.org:30718",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
