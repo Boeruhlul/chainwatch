@@ -11061,6 +11061,18 @@
    "date": "2026-12-09"
   },
   {
+   "key": "chaincontract:qms:0x93adf0ab244610878f4652fc545dba88d01da23d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SingleSideLiquidityPool op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x93adf0ab244610878f4652fc545dba88d01da23d",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x93adf0ab244610878f4652fc545dba88d01da23d"
+   },
+   "date": "2026-12-10"
+  },
+  {
    "key": "chaincontract:qms:0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11982,6 +11994,7 @@
    "chaincontract:qms:0x832ce0be4079ec09fba228bd08295392ccd3bf35",
    "chaincontract:qms:0x8ca708730ea4bbe57c706cd8edf65ac91f5757f2",
    "chaincontract:qms:0x9336195c9f85275626278db30f508e676669b57b",
+   "chaincontract:qms:0x93adf0ab244610878f4652fc545dba88d01da23d",
    "chaincontract:qms:0x9415135c0f7ad76d0f5a7206984cfd0bfa8a16bc",
    "chaincontract:qms:0x97c305119f5d98afd11bcd19a1ba8c27d68f3546",
    "chaincontract:qms:0x9d7bb79d9c0e79949c1e98c1f5ef35f58439b4a8",
