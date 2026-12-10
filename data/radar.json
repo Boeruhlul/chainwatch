@@ -11644,6 +11644,34 @@
    "dossier": null
   },
   {
+   "key": "forum:community.starknet.io:116542",
+   "title": "Metacube: Open-Source 3D Voxel Browser MMO on Starknet + Go Tooling (MIT)",
+   "url": "https://community.starknet.io/t/metacube-open-source-3d-voxel-browser-mmo-on-starknet-go-tooling-mit/116542",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:community.starknet.io:116545",
+   "title": "Measuring Starknet #1: a dashboard for the STRK20 privacy pool",
+   "url": "https://community.starknet.io/t/measuring-starknet-1-a-dashboard-for-the-strk20-privacy-pool/116545",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3473",
    "title": "Hybrid Post Quantum Onion Routing for Lightning Network",
    "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473",
@@ -11667,6 +11695,20 @@
     "created": "2026-12-10",
     "posts": 1,
     "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3480",
+   "title": "A system overview for near-term proof of inference for Bitcoin",
+   "url": "https://delvingbitcoin.org/t/a-system-overview-for-near-term-proof-of-inference-for-bitcoin/3480",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 11
    },
    "cat": "techniek",
    "src": "forums",
@@ -12866,6 +12908,8 @@
    "forum:community.starknet.io:116528",
    "forum:community.starknet.io:116530",
    "forum:community.starknet.io:116531",
+   "forum:community.starknet.io:116542",
+   "forum:community.starknet.io:116545",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
@@ -12930,6 +12974,7 @@
    "forum:delvingbitcoin.org:3459",
    "forum:delvingbitcoin.org:3473",
    "forum:delvingbitcoin.org:3478",
+   "forum:delvingbitcoin.org:3480",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
