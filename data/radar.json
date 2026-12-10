@@ -11871,6 +11871,20 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:delvingbitcoin.org:3508",
+   "title": "Back of the Clanker Math: Attacking EEC takes how long and costs how much?",
+   "url": "https://delvingbitcoin.org/t/back-of-the-clanker-math-attacking-eec-takes-how-long-and-costs-how-much/3508",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30716",
    "title": "The Third Generation: An Open Letter to Builders, Skeptics, and Banks",
    "url": "https://ethereum-magicians.org/t/the-third-generation-an-open-letter-to-builders-skeptics-and-banks/30716",
@@ -13365,6 +13379,7 @@
    "forum:delvingbitcoin.org:3489",
    "forum:delvingbitcoin.org:3493",
    "forum:delvingbitcoin.org:3495",
+   "forum:delvingbitcoin.org:3508",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
