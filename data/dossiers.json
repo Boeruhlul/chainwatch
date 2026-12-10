@@ -26503,6 +26503,43 @@
    ],
    "github": "https://github.com/psycho-v1"
   },
+  "pudge": {
+   "id": "pudge",
+   "name": "Pudge",
+   "aliases": [
+    "Pudge"
+   ],
+   "keys": [
+    "n:pudge"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/truthixify/susd",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "pulseone": {
    "id": "pulseone",
    "name": "PulseOne",
@@ -37902,13 +37939,15 @@
    "id": "zetaphy-3",
    "name": "ZETAPHY",
    "aliases": [
-    "ZETAPHY"
+    "ZETAPHY",
+    "elcrazycol/mabed"
    ],
    "keys": [
-    "d:sslip.io"
+    "d:sslip.io",
+    "gh:elcrazycol"
    ],
    "firstSeen": "2026-11-14",
-   "lastActivity": "2026-11-14",
+   "lastActivity": "2026-12-10",
    "stage": "draait",
    "stageHistory": [
     {
@@ -37925,6 +37964,15 @@
      "what": "keplr-pr: RPC antwoordt · ID 3659",
      "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1600",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-10",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/elcrazycol/mabed",
+     "strength": "technical"
     }
    ],
    "suspect": {
@@ -37948,8 +37996,10 @@
     "draaiend netwerk aangetoond (keplr-pr: RPC antwoordt · ID 3659)"
    ],
    "families": [
-    "register"
-   ]
+    "register",
+    "github"
+   ],
+   "website": "https://wallet.87-232-123-210.sslip.io"
   },
   "zetrixl2": {
    "id": "zetrixl2",
