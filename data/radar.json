@@ -11900,6 +11900,18 @@
    "date": "2026-12-10"
   },
   {
+   "key": "pr:ethereum/eips#12895",
+   "title": "Update EIP-8483: warn against reusing leaf 0 for proofs of possession",
+   "url": "https://github.com/ethereum/EIPs/pull/12895",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
    "key": "pr:ethereum/ercs#2362",
    "title": "Add ERC-8291: Post-Quantum Privacy Pool",
    "url": "https://github.com/ethereum/ERCs/pull/2362",
@@ -13846,6 +13858,7 @@
    "pr:ethereum/eips#12892",
    "pr:ethereum/eips#12893",
    "pr:ethereum/eips#12894",
+   "pr:ethereum/eips#12895",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
