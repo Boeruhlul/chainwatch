@@ -12394,10 +12394,14 @@
    ],
    "firstSeen": "2026-12-10",
    "lastActivity": "2026-12-10",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-10"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-10"
     }
    ],
@@ -12410,6 +12414,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 3864",
      "url": "https://github.com/ethereum-lists/chains/pull/9230",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-10",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 3864",
+     "url": "https://github.com/ethereum-lists/chains/pull/9230",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -12422,13 +12435,14 @@
     "https://rpc.haust.gateway.fm"
    ],
    "explorer": "https://haustscan.com",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 3864)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.haust.gateway.fm"
   },
   "hinkal": {
    "id": "hinkal",
@@ -20653,6 +20667,43 @@
      "kind": "stealth",
      "what": "blob-submitters: onaangekondigd · blob",
      "url": "https://blobscan.com/address/0x9846b36bf6bb9b1d406a961b8f071e9a656402c7",
+     "stealthKind": "blob",
+     "strength": "onchain"
+    }
+   ],
+   "architecture": "EVM (rollup op Ethereum)",
+   "confidence": "B",
+   "reasons": [
+    "on-chain activiteit zonder bekende naam"
+   ],
+   "families": [
+    "onchain"
+   ]
+  },
+  "naamlozerollup0x9864b02e": {
+   "id": "naamlozerollup0x9864b02e",
+   "name": "Naamloze rollup 0x9864b02e…",
+   "aliases": [],
+   "keys": [
+    "a:0x9864b02eb83f2618da01a1c3daf27e9e7d42ce08"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "draait",
+   "stageHistory": [
+    {
+     "stage": "draait",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "blob-submitters",
+     "family": "onchain",
+     "kind": "stealth",
+     "what": "blob-submitters: onaangekondigd · blob",
+     "url": "https://blobscan.com/address/0x9864b02eb83f2618da01a1c3daf27e9e7d42ce08",
      "stealthKind": "blob",
      "strength": "onchain"
     }

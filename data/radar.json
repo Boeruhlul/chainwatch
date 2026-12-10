@@ -11277,6 +11277,78 @@
    "date": "2026-12-10"
   },
   {
+   "key": "chaincontract:haustnetwork:0x2e17e715618d2d744306c62b52b5dc92479f1f26",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GovBridgeV2 op Haust Network",
+   "url": "https://haustscan.com/address/0x2e17e715618d2d744306c62b52b5dc92479f1f26",
+   "meta": {
+    "chain": "Haust Network",
+    "addr": "0x2e17e715618d2d744306c62b52b5dc92479f1f26"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:haustnetwork:0x3a615c336bb72ec34d019a4af3973e13ffb2b21c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV3Pool op Haust Network",
+   "url": "https://haustscan.com/address/0x3a615c336bb72ec34d019a4af3973e13ffb2b21c",
+   "meta": {
+    "chain": "Haust Network",
+    "addr": "0x3a615c336bb72ec34d019a4af3973e13ffb2b21c"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:haustnetwork:0x7d76aea7b1d086733cc36d5a1015dcb3878ba20c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV3Pool op Haust Network",
+   "url": "https://haustscan.com/address/0x7d76aea7b1d086733cc36d5a1015dcb3878ba20c",
+   "meta": {
+    "chain": "Haust Network",
+    "addr": "0x7d76aea7b1d086733cc36d5a1015dcb3878ba20c"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:haustnetwork:0x813b8f9467b977c41a037e6653fd8fa7f5de0ab5",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "CurveFacet op Haust Network",
+   "url": "https://haustscan.com/address/0x813b8f9467b977c41a037e6653fd8fa7f5de0ab5",
+   "meta": {
+    "chain": "Haust Network",
+    "addr": "0x813b8f9467b977c41a037e6653fd8fa7f5de0ab5"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:haustnetwork:0xfa15938624de8a6aed84b547c89c6abdd7d6ad73",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniversalRunnerFactory op Haust Network",
+   "url": "https://haustscan.com/address/0xfa15938624de8a6aed84b547c89c6abdd7d6ad73",
+   "meta": {
+    "chain": "Haust Network",
+    "addr": "0xfa15938624de8a6aed84b547c89c6abdd7d6ad73"
+   },
+   "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:haustnetwork:0xfe15a7d4e339b94394f6395ca59473e28d097f40",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "EywaOracle op Haust Network",
+   "url": "https://haustscan.com/address/0xfe15a7d4e339b94394f6395ca59473e28d097f40",
+   "meta": {
+    "chain": "Haust Network",
+    "addr": "0xfe15a7d4e339b94394f6395ca59473e28d097f40"
+   },
+   "date": "2026-12-10"
+  },
+  {
    "key": "chaincontract:qms:0x056f558ae03765845bda838d6381ca1873b63744",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12222,6 +12294,12 @@
    "chaincontract:gridmind:0xa269c6831636af8c492e0862684eb518737c44a5",
    "chaincontract:gridmind:0xa366f427d5bfe748975cd73c45706baa81c03ef8",
    "chaincontract:gridmind:0xbf1de0140e364146e171153995ed688dad3bb100",
+   "chaincontract:haustnetwork:0x2e17e715618d2d744306c62b52b5dc92479f1f26",
+   "chaincontract:haustnetwork:0x3a615c336bb72ec34d019a4af3973e13ffb2b21c",
+   "chaincontract:haustnetwork:0x7d76aea7b1d086733cc36d5a1015dcb3878ba20c",
+   "chaincontract:haustnetwork:0x813b8f9467b977c41a037e6653fd8fa7f5de0ab5",
+   "chaincontract:haustnetwork:0xfa15938624de8a6aed84b547c89c6abdd7d6ad73",
+   "chaincontract:haustnetwork:0xfe15a7d4e339b94394f6395ca59473e28d097f40",
    "chaincontract:incentiv:0x7060c22f52ac8d8e93d484cc7e93c4dbc9c02182",
    "chaincontract:kuspinchain:0x2f9298ce20e04c0aadcc57e40d4dfd4a2c64224b",
    "chaincontract:kuspinchain:0x8727bb27d054724fd465a2c0a905232115819488",
