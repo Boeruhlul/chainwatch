@@ -12214,6 +12214,30 @@
    "date": "2026-12-10"
   },
   {
+   "key": "pr:ethereum/eips#12899",
+   "title": "Update EIP-8173: symbolic execution and balanced control flow",
+   "url": "https://github.com/ethereum/EIPs/pull/12899",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/eips#12900",
+   "title": "Update EIP-7954: note transaction pool size limit",
+   "url": "https://github.com/ethereum/EIPs/pull/12900",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
    "key": "pr:ethereum/ercs#2362",
    "title": "Add ERC-8291: Post-Quantum Privacy Pool",
    "url": "https://github.com/ethereum/ERCs/pull/2362",
@@ -14196,6 +14220,8 @@
    "pr:ethereum/eips#12896",
    "pr:ethereum/eips#12897",
    "pr:ethereum/eips#12898",
+   "pr:ethereum/eips#12899",
+   "pr:ethereum/eips#12900",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
