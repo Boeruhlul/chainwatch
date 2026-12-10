@@ -11672,6 +11672,20 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:community.starknet.io:116547",
+   "title": "Signature bytes and block size before proofs cover them",
+   "url": "https://community.starknet.io/t/signature-bytes-and-block-size-before-proofs-cover-them/116547",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3473",
    "title": "Hybrid Post Quantum Onion Routing for Lightning Network",
    "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-onion-routing-for-lightning-network/3473",
@@ -11709,6 +11723,34 @@
     "created": "2026-12-10",
     "posts": 1,
     "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3483",
+   "title": "Esse_d-nft-contract:main!",
+   "url": "https://delvingbitcoin.org/t/esse-d-nft-contract-main/3483",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 2,
+    "views": 22
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30716",
+   "title": "The Third Generation: An Open Letter to Builders, Skeptics, and Banks",
+   "url": "https://ethereum-magicians.org/t/the-third-generation-an-open-letter-to-builders-skeptics-and-banks/30716",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 2
    },
    "cat": "techniek",
    "src": "forums",
@@ -11863,6 +11905,30 @@
    "url": "https://github.com/ethereum/ERCs/pull/2362",
    "meta": {
     "repo": "ethereum/ERCs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/ercs#2363",
+   "title": "Update ERC-8460: optional recovery extension, line authority, reference code in assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2363",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#765",
+   "title": "QUALT — Post-Quantum Vault",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/765",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
     "created": "2026-12-10"
    },
    "cat": "techniek",
@@ -12910,6 +12976,7 @@
    "forum:community.starknet.io:116531",
    "forum:community.starknet.io:116542",
    "forum:community.starknet.io:116545",
+   "forum:community.starknet.io:116547",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
@@ -12975,6 +13042,7 @@
    "forum:delvingbitcoin.org:3473",
    "forum:delvingbitcoin.org:3478",
    "forum:delvingbitcoin.org:3480",
+   "forum:delvingbitcoin.org:3483",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13121,6 +13189,7 @@
    "forum:ethereum-magicians.org:30693",
    "forum:ethereum-magicians.org:30705",
    "forum:ethereum-magicians.org:30711",
+   "forum:ethereum-magicians.org:30716",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -14029,6 +14098,7 @@
    "pr:ethereum/ercs#2360",
    "pr:ethereum/ercs#2361",
    "pr:ethereum/ercs#2362",
+   "pr:ethereum/ercs#2363",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -14053,7 +14123,8 @@
    "pr:solana-foundation/solana-improvement-documents#759",
    "pr:solana-foundation/solana-improvement-documents#760",
    "pr:solana-foundation/solana-improvement-documents#761",
-   "pr:solana-foundation/solana-improvement-documents#764"
+   "pr:solana-foundation/solana-improvement-documents#764",
+   "pr:solana-foundation/solana-improvement-documents#765"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",

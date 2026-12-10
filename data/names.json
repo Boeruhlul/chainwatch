@@ -1996,6 +1996,7 @@
   "gensyn:main",
   "gensyn:pre",
   "gensyn:test",
+  "geode:pre",
   "geogenesis:main",
   "gesotenverse:test",
   "gesoverse:main",

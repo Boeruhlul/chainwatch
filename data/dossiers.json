@@ -11519,6 +11519,51 @@
    ],
    "liveRpc": "https://rpc.testnet.gensyn.ai"
   },
+  "geode": {
+   "id": "geode",
+   "name": "Geode",
+   "aliases": [
+    "Geode"
+   ],
+   "keys": [
+    "d:geodechain.com",
+    "id:1734700900",
+    "n:geode"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 1734700900",
+     "url": "https://github.com/ethereum-lists/chains/pull/9232",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "1734700900"
+   ],
+   "website": "https://geodechain.com",
+   "architecture": "EVM",
+   "github": "https://github.com/geodechain",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "giwasepolia": {
    "id": "giwasepolia",
    "name": "GIWA Sepolia",
