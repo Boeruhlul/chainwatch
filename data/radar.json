@@ -11781,6 +11781,20 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:delvingbitcoin.org:3489",
+   "title": "Covenants can smooth a PQ migration, but cannot make it cheap",
+   "url": "https://delvingbitcoin.org/t/covenants-can-smooth-a-pq-migration-but-cannot-make-it-cheap/3489",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30716",
    "title": "The Third Generation: An Open Letter to Builders, Skeptics, and Banks",
    "url": "https://ethereum-magicians.org/t/the-third-generation-an-open-letter-to-builders-skeptics-and-banks/30716",
@@ -11824,6 +11838,20 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:ethresear.ch:26391",
+   "title": "Distributed validator middlewares and post-quantum signatures",
+   "url": "https://ethresear.ch/t/distributed-validator-middlewares-and-post-quantum-signatures/26391",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 36
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:forum.cosmos.network:17712",
    "title": "Yokefellow — Recruiting Founding Mainnet Validators | December 2026",
    "url": "https://forum.cosmos.network/t/yokefellow-recruiting-founding-mainnet-validators-december-2026/17712",
@@ -11832,6 +11860,34 @@
     "created": "2026-12-10",
     "posts": 1,
     "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17715",
+   "title": "Hub Weekly Update #27: December 10, 2026",
+   "url": "https://forum.cosmos.network/t/hub-weekly-update-27-december-10-2026/17715",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:gov.optimism.io:11029",
+   "title": "Return of OP Following the 29 October 2026 Binance Security Incident",
+   "url": "https://gov.optimism.io/t/return-of-op-following-the-29-october-2026-binance-security-incident/11029",
+   "meta": {
+    "forum": "gov.optimism.io",
+    "created": "2026-12-10",
+    "posts": 2,
+    "views": 21
    },
    "cat": "techniek",
    "src": "forums",
@@ -13134,6 +13190,7 @@
    "forum:delvingbitcoin.org:3480",
    "forum:delvingbitcoin.org:3483",
    "forum:delvingbitcoin.org:3485",
+   "forum:delvingbitcoin.org:3489",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13351,6 +13408,7 @@
    "forum:ethresear.ch:26386",
    "forum:ethresear.ch:26388",
    "forum:ethresear.ch:26389",
+   "forum:ethresear.ch:26391",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13432,6 +13490,7 @@
    "forum:forum.cosmos.network:17708",
    "forum:forum.cosmos.network:17709",
    "forum:forum.cosmos.network:17712",
+   "forum:forum.cosmos.network:17715",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -13512,7 +13571,8 @@
    "forum:gov.optimism.io:10995",
    "forum:gov.optimism.io:11012",
    "forum:gov.optimism.io:11014",
-   "forum:gov.optimism.io:11023"
+   "forum:gov.optimism.io:11023",
+   "forum:gov.optimism.io:11029"
   ],
   "immunefi": [
    "immunefi:aleo",
