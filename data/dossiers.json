@@ -13698,6 +13698,44 @@
     "register"
    ]
   },
+  "kaptraxyzkaptra": {
+   "id": "kaptraxyzkaptra",
+   "name": "kaptra-xyz/kaptra",
+   "aliases": [
+    "kaptra-xyz/kaptra"
+   ],
+   "keys": [
+    "gh:kaptra-xyz"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastActivity": "2026-12-10",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-10"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-10",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/kaptra-xyz/kaptra",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "Cosmos chain.json",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "kaspa": {
    "id": "kaspa",
    "name": "Kaspa",
