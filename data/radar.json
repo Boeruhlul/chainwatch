@@ -11061,6 +11061,18 @@
    "date": "2026-12-09"
   },
   {
+   "key": "chaincontract:qms:0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71"
+   },
+   "date": "2026-12-10"
+  },
+  {
    "key": "pr:ethereum/eips#12886",
    "title": "Update EIP-7870: Specify required CPU instruction sets",
    "url": "https://github.com/ethereum/EIPs/pull/12886",
@@ -11989,6 +12001,7 @@
    "chaincontract:qms:0xce8c258fdc41b794aaa7927caba2b1ec39f339ad",
    "chaincontract:qms:0xcf29b64c57d18bb063b807e2143706a4f447f0a2",
    "chaincontract:qms:0xcf334c593e23d1bb0accaccb89a7bc122880f331",
+   "chaincontract:qms:0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71",
    "chaincontract:qms:0xdf7ed9c0a8eef6eadf1fbb90ba118130db5bf9ff",
    "chaincontract:qms:0xe22c54dfed544a0c5731ed67b8f80dac5e989e90",
    "chaincontract:qms:0xe5ff488733d316636e488a606e12aa07987c2bdd",
