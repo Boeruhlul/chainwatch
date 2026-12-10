@@ -34926,10 +34926,14 @@
    ],
    "firstSeen": "2026-12-10",
    "lastActivity": "2026-12-10",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-10"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-10"
     }
    ],
@@ -34942,6 +34946,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 1408",
      "url": "https://github.com/ethereum-lists/chains/pull/9233",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-10",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 1408",
+     "url": "https://github.com/ethereum-lists/chains/pull/9233",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -34955,13 +34968,14 @@
     "https://vflow-rpc.n.dwellir.com"
    ],
    "explorer": "https://vflow.subscan.io",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 1408)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://vflow-rpc.zkverify.io"
   },
   "vibevibe": {
    "id": "vibevibe",
