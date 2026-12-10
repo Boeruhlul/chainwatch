@@ -11059,6 +11059,54 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-09"
+  },
+  {
+   "key": "pr:ethereum/eips#12886",
+   "title": "Update EIP-7870: Specify required CPU instruction sets",
+   "url": "https://github.com/ethereum/EIPs/pull/12886",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/eips#12887",
+   "title": "Update EIP-8130: add Amie Corso, Conner Swenberg, and Danyal Prout as authors",
+   "url": "https://github.com/ethereum/EIPs/pull/12887",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/eips#12888",
+   "title": "Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order",
+   "url": "https://github.com/ethereum/EIPs/pull/12888",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/eips#12889",
+   "title": "Update EIP-8526: Add test vectors that pad, Union selector in proofs",
+   "url": "https://github.com/ethereum/EIPs/pull/12889",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-09"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
   }
  ],
  "seen": {
@@ -12910,6 +12958,10 @@
    "pr:ethereum/eips#12883",
    "pr:ethereum/eips#12884",
    "pr:ethereum/eips#12885",
+   "pr:ethereum/eips#12886",
+   "pr:ethereum/eips#12887",
+   "pr:ethereum/eips#12888",
+   "pr:ethereum/eips#12889",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
