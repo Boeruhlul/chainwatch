@@ -8313,10 +8313,14 @@
    ],
    "firstSeen": "2026-12-10",
    "lastActivity": "2026-12-10",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-10"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-10"
     }
    ],
@@ -8329,6 +8333,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 888999",
      "url": "https://github.com/ethereum-lists/chains/pull/9229",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-10",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 888999",
+     "url": "https://github.com/ethereum-lists/chains/pull/9229",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -8340,13 +8353,14 @@
     "https://rpc.droox.app"
    ],
    "explorer": "https://scan.droox.app",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 888999)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.droox.app"
   },
   "eas": {
    "id": "eas",
