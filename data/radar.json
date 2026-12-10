@@ -11229,6 +11229,18 @@
    "date": "2026-12-10"
   },
   {
+   "key": "chaincontract:giwasepolia:0xb32a1bffd97d053216f44117db0318a5ced200d0",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AmmoraFirstTradeZap op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xb32a1bffd97d053216f44117db0318a5ced200d0",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xb32a1bffd97d053216f44117db0318a5ced200d0"
+   },
+   "date": "2026-12-10"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xc19b91b5d22459c580885d5b45303fba49062d64",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11979,6 +11991,7 @@
    "chaincontract:giwasepolia:0xb122a3e00ba230968e927b44df0f717c2228aa8b",
    "chaincontract:giwasepolia:0xb2a90f2590fa91966078e13ec7dad2c242a33dab",
    "chaincontract:giwasepolia:0xb2d02e7690a8df95ccc0253ed1ed1c60e74289fb",
+   "chaincontract:giwasepolia:0xb32a1bffd97d053216f44117db0318a5ced200d0",
    "chaincontract:giwasepolia:0xb330e15d333c6dfa49239670f4bce802a606454e",
    "chaincontract:giwasepolia:0xb3458e4fb2cb954c6cd5a867cef9910f3b8d0c21",
    "chaincontract:giwasepolia:0xb36ee0aceae9685c3fce5e6cb9e05d385f7bd5fb",
