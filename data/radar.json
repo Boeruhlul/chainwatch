@@ -11843,6 +11843,34 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:delvingbitcoin.org:3493",
+   "title": "Shorter combined secp256k1+p-521 signatures",
+   "url": "https://delvingbitcoin.org/t/shorter-combined-secp256k1-p-521-signatures/3493",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 3,
+    "views": 84
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3495",
+   "title": "A two phases approach to the potential cryptography upgrade",
+   "url": "https://delvingbitcoin.org/t/a-two-phases-approach-to-the-potential-cryptography-upgrade/3495",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 35
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30716",
    "title": "The Third Generation: An Open Letter to Builders, Skeptics, and Banks",
    "url": "https://ethereum-magicians.org/t/the-third-generation-an-open-letter-to-builders-skeptics-and-banks/30716",
@@ -11865,6 +11893,34 @@
     "created": "2026-12-10",
     "posts": 2,
     "views": 69
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30722",
+   "title": "Dormant SLH-DSA reserve, MIGRA, live 3-Sepolia candidate, and ERC-4337/ERC-7562 limits in glaux v0.4.0",
+   "url": "https://ethereum-magicians.org/t/dormant-slh-dsa-reserve-migra-live-3-sepolia-candidate-and-erc-4337-erc-7562-limits-in-glaux-v0-4-0/30722",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30723",
+   "title": "PQAI Community Call: App and Wallet Impact, December 15, 2026",
+   "url": "https://ethereum-magicians.org/t/pqai-community-call-app-and-wallet-impact-december-15-2026/30723",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 2
    },
    "cat": "techniek",
    "src": "forums",
@@ -11900,6 +11956,20 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:ethresear.ch:26395",
+   "title": "G3B: The Geth GigaGas Builder",
+   "url": "https://ethresear.ch/t/g3b-the-geth-gigagas-builder/26395",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 31
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:forum.cosmos.network:17712",
    "title": "Yokefellow — Recruiting Founding Mainnet Validators | December 2026",
    "url": "https://forum.cosmos.network/t/yokefellow-recruiting-founding-mainnet-validators-december-2026/17712",
@@ -11928,6 +11998,20 @@
    "date": "2026-12-10"
   },
   {
+   "key": "forum:forum.cosmos.network:17716",
+   "title": "[DISCUSSION] Criteria for adding deployers to the Cosmos Hub CosmWasm allowlist",
+   "url": "https://forum.cosmos.network/t/discussion-criteria-for-adding-deployers-to-the-cosmos-hub-cosmwasm-allowlist/17716",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-10",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
    "key": "forum:gov.optimism.io:11029",
    "title": "Return of OP Following the 29 October 2026 Binance Security Incident",
    "url": "https://gov.optimism.io/t/return-of-op-following-the-29-october-2026-binance-security-incident/11029",
@@ -11939,6 +12023,18 @@
    },
    "cat": "techniek",
    "src": "forums",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:bitcoin/bips#2407",
+   "title": "BIP SHRINCS: a hash-based semi-stateful signature scheme",
+   "url": "https://github.com/bitcoin/bips/pull/2407",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
    "date": "2026-12-10"
   },
   {
@@ -12071,6 +12167,30 @@
    "key": "pr:ethereum/eips#12896",
    "title": "Update EIP-8483: increase validator pq_data to 72 bytes",
    "url": "https://github.com/ethereum/EIPs/pull/12896",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/eips#12897",
+   "title": "Update EIP-8182: rewrite for frame transactions and leanPCS",
+   "url": "https://github.com/ethereum/EIPs/pull/12897",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "pr:ethereum/eips#12898",
+   "title": "Update EIP-8141: apply EIP-6780 per frame",
+   "url": "https://github.com/ethereum/EIPs/pull/12898",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-10"
@@ -13243,6 +13363,8 @@
    "forum:delvingbitcoin.org:3483",
    "forum:delvingbitcoin.org:3485",
    "forum:delvingbitcoin.org:3489",
+   "forum:delvingbitcoin.org:3493",
+   "forum:delvingbitcoin.org:3495",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13391,6 +13513,8 @@
    "forum:ethereum-magicians.org:30711",
    "forum:ethereum-magicians.org:30716",
    "forum:ethereum-magicians.org:30718",
+   "forum:ethereum-magicians.org:30722",
+   "forum:ethereum-magicians.org:30723",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13461,6 +13585,7 @@
    "forum:ethresear.ch:26388",
    "forum:ethresear.ch:26389",
    "forum:ethresear.ch:26391",
+   "forum:ethresear.ch:26395",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13543,6 +13668,7 @@
    "forum:forum.cosmos.network:17709",
    "forum:forum.cosmos.network:17712",
    "forum:forum.cosmos.network:17715",
+   "forum:forum.cosmos.network:17716",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -13747,6 +13873,7 @@
    "pr:bitcoin/bips#2404",
    "pr:bitcoin/bips#2405",
    "pr:bitcoin/bips#2406",
+   "pr:bitcoin/bips#2407",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -14052,6 +14179,8 @@
    "pr:ethereum/eips#12894",
    "pr:ethereum/eips#12895",
    "pr:ethereum/eips#12896",
+   "pr:ethereum/eips#12897",
+   "pr:ethereum/eips#12898",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
