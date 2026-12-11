@@ -12055,6 +12055,18 @@
    "date": "2026-12-11"
   },
   {
+   "key": "chaincontract:qms:0x8f0fd803a29d86a404783d5ea6cf51bddbab9ec3",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "PrivacyPoolSimple op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x8f0fd803a29d86a404783d5ea6cf51bddbab9ec3",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x8f0fd803a29d86a404783d5ea6cf51bddbab9ec3"
+   },
+   "date": "2026-12-11"
+  },
+  {
    "key": "chaincontract:qom:0x9df20b8923848ec5cb25f1f94dbb9871bd528454",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -13499,6 +13511,7 @@
    "chaincontract:qms:0x7f627910ecd3e89aab79519c90cb6caa96e327c1",
    "chaincontract:qms:0x832ce0be4079ec09fba228bd08295392ccd3bf35",
    "chaincontract:qms:0x8ca708730ea4bbe57c706cd8edf65ac91f5757f2",
+   "chaincontract:qms:0x8f0fd803a29d86a404783d5ea6cf51bddbab9ec3",
    "chaincontract:qms:0x9336195c9f85275626278db30f508e676669b57b",
    "chaincontract:qms:0x937d03fa1415ac70e5e7f6493d3fa26e03b0e48d",
    "chaincontract:qms:0x93adf0ab244610878f4652fc545dba88d01da23d",
