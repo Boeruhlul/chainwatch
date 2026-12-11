@@ -11704,6 +11704,30 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-10"
+  },
+  {
+   "key": "chaincontract:qom:0x9df20b8923848ec5cb25f1f94dbb9871bd528454",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QomxNativeRouter op QOM",
+   "url": "https://scan.qomx.io/address/0x9df20b8923848ec5cb25f1f94dbb9871bd528454",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0x9df20b8923848ec5cb25f1f94dbb9871bd528454"
+   },
+   "date": "2026-12-11"
+  },
+  {
+   "key": "chaincontract:qom:0xdec2700ffb5eacbd6612ed058d22f388fd571012",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QomxFeeVault op QOM",
+   "url": "https://scan.qomx.io/address/0xdec2700ffb5eacbd6612ed058d22f388fd571012",
+   "meta": {
+    "chain": "QOM",
+    "addr": "0xdec2700ffb5eacbd6612ed058d22f388fd571012"
+   },
+   "date": "2026-12-11"
   }
  ],
  "seen": {
@@ -12657,6 +12681,7 @@
    "chaincontract:qom:0x6d114d36f04941dcf5dd26445ab975bf7a4f1a34",
    "chaincontract:qom:0x6f7df014286dbaa3707d1f086b1ab3a0bf068d67",
    "chaincontract:qom:0x9c8e43a5dd52dc62c057de89c6f66a781e31a556",
+   "chaincontract:qom:0x9df20b8923848ec5cb25f1f94dbb9871bd528454",
    "chaincontract:qom:0xa1930c17af1ce5f4438278eb72549a5b0fdc7af2",
    "chaincontract:qom:0xa3c0d343bf08b0528f863fc71f2cdbda499041e5",
    "chaincontract:qom:0xae0900e4f943632e61126f56baa4c34cd1b199ab",
@@ -12666,6 +12691,7 @@
    "chaincontract:qom:0xc990d86012dc21e4a5438a12881f97a2966732d8",
    "chaincontract:qom:0xcb905f0ee3c588a20f9c37006ab406bed564ce2a",
    "chaincontract:qom:0xd0199c4ea87e4cfcc221f2efbc9f161a1331b1f4",
+   "chaincontract:qom:0xdec2700ffb5eacbd6612ed058d22f388fd571012",
    "chaincontract:qom:0xeb50ef7d5f15c4e2601893f3a6390e08166bb90f",
    "chaincontract:rabbitchain:0x3455ff1c81b8fc1d8229019766495cd2a9a6c577",
    "chaincontract:rabbitchain:0x3724097d57e00d8b7bb38ee49404f03968465569",
