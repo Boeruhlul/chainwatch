@@ -11742,6 +11742,20 @@
    "date": "2026-12-11"
   },
   {
+   "key": "forum:delvingbitcoin.org:3527",
+   "title": "Some thoughts on Tripwire",
+   "url": "https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-11",
+    "posts": 1,
+    "views": 15
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-11"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30728",
    "title": "PQ Deposit",
    "url": "https://ethereum-magicians.org/t/pq-deposit/30728",
@@ -12950,6 +12964,7 @@
    "forum:delvingbitcoin.org:3495",
    "forum:delvingbitcoin.org:3508",
    "forum:delvingbitcoin.org:3514",
+   "forum:delvingbitcoin.org:3527",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
