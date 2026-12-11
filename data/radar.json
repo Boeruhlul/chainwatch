@@ -12178,6 +12178,20 @@
    "date": "2026-12-11"
   },
   {
+   "key": "forum:delvingbitcoin.org:3567",
+   "title": "Hashcover and beyond: a three-tier path with SHRINCS, bigger curves, and tripwires",
+   "url": "https://delvingbitcoin.org/t/hashcover-and-beyond-a-three-tier-path-with-shrincs-bigger-curves-and-tripwires/3567",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-11",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-11"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30728",
    "title": "PQ Deposit",
    "url": "https://ethereum-magicians.org/t/pq-deposit/30728",
@@ -12229,6 +12243,20 @@
     "created": "2026-12-11",
     "posts": 1,
     "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "forum:forum.solana.com:5500",
+   "title": "QuHash: An efficient hash-based commitment for account states",
+   "url": "https://forum.solana.com/t/quhash-an-efficient-hash-based-commitment-for-account-states/5500",
+   "meta": {
+    "forum": "forum.solana.com",
+    "created": "2026-12-11",
+    "posts": 1,
+    "views": 18
    },
    "cat": "techniek",
    "src": "forums",
@@ -13805,6 +13833,7 @@
    "forum:delvingbitcoin.org:3552",
    "forum:delvingbitcoin.org:3557",
    "forum:delvingbitcoin.org:3559",
+   "forum:delvingbitcoin.org:3567",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -14155,6 +14184,7 @@
    "forum:forum.solana.com:5477",
    "forum:forum.solana.com:5483",
    "forum:forum.solana.com:5495",
+   "forum:forum.solana.com:5500",
    "forum:forum.zknation.io:1224",
    "forum:forum.zknation.io:1225",
    "forum:forum.zknation.io:1231",
