@@ -36850,6 +36850,44 @@
     "register"
    ]
   },
+  "yodalucu01aeterna": {
+   "id": "yodalucu01aeterna",
+   "name": "yodalucu01/aeterna",
+   "aliases": [
+    "yodalucu01/aeterna"
+   ],
+   "keys": [
+    "gh:yodalucu01"
+   ],
+   "firstSeen": "2026-12-11",
+   "lastActivity": "2026-12-11",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-11"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-11",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/yodalucu01/aeterna",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "zakurap2pv2zcash": {
    "id": "zakurap2pv2zcash",
    "name": "Zakura P2Pv2 (Zcash)",
@@ -38615,6 +38653,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-10"
+  "lastSent": "2026-12-11"
  }
 }
