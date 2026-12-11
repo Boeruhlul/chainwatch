@@ -12171,6 +12171,30 @@
    "dossier": null
   },
   {
+   "key": "pr:bitcoin/bips#2411",
+   "title": "Add BIP: Anti-Exfil Signing for BIP340 and ECDSA",
+   "url": "https://github.com/bitcoin/bips/pull/2411",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:bitcoin/bips#2412",
+   "title": "Add BIP: PSBT Fields for Anti-Exfil Signing",
+   "url": "https://github.com/bitcoin/bips/pull/2412",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
    "key": "pr:ethereum/eips#12901",
    "title": "Update EIP-7979: translators take jumps into a CALLDEST",
    "url": "https://github.com/ethereum/EIPs/pull/12901",
@@ -12295,6 +12319,42 @@
    "date": "2026-12-11"
   },
   {
+   "key": "pr:ethereum/eips#12911",
+   "title": "Update EIP-8483: add consolidation target and sweep threshold fields",
+   "url": "https://github.com/ethereum/EIPs/pull/12911",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:ethereum/eips#12912",
+   "title": "Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs",
+   "url": "https://github.com/ethereum/EIPs/pull/12912",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:ethereum/eips#12913",
+   "title": "Update EIP-8394: allow any leaf index for proof of possession",
+   "url": "https://github.com/ethereum/EIPs/pull/12913",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
    "key": "pr:ethereum/ercs#2365",
    "title": "Update ERC-8473: ERC-3643 in the Motivation, frozen amounts above the balance",
    "url": "https://github.com/ethereum/ERCs/pull/2365",
@@ -12336,6 +12396,18 @@
    "key": "pr:ethereum/ercs#2368",
    "title": "Update ERC-8373: relation to EIP-8483 and EIP-8394",
    "url": "https://github.com/ethereum/ERCs/pull/2368",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:ethereum/ercs#2369",
+   "title": "Update ERC-8499: A restored stateful instance may sign a recorded digest again",
+   "url": "https://github.com/ethereum/ERCs/pull/2369",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-11"
@@ -14006,6 +14078,8 @@
    "pr:bitcoin/bips#2408",
    "pr:bitcoin/bips#2409",
    "pr:bitcoin/bips#2410",
+   "pr:bitcoin/bips#2411",
+   "pr:bitcoin/bips#2412",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -14325,6 +14399,9 @@
    "pr:ethereum/eips#12908",
    "pr:ethereum/eips#12909",
    "pr:ethereum/eips#12910",
+   "pr:ethereum/eips#12911",
+   "pr:ethereum/eips#12912",
+   "pr:ethereum/eips#12913",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14583,6 +14660,7 @@
    "pr:ethereum/ercs#2366",
    "pr:ethereum/ercs#2367",
    "pr:ethereum/ercs#2368",
+   "pr:ethereum/ercs#2369",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
