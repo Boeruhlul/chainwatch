@@ -12138,6 +12138,34 @@
    "date": "2026-12-11"
   },
   {
+   "key": "forum:delvingbitcoin.org:3557",
+   "title": "Draft BIP: SegWit v3 512-bit Curve Upgrade — \"The Big Beautiful Curve\" (Finney-512)",
+   "url": "https://delvingbitcoin.org/t/draft-bip-segwit-v3-512-bit-curve-upgrade-the-big-beautiful-curve-finney-512/3557",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-11",
+    "posts": 2,
+    "views": 39
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3559",
+   "title": "Hashcover: safeguard ECC break with mimimal change",
+   "url": "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-11",
+    "posts": 2,
+    "views": 84
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-11"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30728",
    "title": "PQ Deposit",
    "url": "https://ethereum-magicians.org/t/pq-deposit/30728",
@@ -13702,6 +13730,8 @@
    "forum:delvingbitcoin.org:3527",
    "forum:delvingbitcoin.org:3544",
    "forum:delvingbitcoin.org:3552",
+   "forum:delvingbitcoin.org:3557",
+   "forum:delvingbitcoin.org:3559",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
