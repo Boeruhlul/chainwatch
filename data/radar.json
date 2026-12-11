@@ -11938,6 +11938,30 @@
    "date": "2026-12-11"
   },
   {
+   "key": "pr:bitcoin/bips#2409",
+   "title": "BIP PQDESC: Post Quantum Key Derivation, Descriptors and PSBT Fields",
+   "url": "https://github.com/bitcoin/bips/pull/2409",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:bitcoin/bips#2410",
+   "title": "Add BIP: Hybrid ML-DSA-44 Bind for Existing Keys",
+   "url": "https://github.com/bitcoin/bips/pull/2410",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
    "key": "pr:ethereum/eips#12901",
    "title": "Update EIP-7979: translators take jumps into a CALLDEST",
    "url": "https://github.com/ethereum/EIPs/pull/12901",
@@ -11992,6 +12016,18 @@
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-10"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:ethereum/ercs#2366",
+   "title": "Update ERC-8319: count pausing and blocklists in the ERC-7943 column",
+   "url": "https://github.com/ethereum/ERCs/pull/2366",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-11"
    },
    "cat": "techniek",
    "src": "proposals",
@@ -13646,6 +13682,8 @@
    "pr:bitcoin/bips#2406",
    "pr:bitcoin/bips#2407",
    "pr:bitcoin/bips#2408",
+   "pr:bitcoin/bips#2409",
+   "pr:bitcoin/bips#2410",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -14214,6 +14252,7 @@
    "pr:ethereum/ercs#2363",
    "pr:ethereum/ercs#2364",
    "pr:ethereum/ercs#2365",
+   "pr:ethereum/ercs#2366",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
