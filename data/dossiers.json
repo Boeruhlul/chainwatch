@@ -3756,6 +3756,43 @@
    "liveRpc": "https://rpc.bilo.network",
    "mainnetSince": "2026-12-08"
   },
+  "biltcoin": {
+   "id": "biltcoin",
+   "name": "BILTCOIN",
+   "aliases": [
+    "BILTCOIN"
+   ],
+   "keys": [
+    "n:biltcoin"
+   ],
+   "firstSeen": "2026-12-11",
+   "lastActivity": "2026-12-11",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-11"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-11",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/ruslanpris74-jpg/BILTCOIN-TESTNET-1.3",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "binance": {
    "id": "binance",
    "name": "Binance",
