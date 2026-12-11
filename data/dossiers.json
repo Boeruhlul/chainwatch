@@ -13894,12 +13894,16 @@
     "n:kaptra"
    ],
    "firstSeen": "2026-12-08",
-   "lastActivity": "2026-12-08",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-11",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-08"
+    },
+    {
+     "stage": "testnet",
+     "date": "2026-12-11"
     }
    ],
    "evidence": [
@@ -13911,6 +13915,16 @@
      "what": "keplr-pr: chain-ID-aanvraag · ID kaptra-testnet-1",
      "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1618",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-11",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "keplr-pr: RPC antwoordt · ID kaptra-testnet-1",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1618",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -13922,13 +13936,14 @@
    "rpc": [
     "https://api.kaptra.xyz"
    ],
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (keplr-pr: RPC antwoordt · ID kaptra-testnet-1)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://api.kaptra.xyz"
   },
   "kaptraxyzkaptra": {
    "id": "kaptraxyzkaptra",
