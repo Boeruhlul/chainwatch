@@ -12007,6 +12007,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:qms:0x5d219ddbc30c2928e4f3d17b1250052798919973",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QShieldFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x5d219ddbc30c2928e4f3d17b1250052798919973",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x5d219ddbc30c2928e4f3d17b1250052798919973"
+   },
+   "date": "2026-12-11"
+  },
+  {
    "key": "chaincontract:qom:0x9df20b8923848ec5cb25f1f94dbb9871bd528454",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -13319,6 +13331,7 @@
    "chaincontract:qms:0x59ca63b6c1e0b42377edb27d93aa9c1a211f1cb1",
    "chaincontract:qms:0x5beed74362601874039ab23e52418ff591077dca",
    "chaincontract:qms:0x5cef4936a15b8831027f447b18daededf8fd5817",
+   "chaincontract:qms:0x5d219ddbc30c2928e4f3d17b1250052798919973",
    "chaincontract:qms:0x60dd805d0af155dd34cbaee4cc9b9019832f83db",
    "chaincontract:qms:0x63bc2009bf6bc07fdc1aeeae04ffbf827104d374",
    "chaincontract:qms:0x63f2f329e7d16c24a1e4c9cab5bb4fcd4a604f3a",
