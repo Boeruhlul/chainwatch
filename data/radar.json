@@ -12195,6 +12195,30 @@
    "dossier": "postquantum"
   },
   {
+   "key": "pr:ethereum/eips#12905",
+   "title": "Update EIP-8141: drop the SETCODEFROM conditionals",
+   "url": "https://github.com/ethereum/EIPs/pull/12905",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:ethereum/eips#12906",
+   "title": "Update EIP-8483: charge a constant registration fee",
+   "url": "https://github.com/ethereum/EIPs/pull/12906",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
    "key": "pr:ethereum/ercs#2365",
    "title": "Update ERC-8473: ERC-3643 in the Motivation, frozen amounts above the balance",
    "url": "https://github.com/ethereum/ERCs/pull/2365",
@@ -12219,6 +12243,18 @@
    "src": "proposals",
    "date": "2026-12-11",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2367",
+   "title": "Update ERC-8448: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2367",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
   }
  ],
  "seen": {
@@ -14193,6 +14229,8 @@
    "pr:ethereum/eips#12902",
    "pr:ethereum/eips#12903",
    "pr:ethereum/eips#12904",
+   "pr:ethereum/eips#12905",
+   "pr:ethereum/eips#12906",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14449,6 +14487,7 @@
    "pr:ethereum/ercs#2364",
    "pr:ethereum/ercs#2365",
    "pr:ethereum/ercs#2366",
+   "pr:ethereum/ercs#2367",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
