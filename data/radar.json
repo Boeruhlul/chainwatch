@@ -12495,6 +12495,30 @@
    "date": "2026-12-11"
   },
   {
+   "key": "pr:ethereum/eips#12914",
+   "title": "Update EIP-7979: refine performance tests",
+   "url": "https://github.com/ethereum/EIPs/pull/12914",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:ethereum/eips#12915",
+   "title": "Update EIP-8148: Move request type to 0x07",
+   "url": "https://github.com/ethereum/EIPs/pull/12915",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
    "key": "pr:ethereum/ercs#2365",
    "title": "Update ERC-8473: ERC-3643 in the Motivation, frozen amounts above the balance",
    "url": "https://github.com/ethereum/ERCs/pull/2365",
@@ -12581,9 +12605,45 @@
    "date": "2026-12-11"
   },
   {
+   "key": "pr:ethereum/ercs#2372",
+   "title": "Update ERC-8436: Move to Last Call",
+   "url": "https://github.com/ethereum/ERCs/pull/2372",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#766",
    "title": "Amend SIMD-0701: remove epoch-keyed fields",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/766",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#767",
+   "title": "amend 558: support multiple leaders",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/767",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-11"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#768",
+   "title": "Amend SIMD-0676 to omit historical vote and root slots",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/768",
    "meta": {
     "repo": "solana-foundation/solana-improvement-documents",
     "created": "2026-12-11"
@@ -14589,6 +14649,8 @@
    "pr:ethereum/eips#12911",
    "pr:ethereum/eips#12912",
    "pr:ethereum/eips#12913",
+   "pr:ethereum/eips#12914",
+   "pr:ethereum/eips#12915",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14850,6 +14912,7 @@
    "pr:ethereum/ercs#2369",
    "pr:ethereum/ercs#2370",
    "pr:ethereum/ercs#2371",
+   "pr:ethereum/ercs#2372",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -14876,7 +14939,9 @@
    "pr:solana-foundation/solana-improvement-documents#761",
    "pr:solana-foundation/solana-improvement-documents#764",
    "pr:solana-foundation/solana-improvement-documents#765",
-   "pr:solana-foundation/solana-improvement-documents#766"
+   "pr:solana-foundation/solana-improvement-documents#766",
+   "pr:solana-foundation/solana-improvement-documents#767",
+   "pr:solana-foundation/solana-improvement-documents#768"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
