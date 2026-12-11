@@ -33122,6 +33122,44 @@
     "github"
    ]
   },
+  "techfundofficeqscnode": {
+   "id": "techfundofficeqscnode",
+   "name": "techfundoffice/qsc-node",
+   "aliases": [
+    "techfundoffice/qsc-node"
+   ],
+   "keys": [
+    "gh:techfundoffice"
+   ],
+   "firstSeen": "2026-12-11",
+   "lastActivity": "2026-12-11",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-11"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-11",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/techfundoffice/qsc-node",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "telcoinnetwork": {
    "id": "telcoinnetwork",
    "name": "Telcoin Network",
