@@ -1273,6 +1273,7 @@
   "ghrepo:catalysdrop/ammora-launchpad",
   "ghrepo:catalystmonish/ps4-pad-tester",
   "ghrepo:catecash/catecash-mainnet-archive",
+  "ghrepo:ccie64337/dci-l2-handoff-vpws-srv6-lab",
   "ghrepo:ccviolett/aevum-policypay",
   "ghrepo:cdonnachie/evrlight-desktop",
   "ghrepo:ce-net/live-database",
@@ -4738,6 +4739,7 @@
   "ghrepo:qiangqiang101/fh2-eventlab",
   "ghrepo:qidianyan/guardedstock-base-agent",
   "ghrepo:qidianyan/mandaterail-usdg-arbitrum",
+  "ghrepo:qincong0-oss/bramble-3d-showcase",
   "ghrepo:qindanan/hespanha-dwell-time-l2-gain",
   "ghrepo:qingshanquant/pmbook",
   "ghrepo:qingzhu093/dsh-greatwall-agent",
@@ -4973,6 +4975,7 @@
   "ghrepo:robercastriz/orbinum-testnet",
   "ghrepo:robert-schmidt/rhnode",
   "ghrepo:robertguss/textkeel",
+  "ghrepo:roberto-piccoli/solana-devnet-sandbox",
   "ghrepo:robin11110000/delay-desk",
   "ghrepo:robinamirbahar/llm-3d-comedy-arena",
   "ghrepo:robinbanter/kippu-zcash",
@@ -6063,6 +6066,7 @@
   "ghrepo:udaykiranbala/apex-horizon-3d",
   "ghrepo:udaysehgal/bands",
   "ghrepo:udeshitanish-cmd/genius-dog-metadata",
+  "ghrepo:udinudin893/longtail-scout",
   "ghrepo:ufuknode/flop-miner-setup",
   "ghrepo:ufuknode/flop-validator-setup",
   "ghrepo:ugorgadze26-a11y/gg-coin",
@@ -6731,5 +6735,6 @@
   "ghrepo:zzzyc001/trace-ir",
   "ghrepo:zzzyyyddd/agentledger-os",
   "ghrepo:zzzyyyddd/ink-position-guardian",
-  "ghrepo:zzzz1202/wuhuili__l2"
+  "ghrepo:zzzz1202/wuhuili__l2",
+  "ghrepo:zzzz1202/xiaohage__l2"
 ]
