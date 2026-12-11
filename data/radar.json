@@ -12117,6 +12117,20 @@
    "date": "2026-12-11"
   },
   {
+   "key": "forum:forum.cosmos.network:17721",
+   "title": "The Cosmos Hub and post-quantum readiness",
+   "url": "https://forum.cosmos.network/t/the-cosmos-hub-and-post-quantum-readiness/17721",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-11",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-11"
+  },
+  {
    "key": "forum:forum.solana.com:5495",
    "title": "Solieum: a Solana-compatible L2 that settles to Solana (public devnet, looking for feedback)",
    "url": "https://forum.solana.com/t/solieum-a-solana-compatible-l2-that-settles-to-solana-public-devnet-looking-for-feedback/5495",
@@ -13881,6 +13895,7 @@
    "forum:forum.cosmos.network:17712",
    "forum:forum.cosmos.network:17715",
    "forum:forum.cosmos.network:17716",
+   "forum:forum.cosmos.network:17721",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
