@@ -10373,6 +10373,44 @@
     "onderzoek"
    ]
   },
+  "etvjayfisc": {
+   "id": "etvjayfisc",
+   "name": "etvjay/Fisc",
+   "aliases": [
+    "etvjay/Fisc"
+   ],
+   "keys": [
+    "gh:etvjay"
+   ],
+   "firstSeen": "2026-12-11",
+   "lastActivity": "2026-12-11",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-11"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-11",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/etvjay/Fisc",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "Cosmos chain.json",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "experimental": {
    "id": "experimental",
    "name": "Experimental",
