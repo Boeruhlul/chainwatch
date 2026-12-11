@@ -11754,6 +11754,42 @@
    "dossier": "postquantum"
   },
   {
+   "key": "chaincontract:alpen:0x0495874058a93501a7d17ebd53995d44fba7914e",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "WhitelistEnterSubGateFactory op Alpen",
+   "url": "https://explorer.mainnet.alpen.org/address/0x0495874058a93501a7d17ebd53995d44fba7914e",
+   "meta": {
+    "chain": "Alpen",
+    "addr": "0x0495874058a93501a7d17ebd53995d44fba7914e"
+   },
+   "date": "2026-12-11"
+  },
+  {
+   "key": "chaincontract:alpen:0xa0bbc1da23c9daa2e3d54218cc2f3592f948bd7b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "MidnightAdapterFactory op Alpen",
+   "url": "https://explorer.mainnet.alpen.org/address/0xa0bbc1da23c9daa2e3d54218cc2f3592f948bd7b",
+   "meta": {
+    "chain": "Alpen",
+    "addr": "0xa0bbc1da23c9daa2e3d54218cc2f3592f948bd7b"
+   },
+   "date": "2026-12-11"
+  },
+  {
+   "key": "chaincontract:alpen:0xa37b1358d0be2678a02d8c6acd4c83e195f277fc",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "IKRCompatibleEnterGateFactory op Alpen",
+   "url": "https://explorer.mainnet.alpen.org/address/0xa37b1358d0be2678a02d8c6acd4c83e195f277fc",
+   "meta": {
+    "chain": "Alpen",
+    "addr": "0xa37b1358d0be2678a02d8c6acd4c83e195f277fc"
+   },
+   "date": "2026-12-11"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x10644924c4d9fb2982bb31c365ff53ab6786ba93",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12523,9 +12559,12 @@
   ],
   "audit-sherlock": [],
   "chain-contracts": [
+   "chaincontract:alpen:0x0495874058a93501a7d17ebd53995d44fba7914e",
    "chaincontract:alpen:0x221f543537df6a889d4a5485bd072c41c803b81a",
    "chaincontract:alpen:0x3a3bc9444e70a7a035103047912318a9acca4f4e",
    "chaincontract:alpen:0x5f75067851e085c04690daa11ffbc4c09c6009fd",
+   "chaincontract:alpen:0xa0bbc1da23c9daa2e3d54218cc2f3592f948bd7b",
+   "chaincontract:alpen:0xa37b1358d0be2678a02d8c6acd4c83e195f277fc",
    "chaincontract:alpen:0xe7b84d8846c96bb83155da5537625c75e42d6e42",
    "chaincontract:alpen:0xe89573812135f6aba945a63b13cd98ce761caefc",
    "chaincontract:blenonetwork:0x03e74f5cf51a8c5ed87d60f2ebb1da96b66ec427",
