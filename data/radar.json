@@ -12062,6 +12062,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3544",
+   "title": "QuHash: An efficient hash-based UTXO commitment",
+   "url": "https://delvingbitcoin.org/t/quhash-an-efficient-hash-based-utxo-commitment/3544",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-11",
+    "posts": 1,
+    "views": 27
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-11"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30728",
    "title": "PQ Deposit",
    "url": "https://ethereum-magicians.org/t/pq-deposit/30728",
@@ -13474,6 +13488,7 @@
    "forum:delvingbitcoin.org:3508",
    "forum:delvingbitcoin.org:3514",
    "forum:delvingbitcoin.org:3527",
+   "forum:delvingbitcoin.org:3544",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
