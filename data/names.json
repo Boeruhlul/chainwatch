@@ -3154,6 +3154,7 @@
   "musternetwork:main",
   "muuchain:main",
   "mvc:main",
+  "mwchaintestnetsetupkit:lead",
   "mxc:main",
   "mxcwannseezkevm:test",
   "mxczkevmmoonchain:main",

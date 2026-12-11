@@ -19135,6 +19135,44 @@
     "github"
    ]
   },
+  "mwchaintestnetsetupkit": {
+   "id": "mwchaintestnetsetupkit",
+   "name": "mwchain/testnet-setup-kit",
+   "aliases": [
+    "mwchain/testnet-setup-kit"
+   ],
+   "keys": [
+    "gh:mwchain"
+   ],
+   "firstSeen": "2026-12-11",
+   "lastActivity": "2026-12-11",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-11"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-11",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/mwchain/testnet-setup-kit",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis, OP rollup-config",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "myrxpqc": {
    "id": "myrxpqc",
    "name": "MyRx PQC",
