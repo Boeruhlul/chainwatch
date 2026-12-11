@@ -12033,6 +12033,20 @@
    "dossier": null
   },
   {
+   "key": "forum:community.starknet.io:116552",
+   "title": "Researching Starknet: how does the governance system work?",
+   "url": "https://community.starknet.io/t/researching-starknet-how-does-the-governance-system-work/116552",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-11",
+    "posts": 1,
+    "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-11"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3527",
    "title": "Some thoughts on Tripwire",
    "url": "https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527",
@@ -13326,6 +13340,7 @@
    "forum:community.starknet.io:116542",
    "forum:community.starknet.io:116545",
    "forum:community.starknet.io:116547",
+   "forum:community.starknet.io:116552",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
