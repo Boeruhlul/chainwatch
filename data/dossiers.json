@@ -4682,6 +4682,15 @@
     },
     {
      "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 202612",
+     "url": "https://chainlist.org/chain/202612",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-12",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -14172,6 +14181,15 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 1262764370",
      "url": "https://github.com/ethereum-lists/chains/pull/9220",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 1262764370",
+     "url": "https://chainlist.org/chain/1262764370",
      "strength": "running"
     },
     {
@@ -35562,6 +35580,15 @@
     },
     {
      "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 3290",
+     "url": "https://chainlist.org/chain/3290",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "testnet",
@@ -35582,7 +35609,7 @@
    "explorer": "https://testnet.virbicoin.com",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-commit: testnet · ID 3290)"
+    "draaiend netwerk aangetoond (chainlist: testnet · ID 3290)"
    ],
    "families": [
     "register"
