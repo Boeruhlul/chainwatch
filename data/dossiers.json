@@ -7516,6 +7516,54 @@
    ],
    "mainnetSince": "2026-11-04"
   },
+  "dendritic": {
+   "id": "dendritic",
+   "name": "Dendritic",
+   "aliases": [
+    "Dendritic"
+   ],
+   "keys": [
+    "d:dendritic.network",
+    "id:20261206",
+    "n:dendritic"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastActivity": "2026-12-12",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-12"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 20261206",
+     "url": "https://github.com/ethereum-lists/chains/pull/9242",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "20261206"
+   ],
+   "website": "https://dendritic.network",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.dendritic.network"
+   ],
+   "explorer": "https://dendritic.network/explorer",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "depprotocol": {
    "id": "depprotocol",
    "name": "DEP Protocol",
