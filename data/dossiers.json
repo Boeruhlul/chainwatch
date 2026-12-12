@@ -4594,8 +4594,8 @@
     "n:bloclabsnetwork"
    ],
    "firstSeen": "2026-11-29",
-   "lastActivity": "2026-12-08",
-   "stage": "draait",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -4608,6 +4608,10 @@
     {
      "stage": "draait",
      "date": "2026-12-08"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -4675,6 +4679,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 202612",
      "url": "https://github.com/ethereum-lists/chains/pull/9224",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 202612",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-202612.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -4696,7 +4709,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.bloclabs.io"
+   "liveRpc": "https://rpc.bloclabs.io",
+   "mainnetSince": "2026-12-12"
   },
   "bluewolfchain": {
    "id": "bluewolfchain",
@@ -11342,6 +11356,15 @@
     },
     {
      "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 51025",
+     "url": "https://chainlist.org/chain/51025",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -14116,8 +14139,8 @@
     "n:kdarnetwork"
    ],
    "firstSeen": "2026-12-08",
-   "lastActivity": "2026-12-08",
-   "stage": "draait",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -14126,6 +14149,10 @@
     {
      "stage": "draait",
      "date": "2026-12-08"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -14146,6 +14173,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 1262764370",
      "url": "https://github.com/ethereum-lists/chains/pull/9220",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 1262764370",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1262764370.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -14164,7 +14200,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.kdartechnologies.io"
+   "liveRpc": "https://rpc.kdartechnologies.io",
+   "mainnetSince": "2026-12-12"
   },
   "kinetiqelysium": {
    "id": "kinetiqelysium",
@@ -15594,6 +15631,25 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 800000",
      "url": "https://github.com/ethereum-lists/chains/pull/9209",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 800000",
+     "url": "https://chainlist.org/chain/800000",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 800008",
+     "url": "https://chainlist.org/chain/800008",
      "strength": "technical"
     },
     {
@@ -24072,8 +24128,8 @@
     "n:oyonetwork"
    ],
    "firstSeen": "2026-12-08",
-   "lastActivity": "2026-12-08",
-   "stage": "draait",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -24082,6 +24138,10 @@
     {
      "stage": "draait",
      "date": "2026-12-08"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -24102,6 +24162,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 5200207",
      "url": "https://github.com/ethereum-lists/chains/pull/9219",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 5200207",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-5200207.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -24120,7 +24189,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.oyonetwork.com"
+   "liveRpc": "https://rpc.oyonetwork.com",
+   "mainnetSince": "2026-12-12"
   },
   "oysbiochain": {
    "id": "oysbiochain",
@@ -27348,6 +27418,15 @@
     },
     {
      "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 1618033",
+     "url": "https://chainlist.org/chain/1618033",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-12",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -28153,6 +28232,15 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 7217",
      "url": "https://github.com/ethereum-lists/chains/pull/9212",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 7217",
+     "url": "https://chainlist.org/chain/7217",
      "strength": "running"
     },
     {
