@@ -11305,8 +11305,8 @@
     "n:frostbit"
    ],
    "firstSeen": "2026-12-06",
-   "lastActivity": "2026-12-06",
-   "stage": "draait",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -11315,6 +11315,10 @@
     {
      "stage": "draait",
      "date": "2026-12-06"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -11335,6 +11339,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 51025",
      "url": "https://github.com/ethereum-lists/chains/pull/9207",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 51025",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-51025.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -11354,7 +11367,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://frostbit.io/rpc"
+   "liveRpc": "https://frostbit.io/rpc",
+   "mainnetSince": "2026-12-12"
   },
   "genlayer": {
    "id": "genlayer",
@@ -19234,11 +19248,12 @@
    "keys": [
     "d:myrxwallet.io",
     "id:1024087",
+    "id:203204205",
     "n:myrxpqc"
    ],
    "firstSeen": "2026-12-07",
-   "lastActivity": "2026-12-07",
-   "stage": "testnet",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -19247,6 +19262,10 @@
     {
      "stage": "testnet",
      "date": "2026-12-07"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -19268,15 +19287,35 @@
      "url": "https://github.com/ethereum-lists/chains/pull/9210",
      "testnetName": true,
      "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 203204205",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-203204205.json",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 1024087",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1024087.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
-    "1024087"
+    "1024087",
+    "203204205"
    ],
    "website": "https://myrxwallet.io",
    "architecture": "EVM",
    "rpc": [
-    "https://pqc-testnet-rpc.myrxwallet.io"
+    "https://pqc-testnet-rpc.myrxwallet.io",
+    "https://pqc-rpc.myrxwallet.io"
    ],
    "confidence": "A",
    "reasons": [
@@ -19285,7 +19324,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://pqc-testnet-rpc.myrxwallet.io"
+   "liveRpc": "https://pqc-testnet-rpc.myrxwallet.io",
+   "mainnetSince": "2026-12-12"
   },
   "naamlozerollup0x04d1337a": {
    "id": "naamlozerollup0x04d1337a",
@@ -26530,8 +26570,8 @@
     "n:progamer"
    ],
    "firstSeen": "2026-12-04",
-   "lastActivity": "2026-12-04",
-   "stage": "draait",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -26540,6 +26580,10 @@
     {
      "stage": "draait",
      "date": "2026-12-04"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -26560,6 +26604,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 777077",
      "url": "https://github.com/ethereum-lists/chains/pull/9204",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 777077",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-777077.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -26578,7 +26631,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.pgrcoin.com"
+   "liveRpc": "https://rpc.pgrcoin.com",
+   "mainnetSince": "2026-12-12"
   },
   "psyrob": {
    "id": "psyrob",
