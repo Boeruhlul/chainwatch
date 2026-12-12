@@ -11912,6 +11912,44 @@
     "addr": "0x753ad529f7bd85c36590231023e4e395626b0878"
    },
    "date": "2026-12-12"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3571",
+   "title": "Tripwire work factor and two-phase opt-in-then-mandatory tripwire",
+   "url": "https://delvingbitcoin.org/t/tripwire-work-factor-and-two-phase-opt-in-then-mandatory-tripwire/3571",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-11",
+    "posts": 1,
+    "views": 22
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "job:greenhouse:stripe:8144172",
+   "title": "Stripe: Specialist Solutions Architect, Crypto & Stablecoin",
+   "url": "https://stripe.com/jobs/search?gh_jid=8144172",
+   "meta": {
+    "company": "Stripe",
+    "location": "US-NY"
+   },
+   "cat": "vacature",
+   "src": "jobs",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "pr:ethereum/eips#12916",
+   "title": "Update EIP-8173: reorganize sections",
+   "url": "https://github.com/ethereum/EIPs/pull/12916",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-11"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-12"
   }
  ],
  "seen": {
@@ -13068,6 +13106,7 @@
    "forum:delvingbitcoin.org:3557",
    "forum:delvingbitcoin.org:3559",
    "forum:delvingbitcoin.org:3567",
+   "forum:delvingbitcoin.org:3571",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13498,6 +13537,7 @@
    "job:greenhouse:stripe:7650177",
    "job:greenhouse:stripe:8067276",
    "job:greenhouse:stripe:8143073",
+   "job:greenhouse:stripe:8144172",
    "job:greenhouse:stripe:8299647",
    "job:greenhouse:stripe:8336819",
    "job:greenhouse:stripe:8352154",
@@ -13915,6 +13955,7 @@
    "pr:ethereum/eips#12913",
    "pr:ethereum/eips#12914",
    "pr:ethereum/eips#12915",
+   "pr:ethereum/eips#12916",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
