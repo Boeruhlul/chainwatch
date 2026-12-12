@@ -35613,7 +35613,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://testnet.virbicoin.com/rpc"
   },
   "vorachain": {
    "id": "vorachain",
