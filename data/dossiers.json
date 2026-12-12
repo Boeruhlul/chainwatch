@@ -36644,6 +36644,54 @@
    ],
    "liveRpc": "https://rpc.xfanss.com"
   },
+  "xitchain": {
+   "id": "xitchain",
+   "name": "Xitchain",
+   "aliases": [
+    "Xitchain"
+   ],
+   "keys": [
+    "d:xitcoin.com",
+    "id:101090",
+    "n:xitchain"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastActivity": "2026-12-12",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-12"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 101090",
+     "url": "https://github.com/ethereum-lists/chains/pull/9238",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "101090"
+   ],
+   "website": "https://xitcoin.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://evm-rpc-testnet.xitchain.com"
+   ],
+   "explorer": "https://evm-explorer-testnet.xitchain.com",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "xode": {
    "id": "xode",
    "name": "Xode",
