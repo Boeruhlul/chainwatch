@@ -12006,6 +12006,34 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:delvingbitcoin.org:3583",
+   "title": "Deriving SHRINCS keys from a BIP39 seed phrase",
+   "url": "https://delvingbitcoin.org/t/deriving-shrincs-keys-from-a-bip39-seed-phrase/3583",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30736",
+   "title": "All Core Devs - Consensus (ACDC) #194, December 24, 2026",
+   "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-24-2026/30736",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "forum:ethresear.ch:26406",
    "title": "Order Matters: Formal Verification of Regulatory Actions on Security Tokens",
    "url": "https://ethresear.ch/t/order-matters-formal-verification-of-regulatory-actions-on-security-tokens/26406",
@@ -13393,6 +13421,7 @@
    "forum:delvingbitcoin.org:3571",
    "forum:delvingbitcoin.org:3574",
    "forum:delvingbitcoin.org:3575",
+   "forum:delvingbitcoin.org:3583",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13544,6 +13573,7 @@
    "forum:ethereum-magicians.org:30722",
    "forum:ethereum-magicians.org:30723",
    "forum:ethereum-magicians.org:30728",
+   "forum:ethereum-magicians.org:30736",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
