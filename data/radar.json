@@ -12074,6 +12074,20 @@
    "date": "2026-12-12"
   },
   {
+   "key": "forum:ethresear.ch:26409",
+   "title": "E-SHRINCS: Ephemeral-Key Post-Quantum Accounts for Ethereum",
+   "url": "https://ethresear.ch/t/e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum/26409",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "job:greenhouse:stripe:8144172",
    "title": "Stripe: Specialist Solutions Architect, Crypto & Stablecoin",
    "url": "https://stripe.com/jobs/search?gh_jid=8144172",
@@ -13676,6 +13690,7 @@
    "forum:ethresear.ch:26397",
    "forum:ethresear.ch:26399",
    "forum:ethresear.ch:26406",
+   "forum:ethresear.ch:26409",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
