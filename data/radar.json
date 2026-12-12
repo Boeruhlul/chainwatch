@@ -11950,6 +11950,160 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0x1d5d7dcab6f1612bd4eba499ef1c73d08b5ff400",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0x1D5D7dCaB6f1612bd4EBA499Ef1C73d08B5fF400",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0x1D5D7dCaB6f1612bd4EBA499Ef1C73d08B5fF400",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0x3c714ea9832c0fb98f1dcb1319d8d32aba111921",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0x3c714ea9832C0fb98F1Dcb1319d8D32ABA111921",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0x3c714ea9832C0fb98F1Dcb1319d8D32ABA111921",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0x75cc92d609b430cb86a6ade08e4404903085b017",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0x75cC92d609B430CB86A6AdE08E4404903085B017",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0x75cC92d609B430CB86A6AdE08E4404903085B017",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0x90793c2ce9694361d62806440fa36ab5f7c34b6e",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0x90793C2CE9694361D62806440FA36Ab5F7c34b6e",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0x90793C2CE9694361D62806440FA36Ab5F7c34b6e",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0x9c2ebef3b85a44d69673c984b3570c9cf2e1ea56",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0x9C2EBEf3b85A44D69673C984B3570c9cF2E1EA56",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0x9C2EBEf3b85A44D69673C984B3570c9cF2E1EA56",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0x9d2b5eeacebbaa73dbfea61adf244c10fe6b2b1c",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0x9d2b5eeAcEBbAa73DBfea61aDF244C10fE6b2b1C",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0x9d2b5eeAcEBbAa73DBfea61aDF244C10fE6b2b1C",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0xcca6dabaf398fb7e26b7a35fee283ceb10ebddbc",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0xCCa6DABAF398fb7E26B7A35FeE283ceB10EBDdbC",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0xCCa6DABAF398fb7E26B7A35FeE283ceB10EBDdbC",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0xcea243b8c68ed411c1903a79ee543408f3f5d15c",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0xCeA243b8c68ED411c1903A79Ee543408F3f5D15c",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0xCeA243b8c68ED411c1903A79Ee543408F3f5D15c",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0xdc927cc77dbaedb5d069a9c5e2f960b749aeebb9",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0xDC927Cc77dbaeDB5D069a9C5E2F960b749AeEbB9",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0xDC927Cc77dbaeDB5D069a9C5E2F960b749AeEbB9",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0xea64eea3635bf703eed95e6a280c8dbe475c832f",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0xEA64EEa3635BF703EeD95E6a280c8DbE475C832F",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0xEA64EEa3635BF703EeD95E6a280c8DbE475C832F",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "vc:optimism.blockscout.com:0xf250a20732c11682e18cb1814e664293156a5f50",
+   "title": "SystemConfig geverifieerd op optimism",
+   "url": "https://optimism.blockscout.com/address/0xf250A20732C11682E18CB1814e664293156A5f50",
+   "meta": {
+    "name": "SystemConfig",
+    "chain": "optimism",
+    "addr": "0xf250A20732C11682E18CB1814e664293156A5f50",
+    "verified": "2026-12-12"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-12"
   }
  ],
  "seen": {
@@ -14300,7 +14454,18 @@
    "vc:eth.blockscout.com:0xe5e4ac08f8d111deaff8117dd459ba60a3a6ec5b",
    "vc:eth.blockscout.com:0xf8370b53df6e16a6c4c4bba86d271355cd1930f3",
    "vc:eth.blockscout.com:0xfb12a09b53dd2f5e214ffc7e90b89e356877fd94",
-   "vc:eth.blockscout.com:0xfd452acf277ba58af290cdc9450929afb3c63cb1"
+   "vc:eth.blockscout.com:0xfd452acf277ba58af290cdc9450929afb3c63cb1",
+   "vc:optimism.blockscout.com:0x1d5d7dcab6f1612bd4eba499ef1c73d08b5ff400",
+   "vc:optimism.blockscout.com:0x3c714ea9832c0fb98f1dcb1319d8d32aba111921",
+   "vc:optimism.blockscout.com:0x75cc92d609b430cb86a6ade08e4404903085b017",
+   "vc:optimism.blockscout.com:0x90793c2ce9694361d62806440fa36ab5f7c34b6e",
+   "vc:optimism.blockscout.com:0x9c2ebef3b85a44d69673c984b3570c9cf2e1ea56",
+   "vc:optimism.blockscout.com:0x9d2b5eeacebbaa73dbfea61adf244c10fe6b2b1c",
+   "vc:optimism.blockscout.com:0xcca6dabaf398fb7e26b7a35fee283ceb10ebddbc",
+   "vc:optimism.blockscout.com:0xcea243b8c68ed411c1903a79ee543408f3f5d15c",
+   "vc:optimism.blockscout.com:0xdc927cc77dbaedb5d069a9c5e2f960b749aeebb9",
+   "vc:optimism.blockscout.com:0xea64eea3635bf703eed95e6a280c8dbe475c832f",
+   "vc:optimism.blockscout.com:0xf250a20732c11682e18cb1814e664293156a5f50"
   ]
  }
 }
