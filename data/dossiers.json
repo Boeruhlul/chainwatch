@@ -15570,15 +15570,20 @@
    "keys": [
     "d:lemniscate.network",
     "id:800000",
+    "id:800008",
     "n:lemniscate"
    ],
    "firstSeen": "2026-12-06",
-   "lastActivity": "2026-12-06",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-06"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -15590,10 +15595,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 800000",
      "url": "https://github.com/ethereum-lists/chains/pull/9209",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 800000",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-800000.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 800008",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-800008.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "800000"
+    "800000",
+    "800008"
    ],
    "website": "https://lemniscate.network",
    "architecture": "EVM",
@@ -15603,7 +15629,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-12"
   },
   "lgelectronicsadchain": {
    "id": "lgelectronicsadchain",
@@ -19286,6 +19313,24 @@
      "what": "ethlists-pr: RPC antwoordt · ID 1024087",
      "url": "https://github.com/ethereum-lists/chains/pull/9210",
      "testnetName": true,
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 203204205",
+     "url": "https://chainlist.org/chain/203204205",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 1024087",
+     "url": "https://chainlist.org/chain/1024087",
      "strength": "running"
     },
     {
@@ -26607,6 +26652,15 @@
     },
     {
      "date": "2026-12-12",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 777077",
+     "url": "https://chainlist.org/chain/777077",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -27270,12 +27324,16 @@
     "n:qedem"
    ],
    "firstSeen": "2026-12-07",
-   "lastActivity": "2026-12-07",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-07"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -27286,6 +27344,16 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 1618033",
      "url": "https://github.com/ethereum-lists/chains/pull/9211",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 1618033",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1618033.json",
+     "noRpc": true,
      "strength": "technical"
     }
    ],
@@ -27300,7 +27368,9 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "github": "https://github.com/bitcoin",
+   "mainnetSince": "2026-12-12"
   },
   "qie": {
    "id": "qie",
@@ -28050,8 +28120,8 @@
     "n:quantumsolutioncoin"
    ],
    "firstSeen": "2026-12-07",
-   "lastActivity": "2026-12-07",
-   "stage": "draait",
+   "lastActivity": "2026-12-12",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -28060,6 +28130,10 @@
     {
      "stage": "draait",
      "date": "2026-12-07"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -28080,6 +28154,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 7217",
      "url": "https://github.com/ethereum-lists/chains/pull/9212",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 7217",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7217.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -28099,7 +28182,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"
+   "liveRpc": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet",
+   "mainnetSince": "2026-12-12"
   },
   "quantumsp8desp8detestnet": {
    "id": "quantumsp8desp8detestnet",
@@ -35366,12 +35450,16 @@
     "n:virbicoin"
    ],
    "firstSeen": "2026-12-08",
-   "lastActivity": "2026-12-08",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-12",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-08"
+    },
+    {
+     "stage": "testnet",
+     "date": "2026-12-12"
     }
    ],
    "evidence": [
@@ -35383,6 +35471,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 3290",
      "url": "https://github.com/ethereum-lists/chains/pull/9222",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-12",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 3290",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-3290.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -35395,9 +35492,9 @@
     "https://testnet.virbicoin.com/rpc"
    ],
    "explorer": "https://testnet.virbicoin.com",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-commit: testnet · ID 3290)"
    ],
    "families": [
     "register"
