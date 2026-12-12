@@ -11952,6 +11952,18 @@
    "date": "2026-12-12"
   },
   {
+   "key": "pr:ethereum/eips#12918",
+   "title": "Update EIP-7979: cost of translation, size of compiled code",
+   "url": "https://github.com/ethereum/EIPs/pull/12918",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-12"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-12"
+  },
+  {
    "key": "vc:optimism.blockscout.com:0x1d5d7dcab6f1612bd4eba499ef1c73d08b5ff400",
    "title": "SystemConfig geverifieerd op optimism",
    "url": "https://optimism.blockscout.com/address/0x1D5D7dCaB6f1612bd4EBA499Ef1C73d08B5fF400",
@@ -14110,6 +14122,7 @@
    "pr:ethereum/eips#12914",
    "pr:ethereum/eips#12915",
    "pr:ethereum/eips#12916",
+   "pr:ethereum/eips#12918",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
