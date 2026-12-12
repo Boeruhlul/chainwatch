@@ -12086,6 +12086,34 @@
    "date": "2026-12-12"
   },
   {
+   "key": "forum:delvingbitcoin.org:3607",
+   "title": "QSAVE No burn, Quantum Migration Proposal, Quantum Secure Asset Verification & Escrow (QSAVE)",
+   "url": "https://delvingbitcoin.org/t/qsave-no-burn-quantum-migration-proposal-quantum-secure-asset-verification-escrow-qsave/3607",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-12",
+    "posts": 2,
+    "views": 28
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3615",
+   "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+   "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30736",
    "title": "All Core Devs - Consensus (ACDC) #194, December 24, 2026",
    "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-24-2026/30736",
@@ -13583,6 +13611,8 @@
    "forum:delvingbitcoin.org:3588",
    "forum:delvingbitcoin.org:3589",
    "forum:delvingbitcoin.org:3600",
+   "forum:delvingbitcoin.org:3607",
+   "forum:delvingbitcoin.org:3615",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
