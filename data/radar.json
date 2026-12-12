@@ -11928,6 +11928,34 @@
    "date": "2026-12-12"
   },
   {
+   "key": "forum:delvingbitcoin.org:3574",
+   "title": "The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
+   "url": "https://delvingbitcoin.org/t/the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity/3574",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 17
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3575",
+   "title": "Hybrid Post Quantum Lightning Channels",
+   "url": "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "job:greenhouse:stripe:8144172",
    "title": "Stripe: Specialist Solutions Architect, Crypto & Stablecoin",
    "url": "https://stripe.com/jobs/search?gh_jid=8144172",
@@ -13273,6 +13301,8 @@
    "forum:delvingbitcoin.org:3559",
    "forum:delvingbitcoin.org:3567",
    "forum:delvingbitcoin.org:3571",
+   "forum:delvingbitcoin.org:3574",
+   "forum:delvingbitcoin.org:3575",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
