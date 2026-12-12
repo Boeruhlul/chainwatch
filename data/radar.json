@@ -11961,6 +11961,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:qms:0x8c2290caf7d833bc507e20a187c2443e07567926",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SponsorVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x8c2290caf7d833bc507e20a187c2443e07567926",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x8c2290caf7d833bc507e20a187c2443e07567926"
+   },
+   "date": "2026-12-12"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3571",
    "title": "Tripwire work factor and two-phase opt-in-then-mandatory tripwire",
    "url": "https://delvingbitcoin.org/t/tripwire-work-factor-and-two-phase-opt-in-then-mandatory-tripwire/3571",
@@ -13182,6 +13194,7 @@
    "chaincontract:qms:0x7c0c64ae0e5a6bf6206d7f71461a8669a7979dad",
    "chaincontract:qms:0x7f627910ecd3e89aab79519c90cb6caa96e327c1",
    "chaincontract:qms:0x832ce0be4079ec09fba228bd08295392ccd3bf35",
+   "chaincontract:qms:0x8c2290caf7d833bc507e20a187c2443e07567926",
    "chaincontract:qms:0x8ca708730ea4bbe57c706cd8edf65ac91f5757f2",
    "chaincontract:qms:0x8f0fd803a29d86a404783d5ea6cf51bddbab9ec3",
    "chaincontract:qms:0x9336195c9f85275626278db30f508e676669b57b",
