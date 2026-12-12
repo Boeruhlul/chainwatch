@@ -12046,6 +12046,20 @@
    "date": "2026-12-12"
   },
   {
+   "key": "forum:delvingbitcoin.org:3589",
+   "title": "Testing hashed heir keys (pkh()) and fresh heir-index rotation in an offline inheritance prototype (regtest)",
+   "url": "https://delvingbitcoin.org/t/testing-hashed-heir-keys-pkh-and-fresh-heir-index-rotation-in-an-offline-inheritance-prototype-regtest/3589",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30736",
    "title": "All Core Devs - Consensus (ACDC) #194, December 24, 2026",
    "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-24-2026/30736",
@@ -12054,6 +12068,20 @@
     "created": "2026-12-12",
     "posts": 1,
     "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30740",
+   "title": "E-SHRINCS: Ephemeral-Key Post-Quantum Accounts for Ethereum",
+   "url": "https://ethereum-magicians.org/t/e-shrincs-ephemeral-key-post-quantum-accounts-for-ethereum/30740",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-12",
+    "posts": 6,
+    "views": 32
    },
    "cat": "techniek",
    "src": "forums",
@@ -13464,6 +13492,7 @@
    "forum:delvingbitcoin.org:3575",
    "forum:delvingbitcoin.org:3583",
    "forum:delvingbitcoin.org:3588",
+   "forum:delvingbitcoin.org:3589",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13616,6 +13645,7 @@
    "forum:ethereum-magicians.org:30723",
    "forum:ethereum-magicians.org:30728",
    "forum:ethereum-magicians.org:30736",
+   "forum:ethereum-magicians.org:30740",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
