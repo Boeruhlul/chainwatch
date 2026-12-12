@@ -12072,6 +12072,20 @@
    "date": "2026-12-12"
   },
   {
+   "key": "forum:delvingbitcoin.org:3600",
+   "title": "Patent disclosure/license policy discussion",
+   "url": "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 29
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30736",
    "title": "All Core Devs - Consensus (ACDC) #194, December 24, 2026",
    "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-24-2026/30736",
@@ -12128,6 +12142,20 @@
    "date": "2026-12-12"
   },
   {
+   "key": "forum:ethresear.ch:26412",
+   "title": "Burn-on-use payments and a verifiable AI judge for rewarding contributions",
+   "url": "https://ethresear.ch/t/burn-on-use-payments-and-a-verifiable-ai-judge-for-rewarding-contributions/26412",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "job:greenhouse:stripe:8144172",
    "title": "Stripe: Specialist Solutions Architect, Crypto & Stablecoin",
    "url": "https://stripe.com/jobs/search?gh_jid=8144172",
@@ -12139,6 +12167,18 @@
    "src": "jobs",
    "date": "2026-12-12",
    "dossier": null
+  },
+  {
+   "key": "pr:bitcoin/bips#2415",
+   "title": "bip360: test the CompactSize boundary for TapLeaf script lengths",
+   "url": "https://github.com/bitcoin/bips/pull/2415",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-12"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-12"
   },
   {
    "key": "pr:ethereum/eips#12916",
@@ -13506,6 +13546,7 @@
    "forum:delvingbitcoin.org:3583",
    "forum:delvingbitcoin.org:3588",
    "forum:delvingbitcoin.org:3589",
+   "forum:delvingbitcoin.org:3600",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13734,6 +13775,7 @@
    "forum:ethresear.ch:26399",
    "forum:ethresear.ch:26406",
    "forum:ethresear.ch:26409",
+   "forum:ethresear.ch:26412",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -14034,6 +14076,7 @@
    "pr:bitcoin/bips#2412",
    "pr:bitcoin/bips#2413",
    "pr:bitcoin/bips#2414",
+   "pr:bitcoin/bips#2415",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
