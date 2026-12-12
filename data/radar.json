@@ -12006,6 +12006,20 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:ethresear.ch:26406",
+   "title": "Order Matters: Formal Verification of Regulatory Actions on Security Tokens",
+   "url": "https://ethresear.ch/t/order-matters-formal-verification-of-regulatory-actions-on-security-tokens/26406",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "job:greenhouse:stripe:8144172",
    "title": "Stripe: Specialist Solutions Architect, Crypto & Stablecoin",
    "url": "https://stripe.com/jobs/search?gh_jid=8144172",
@@ -13591,6 +13605,7 @@
    "forum:ethresear.ch:26395",
    "forum:ethresear.ch:26397",
    "forum:ethresear.ch:26399",
+   "forum:ethresear.ch:26406",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
