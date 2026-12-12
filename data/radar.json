@@ -12181,6 +12181,18 @@
    "date": "2026-12-12"
   },
   {
+   "key": "pr:bitcoin/bips#2416",
+   "title": "Add draft BIP: The Big Beautiful Curve (Finney-512 Schnorr, SegWit v3)",
+   "url": "https://github.com/bitcoin/bips/pull/2416",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-12"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-12"
+  },
+  {
    "key": "pr:ethereum/eips#12916",
    "title": "Update EIP-8173: reorganize sections",
    "url": "https://github.com/ethereum/EIPs/pull/12916",
@@ -12210,6 +12222,30 @@
    "key": "pr:ethereum/eips#12919",
    "title": "Update EIP-8141: price the default transaction like other types",
    "url": "https://github.com/ethereum/EIPs/pull/12919",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-12"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "pr:ethereum/eips#12920",
+   "title": "Add ERC: Compute Token Standard (CTS-1) — metered GPU and model-time …",
+   "url": "https://github.com/ethereum/EIPs/pull/12920",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-12"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-12"
+  },
+  {
+   "key": "pr:ethereum/eips#12921",
+   "title": "Add EIP-7851 test vectors (atomic delegate + sweep)",
+   "url": "https://github.com/ethereum/EIPs/pull/12921",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-12"
@@ -14077,6 +14113,7 @@
    "pr:bitcoin/bips#2413",
    "pr:bitcoin/bips#2414",
    "pr:bitcoin/bips#2415",
+   "pr:bitcoin/bips#2416",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -14404,6 +14441,8 @@
    "pr:ethereum/eips#12916",
    "pr:ethereum/eips#12918",
    "pr:ethereum/eips#12919",
+   "pr:ethereum/eips#12920",
+   "pr:ethereum/eips#12921",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
