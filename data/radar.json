@@ -12032,6 +12032,20 @@
    "date": "2026-12-12"
   },
   {
+   "key": "forum:delvingbitcoin.org:3588",
+   "title": "Why Bitcoin needs to move off secp256k1 quickly",
+   "url": "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-12",
+    "posts": 1,
+    "views": 18
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-12"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30736",
    "title": "All Core Devs - Consensus (ACDC) #194, December 24, 2026",
    "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-24-2026/30736",
@@ -13435,6 +13449,7 @@
    "forum:delvingbitcoin.org:3574",
    "forum:delvingbitcoin.org:3575",
    "forum:delvingbitcoin.org:3583",
+   "forum:delvingbitcoin.org:3588",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
