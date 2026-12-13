@@ -11631,6 +11631,20 @@
    "dossier": null
   },
   {
+   "key": "forum:forum.solana.com:5506",
+   "title": "Feedback wanted: plain-language issuer-power checks for Solana tokens",
+   "url": "https://forum.solana.com/t/feedback-wanted-plain-language-issuer-power-checks-for-solana-tokens/5506",
+   "meta": {
+    "forum": "forum.solana.com",
+    "created": "2026-12-13",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-13"
+  },
+  {
    "key": "pr:bitcoin/bips#2417",
    "title": "scripts: report BIP table diff errors",
    "url": "https://github.com/bitcoin/bips/pull/2417",
@@ -13179,6 +13193,7 @@
    "forum:forum.solana.com:5483",
    "forum:forum.solana.com:5495",
    "forum:forum.solana.com:5500",
+   "forum:forum.solana.com:5506",
    "forum:forum.zknation.io:1224",
    "forum:forum.zknation.io:1225",
    "forum:forum.zknation.io:1231",
