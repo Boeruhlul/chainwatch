@@ -4351,6 +4351,43 @@
     "onderzoek"
    ]
   },
+  "bittensorfinney": {
+   "id": "bittensorfinney",
+   "name": "Bittensor Finney",
+   "aliases": [
+    "Bittensor Finney"
+   ],
+   "keys": [
+    "n:bittensorfinney"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/swen-chan/tao_radar",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "blakiston": {
    "id": "blakiston",
    "name": "blakiston",

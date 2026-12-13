@@ -593,6 +593,7 @@
   "bittendo:test",
   "bittensor:main",
   "bittensorevm:main",
+  "bittensorfinney:lead",
   "bittex:main",
   "bittorrent:main",
   "bittorrent:test",
