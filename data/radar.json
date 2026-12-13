@@ -11669,6 +11669,18 @@
    "src": "proposals",
    "date": "2026-12-13",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2373",
+   "title": "Update ERC-7963: Move to Review ",
+   "url": "https://github.com/ethereum/ERCs/pull/2373",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-13"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-13"
   }
  ],
  "seen": {
@@ -13962,6 +13974,7 @@
    "pr:ethereum/ercs#2370",
    "pr:ethereum/ercs#2371",
    "pr:ethereum/ercs#2372",
+   "pr:ethereum/ercs#2373",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
