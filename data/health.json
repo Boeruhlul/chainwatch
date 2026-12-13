@@ -12,13 +12,13 @@
     "ok": true
   },
   "ct-hostnames": {
-    "ok": true,
+    "ok": false,
+    "error": "crt.sh onbereikbaar — mainnet-rpc.%: HTTP 404 voor https://crt.sh/?q=mainnet-rpc.%25&output=json; testnet-rpc.%: HTTP 404 voor https://crt.sh/?q=testnet-rpc.%25&output=json",
+    "failingSince": "2026-12-13T15:36:06.837Z",
     "lastNotifiedAt": "2026-11-23T12:45:50.151Z"
   },
   "blob-submitters": {
-    "ok": false,
-    "error": "HTTP 503 voor https://api.blobscan.com/transactions?ps=100",
-    "failingSince": "2026-12-13T15:31:03.536Z",
+    "ok": true,
     "lastNotifiedAt": "2026-12-13T15:31:03.536Z"
   },
   "ethlists-pr": {
