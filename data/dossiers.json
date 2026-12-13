@@ -11751,6 +11751,24 @@
     },
     {
      "date": "2026-12-13",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 1734700900",
+     "url": "https://chainlist.org/chain/1734700900",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 1734700916",
+     "url": "https://chainlist.org/chain/1734700916",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-13",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -12693,6 +12711,15 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 3864",
      "url": "https://github.com/ethereum-lists/chains/pull/9230",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 3864",
+     "url": "https://chainlist.org/chain/3864",
      "strength": "running"
     },
     {
@@ -19624,6 +19651,43 @@
     "onchain"
    ]
   },
+  "naamlozerollup0x09953a0e": {
+   "id": "naamlozerollup0x09953a0e",
+   "name": "Naamloze rollup 0x09953a0e…",
+   "aliases": [],
+   "keys": [
+    "a:0x09953a0e002951bb1fa74bbd6bab78f8a02bc323"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "draait",
+   "stageHistory": [
+    {
+     "stage": "draait",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "blob-submitters",
+     "family": "onchain",
+     "kind": "stealth",
+     "what": "blob-submitters: onaangekondigd · blob",
+     "url": "https://blobscan.com/address/0x09953a0e002951bb1fa74bbd6bab78f8a02bc323",
+     "stealthKind": "blob",
+     "strength": "onchain"
+    }
+   ],
+   "architecture": "EVM (rollup op Ethereum)",
+   "confidence": "B",
+   "reasons": [
+    "on-chain activiteit zonder bekende naam"
+   ],
+   "families": [
+    "onchain"
+   ]
+  },
   "naamlozerollup0x0bb1535f": {
    "id": "naamlozerollup0x0bb1535f",
    "name": "Naamloze rollup 0x0bb1535f…",
@@ -24324,7 +24388,7 @@
     "n:oyonetwork"
    ],
    "firstSeen": "2026-12-08",
-   "lastActivity": "2026-12-12",
+   "lastActivity": "2026-12-13",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -24366,6 +24430,15 @@
      "kind": "mainnet",
      "what": "ethlists-commit: mainnet · ID 5200207",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-5200207.json",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 5200207",
+     "url": "https://chainlist.org/chain/5200207",
      "strength": "running"
     }
    ],
@@ -34923,6 +34996,15 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 11415",
      "url": "https://github.com/ethereum-lists/chains/pull/9231",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 11415",
+     "url": "https://chainlist.org/chain/11415",
      "strength": "running"
     },
     {
