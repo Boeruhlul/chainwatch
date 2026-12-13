@@ -11679,6 +11679,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3637",
+   "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
+   "url": "https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-13",
+    "posts": 4,
+    "views": 37
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-13"
+  },
+  {
    "key": "forum:ethresear.ch:26419",
    "title": "What the realized order reveals: ordering leakage in encrypted mempools",
    "url": "https://ethresear.ch/t/what-the-realized-order-reveals-ordering-leakage-in-encrypted-mempools/26419",
@@ -11687,6 +11701,34 @@
     "created": "2026-12-13",
     "posts": 1,
     "views": 29
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-13"
+  },
+  {
+   "key": "forum:ethresear.ch:26420",
+   "title": "Proof of Personhood by Synchronization - scalable, decentralized, simple",
+   "url": "https://ethresear.ch/t/proof-of-personhood-by-synchronization-scalable-decentralized-simple/26420",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-13",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-13"
+  },
+  {
+   "key": "forum:ethresear.ch:26423",
+   "title": "SLH-DSA-SHA2-128s on EVM: Conformance Negative Vectors and a Reproducible Differential Benchmark (Pure Solidity, Circle Arc, and Draft EIP-8538",
+   "url": "https://ethresear.ch/t/slh-dsa-sha2-128s-on-evm-conformance-negative-vectors-and-a-reproducible-differential-benchmark-pure-solidity-circle-arc-and-draft-eip-8538/26423",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-13",
+    "posts": 1,
+    "views": 6
    },
    "cat": "techniek",
    "src": "forums",
@@ -12951,6 +12993,7 @@
    "forum:delvingbitcoin.org:3600",
    "forum:delvingbitcoin.org:3607",
    "forum:delvingbitcoin.org:3615",
+   "forum:delvingbitcoin.org:3637",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13181,6 +13224,8 @@
    "forum:ethresear.ch:26409",
    "forum:ethresear.ch:26412",
    "forum:ethresear.ch:26419",
+   "forum:ethresear.ch:26420",
+   "forum:ethresear.ch:26423",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
