@@ -5776,6 +5776,43 @@
     "github"
    ]
   },
+  "cheqd": {
+   "id": "cheqd",
+   "name": "Cheqd",
+   "aliases": [
+    "Cheqd"
+   ],
+   "keys": [
+    "n:cheqd"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/vdamas/cheqd-gas-app",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "circlearc": {
    "id": "circlearc",
    "name": "Circle Arc",
@@ -11281,6 +11318,46 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "fonsmartchainfscgenesiscontractfsc": {
+   "id": "fonsmartchainfscgenesiscontractfsc",
+   "name": "FONSmartChain/fsc-genesis-contract-fsc",
+   "aliases": [
+    "FONSmartChain/fsc-genesis-contract-fsc"
+   ],
+   "keys": [
+    "d:fonscan.io",
+    "gh:fonsmartchain"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/FONSmartChain/fsc-genesis-contract-fsc",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://fonscan.io",
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "fortyxnetwork": {
