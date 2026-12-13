@@ -10571,6 +10571,43 @@
     "github"
    ]
   },
+  "exploregenlayer": {
+   "id": "exploregenlayer",
+   "name": "Explore GenLayer",
+   "aliases": [
+    "Explore GenLayer"
+   ],
+   "keys": [
+    "n:exploregenlayer"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/eser07/genlayer-explorer",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "farmchain": {
    "id": "farmchain",
    "name": "Farm Chain",
@@ -11849,15 +11886,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v4) 0xf0b44374…",
-     "url": "https://sepolia-explorer.giwa.io/address/0xf0b44374641bcf1d46169a4003cea5eb60e87103",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-08",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0x3f757002…",
      "url": "https://sepolia-explorer.giwa.io/address/0x3f7570023f6c962136f7f2cb8b4597c50311ffab",
      "strength": "running"
@@ -12094,6 +12122,15 @@
      "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0xec3ce46c…",
      "url": "https://sepolia-explorer.giwa.io/address/0xec3ce46ca0e3c6b14b6586c2e39320577b0a828e",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v3-fork) 0xc89efd4b…",
+     "url": "https://sepolia-explorer.giwa.io/address/0xc89efd4b52d7278cc720f264509e1e1313f82524",
      "strength": "running"
     },
     {
