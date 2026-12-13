@@ -16907,10 +16907,20 @@
      "what": "ethlists-pr: RPC antwoordt · ID 76401",
      "url": "https://github.com/ethereum-lists/chains/pull/9248",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "keplr-pr: chain-ID-aanvraag · ID eip155:76401",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1622",
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "76401"
+    "76401",
+    "eip155:76401"
    ],
    "website": "https://uselog.xyz",
    "architecture": "EVM",
