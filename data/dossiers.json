@@ -29563,6 +29563,44 @@
     "register"
    ]
   },
+  "reider85ultrafastercoin": {
+   "id": "reider85ultrafastercoin",
+   "name": "Reider85/UltraFasterCoin",
+   "aliases": [
+    "Reider85/UltraFasterCoin"
+   ],
+   "keys": [
+    "gh:reider85"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Reider85/UltraFasterCoin",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "replayzcash": {
    "id": "replayzcash",
    "name": "Replay Zcash",
