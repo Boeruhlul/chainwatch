@@ -19569,6 +19569,43 @@
     "register"
    ]
   },
+  "multialgo": {
+   "id": "multialgo",
+   "name": "Multi-Algo",
+   "aliases": [
+    "Multi-Algo"
+   ],
+   "keys": [
+    "n:multialgo"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/Korsh-Dev/Korsh-MultiAlgo-Testnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "multithreaded": {
    "id": "multithreaded",
    "name": "Multi-Threaded",
