@@ -2767,6 +2767,7 @@
   "loadnetworkalphanet:test",
   "locachain:main",
   "localhost:main",
+  "logchain:pre",
   "logos:main",
   "lombardledger:main",
   "lombardledger:test",

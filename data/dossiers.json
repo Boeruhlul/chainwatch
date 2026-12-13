@@ -16865,6 +16865,54 @@
     "github"
    ]
   },
+  "logchain": {
+   "id": "logchain",
+   "name": "LOG Chain",
+   "aliases": [
+    "LOG Chain"
+   ],
+   "keys": [
+    "d:uselog.xyz",
+    "id:76401",
+    "n:logchain"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 76401",
+     "url": "https://github.com/ethereum-lists/chains/pull/9248",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "76401"
+   ],
+   "website": "https://uselog.xyz",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.uselog.xyz"
+   ],
+   "explorer": "https://explorer.uselog.xyz",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "longyul2longyul2": {
    "id": "longyul2longyul2",
    "name": "Longyu-L2/LongyuL2",
