@@ -11693,6 +11693,20 @@
    "date": "2026-12-13"
   },
   {
+   "key": "forum:ethereum-magicians.org:30755",
+   "title": "RPC Standards #40, December 14, 2026",
+   "url": "https://ethereum-magicians.org/t/rpc-standards-40-december-14-2026/30755",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-13",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-13"
+  },
+  {
    "key": "forum:ethresear.ch:26419",
    "title": "What the realized order reveals: ordering leakage in encrypted mempools",
    "url": "https://ethresear.ch/t/what-the-realized-order-reveals-ordering-leakage-in-encrypted-mempools/26419",
@@ -13159,6 +13173,7 @@
    "forum:ethereum-magicians.org:30728",
    "forum:ethereum-magicians.org:30736",
    "forum:ethereum-magicians.org:30740",
+   "forum:ethereum-magicians.org:30755",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
