@@ -11680,6 +11680,43 @@
     "launchpad": []
    }
   },
+  "genlayerstudio": {
+   "id": "genlayerstudio",
+   "name": "GenLayer Studio",
+   "aliases": [
+    "GenLayer Studio"
+   ],
+   "keys": [
+    "n:genlayerstudio"
+   ],
+   "firstSeen": "2026-12-13",
+   "lastActivity": "2026-12-13",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-13"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-13",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/zakazaka95/PawRaid",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "gensyn": {
    "id": "gensyn",
    "name": "Gensyn",
@@ -33683,15 +33720,17 @@
    "id": "tataserviceblockchain",
    "name": "TataService Blockchain",
    "aliases": [
-    "TataService Blockchain"
+    "TataService Blockchain",
+    "HIMEX Smart Chain"
    ],
    "keys": [
     "d:duckdns.org",
     "id:810161",
+    "n:himexsmartchain",
     "n:tataserviceblockchain"
    ],
    "firstSeen": "2026-11-29",
-   "lastActivity": "2026-11-29",
+   "lastActivity": "2026-12-13",
    "stage": "draait",
    "stageHistory": [
     {
@@ -33721,6 +33760,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 810161",
      "url": "https://github.com/ethereum-lists/chains/pull/9181",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 810161",
+     "url": "https://github.com/ethereum-lists/chains/pull/9246",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -33730,7 +33778,9 @@
    "architecture": "EVM",
    "rpc": [
     "https://rpctata.duckdns.org/rpc",
-    "https://exploretata.duckdns.org/rpc"
+    "https://exploretata.duckdns.org/rpc",
+    "https://rpchimex.duckdns.org/rpc",
+    "https://explorerhimex.duckdns.org/rpc"
    ],
    "explorer": "https://exploretata.duckdns.org",
    "confidence": "A",
