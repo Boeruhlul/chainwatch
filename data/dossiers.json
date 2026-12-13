@@ -33769,6 +33769,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 810161",
      "url": "https://github.com/ethereum-lists/chains/pull/9246",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 810161",
+     "url": "https://github.com/ethereum-lists/chains/pull/9246",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -33790,7 +33799,7 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpctata.duckdns.org/rpc"
+   "liveRpc": "https://rpchimex.duckdns.org/rpc"
   },
   "tatcoin": {
    "id": "tatcoin",
