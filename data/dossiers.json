@@ -16913,6 +16913,15 @@
      "source": "keplr-pr",
      "family": "register",
      "kind": "proposal",
+     "what": "keplr-pr: chain-ID-aanvraag · ID 76401",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1623",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "proposal",
      "what": "keplr-pr: chain-ID-aanvraag · ID eip155:76401",
      "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1622",
      "strength": "technical"
@@ -16925,7 +16934,8 @@
    "website": "https://uselog.xyz",
    "architecture": "EVM",
    "rpc": [
-    "https://rpc.uselog.xyz"
+    "https://rpc.uselog.xyz",
+    "https://api.uselog.xyz"
    ],
    "explorer": "https://explorer.uselog.xyz",
    "confidence": "A",
