@@ -390,6 +390,7 @@
   "automata:main",
   "automata:test",
   "automataorbit:test",
+  "automatedflop:lead",
   "autonity:main",
   "autonitypiccadilly:test",
   "autonomouscelo:lead",
