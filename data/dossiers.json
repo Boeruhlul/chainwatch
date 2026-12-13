@@ -11723,15 +11723,20 @@
    "keys": [
     "d:geodechain.com",
     "id:1734700900",
+    "id:1734700916",
     "n:geode"
    ],
    "firstSeen": "2026-12-10",
-   "lastActivity": "2026-12-10",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-13",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-10"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-13"
     }
    ],
    "evidence": [
@@ -11743,10 +11748,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 1734700900",
      "url": "https://github.com/ethereum-lists/chains/pull/9232",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 1734700900",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1734700900.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 1734700916",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1734700916.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "1734700900"
+    "1734700900",
+    "1734700916"
    ],
    "website": "https://geodechain.com",
    "architecture": "EVM",
@@ -11757,7 +11783,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-13"
   },
   "giwasepolia": {
    "id": "giwasepolia",
@@ -12633,8 +12660,8 @@
     "n:haustnetwork"
    ],
    "firstSeen": "2026-12-10",
-   "lastActivity": "2026-12-10",
-   "stage": "draait",
+   "lastActivity": "2026-12-13",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -12643,6 +12670,10 @@
     {
      "stage": "draait",
      "date": "2026-12-10"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-13"
     }
    ],
    "evidence": [
@@ -12663,6 +12694,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 3864",
      "url": "https://github.com/ethereum-lists/chains/pull/9230",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 3864",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-3864.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -12682,7 +12722,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.haust.gateway.fm"
+   "liveRpc": "https://rpc.haust.gateway.fm",
+   "mainnetSince": "2026-12-13"
   },
   "hinkal": {
    "id": "hinkal",
@@ -34849,8 +34890,8 @@
     "n:ulejranetwork"
    ],
    "firstSeen": "2026-12-10",
-   "lastActivity": "2026-12-10",
-   "stage": "draait",
+   "lastActivity": "2026-12-13",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -34859,6 +34900,10 @@
     {
      "stage": "draait",
      "date": "2026-12-10"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-13"
     }
    ],
    "evidence": [
@@ -34879,6 +34924,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 11415",
      "url": "https://github.com/ethereum-lists/chains/pull/9231",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-13",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 11415",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-11415.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -34897,7 +34951,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.ulejra.org"
+   "liveRpc": "https://rpc.ulejra.org",
+   "mainnetSince": "2026-12-13"
   },
   "unykornrecordchain": {
    "id": "unykornrecordchain",
