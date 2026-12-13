@@ -11679,6 +11679,20 @@
    "dossier": null
   },
   {
+   "key": "forum:ethresear.ch:26419",
+   "title": "What the realized order reveals: ordering leakage in encrypted mempools",
+   "url": "https://ethresear.ch/t/what-the-realized-order-reveals-ordering-leakage-in-encrypted-mempools/26419",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-13",
+    "posts": 1,
+    "views": 29
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-13"
+  },
+  {
    "key": "forum:forum.solana.com:5506",
    "title": "Feedback wanted: plain-language issuer-power checks for Solana tokens",
    "url": "https://forum.solana.com/t/feedback-wanted-plain-language-issuer-power-checks-for-solana-tokens/5506",
@@ -13142,6 +13156,7 @@
    "forum:ethresear.ch:26406",
    "forum:ethresear.ch:26409",
    "forum:ethresear.ch:26412",
+   "forum:ethresear.ch:26419",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
