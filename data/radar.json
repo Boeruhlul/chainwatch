@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-12",
+ "lastSent": "2026-12-13",
  "health": {
   "verified-contracts": {
    "ok": true
@@ -11122,7 +11122,8 @@
     "chain": "QMS",
     "addr": "0x8c2290caf7d833bc507e20a187c2443e07567926"
    },
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "chaincontract:qms:0xee5121e57595eea464e25b5c469ae871cbe7c812",
@@ -11134,7 +11135,8 @@
     "chain": "QMS",
     "addr": "0xee5121e57595eea464e25b5c469ae871cbe7c812"
    },
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3571",
@@ -11193,7 +11195,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3588",
@@ -11207,7 +11210,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3589",
@@ -11221,7 +11225,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3600",
@@ -11235,7 +11240,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3607",
@@ -11249,7 +11255,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3615",
@@ -11263,7 +11270,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30736",
@@ -11277,7 +11285,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30740",
@@ -11291,7 +11300,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethresear.ch:26406",
@@ -11305,7 +11315,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26409",
@@ -11319,7 +11330,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethresear.ch:26412",
@@ -11333,7 +11345,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": "verifiable"
   },
   {
    "key": "job:greenhouse:stripe:8144172",
@@ -11358,7 +11371,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "pr:bitcoin/bips#2416",
@@ -11370,7 +11384,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#12916",
@@ -11408,7 +11423,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#12920",
@@ -11420,7 +11436,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#12921",
@@ -11432,7 +11449,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-12"
+   "date": "2026-12-12",
+   "dossier": null
   },
   {
    "key": "vc:optimism.blockscout.com:0x1d5d7dcab6f1612bd4eba499ef1c73d08b5ff400",
@@ -11609,7 +11627,8 @@
     "chain": "QMS",
     "addr": "0xea50b9e8f1487ba9e4106549faa61a7a396f723b"
    },
-   "date": "2026-12-13"
+   "date": "2026-12-13",
+   "dossier": null
   },
   {
    "key": "pr:bitcoin/bips#2417",
@@ -11621,7 +11640,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-13"
+   "date": "2026-12-13",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#12922",
@@ -11633,7 +11653,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-13"
+   "date": "2026-12-13",
+   "dossier": null
   }
  ],
  "seen": {
