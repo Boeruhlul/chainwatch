@@ -11622,6 +11622,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-13"
+  },
+  {
+   "key": "pr:ethereum/eips#12922",
+   "title": "Update EIP-7979: a streaming JIT at both widths; tables redone",
+   "url": "https://github.com/ethereum/EIPs/pull/12922",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-13"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-13"
   }
  ],
  "seen": {
@@ -13651,6 +13663,7 @@
    "pr:ethereum/eips#12919",
    "pr:ethereum/eips#12920",
    "pr:ethereum/eips#12921",
+   "pr:ethereum/eips#12922",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
