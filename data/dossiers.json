@@ -19034,7 +19034,8 @@
    ],
    "families": [
     "onderzoek"
-   ]
+   ],
+   "liveRpc": "https://testnet-rpc.mwchain.io"
   },
   "minervaquantumminervanetwork": {
    "id": "minervaquantumminervanetwork",
