@@ -2377,6 +2377,92 @@
     "onderzoek"
    ]
   },
+  "asichain": {
+   "id": "asichain",
+   "name": "ASI Chain",
+   "aliases": [
+    "ASI Chain",
+    "ASI Alliance chain",
+    "SingularityNET ASI Chain"
+   ],
+   "keys": [
+    "d:superintelligence.io",
+    "n:asialliancechain",
+    "n:asichain",
+    "n:singularitynetasichain"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://superintelligence.io",
+   "architecture": "L1 blockDAG voor AI-agents, sharded",
+   "explorer": "https://explorer.testnet.asichain.io",
+   "research": {
+    "confidence": "B",
+    "org": "Artificial Superintelligence Alliance (Fetch.ai, SingularityNET e.a.)",
+    "why": "Nieuw voor het systeem: op 8 december opende de ASI Alliance het publieke testnet van een eigen L1 voor AI-agents, met wallet, faucet en explorer. Het mainnet staat voorlopig voor H2 2027.",
+    "facts": [
+     {
+      "claim": "De alliantie 'opened the public Testnet of ASI Chain, its Layer 1 blockDAG built for AI agents'",
+      "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/",
+      "date": "2026-12-08"
+     },
+     {
+      "claim": "Mainnet 'tentatively targeted for the second half of 2027, pending security audits'; shard-naar-shard-verbindingen komen in 'Testnet 2'",
+      "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/",
+      "date": "2026-12-08"
+     },
+     {
+      "claim": "Testnetlinks: explorer https://explorer.testnet.asichain.io, faucet https://faucet.testnet.asichain.io, wallet https://wallet.testnet.asichain.io, docs https://docs.asichain.io; RPC genoemd als rpc.testnet.asichain.io",
+      "url": "https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/",
+      "date": "2026-12-08"
+     },
+     {
+      "claim": "FET daalde 11,1% in 24 uur na de testnetlancering; Bithumb en Digital X stopten op 7 december met FET-handel",
+      "url": "https://wisevoter.com/world/2026/12/09/asi-alliance-opens-asi-chain-testnet",
+      "date": "2026-12-09"
+     }
+    ],
+    "hypotheses": [
+     "Er is een bestaand token (FET/ASI), dus een airdrop is onwaarschijnlijk; wel interessant als nieuwe AI-L1 en voor eerste agent-apps (Omega Hive Alpha komt 'early Q1 2027' naar de chain)."
+    ],
+    "nextSignals": [
+     "Testnet 2-release",
+     "chain ID of netwerkregistratie",
+     "Omega Hive-deployments in Q1 2027"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-14-weekly.json"
+   },
+   "org": "Artificial Superintelligence Alliance (Fetch.ai, SingularityNET e.a.)",
+   "confidence": "B",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel B"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "asterchain": {
    "id": "asterchain",
    "name": "Aster Chain",
@@ -4949,16 +5035,19 @@
     "BNB Chain NewL1",
     "New L1",
     "NewL1",
-    "BNB next-gen L1"
+    "BNB next-gen L1",
+    "BNB New L1",
+    "BNBChain NewL1"
    ],
    "keys": [
     "d:bnbchain.org",
     "n:bnbchainnewl1",
+    "n:bnbnewl1",
     "n:bnbnextgenl1",
     "n:newl1"
    ],
    "firstSeen": "2026-10-28",
-   "lastActivity": "2026-11-30",
+   "lastActivity": "2026-12-14",
    "stage": "devnet",
    "stageHistory": [
     {
@@ -4986,6 +5075,16 @@
      "url": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai",
      "stage": "aangekondigd",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://crypto.news/bnb-chain-schedules-devnet-3-rollout-for-new-layer-1-on-december-14/",
+     "stage": "devnet",
+     "strength": "soft"
     }
    ],
    "website": "https://forum.bnbchain.org/t/about-the-bnbchain-newl1-category/5437",
@@ -4993,30 +5092,36 @@
    "research": {
     "confidence": "B",
     "org": "BNB Chain",
-    "why": "Op 26 november verscheen de litepaper. Het testnet schuift van 'eind 2026' naar Q1 2027 en het mainnet naar H2 2027. Er komt geen nieuwe token, en er is een optionele shielded pool.",
+    "why": "Vandaag (14 december, 02:00 UTC) vervangt Devnet-3 Devnet-2. Nieuw zijn de EVM2-engine, transaction bundles, shielded transfers voor ERC-20-testtokens en post-quantum handtekeningen zonder adreswissel. Het publieke testnet komt pas na Devnet-4.",
     "facts": [
      {
-      "claim": "Litepaper gepubliceerd; publiek testnet in Q1 2027 en mainnet 'in the second half of the year'; BNB blijft native token, 'with no new native token planned'; gereserveerde blokruimte voor betalingen, een optionele shielded pool en AI-agent-…",
-      "url": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai",
-      "date": "2026-11-26"
+      "claim": "Devnet-2 wordt om 02:00 UTC op 14 december gereset als onderdeel van Devnet-3; tBNB moet eerst terug naar BSC Testnet. Publieke test Q1 2027, mainnet H2 2027",
+      "url": "https://crypto.news/bnb-chain-schedules-devnet-3-rollout-for-new-layer-1-on-december-14/",
+      "date": "2026-12-10"
      },
      {
-      "claim": "Blokken van 200 ms met ~20 ms preconfirmations via 'SubBlocks'; doel 'exceeding 100,000 TPS'; bouwt voort op BSC's Proof-of-Staked-Authority met max 64 validators; EVM-compatibel; eerder doel was testnet eind 2026, nu Q1 2027 en mainnet H2…",
-      "url": "https://crypto.news/bnb-chain-new-layer-1-litepaper-trading-payments/",
-      "date": "2026-11-26"
+      "claim": "Devnet-3 'debuts the EVM2 execution engine, which runs 2x faster than revm'; post-quantum handtekeningen 'for existing accounts without changing addresses'; 'A public testnet is planned following Devnet-4'",
+      "url": "https://phemex.com/news/article/bnb-chain-new-l1-devnet3-goes-live-dec-14-with-evm2-engine-and-postquantum-signatures-106105",
+      "date": "2026-12-10"
+     },
+     {
+      "claim": "Het netwerk heeft nog geen officiële naam (netwerkinfo staat op 'TBD'); er is geen faucet op New L1 en de bridge vervoert alleen tBNB",
+      "url": "https://www.cryptotimes.io/2026/12/10/bnb-chain-sets-new-l1-devnet-3-for-dec-14-with-post-quantum-signing/",
+      "date": "2026-12-10"
      }
     ],
     "hypotheses": [
-     "Er is geen nieuwe token, dus geen airdrop van de chain zelf. Vroege DEX's en launchpads op het testnet (bijvoorbeeld van het Four.meme- of PancakeSwap-team) zijn het eerste om op te letten."
+     "Er komt geen nieuw token (BNB blijft native); een eventuele beloning ligt eerder bij vroege dApps op het testnet dan bij de chain zelf.",
+     "De officiële naam van de chain kan via een merkregistratie lekken vóór de testnetaankondiging."
     ],
     "nextSignals": [
-     "chain-ID-aanvraag voor het testnet",
-     "repo of release van de client",
-     "testnet-faucet en eerste dApps"
+     "Devnet-4-aankondiging op forum.bnbchain.org",
+     "naam en chain ID op docs.bnbchain.org/newl1",
+     "merkaanvraag voor de nieuwe chainnaam"
     ],
-    "expectedLaunch": "testnet Q1 2027, mainnet H2 2027 (volgens cointelegraph/cry…",
+    "expectedLaunch": "publiek testnet Q1 2027 (na Devnet-4), mainnet H2 2027",
     "ecosystem": null,
-    "file": "2026-11-30-weekly.json"
+    "file": "2026-12-14-weekly.json"
    },
    "org": "BNB Chain (Binance ecosystem)",
    "confidence": "B",
@@ -10608,15 +10713,19 @@
    "aliases": [
     "Ethereum pq-devnet-2",
     "pq-devnet-1",
-    "Ethereum post-quantum devnet"
+    "Ethereum post-quantum devnet",
+    "Ethereum PQAI devnet-3",
+    "pq-devnet-3"
    ],
    "keys": [
     "n:ethereumpostquantum",
+    "n:ethereumpqaidevnet3",
     "n:ethereumpqdevnet2",
-    "n:pqdevnet1"
+    "n:pqdevnet1",
+    "n:pqdevnet3"
    ],
    "firstSeen": "2026-12-07",
-   "lastActivity": "2026-12-07",
+   "lastActivity": "2026-12-14",
    "stage": "devnet",
    "stageHistory": [
     {
@@ -10634,30 +10743,45 @@
      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
      "stage": "devnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://wisevoter.com/world/2026/12/12/ethereum-pqai-devnet-3-launch",
+     "stage": "devnet",
+     "strength": "soft"
     }
    ],
    "architecture": "post-quantum devnet met nieuwe signatures vanaf het eerste blok",
    "research": {
     "confidence": "C",
-    "org": "Ethereum-kernontwikkelaars",
-    "why": "Nieuwe techniek: op 8 december staat een PQ-devnet met 65.536 validators gepland. Samen met Starknet, BNB, Minerva en Bitcoin2x laat dit zien dat 'post-quantum' het dominante nieuwe-chain-thema van december is.",
+    "org": "Ethereum core devs",
+    "why": "Nieuwe techniek, vervolg op het dossier van vorige week: devnet-3 draait sinds 11 december met 65.000 validators op 182 nodes en vervangt GossipSub door het WOOF-protocol voor attestatie-proofs.",
     "facts": [
      {
-      "claim": "'Ethereum developers are targeting Dec. 8 to launch pq-devnet-2, a 65,536-validator test network'; 'Its predecessor, pq-devnet-1, launched on Nov. 27 with 10,000 validators across 20 nodes.'",
-      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
-      "date": "2026-12-04"
+      "claim": "'Terence Tsao announced on December 11, 2026 that Ethereum's PQAI devnet-3 has launched with 65,000 validators across 182 nodes'",
+      "url": "https://wisevoter.com/world/2026/12/12/ethereum-pqai-devnet-3-launch",
+      "date": "2026-12-11"
+     },
+     {
+      "claim": "'The test replaces GossipSub with the Waggle-based WOOF protocol for propagating attestation proofs'; vergelijking over acht consensus-clients",
+      "url": "https://wisevoter.com/world/2026/12/12/ethereum-pqai-devnet-3-launch",
+      "date": "2026-12-11"
      }
     ],
     "hypotheses": [
-     "Er is geen airdrop of kans voor gebruikers. Wel kunnen projecten die nu een 'post-quantum chain' claimen hiermee als marketinghaak meeliften: let dan scherper op scams."
+     "Geen kans voor een airdrop; wel een signaal dat PQ-migratie nu op Ethereum, BNB, Starknet en Zcash tegelijk in devnet/testnet zit."
     ],
     "nextSignals": [
-     "verloop van pq-devnet-2",
-     "een EIP voor PQ-signatures op mainnet"
+     "PQ-EIP's die naar 'Review' gaan",
+     "een publieke PQ-testnet-fork"
     ],
-    "expectedLaunch": "2026-12-08 (gepland, volgens Cointelegraph)",
+    "expectedLaunch": null,
     "ecosystem": null,
-    "file": "2026-12-07-weekly.json"
+    "file": "2026-12-14-weekly.json"
    },
    "org": "Ethereum-kernontwikkelaars",
    "confidence": "C",
@@ -17053,6 +17177,72 @@
     "github"
    ]
   },
+  "lloydstokenizeddepositwalletonbekendecha": {
+   "id": "lloydstokenizeddepositwalletonbekendecha",
+   "name": "Lloyds tokenized-deposit wallet (onbekende chain)",
+   "aliases": [
+    "Lloyds tokenized-deposit wallet (onbekende chain)",
+    "Lloyds blockchain wallet"
+   ],
+   "keys": [
+    "n:lloydsblockchainwallet",
+    "n:lloydstokenizeddepositwalletonbekendechain"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+     "stage": "mainnet",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "onbekend · 'privacy-enabled' publieke blockchain",
+   "research": {
+    "confidence": "D",
+    "org": "Lloyds Banking Group",
+    "why": "Een grote Britse bank lanceerde op 7 december een wallet voor getokeniseerde deposito's en MMF's op een publieke blockchain die ze niet bij naam noemt. Welke chain het is, is nog open.",
+    "facts": [
+     {
+      "claim": "Lloyds lanceert een blockchainwallet voor getokeniseerde deposito's en money market funds; 'Lloyds did not name the blockchain in the release'; eerst voor geselecteerde zakelijke klanten, meer bedrijven 'in the new year'",
+      "url": "https://theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+      "date": "2026-12-07"
+     }
+    ],
+    "hypotheses": [
+     "The Block wijst op eerdere getokeniseerde deposito's van Lloyds op het Canton Network; dat deze wallet op Canton draait is niet bevestigd.",
+     "Geen airdropkans; alleen relevant als signaal voor institutionele chains."
+    ],
+    "nextSignals": [
+     "bevestiging van de onderliggende chain",
+     "uitbreiding naar meer klanten in 2027"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-14-weekly.json"
+   },
+   "org": "Lloyds Banking Group",
+   "mainnetSince": "2026-12-14",
+   "confidence": "D",
+   "reasons": [
+    "alleen onderzoek"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "logchain": {
    "id": "logchain",
    "name": "LOG Chain",
@@ -18750,6 +18940,100 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "mindchain": {
+   "id": "mindchain",
+   "name": "MindChain",
+   "aliases": [
+    "MindChain",
+    "mwchain",
+    "MindChain Testnet"
+   ],
+   "keys": [
+    "d:mindwaveinnovations.com",
+    "id:2727",
+    "n:mindchain",
+    "n:mwchain"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.globenewswire.com/news-release/2026/12/11/3419798/0/en/mindwave-innovations-inc-usa-launches-public-testnet-for-mindchain-its-insured-evm-compatible-layer-2-blockchain.html",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "chainIds": [
+    "2727"
+   ],
+   "website": "https://www.mindwaveinnovations.com",
+   "architecture": "EVM L2 · settlet op Ethereum (testnet op Sepolia)",
+   "rpc": [
+    "https://testnet-rpc.mwchain.io"
+   ],
+   "explorer": "https://testnet.mwscan.io/",
+   "research": {
+    "confidence": "B",
+    "org": "MindWave Innovations Inc. USA (dochter van Apimeds Pharmaceuticals US, NYSE Ame…",
+    "why": "Koppelt een GitHub-lead die de bot op 11 december vond (gh:mwchain, lead C) aan een beursgenoteerde partij. Het publieke testnet ging op 11 december live met een gedocumenteerd chain ID, RPC en explorer. Het mainnet volgt in een latere aankondiging.",
+    "facts": [
+     {
+      "claim": "MindWave Innovations lanceert het publieke testnet van MindChain, een 'insured, EVM-compatible Layer 2'; netwerknaam 'MindChain Testnet', chain ID 2727, valuta NILA",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419798/0/en/mindwave-innovations-inc-usa-launches-public-testnet-for-mindchain-its-insured-evm-compatible-layer-2-blockchain.html",
+      "date": "2026-12-11"
+     },
+     {
+      "claim": "RPC https://testnet-rpc.mwchain.io, explorer https://testnet.mwscan.io/; het testnet 'settles to Sepolia', het mainnet 'is designed to settle on Ethereum'",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419798/0/en/mindwave-innovations-inc-usa-launches-public-testnet-for-mindchain-its-insured-evm-compatible-layer-2-blockchain.html",
+      "date": "2026-12-11"
+     },
+     {
+      "claim": "'The testnet will operate for 60 days'; de mainnetdatum volgt 'in a subsequent release'; testnet-assets hebben geen waarde, test-NILA wordt per e-mail aangevraagd",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419798/0/en/mindwave-innovations-inc-usa-launches-public-testnet-for-mindchain-its-insured-evm-compatible-layer-2-blockchain.html",
+      "date": "2026-12-11"
+     },
+     {
+      "claim": "De bot zag op 11 december de repo mwchain/testnet-setup-kit (github-config)",
+      "url": "https://github.com/mwchain/testnet-setup-kit",
+      "date": "2026-12-11"
+     }
+    ],
+    "hypotheses": [
+     "L2BEAT heeft een pagina 'MindChain' als 'FHE restaking Layer for PoS and AI networks' met Arbitrum One als host chain. Dat past niet bij deze Ethereum-L2 en is waarschijnlijk een naamsbotsing met een ander project (https://l2beat.com/scali…",
+     "Het 60-daagse testnet eindigt rond half februari 2027 (eigen rekensom); een mainnetaankondiging ligt dan voor de hand.",
+     "Geen points of airdrop genoemd; NILA staat volgens eerdere berichten op de planning voor een notering in de VS. Geen airdropkans tot er iets officieels komt."
+    ],
+    "nextSignals": [
+     "chain ID 2727 in ethereum-lists/chains of chainlist",
+     "mainnetaankondiging met eigen chain ID",
+     "eerste DEX of bridge op mwscan.io"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-14-weekly.json"
+   },
+   "org": "MindWave Innovations Inc. USA (dochter van Apimeds Pharmaceuticals US, NYSE Ame…",
+   "confidence": "B",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel B"
+   ],
+   "families": [
+    "onderzoek"
    ]
   },
   "minervaquantumminervanetwork": {
@@ -24623,6 +24907,81 @@
     "github"
    ]
   },
+  "orbinumnetwork": {
+   "id": "orbinumnetwork",
+   "name": "Orbinum Network",
+   "aliases": [
+    "Orbinum Network",
+    "Orbinum",
+    "ORB"
+   ],
+   "keys": [
+    "d:orbinum.network",
+    "n:orb",
+    "n:orbinum",
+    "n:orbinumnetwork"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.coingabbar.com/en/orbinum-network-roadmap-from-public-testnet-to-the-mainnet-era",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://orbinum.network/",
+   "architecture": "Substrate · ZK-privacy (Groth16/BN254) · EVM-compatibel",
+   "explorer": "https://explorer.testnet.orbinum.network",
+   "research": {
+    "confidence": "D",
+    "org": "Orbinum Network",
+    "why": "Nieuw voor het systeem: een privacy-L1 met publiek testnet, een Season 1-creditsprogramma en een mainnet dat volgens de roadmap 'in progress' is voor Q4 2026. Er zijn duidelijke rode vlaggen.",
+    "facts": [
+     {
+      "claim": "Roadmap: publiek testnet (Q3) afgerond; mainnetlancering in Q4 2026 'In progress', zonder exacte datum",
+      "url": "https://www.coingabbar.com/en/orbinum-network-roadmap-from-public-testnet-to-the-mainnet-era",
+      "date": "2026-10-06"
+     },
+     {
+      "claim": "500.000 testnettransacties; 'ORB does not exist before mainnet'; geplande seed-sale à $0,014 en public sale à $0,020 bij een listingprijs van $0,025; 0,4% voor de Season 1-airdrop",
+      "url": "https://www.coingabbar.com/en/orbinum-network-news-testnet-500k-transactions",
+      "date": "2026-10-13"
+     }
+    ],
+    "hypotheses": [
+     "Rode vlaggen: een korting vóór de listing aan het publiek, geen benoemde investeerders of team, geen audit en alleen bronnen die naar de eigen docs verwijzen. Alleen volgen; niet als kans presenteren."
+    ],
+    "nextSignals": [
+     "mainnetdatum",
+     "benoemde investeerders of audit",
+     "anders: kandidaat voor de blocklist"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-14-weekly.json"
+   },
+   "org": "Orbinum Network",
+   "confidence": "D",
+   "reasons": [
+    "alleen onderzoek"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "orbnium": {
    "id": "orbnium",
    "name": "Orbnium",
@@ -29836,15 +30195,17 @@
     "Real Finance",
     "REAL",
     "REUR",
-    "Real"
+    "Real",
+    "Real Finance L1"
    ],
    "keys": [
     "n:real",
     "n:realfinance",
+    "n:realfinancel1",
     "n:reur"
    ],
    "firstSeen": "2026-10-28",
-   "lastActivity": "2026-11-30",
+   "lastActivity": "2026-12-14",
    "stage": "aangekondigd",
    "stageHistory": [
     {
@@ -29871,34 +30232,52 @@
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/teamalethia17-max/streampay-xrpl",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://cryptobriefing.com/real-finance-avalanche-l1-institutional-assets/",
+     "stage": "aangekondigd",
+     "strength": "soft"
     }
    ],
    "architecture": "L1 · RWA, dual validator model (hybrid EVM/Cosmos)",
    "research": {
-    "confidence": "C",
+    "confidence": "B",
     "org": "Real Finance",
-    "why": "RWA L1 that targeted Q2 2026 testnet; no confirmation found that it shipped.",
+    "why": "Nieuw bewijs: op 8 december werd het plan concreet. Er komt een eigen Avalanche-L1 voor RWA's met een mainnet in Q1 2027, $1,4 mld aan institutionele toezeggingen en een migratie van het bestaande ERC-20-token tijdens het testnet.",
     "facts": [
      {
-      "claim": "Testnet targeted Q2 2026 with mainnet shortly after; euro stablecoin REUR as settlement layer",
-      "url": "https://defillama.com/research/interview/real-finance-vp-on-why-rwas-need-a-purpose-built-l1",
-      "date": "2026"
+      "claim": "Real Finance bouwt een EVM-compatibele Avalanche-L1 voor getokeniseerde RWA's met een 'dual-validator model'; mainnet Q1 2027; $1,4 mld toezeggingen binnen een pijplijn van $3,5 mld; $29 mln opgehaald, geleid door Nimbus Capital",
+      "url": "https://cryptobriefing.com/real-finance-avalanche-l1-institutional-assets/",
+      "date": "2026-12-08"
+     },
+     {
+      "claim": "Tijdens de testnetfase 'will migrate its existing ERC-20 native token to Avalanche's C-Chain'; een testnet-tokenbridge is 'in development'",
+      "url": "https://cryptobriefing.com/real-finance-avalanche-l1-institutional-assets/",
+      "date": "2026-12-08"
+     },
+     {
+      "claim": "De mainnet is 'scheduled for the first quarter of 2027'",
+      "url": "https://wisevoter.com/world/2026/12/08/real-finance-avalanche-layer-1-blockchain",
+      "date": "2026-12-08"
      }
     ],
     "hypotheses": [
-     "Testnet may have slipped."
+     "Een testnet moet vóór Q1 2027 starten om die mainnetdatum te halen; let op een nieuwe Avalanche-L1-registratie (blockchain ID) en een chain-ID-aanvraag.",
+     "Er bestaat al een token, dus geen klassieke airdrop; wel een tokenmigratie waarbij imitatie-'migratiesites' te verwachten zijn."
     ],
     "nextSignals": [
-     "Testnet launch",
-     "Token (ASSET/REAL) TGE"
+     "Avalanche-L1-testnet met chain ID",
+     "testnet-tokenbridge",
+     "partners Anchorage Digital / Wiener Privatbank on-chain"
     ],
-    "expectedLaunch": null,
-    "ecosystem": {
-     "dex": "unknown",
-     "launchpad": "unknown",
-     "bridge": "unknown"
-    },
-    "file": "2026-10-28-initial.json"
+    "expectedLaunch": "mainnet Q1 2027",
+    "ecosystem": null,
+    "file": "2026-12-14-weekly.json"
    },
    "org": "Real Finance",
    "confidence": "B",
@@ -30400,16 +30779,18 @@
    "id": "robinhoodchain",
    "name": "Robinhood Chain",
    "aliases": [
-    "Robinhood Chain"
+    "Robinhood Chain",
+    "Robinhood L2"
    ],
    "keys": [
     "d:robinhood.com",
     "id:4663",
     "n:robinhoodchain",
-    "n:robinhoodchainnieuwsubdomeindelayedfeedmainnetchainrobinhoodcom"
+    "n:robinhoodchainnieuwsubdomeindelayedfeedmainnetchainrobinhoodcom",
+    "n:robinhoodl2"
    ],
    "firstSeen": "2026-10-22",
-   "lastActivity": "2026-10-28",
+   "lastActivity": "2026-12-14",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -30441,6 +30822,16 @@
      "url": "https://www.pymnts.com/blockchain/2026/robinhood-launches-blockchain-designed-for-real-world-assets/",
      "stage": "mainnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://robinlaunch.fun/",
+     "stage": "mainnet",
+     "strength": "soft"
     }
    ],
    "website": "https://docs.robinhood.com/chain/",
@@ -30461,40 +30852,37 @@
    "research": {
     "confidence": "A",
     "org": "Robinhood",
-    "why": "Known to user. Fresh: Noxa shut down in July; Pons now dominates launchpad fees.",
+    "why": "Ecosysteemupdate voor het dossier, dat nog geen launchpads bevat: er draaien meerdere memecoin-launchpads op chain ID 4663, waaronder robinlaunch.fun, Uniswap Labs' pools.trade en StonkBrokers van Clutch Markets.",
     "facts": [
      {
-      "claim": "Public mainnet launched July 1, 2026",
-      "url": "https://www.pymnts.com/blockchain/2026/robinhood-launches-blockchain-designed-for-real-world-assets/",
-      "date": "2026-07-01"
+      "claim": "robinlaunch.fun: memecoin-launchpad 'Live on Robinhood Chain · Chain ID 4663' met bonding curve die afstudeert naar Uniswap V3; explorer-link robinhoodchain.blockscout.com",
+      "url": "https://robinlaunch.fun/",
+      "date": "2026-12-14"
      },
      {
-      "claim": "Noxa stopped new launches July 11 and went offline ~July 13 after ~$12M fees",
-      "url": "https://brokerchooser.com/news/robinhood-chains-premier-token-launchpad-shuts-down-after-raking-in-12-million--baa080df",
-      "date": "2026-07-14"
+      "claim": "Uniswap Labs' memecoin-launchpad pools.trade op Robinhood Chain 'became operational on August 5' (bèta)",
+      "url": "https://altsignals.io/post/uniswap-launches-memecoin-launchpad-2",
+      "date": "2026-08-06"
      },
      {
-      "claim": "Pons took about two-thirds of launchpad fees",
-      "url": "https://thedefiant.io/news/blockchains/robinhood-chain-dex-volume-hits-usd1-49-billion-as-pons-takes-two-thirds-of-launchpad-fees",
-      "date": "2026-09"
-     },
-     {
-      "claim": "Mainnet chain ID 4663; Blockscout explorer",
-      "url": "https://www.dwellir.com/docs/robinhood",
-      "date": "2026"
+      "claim": "De StonkBrokers-launchpad van Clutch Markets 'officially went live' op Robinhood Chain; '875 tokens have been launched'",
+      "url": "https://www.theboredapegazette.com/post/clock-in-clutch-markets-stonkbrokers-memecoin-launchpad-is-now-live-on-robinhood-chain-bringing-m",
+      "date": "2026-08-22"
      }
     ],
-    "hypotheses": [],
+    "hypotheses": [
+     "Er staan ook onofficiële launchpads en GitHub-klonen (zoals 'HoodPad') online. Robinhood heeft geen eigen launchpad aangekondigd: elke site die zich als 'officieel Robinhood' voordoet is een waarschuwing, geen kans."
+    ],
     "nextSignals": [
-     "Launchpad churn"
+     "nieuwe launchpad-factorycontracten op chain 4663"
     ],
     "expectedLaunch": null,
     "ecosystem": {
-     "dex": "unknown",
-     "launchpad": "Pons (dominant); Noxa (shut down); vladfun (halted)",
-     "bridge": "unknown"
+     "dex": "Uniswap",
+     "launchpad": "robinlaunch.fun, pools.trade, StonkBrokers",
+     "bridge": null
     },
-    "file": "2026-10-28-initial.json"
+    "file": "2026-12-14-weekly.json"
    },
    "org": "Robinhood",
    "mainnetSince": "2026-10-28"
@@ -31046,6 +31434,56 @@
    ],
    "families": [
     "github"
+   ]
+  },
+  "scar": {
+   "id": "scar",
+   "name": "Scar",
+   "aliases": [
+    "Scar"
+   ],
+   "keys": [
+    "d:scar.network",
+    "id:28",
+    "n:scar"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 28",
+     "url": "https://chainlist.org/chain/28",
+     "strength": "running"
+    }
+   ],
+   "chainIds": [
+    "28"
+   ],
+   "website": "https://scar.network",
+   "architecture": "EVM",
+   "rpc": [
+    "https://scar.network/rpc",
+    "https://rpc.scar.network/"
+   ],
+   "explorer": "https://explorer.scar.network/chain-28",
+   "mainnetSince": "2026-12-14",
+   "confidence": "A",
+   "reasons": [
+    "draaiend netwerk aangetoond (chainlist: mainnet · ID 28)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "scdoshard0": {
@@ -33191,8 +33629,8 @@
     "n:starkwarevault"
    ],
    "firstSeen": "2026-10-28",
-   "lastActivity": "2026-12-07",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-14",
+   "stage": "devnet",
    "stageHistory": [
     {
      "stage": "lead",
@@ -33201,6 +33639,10 @@
     {
      "stage": "aangekondigd",
      "date": "2026-12-07"
+    },
+    {
+     "stage": "devnet",
+     "date": "2026-12-14"
     }
    ],
    "evidence": [
@@ -33233,37 +33675,53 @@
      "url": "https://theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
      "stage": "aangekondigd",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://unchainedcrypto.com/starkware-releases-early-starknet-l1-node-code-says-testnet-is-about-40-days-away/",
+     "stage": "devnet",
+     "strength": "soft"
     }
    ],
    "architecture": "L1 (proposed) · Cairo/STARK, post-quantum",
    "research": {
     "confidence": "B",
     "org": "StarkWare",
-    "why": "Nieuw bewijs bij een dossier dat sinds 2 november stil was. StarkWare heeft het plan officieel gemaakt: een quantumbestendige 'vault'-L1 als settlement-laag. Het testnet komt binnen 45 dagen (rond half januari) en het mainnet in Q1 2027. Er komt geen nieuwe token.",
+    "why": "Nieuw bewijs bij een dossier van vorige week: op 9 december is de nodecode open-source gemaakt en StarkWare noemt een harde termijn van circa 40 dagen tot het publieke testnet. Het mainnet blijft Q1 2027, met STRK als native token.",
     "facts": [
      {
-      "claim": "'The proposed Layer 1 would use hash-based signatures and let users set withdrawal delays and designate a guardian.'; 'there would be no new token, with STRK serving as the token on both layers.'; 'is aiming for a first-quarter 2027 launch…",
-      "url": "https://theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-      "date": "2026-12-03"
+      "claim": "StarkWare publiceerde de L1-noderepo onder Apache 2.0; Eli Ben-Sasson: 'We shipped code today, testnet in 40 days.' De README zegt dat de code niet geaudit is en alleen op lokale devnets draait; een STRK-bridge is 'not started'",
+      "url": "https://unchainedcrypto.com/starkware-releases-early-starknet-l1-node-code-says-testnet-is-about-40-days-away/",
+      "date": "2026-12-10"
      },
      {
-      "claim": "'The testnet is expected to launch within the next 45 days, with the mainnet targeted for Q1 2027.'",
-      "url": "https://www.kucoin.com/news/flash/starkware-announces-starknet-l1-roadmap-testnet-to-launch-within-45-days",
-      "date": "2026-12-04"
+      "claim": "Starknet mikt op 'a public testnet launch in the coming weeks and a mainnet launch in the first quarter of 2027'; de nieuwe chain gebruikt STRK als native token",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+      "date": "2026-12-09"
+     },
+     {
+      "claim": "Publiek testnet 'within 40 to 45 days starting December 9, 2026'; nog geen smart contracts, bridge, wallet of explorer",
+      "url": "https://wisevoter.com/world/2026/12/09/starkware-publishes-starknet-layer-1-node-repository",
+      "date": "2026-12-09"
      }
     ],
     "hypotheses": [
-     "Er komt geen nieuwe token, dus een airdrop van de chain zelf ligt niet voor de hand. Testnet-activiteit kan wel meetellen bij latere ecosysteemcampagnes.",
-     "Volgens The Block zou de eerste open-source code 'next week' verschijnen. Een nieuwe StarkWare-repo met chainconfig is het eerste technische signaal om op te letten."
+     "40 tot 45 dagen na 9 december komt neer op ongeveer 18 tot 23 januari 2027 (eigen rekensom).",
+     "Repo-URL volgens Unchained: https://github.com/starkware-libs/starknet-l1 (zelf niet geopend). Een chain ID of genesisbestand in die repo is het eerste technische signaal om op te letten.",
+     "Op de radar staat al een forumdraad 'starknet-l1-live-on-sepolia'; onduidelijk of dat een officieel netwerk is. Pas op voor imitatie-RPC's vóór de officiële testnetaankondiging."
     ],
     "nextSignals": [
-     "open-source repo van de L1-client",
-     "governance-stemming van STRK-houders",
-     "chain-ID-aanvraag voor het testnet"
+     "chain ID / genesis in starkware-libs/starknet-l1",
+     "officiële testnet-RPC op starknet.io",
+     "STRK-bridge-contract op Ethereum"
     ],
-    "expectedLaunch": "testnet binnen 45 dagen na 4 december, mainnet Q1 2027 (vol…",
+    "expectedLaunch": "publiek testnet ~40-45 dagen na 9 december 2026; mainnet Q1…",
     "ecosystem": null,
-    "file": "2026-12-07-weekly.json"
+    "file": "2026-12-14-weekly.json"
    },
    "org": "StarkWare / Starknet Foundation",
    "confidence": "B",
@@ -34373,7 +34831,7 @@
     "n:telcoinnetwork"
    ],
    "firstSeen": "2026-11-04",
-   "lastActivity": "2026-11-18",
+   "lastActivity": "2026-12-14",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -34427,6 +34885,16 @@
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-731.json",
      "noRpc": true,
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://cryptobriefing.com/telcoin-network-mainnet-launch-december/",
+     "stage": "draait",
+     "strength": "soft"
     }
    ],
    "chainIds": [
@@ -34435,41 +34903,47 @@
    "website": "https://telcoin.network",
    "architecture": "EVM",
    "github": "https://github.com/Telcoin-Association",
-   "confidence": "B",
+   "confidence": "A",
    "reasons": [
-    "2 onafhankelijke bronfamilies: register, onderzoek"
+    "2 onafhankelijke bronfamilies: register, onderzoek",
+    "onderzoeksoordeel A"
    ],
    "families": [
     "register",
     "onderzoek"
    ],
    "research": {
-    "confidence": "B",
-    "org": "Telcoin",
-    "why": "Nieuw bewijs bij een bestaand C-dossier, waarvoor de bot al een chain-ID-aanvraag (731) zag. Nu ligt er een harde planning: code freeze 16 november, genesis 2 december en publieke lancering medio december.",
+    "confidence": "A",
+    "org": "Telcoin Association",
+    "why": "Nieuw bewijs bij een dossier dat sinds 18 november stil was: de mainnet-genesis draait sinds 2 december in beperkte modus. Publieke toegang en de TEL-bridge staan voor half december, dus waarschijnlijk deze week.",
     "facts": [
      {
-      "claim": "Code freeze op 16 november, genesis op 2 december en publieke lancering medio december, 'subject to change'; de GSMA-listing zegt 'launching in Q4 2026'",
-      "url": "https://cryptonews.net/news/altcoins/33711286/",
-      "date": "2026-11-06"
+      "claim": "Mainnet-genesis op 2 december 2026, EVM-compatibel met sub-seconde blokken; validatie beperkt tot GSMA-leden; 'Public access is targeted for mid-December 2026'",
+      "url": "https://cryptobriefing.com/telcoin-network-mainnet-launch-december/",
+      "date": "2026-12-03"
      },
      {
-      "claim": "Mainnet in december; de eerste validators komen bij de lancering aan boord; $25 mln Pre-A-ronde in oktober 2025",
-      "url": "https://phemex.com/news/article/telcoin-network-mainnet-set-for-december-launch-as-first-validators-prepare-to-join-102588",
-      "date": "2026-11-06"
+      "claim": "'the first Layer 1 blockchain built to be owned, validated, and governed exclusively by GSMA members'; publieke toegang en de TEL-cross-chain-bridge 'targeted for mid-December'",
+      "url": "https://chainwire.org/2026/12/02/telcoin-network-mainnet-is-live-the-telecom-industrys-trust-layer-for-money-and-ai/",
+      "date": "2026-12-02"
+     },
+     {
+      "claim": "Chain ID 731 staat in ethereum-lists/chains (al in het dossier)",
+      "url": "https://chainlist.org/chain/731",
+      "date": "2026-11-18"
      }
     ],
     "hypotheses": [
-     "TEL bestaat al, dus er is geen klassieke airdrop te verwachten. Interessant als eerste carrier-gevalideerde stablecoin-L1, en voor de eerste DEX daarop."
+     "Zodra de publieke RPC en bridge live zijn, is het moment om te kijken welke DEX als eerste op de chain verschijnt."
     ],
     "nextSignals": [
-     "merge van chain ID 731 in ethereum-lists",
-     "publieke mainnet-RPC",
-     "eerste DEX op de chain"
+     "publieke RPC antwoordt op chain ID 731",
+     "TEL-bridge-contract",
+     "eerste DEX op Telcoin Network"
     ],
-    "expectedLaunch": "genesis 2026-12-02, publiek medio december 2026",
+    "expectedLaunch": "publieke toegang en TEL-bridge half december 2026",
     "ecosystem": null,
-    "file": "2026-11-09-weekly.json"
+    "file": "2026-12-14-weekly.json"
    },
    "org": "Telcoin",
    "mainnetSince": "2026-11-18"
@@ -35528,6 +36002,78 @@
     "register"
    ]
   },
+  "txflow": {
+   "id": "txflow",
+   "name": "TxFlow",
+   "aliases": [
+    "TxFlow",
+    "TxFlow L1",
+    "TxCore"
+   ],
+   "keys": [
+    "d:txflow.com",
+    "n:txcore",
+    "n:txflow",
+    "n:txflowl1"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://pro.edgex.exchange/en-US/news/article/txflow-season-1-points-perp-dex-review",
+     "stage": "mainnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://txflow.com",
+   "architecture": "L1 · DAG-consensus · on-chain CLOB perp-DEX",
+   "research": {
+    "confidence": "C",
+    "org": "TxFlow",
+    "why": "Nieuw voor het systeem: een perp-DEX op een eigen L1 zonder token en zonder VC-allocatie. Season 1 points lopen sinds 12 oktober, wekelijks uitgekeerd. Het patroon lijkt op Hyperliquid en Lighter.",
+    "facts": [
+     {
+      "claim": "TxFlow is een L1 met DAG-consensus en een volledig on-chain CLOB perp-DEX; Season 1 points sinds 12 oktober 2026, wekelijkse epochs; 'The project has no active token on any blockchain'",
+      "url": "https://pro.edgex.exchange/en-US/news/article/txflow-season-1-points-perp-dex-review",
+      "date": "2026-10-21"
+     }
+    ],
+    "hypotheses": [
+     "Toegang vereist een Discord-code en de review is gesponsord promotiemateriaal; er circuleren al nep-$TXFLOW-tokens. Behandel elk 'TXFLOW'-token vóór een officiële TGE als scam.",
+     "Of de chain een echt publiek L1-netwerk is of een appchain met een bridge op Arbitrum, is niet onafhankelijk bevestigd (de review noemt een bridge-contract op Arbitrum)."
+    ],
+    "nextSignals": [
+     "chain ID / publieke RPC",
+     "tokenaankondiging via x.com/TxFlow_L1",
+     "TVL-groei op DefiLlama"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-14-weekly.json"
+   },
+   "org": "TxFlow",
+   "mainnetSince": "2026-12-14",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "ulejranetwork": {
    "id": "ulejranetwork",
    "name": "Ulejra Network",
@@ -36035,6 +36581,85 @@
    "org": "Variational",
    "mainnetSince": "2026-12-07"
   },
+  "vearl": {
+   "id": "vearl",
+   "name": "Vearl",
+   "aliases": [
+    "Vearl",
+    "VRL"
+   ],
+   "keys": [
+    "d:vearl.org",
+    "n:vearl",
+    "n:vrl"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.bittime.com/en/blog/apa-itu-vearl-vrl-tokenomics-public-testnet",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://vearl.org/",
+   "architecture": "L1 · Proof of Useful Work (int8-matrixvermenigvuldiging voor AI-klanten) · Rust…",
+   "research": {
+    "confidence": "C",
+    "org": "Vearl (oprichter Clovis Anicet)",
+    "why": "Nieuw voor het systeem en een airdropkans: een GPU-gemijnde AI-L1 zonder token, met een testnet-mining-campagne waarvoor 7% van de supply over vijf testnets is gereserveerd. De mainnet heeft nog geen datum.",
+    "facts": [
+     {
+      "claim": "Het eerste testnet liep van 23 oktober tot 20 november 2026; 'Mainnet itself has no date'; testnettokens hebben geen waarde; Vearl 'is not an official Pearl project'",
+      "url": "https://www.bittime.com/en/blog/apa-itu-vearl-vrl-tokenomics-public-testnet",
+      "date": "2026-10-16"
+     },
+     {
+      "claim": "Testnetallocatie 7% van de supply (3.924.480 VRL) over vijf testnets; eisen: op minstens 3 dagen minen, ≥0,005% van de punten, registratie met walletsignatuur",
+      "url": "https://www.bittime.com/en/blog/apa-itu-vearl-vrl-tokenomics-public-testnet",
+      "date": "2026-10-16"
+     },
+     {
+      "claim": "Campagne staat als 'Active'; website vearl.org; 'Vearl's software has not been independently audited'",
+      "url": "https://airdropalert.com/airdrops/vearl-mining-testnet/",
+      "date": "2026-11-26"
+     }
+    ],
+    "hypotheses": [
+     "Een volgend testnet (2 van 5) is waarschijnlijk, maar daarvoor is geen bron gevonden.",
+     "Risico: de mining-software is een ongesigneerde, niet-geaudite binary. Dit is een onderzoeksvondst en geen advies om die te draaien."
+    ],
+    "nextSignals": [
+     "aankondiging testnet 2",
+     "explorer-URL",
+     "commits in github.com/vearl-verified-compute/vearl"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-14-weekly.json"
+   },
+   "org": "Vearl (oprichter Clovis Anicet)",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "venkatapramidreddymittastatusaudit": {
    "id": "venkatapramidreddymittastatusaudit",
    "name": "Venkata-Pramid-Reddy-Mitta/status-audit",
@@ -36293,6 +36918,15 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 1408",
      "url": "https://github.com/ethereum-lists/chains/pull/9233",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 1408",
+     "url": "https://chainlist.org/chain/1408",
      "strength": "running"
     },
     {
@@ -37859,6 +38493,15 @@
     },
     {
      "date": "2026-12-14",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 101090",
+     "url": "https://chainlist.org/chain/101090",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-14",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "testnet",
@@ -38458,6 +39101,85 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "zcashnu8bonsai": {
+   "id": "zcashnu8bonsai",
+   "name": "Zcash NU8 (Bonsai)",
+   "aliases": [
+    "Zcash NU8 (Bonsai)",
+    "Zcash Bonsai",
+    "NU8"
+   ],
+   "keys": [
+    "n:nu8",
+    "n:zcashbonsai",
+    "n:zcashnu8bonsai"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "Zcash-netwerkupgrade · hash-gebaseerde PQ-handtekeningen voor transparante adre…",
+   "research": {
+    "confidence": "C",
+    "org": "Zcash / Zakura (Project Tachyon, Valar Group)",
+    "why": "Nieuwe techniek: op 11 december activeerde Zcash NU8 op het testnet, met post-quantum transparante adressen (Bonsai), V7-transacties en een freeze op Sapling-deposits. De mainnetdatum is 'TBD'.",
+    "facts": [
+     {
+      "claim": "NU8 ging live op het publieke testnet 'at height 4,726,000'; 'Post-quantum transparent (Bonsai) addresses, V7 txs, and Sapling deposit freeze are active'",
+      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "date": "2026-12-11"
+     },
+     {
+      "claim": "Nodesoftware zebrad 8.0.0-rc.0 en Zakura 1.9.3; een coinholder-poll gaf 99,95% steun voor het SPHINCS-gebaseerde schema; Zcash noemt de mainnetdatum 'TBD'",
+      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "date": "2026-12-11"
+     },
+     {
+      "claim": "Een Zebra-bug splitste nodes af van het testnet toen NU8 aanging",
+      "url": "https://unchainedcrypto.com/zebra-bug-splits-nodes-off-zcash-testnet-as-post-quantum-nu8-upgrade-switches-on/",
+      "date": null
+     }
+    ],
+    "hypotheses": [
+     "Dev Ojha (Valar Group) zei via CoinDesk dat de mainnetupgrade 'next week' zou komen; dat is tweedehands en niet bevestigd door Zcash.",
+     "Koppelt aan het bestaande dossier 'Zakura P2Pv2 (Zcash)' via Zakura."
+    ],
+    "nextSignals": [
+     "NU8-activatiehoogte voor mainnet",
+     "Zebra-fix release",
+     "wallets met Bonsai-adressen"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-14-weekly.json"
+   },
+   "org": "Zcash / Zakura (Project Tachyon, Valar Group)",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
    ]
   },
   "zebvix": {

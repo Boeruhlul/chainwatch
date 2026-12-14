@@ -62,15 +62,15 @@
    "website": "https://www.asentum.com"
   },
   {
-   "id": "bnbchainnewl1",
-   "name": "BNB Chain NewL1",
+   "id": "asichain",
+   "name": "ASI Chain",
    "score": 5,
    "why": [
     "points/airdrop genoemd",
-    "nog geen mainnet (devnet)"
+    "nog geen mainnet (testnet)"
    ],
-   "stage": "devnet",
-   "website": "https://forum.bnbchain.org/t/about-the-bnbchain-newl1-category/5437"
+   "stage": "testnet",
+   "website": "https://superintelligence.io"
   },
   {
    "id": "bulk",
@@ -104,6 +104,17 @@
    ],
    "stage": "devnet",
    "website": null
+  },
+  {
+   "id": "mindchain",
+   "name": "MindChain",
+   "score": 5,
+   "why": [
+    "points/airdrop genoemd",
+    "nog geen mainnet (testnet)"
+   ],
+   "stage": "testnet",
+   "website": "https://www.mindwaveinnovations.com"
   },
   {
    "id": "polyesterchain",
