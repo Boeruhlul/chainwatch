@@ -11512,6 +11512,76 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:delvingbitcoin.org:3663",
+   "title": "Golditree: A modular, non-coercive soft-fork proposal for hardening Bitcoin cryptography (6 Draft BIPs + BIP-54)",
+   "url": "https://delvingbitcoin.org/t/golditree-a-modular-non-coercive-soft-fork-proposal-for-hardening-bitcoin-cryptography-6-draft-bips-bip-54/3663",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 28
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3664",
+   "title": "Can a compressed block archive reduce bandwidth during IBD?",
+   "url": "https://delvingbitcoin.org/t/can-a-compressed-block-archive-reduce-bandwidth-during-ibd/3664",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3665",
+   "title": "Hiding PQC delegation in EC private keys",
+   "url": "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3666",
+   "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+   "url": "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30774",
+   "title": "Quantitative Resolution v1.0: Non-self-authorizing state transitions in stateful cryptographic systems",
+   "url": "https://ethereum-magicians.org/t/quantitative-resolution-v1-0-non-self-authorizing-state-transitions-in-stateful-cryptographic-systems/30774",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
    "key": "pr:ethereum/eips#12925",
    "title": "Update EIP-8483: drop the leaf-0 check from the bytecode",
    "url": "https://github.com/ethereum/EIPs/pull/12925",
@@ -12724,6 +12794,10 @@
    "forum:delvingbitcoin.org:3637",
    "forum:delvingbitcoin.org:3650",
    "forum:delvingbitcoin.org:3654",
+   "forum:delvingbitcoin.org:3663",
+   "forum:delvingbitcoin.org:3664",
+   "forum:delvingbitcoin.org:3665",
+   "forum:delvingbitcoin.org:3666",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -12878,6 +12952,7 @@
    "forum:ethereum-magicians.org:30736",
    "forum:ethereum-magicians.org:30740",
    "forum:ethereum-magicians.org:30755",
+   "forum:ethereum-magicians.org:30774",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
