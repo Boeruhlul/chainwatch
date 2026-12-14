@@ -24703,6 +24703,43 @@
     "github"
    ]
   },
+  "officialbase": {
+   "id": "officialbase",
+   "name": "Official Base",
+   "aliases": [
+    "Official Base"
+   ],
+   "keys": [
+    "n:officialbase"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/System-jsBackend/wtakt",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "omnicoin": {
    "id": "omnicoin",
    "name": "Omnicoin",
