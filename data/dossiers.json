@@ -14199,11 +14199,12 @@
    "keys": [
     "d:intainmarkets.us",
     "id:101122",
+    "id:151122",
     "n:intainmarkets",
     "n:intainmarketstest"
    ],
    "firstSeen": "2026-11-04",
-   "lastActivity": "2026-11-16",
+   "lastActivity": "2026-12-14",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -14252,10 +14253,20 @@
      "what": "ethlists-commit: testnet · ID 101122",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-101122.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 151122",
+     "url": "https://github.com/ethereum-lists/chains/pull/9251",
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "101122"
+    "101122",
+    "151122"
    ],
    "website": "https://intainmarkets.us",
    "architecture": "EVM",
