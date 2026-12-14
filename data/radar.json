@@ -11354,6 +11354,32 @@
    "cat": "techniek",
    "src": "forums",
    "date": "2026-12-14"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3654",
+   "title": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
+   "url": "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-14",
+    "posts": 2,
+    "views": 22
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "pr:ethereum/eips#12925",
+   "title": "Update EIP-8483: drop the leaf-0 check from the bytecode",
+   "url": "https://github.com/ethereum/EIPs/pull/12925",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-14"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-14"
   }
  ],
  "seen": {
@@ -12532,6 +12558,7 @@
    "forum:delvingbitcoin.org:3615",
    "forum:delvingbitcoin.org:3637",
    "forum:delvingbitcoin.org:3650",
+   "forum:delvingbitcoin.org:3654",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13402,6 +13429,7 @@
    "pr:ethereum/eips#12922",
    "pr:ethereum/eips#12923",
    "pr:ethereum/eips#12924",
+   "pr:ethereum/eips#12925",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
