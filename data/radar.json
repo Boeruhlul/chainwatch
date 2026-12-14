@@ -11666,6 +11666,20 @@
    "date": "2026-12-14"
   },
   {
+   "key": "forum:ethereum-magicians.org:30779",
+   "title": "All Core Devs - Testing (ACDT) #108, December 21, 2026",
+   "url": "https://ethereum-magicians.org/t/all-core-devs-testing-acdt-108-december-21-2026/30779",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
    "key": "pr:bitcoin/bips#2419",
    "title": "BIP 348: note on 32-byte checks in the examples",
    "url": "https://github.com/bitcoin/bips/pull/2419",
@@ -13105,6 +13119,7 @@
    "forum:ethereum-magicians.org:30776",
    "forum:ethereum-magicians.org:30777",
    "forum:ethereum-magicians.org:30778",
+   "forum:ethereum-magicians.org:30779",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
