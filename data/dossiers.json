@@ -1,6 +1,54 @@
 {
  "version": 1,
  "dossiers": {
+  "0feechain": {
+   "id": "0feechain",
+   "name": "0FEE Chain",
+   "aliases": [
+    "0FEE Chain"
+   ],
+   "keys": [
+    "d:0feeswap.com",
+    "id:2026121201",
+    "n:0feechain"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 2026121201",
+     "url": "https://github.com/ethereum-lists/chains/pull/9253",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "2026121201"
+   ],
+   "website": "https://0feeswap.com",
+   "architecture": "EVM",
+   "github": "https://github.com/0feelabs",
+   "rpc": [
+    "https://0feeswap.com/rpc-testnet"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "0xlogiclabember": {
    "id": "0xlogiclabember",
    "name": "0xLogicLab/Ember",
