@@ -11523,6 +11523,18 @@
    "src": "proposals",
    "date": "2026-12-14",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2376",
+   "title": "fix: correct ERC-7963 transfer amount validation",
+   "url": "https://github.com/ethereum/ERCs/pull/2376",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-14"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-14"
   }
  ],
  "seen": {
@@ -13848,6 +13860,7 @@
    "pr:ethereum/ercs#2373",
    "pr:ethereum/ercs#2374",
    "pr:ethereum/ercs#2375",
+   "pr:ethereum/ercs#2376",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
