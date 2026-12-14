@@ -11568,6 +11568,20 @@
    "date": "2026-12-14"
   },
   {
+   "key": "forum:delvingbitcoin.org:3676",
+   "title": "Recovering PSBT approval state after wallet or coordinator loss",
+   "url": "https://delvingbitcoin.org/t/recovering-psbt-approval-state-after-wallet-or-coordinator-loss/3676",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30774",
    "title": "Quantitative Resolution v1.0: Non-self-authorizing state transitions in stateful cryptographic systems",
    "url": "https://ethereum-magicians.org/t/quantitative-resolution-v1-0-non-self-authorizing-state-transitions-in-stateful-cryptographic-systems/30774",
@@ -11576,6 +11590,62 @@
     "created": "2026-12-14",
     "posts": 1,
     "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30775",
+   "title": "Why 160 bits should be Ethereum's long-term security level",
+   "url": "https://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 48
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30776",
+   "title": "Notes on comparison between leanSPHINCS vs Bonsai vs SHRINCS",
+   "url": "https://ethereum-magicians.org/t/notes-on-comparison-between-leansphincs-vs-bonsai-vs-shrincs/30776",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 23
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30777",
+   "title": "EIP-8555: State Gas Refill on SELFDESTRUCT",
+   "url": "https://ethereum-magicians.org/t/eip-8555-state-gas-refill-on-selfdestruct/30777",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30778",
+   "title": "leanXMSS Signing Protection Interchange",
+   "url": "https://ethereum-magicians.org/t/leanxmss-signing-protection-interchange/30778",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 3
    },
    "cat": "techniek",
    "src": "forums",
@@ -12798,6 +12868,7 @@
    "forum:delvingbitcoin.org:3664",
    "forum:delvingbitcoin.org:3665",
    "forum:delvingbitcoin.org:3666",
+   "forum:delvingbitcoin.org:3676",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -12953,6 +13024,10 @@
    "forum:ethereum-magicians.org:30740",
    "forum:ethereum-magicians.org:30755",
    "forum:ethereum-magicians.org:30774",
+   "forum:ethereum-magicians.org:30775",
+   "forum:ethereum-magicians.org:30776",
+   "forum:ethereum-magicians.org:30777",
+   "forum:ethereum-magicians.org:30778",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
