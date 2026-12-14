@@ -11329,6 +11329,20 @@
     "addr": "0x413e12895a8d163300e632aef24cee66018afcfd"
    },
    "date": "2026-12-14"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3650",
+   "title": "P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output",
+   "url": "https://delvingbitcoin.org/t/p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output/3650",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
   }
  ],
  "seen": {
@@ -12506,6 +12520,7 @@
    "forum:delvingbitcoin.org:3607",
    "forum:delvingbitcoin.org:3615",
    "forum:delvingbitcoin.org:3637",
+   "forum:delvingbitcoin.org:3650",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
