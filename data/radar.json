@@ -11687,6 +11687,20 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-14"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0x0e267c5ead9232b361c69de550a6dd110fa949ea",
+   "title": "OptimismPortal geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x0e267C5Ead9232B361c69De550a6dd110fa949eA",
+   "meta": {
+    "name": "OptimismPortal",
+    "chain": "eth",
+    "addr": "0x0e267C5Ead9232B361c69De550a6dd110fa949eA",
+    "verified": "2026-12-14"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-14"
   }
  ],
  "seen": {
@@ -14060,6 +14074,7 @@
    "vc:eth.blockscout.com:0x0701c1f08380c22b53e0c56d71a0fe520ea22959",
    "vc:eth.blockscout.com:0x0721f0ea608d136de5c8eedd119120c9d13f3c72",
    "vc:eth.blockscout.com:0x09c2e7401c21177f463427775886220ac8536387",
+   "vc:eth.blockscout.com:0x0e267c5ead9232b361c69de550a6dd110fa949ea",
    "vc:eth.blockscout.com:0x0f7a26b7704202caf00f57634fce89aabc79491e",
    "vc:eth.blockscout.com:0x127924405bea5ae0c6ac926d979712d301793aa7",
    "vc:eth.blockscout.com:0x157fe938848ba6f19f0998dfd6aa23d3701baa39",
