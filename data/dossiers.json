@@ -13076,6 +13076,43 @@
    "liveRpc": "https://rpc.haust.gateway.fm",
    "mainnetSince": "2026-12-13"
   },
+  "haven": {
+   "id": "haven",
+   "name": "Haven",
+   "aliases": [
+    "Haven"
+   ],
+   "keys": [
+    "n:haven"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/29121995/haven-app-mainnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "hinkal": {
    "id": "hinkal",
    "name": "hinkal",
