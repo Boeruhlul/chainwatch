@@ -31359,6 +31359,44 @@
     "github"
    ]
   },
+  "rympeusz15stifcoin": {
+   "id": "rympeusz15stifcoin",
+   "name": "Rympeusz15/STiFCoin",
+   "aliases": [
+    "Rympeusz15/STiFCoin"
+   ],
+   "keys": [
+    "gh:rympeusz15"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Rympeusz15/STiFCoin",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "safeneytavchain": {
    "id": "safeneytavchain",
    "name": "safeney/Tavchain",
