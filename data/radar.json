@@ -8,8 +8,7 @@
    "ok": true
   },
   "audit-sherlock": {
-   "ok": false,
-   "since": "2026-12-14"
+   "ok": true
   },
   "audit-repos": {
    "ok": true
