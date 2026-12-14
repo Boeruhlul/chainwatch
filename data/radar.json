@@ -11652,6 +11652,18 @@
    "date": "2026-12-14"
   },
   {
+   "key": "pr:bitcoin/bips#2419",
+   "title": "BIP 348: note on 32-byte checks in the examples",
+   "url": "https://github.com/bitcoin/bips/pull/2419",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-14"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-14"
+  },
+  {
    "key": "pr:ethereum/eips#12925",
    "title": "Update EIP-8483: drop the leaf-0 check from the bytecode",
    "url": "https://github.com/ethereum/EIPs/pull/12925",
@@ -11677,9 +11689,33 @@
    "date": "2026-12-14"
   },
   {
+   "key": "pr:ethereum/eips#12927",
+   "title": "Update EIP-8483: 80-byte PQ data and consolidations without PQ material",
+   "url": "https://github.com/ethereum/EIPs/pull/12927",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-14"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-14"
+  },
+  {
    "key": "pr:ethereum/ercs#2376",
    "title": "fix: correct ERC-7963 transfer amount validation",
    "url": "https://github.com/ethereum/ERCs/pull/2376",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-14"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "pr:ethereum/ercs#2377",
+   "title": "Update ERC-8501: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2377",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-14"
@@ -13438,6 +13474,7 @@
    "pr:bitcoin/bips#2416",
    "pr:bitcoin/bips#2417",
    "pr:bitcoin/bips#2418",
+   "pr:bitcoin/bips#2419",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13772,6 +13809,7 @@
    "pr:ethereum/eips#12924",
    "pr:ethereum/eips#12925",
    "pr:ethereum/eips#12926",
+   "pr:ethereum/eips#12927",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14038,6 +14076,7 @@
    "pr:ethereum/ercs#2374",
    "pr:ethereum/ercs#2375",
    "pr:ethereum/ercs#2376",
+   "pr:ethereum/ercs#2377",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
