@@ -11680,6 +11680,34 @@
    "date": "2026-12-14"
   },
   {
+   "key": "forum:ethresear.ch:26429",
+   "title": "Binary field recursion with proven bits only and a two hash transcript",
+   "url": "https://ethresear.ch/t/binary-field-recursion-with-proven-bits-only-and-a-two-hash-transcript/26429",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
+   "key": "forum:ethresear.ch:26431",
+   "title": "Transparent hash-based STARK aggregation for post-quantum ERC-4337 smart accounts on today's EVM (zero-dependency Rust prover + Solidity verifier)",
+   "url": "https://ethresear.ch/t/transparent-hash-based-stark-aggregation-for-post-quantum-erc-4337-smart-accounts-on-todays-evm-zero-dependency-rust-prover-solidity-verifier/26431",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
    "key": "pr:bitcoin/bips#2419",
    "title": "BIP 348: note on 32-byte checks in the examples",
    "url": "https://github.com/bitcoin/bips/pull/2419",
@@ -13223,6 +13251,8 @@
    "forum:ethresear.ch:26419",
    "forum:ethresear.ch:26420",
    "forum:ethresear.ch:26423",
+   "forum:ethresear.ch:26429",
+   "forum:ethresear.ch:26431",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
