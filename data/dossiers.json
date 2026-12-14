@@ -37319,6 +37319,43 @@
     "github"
    ]
   },
+  "workingfiber": {
+   "id": "workingfiber",
+   "name": "Working Fiber",
+   "aliases": [
+    "Working Fiber"
+   ],
+   "keys": [
+    "n:workingfiber"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/dzatm/hackdzatai-payperread",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "wortex": {
    "id": "wortex",
    "name": "Wortex",
