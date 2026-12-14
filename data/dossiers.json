@@ -12437,24 +12437,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: launchpad-kandidaat 0x5a1aebbf…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x5a1aebbf39753a346fa99536fd123abbbcdb859a",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-09",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: launchpad-kandidaat 0x8129653f…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x8129653fb5b5c41a39fa7c2b3b546b5419c0174f",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-09",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0xaaa4b684…",
      "url": "https://sepolia-explorer.giwa.io/address/0xaaa4b68458077f153ddc32b4ab3a52e7ecbfdf2c",
      "strength": "running"
@@ -12653,6 +12635,15 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0x117c012a…",
+     "url": "https://sepolia-explorer.giwa.io/address/0x117c012a09ecb31e1f6cf3aa0e76e4366643ee14",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0x80733c2d…",
      "url": "https://sepolia-explorer.giwa.io/address/0x80733c2df160716f34dc31a10859331571efbf55",
      "strength": "running"
@@ -12691,6 +12682,15 @@
      "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0x3f757002…",
      "url": "https://sepolia-explorer.giwa.io/address/0x3f7570023f6c962136f7f2cb8b4597c50311ffab",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-14",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0x5a1aebbf…",
+     "url": "https://sepolia-explorer.giwa.io/address/0x5a1aebbf39753a346fa99536fd123abbbcdb859a",
      "strength": "running"
     }
    ],
