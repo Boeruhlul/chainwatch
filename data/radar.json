@@ -11582,6 +11582,20 @@
    "date": "2026-12-14"
   },
   {
+   "key": "forum:delvingbitcoin.org:3686",
+   "title": "OP_ROTATEKEYVERIFY: Making address reuse safe against slow quantum/ai attacks",
+   "url": "https://delvingbitcoin.org/t/op-rotatekeyverify-making-address-reuse-safe-against-slow-quantum-ai-attacks/3686",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-14",
+    "posts": 1,
+    "views": 15
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-14"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30774",
    "title": "Quantitative Resolution v1.0: Non-self-authorizing state transitions in stateful cryptographic systems",
    "url": "https://ethereum-magicians.org/t/quantitative-resolution-v1-0-non-self-authorizing-state-transitions-in-stateful-cryptographic-systems/30774",
@@ -12931,6 +12945,7 @@
    "forum:delvingbitcoin.org:3665",
    "forum:delvingbitcoin.org:3666",
    "forum:delvingbitcoin.org:3676",
+   "forum:delvingbitcoin.org:3686",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
