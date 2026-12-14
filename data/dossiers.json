@@ -24945,6 +24945,43 @@
     "onderzoek"
    ]
   },
+  "onestellar": {
+   "id": "onestellar",
+   "name": "One Stellar",
+   "aliases": [
+    "One Stellar"
+   ],
+   "keys": [
+    "n:onestellar"
+   ],
+   "firstSeen": "2026-12-14",
+   "lastActivity": "2026-12-14",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-14"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-14",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/ragna999/muxorbit",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "onlybase": {
    "id": "onlybase",
    "name": "Only Base",
