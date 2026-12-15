@@ -11185,6 +11185,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3700",
+   "title": "Can protocol-level or Layer-2 primitives mitigate off-chain price distortion and \"paper Bitcoin\"?",
+   "url": "https://delvingbitcoin.org/t/can-protocol-level-or-layer-2-primitives-mitigate-off-chain-price-distortion-and-paper-bitcoin/3700",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 213
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30787",
    "title": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
    "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
@@ -12466,6 +12480,7 @@
    "forum:delvingbitcoin.org:3676",
    "forum:delvingbitcoin.org:3686",
    "forum:delvingbitcoin.org:3698",
+   "forum:delvingbitcoin.org:3700",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
