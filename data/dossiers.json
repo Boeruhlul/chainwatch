@@ -39332,15 +39332,20 @@
    "keys": [
     "gh:macroharry",
     "id:7707",
+    "id:77071",
     "n:zakarun"
    ],
    "firstSeen": "2026-12-11",
-   "lastActivity": "2026-12-11",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-15",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-11"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-15"
     }
    ],
    "evidence": [
@@ -39352,10 +39357,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 7707",
      "url": "https://github.com/ethereum-lists/chains/pull/9237",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 7707",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7707.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 77071",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-77071.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "7707"
+    "7707",
+    "77071"
    ],
    "website": "https://github.com/MacroHarry/zakarun",
    "architecture": "EVM",
@@ -39365,7 +39391,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-15"
   },
   "zakurap2pv2zcash": {
    "id": "zakurap2pv2zcash",
