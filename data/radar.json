@@ -11131,6 +11131,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:alpen:0xaceb3bb6c75488b5b806b9de4dcf78814465bdae",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "ProxyFactory op Alpen",
+   "url": "https://explorer.mainnet.alpen.org/address/0xaceb3bb6c75488b5b806b9de4dcf78814465bdae",
+   "meta": {
+    "chain": "Alpen",
+    "addr": "0xaceb3bb6c75488b5b806b9de4dcf78814465bdae"
+   },
+   "date": "2026-12-15"
+  },
+  {
    "key": "chaincontract:giwasepolia:0xa14259a0621201913947e15a1666510052dbfc1c",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11439,6 +11451,7 @@
    "chaincontract:alpen:0x5f75067851e085c04690daa11ffbc4c09c6009fd",
    "chaincontract:alpen:0xa0bbc1da23c9daa2e3d54218cc2f3592f948bd7b",
    "chaincontract:alpen:0xa37b1358d0be2678a02d8c6acd4c83e195f277fc",
+   "chaincontract:alpen:0xaceb3bb6c75488b5b806b9de4dcf78814465bdae",
    "chaincontract:alpen:0xe7b84d8846c96bb83155da5537625c75e42d6e42",
    "chaincontract:alpen:0xe89573812135f6aba945a63b13cd98ce761caefc",
    "chaincontract:blenonetwork:0x03e74f5cf51a8c5ed87d60f2ebb1da96b66ec427",
