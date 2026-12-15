@@ -11297,6 +11297,34 @@
    "dossier": null
   },
   {
+   "key": "forum:ethereum-magicians.org:30791",
+   "title": "ERC-XXXX: Compute Token Standard (CTS-1) — Metered GPU and Model-Time Settlement",
+   "url": "https://ethereum-magicians.org/t/erc-xxxx-compute-token-standard-cts-1-metered-gpu-and-model-time-settlement/30791",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "forum:ethresear.ch:26439",
+   "title": "Who authorized the key that signed this transaction?",
+   "url": "https://ethresear.ch/t/who-authorized-the-key-that-signed-this-transaction/26439",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
    "key": "forum:forum.polygon.technology:22817",
    "title": "Cost-Effective Trimble TMS Alternatives for SMBs in 2027: A Build vs. Buy Guide",
    "url": "https://forum.polygon.technology/t/cost-effective-trimble-tms-alternatives-for-smbs-in-2027-a-build-vs-buy-guide/22817",
@@ -12852,6 +12880,7 @@
    "forum:ethereum-magicians.org:30779",
    "forum:ethereum-magicians.org:30787",
    "forum:ethereum-magicians.org:30788",
+   "forum:ethereum-magicians.org:30791",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -12933,6 +12962,7 @@
    "forum:ethresear.ch:26423",
    "forum:ethresear.ch:26429",
    "forum:ethresear.ch:26431",
+   "forum:ethresear.ch:26439",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
