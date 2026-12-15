@@ -12653,24 +12653,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v3-fork) 0x5be6c14c…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x5be6c14cfb88f1c62f090f1d6ba0f627629c40f5",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-10",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v3-fork) 0x768803f8…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x768803f8859ac8db6ddb159e3fa3b12c3e22116d",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-10",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v3-fork) 0xfbb93f2c…",
      "url": "https://sepolia-explorer.giwa.io/address/0xfbb93f2cf7cd65528657c8a97c8d4536f2b57735",
      "strength": "running"
@@ -12878,6 +12860,15 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0x82ed0fc7…",
+     "url": "https://sepolia-explorer.giwa.io/address/0x82ed0fc7cd71dfeeede9c194e055b59bc6fc9660",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v2-fork) 0xfd1903c8…",
      "url": "https://sepolia-explorer.giwa.io/address/0xfd1903c8e8eb75f0acb6e1e7530d1c98006765cb",
      "strength": "running"
@@ -12898,6 +12889,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0xd2e9b125…",
      "url": "https://sepolia-explorer.giwa.io/address/0xd2e9b125aa80f61c39f458547b1bf5afa2b412c9",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0xfa1d2af2…",
+     "url": "https://sepolia-explorer.giwa.io/address/0xfa1d2af20bad2d02d3f3eec2d50cd6a286bf31bb",
      "strength": "running"
     },
     {
