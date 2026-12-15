@@ -7999,6 +7999,24 @@
     },
     {
      "date": "2026-12-15",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 336374",
+     "url": "https://chainlist.org/chain/336374",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 20261206",
+     "url": "https://chainlist.org/chain/20261206",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -17483,8 +17501,8 @@
     "n:logchain"
    ],
    "firstSeen": "2026-12-13",
-   "lastActivity": "2026-12-13",
-   "stage": "draait",
+   "lastActivity": "2026-12-15",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -17493,6 +17511,10 @@
     {
      "stage": "draait",
      "date": "2026-12-13"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-15"
     }
    ],
    "evidence": [
@@ -17531,6 +17553,15 @@
      "what": "keplr-pr: chain-ID-aanvraag · ID eip155:76401",
      "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1622",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 76401",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-76401.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -17551,7 +17582,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.uselog.xyz"
+   "liveRpc": "https://rpc.uselog.xyz",
+   "mainnetSince": "2026-12-15"
   },
   "longyul2longyul2": {
    "id": "longyul2longyul2",
