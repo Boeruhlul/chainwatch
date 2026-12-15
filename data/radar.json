@@ -11179,6 +11179,18 @@
    "date": "2026-12-15"
   },
   {
+   "key": "chaincontract:giwasepolia:0x2b57d22d0afa7566fe87d567645274a8f276d3fd",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "OnggiPlatformLaunch op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x2b57d22d0afa7566fe87d567645274a8f276d3fd",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x2b57d22d0afa7566fe87d567645274a8f276d3fd"
+   },
+   "date": "2026-12-15"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x361910b56763fb062640f15b3cd7eeb80752c7d4",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12041,6 +12053,7 @@
    "chaincontract:giwasepolia:0x2a3dec46560c6e6576214b7a881c369c6fe5e496",
    "chaincontract:giwasepolia:0x2a8a2c4ebe3a938b16d2b8f0e4fe64c0648cb316",
    "chaincontract:giwasepolia:0x2abf67ac81b56e13b3501b5b0db3c6fca190f5f6",
+   "chaincontract:giwasepolia:0x2b57d22d0afa7566fe87d567645274a8f276d3fd",
    "chaincontract:giwasepolia:0x2b88c474b4eef427c697aa53d2a000fc99212855",
    "chaincontract:giwasepolia:0x2ba433251e28621d835e39f3d8d5d9384e078285",
    "chaincontract:giwasepolia:0x2ca82c919b6b980ef6978137c31b246d537ddad5",
