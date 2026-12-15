@@ -11097,6 +11097,18 @@
    "cat": "contracten",
    "src": "verified-contracts",
    "date": "2026-12-14"
+  },
+  {
+   "key": "chaincontract:qms:0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3"
+   },
+   "date": "2026-12-15"
   }
  ],
  "seen": {
@@ -12078,6 +12090,7 @@
    "chaincontract:qms:0xea50b9e8f1487ba9e4106549faa61a7a396f723b",
    "chaincontract:qms:0xeb79d4cdc34e2f18ab5b9652d2e876f8e47595ff",
    "chaincontract:qms:0xee5121e57595eea464e25b5c469ae871cbe7c812",
+   "chaincontract:qms:0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3",
    "chaincontract:qms:0xf441ac8112bfe5cdf03da829f571a1b6522628af",
    "chaincontract:qms:0xf4705dc3fb6f640d635971a2fde9d9efbbaf636e",
    "chaincontract:qms:0xf6ea400da6597eb785fbe33de15b2d7ac31cb7af",
