@@ -11241,6 +11241,20 @@
    "date": "2026-12-15"
   },
   {
+   "key": "forum:delvingbitcoin.org:3710",
+   "title": "Could someone run a paired SHRINCS benchmark on a Jade Plus?",
+   "url": "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30787",
    "title": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
    "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
@@ -11294,6 +11308,20 @@
     "created": "2026-12-15",
     "posts": 1,
     "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "forum:gov.optimism.io:11036",
+   "title": "USDC vs USDC.e on OP Mainnet: which one you're holding, and which one to deposit",
+   "url": "https://gov.optimism.io/t/usdc-vs-usdc-e-on-op-mainnet-which-one-youre-holding-and-which-one-to-deposit/11036",
+   "meta": {
+    "forum": "gov.optimism.io",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 8
    },
    "cat": "techniek",
    "src": "forums",
@@ -12600,6 +12628,7 @@
    "forum:delvingbitcoin.org:3703",
    "forum:delvingbitcoin.org:3706",
    "forum:delvingbitcoin.org:3709",
+   "forum:delvingbitcoin.org:3710",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13013,7 +13042,8 @@
    "forum:gov.optimism.io:11012",
    "forum:gov.optimism.io:11014",
    "forum:gov.optimism.io:11023",
-   "forum:gov.optimism.io:11029"
+   "forum:gov.optimism.io:11029",
+   "forum:gov.optimism.io:11036"
   ],
   "immunefi": [
    "immunefi:aleo",
