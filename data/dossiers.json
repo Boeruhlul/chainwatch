@@ -15986,6 +15986,43 @@
     "https://api.kripton.live"
    ]
   },
+  "kub": {
+   "id": "kub",
+   "name": "KUB",
+   "aliases": [
+    "KUB"
+   ],
+   "keys": [
+    "n:kub"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/bankzar/kubchain",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "kuspinchain": {
    "id": "kuspinchain",
    "name": "KuSpin Chain",
