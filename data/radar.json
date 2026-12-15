@@ -11199,6 +11199,20 @@
    "date": "2026-12-15"
   },
   {
+   "key": "forum:delvingbitcoin.org:3703",
+   "title": "A directory of post-quantum proposals and prototypes (pqbitcoin.fans)",
+   "url": "https://delvingbitcoin.org/t/a-directory-of-post-quantum-proposals-and-prototypes-pqbitcoin-fans/3703",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 24
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30787",
    "title": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
    "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
@@ -12531,6 +12545,7 @@
    "forum:delvingbitcoin.org:3686",
    "forum:delvingbitcoin.org:3698",
    "forum:delvingbitcoin.org:3700",
+   "forum:delvingbitcoin.org:3703",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
