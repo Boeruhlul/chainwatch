@@ -3159,6 +3159,46 @@
     "register"
    ]
   },
+  "axiome1": {
+   "id": "axiome1",
+   "name": "axiome1",
+   "aliases": [
+    "axiome1"
+   ],
+   "keys": [
+    "n:axiome1"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "cosmos",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "cosmos: mainnet",
+     "url": "https://github.com/cosmos/chain-registry/tree/master/axiome1",
+     "noRpc": true,
+     "strength": "technical"
+    }
+   ],
+   "architecture": "Cosmos",
+   "mainnetSince": "2026-12-15",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "axonfinance": {
    "id": "axonfinance",
    "name": "AXON Finance",
@@ -14890,7 +14930,8 @@
    "id": "kaptra",
    "name": "Kaptra",
    "aliases": [
-    "Kaptra"
+    "Kaptra",
+    "kaptratestnet"
    ],
    "keys": [
     "d:kaptra.xyz",
@@ -14898,7 +14939,7 @@
     "n:kaptra"
    ],
    "firstSeen": "2026-12-08",
-   "lastActivity": "2026-12-11",
+   "lastActivity": "2026-12-15",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -14929,6 +14970,16 @@
      "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1618",
      "testnetName": true,
      "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "cosmos",
+     "family": "register",
+     "kind": "testnet",
+     "what": "cosmos: testnet",
+     "url": "https://github.com/cosmos/chain-registry/tree/master/testnets/kaptratestnet",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
