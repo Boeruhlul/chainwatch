@@ -13631,6 +13631,44 @@
     "register"
    ]
   },
+  "hokychaincryptohokychain": {
+   "id": "hokychaincryptohokychain",
+   "name": "hokychain-crypto/hokychain",
+   "aliases": [
+    "hokychain-crypto/hokychain"
+   ],
+   "keys": [
+    "gh:hokychain-crypto"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/hokychain-crypto/hokychain",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "Cosmos chain.json",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "holesky": {
    "id": "holesky",
    "name": "Holesky",
