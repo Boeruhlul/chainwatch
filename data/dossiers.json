@@ -16068,6 +16068,45 @@
     "github"
    ]
   },
+  "krazhorvunittoken": {
+   "id": "krazhorvunittoken",
+   "name": "Krazhor/vunit-token",
+   "aliases": [
+    "Krazhor/vunit-token"
+   ],
+   "keys": [
+    "gh:krazhor"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Krazhor/vunit-token",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://venezuela-unida.panamericaoo.workers.dev/",
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "kripton": {
    "id": "kripton",
    "name": "kripton",
