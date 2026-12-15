@@ -39360,6 +39360,24 @@
     },
     {
      "date": "2026-12-15",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 7707",
+     "url": "https://chainlist.org/chain/7707",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 77071",
+     "url": "https://chainlist.org/chain/77071",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
