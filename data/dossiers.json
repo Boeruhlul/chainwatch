@@ -9574,6 +9574,50 @@
     "register"
    ]
   },
+  "elyonchain": {
+   "id": "elyonchain",
+   "name": "Elyon Chain",
+   "aliases": [
+    "Elyon Chain"
+   ],
+   "keys": [
+    "id:55452773",
+    "n:elyonchain"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "coingecko",
+     "family": "markt",
+     "kind": "mainnet",
+     "what": "coingecko: mainnet · ID 55452773",
+     "url": "https://www.coingecko.com/en/chains/elyon-chain",
+     "noRpc": true,
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "55452773"
+   ],
+   "architecture": "EVM",
+   "mainnetSince": "2026-12-15",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (markt)"
+   ],
+   "families": [
+    "markt"
+   ]
+  },
   "elysium": {
    "id": "elysium",
    "name": "Elysium",
@@ -12559,15 +12603,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v3-fork) 0x1c62ca0c…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x1c62ca0cbd73edf5288a29dbb69e5d850cc963eb",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-10",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v3-fork) 0x5be6c14c…",
      "url": "https://sepolia-explorer.giwa.io/address/0x5be6c14cfb88f1c62f090f1d6ba0f627629c40f5",
      "strength": "running"
@@ -12786,6 +12821,15 @@
      "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0x5a1aebbf…",
      "url": "https://sepolia-explorer.giwa.io/address/0x5a1aebbf39753a346fa99536fd123abbbcdb859a",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0xfd1903c8…",
+     "url": "https://sepolia-explorer.giwa.io/address/0xfd1903c8e8eb75f0acb6e1e7530d1c98006765cb",
      "strength": "running"
     },
     {
