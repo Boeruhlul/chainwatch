@@ -1154,7 +1154,7 @@
     "n:aist"
    ],
    "firstSeen": "2026-12-07",
-   "lastActivity": "2026-12-07",
+   "lastActivity": "2026-12-15",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -1184,6 +1184,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 41570",
      "url": "https://github.com/ethereum-lists/chains/pull/9216",
      "testnetName": true,
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 41570",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-41570.json",
      "strength": "running"
     }
    ],
@@ -14513,6 +14522,16 @@
     },
     {
      "date": "2026-12-15",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 151122",
+     "url": "https://chainlist.org/chain/151122",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -17577,6 +17596,15 @@
      "what": "keplr-pr: chain-ID-aanvraag · ID eip155:76401",
      "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1622",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 76401",
+     "url": "https://chainlist.org/chain/76401",
+     "strength": "running"
     },
     {
      "date": "2026-12-15",
