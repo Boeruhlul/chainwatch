@@ -11111,6 +11111,18 @@
    "date": "2026-12-15"
   },
   {
+   "key": "chaincontract:giwasepolia:0xd9e3f255ba17964192568158bfb136fbee3d81d8",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xd9e3f255ba17964192568158bfb136fbee3d81d8",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xd9e3f255ba17964192568158bfb136fbee3d81d8"
+   },
+   "date": "2026-12-15"
+  },
+  {
    "key": "chaincontract:qms:0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11159,6 +11171,20 @@
     "created": "2026-12-15",
     "posts": 1,
     "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "forum:forum.polygon.technology:22817",
+   "title": "Cost-Effective Trimble TMS Alternatives for SMBs in 2027: A Build vs. Buy Guide",
+   "url": "https://forum.polygon.technology/t/cost-effective-trimble-tms-alternatives-for-smbs-in-2027-a-build-vs-buy-guide/22817",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 0
    },
    "cat": "techniek",
    "src": "forums",
@@ -11857,6 +11883,7 @@
    "chaincontract:giwasepolia:0xd70dd6cbb043e447c429f8bb31f046de6a3aed58",
    "chaincontract:giwasepolia:0xd78a76e0eccbc838b9a96df9dac9942c8d2bb263",
    "chaincontract:giwasepolia:0xd87e1361bd82e972cc469f49ca2e5fc24bbcdd6b",
+   "chaincontract:giwasepolia:0xd9e3f255ba17964192568158bfb136fbee3d81d8",
    "chaincontract:giwasepolia:0xda23ddaf30d5945b3c4850eaf800d65f44048b80",
    "chaincontract:giwasepolia:0xda71ee4cfcb30af796a5334c1efa202acac92b84",
    "chaincontract:giwasepolia:0xdabd3b4e71af7f67ead7c656b0b0e5f38d31188a",
@@ -12757,6 +12784,7 @@
    "forum:forum.polygon.technology:22752",
    "forum:forum.polygon.technology:22757",
    "forum:forum.polygon.technology:22771",
+   "forum:forum.polygon.technology:22817",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
