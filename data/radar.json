@@ -11123,6 +11123,20 @@
    "date": "2026-12-15"
   },
   {
+   "key": "forum:delvingbitcoin.org:3698",
+   "title": "Tripwire Vault - An application-layer, opt-in mechanism for disabling ECC spending paths",
+   "url": "https://delvingbitcoin.org/t/tripwire-vault-an-application-layer-opt-in-mechanism-for-disabling-ecc-spending-paths/3698",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30787",
    "title": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
    "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
@@ -11166,6 +11180,18 @@
    "key": "pr:ethereum/eips#12929",
    "title": "Update EIP-8365: clarify rationale, churn, and fork boundary",
    "url": "https://github.com/ethereum/EIPs/pull/12929",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-15"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "pr:ethereum/eips#12930",
+   "title": "Update EIP-8141: Allow variable-length keys and messages in proof frames",
+   "url": "https://github.com/ethereum/EIPs/pull/12930",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-15"
@@ -12370,6 +12396,7 @@
    "forum:delvingbitcoin.org:3666",
    "forum:delvingbitcoin.org:3676",
    "forum:delvingbitcoin.org:3686",
+   "forum:delvingbitcoin.org:3698",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13257,6 +13284,7 @@
    "pr:ethereum/eips#12927",
    "pr:ethereum/eips#12928",
    "pr:ethereum/eips#12929",
+   "pr:ethereum/eips#12930",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
