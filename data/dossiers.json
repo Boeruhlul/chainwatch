@@ -11092,6 +11092,43 @@
     "register"
    ]
   },
+  "felylive": {
+   "id": "felylive",
+   "name": "Fely Live",
+   "aliases": [
+    "Fely Live"
+   ],
+   "keys": [
+    "n:felylive"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/lodestarprotocol/fely-testnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "fhenixcofhe": {
    "id": "fhenixcofhe",
    "name": "Fhenix CoFHE",
@@ -12410,7 +12447,7 @@
     "n:upbitl2"
    ],
    "firstSeen": "2026-10-15",
-   "lastActivity": "2026-12-14",
+   "lastActivity": "2026-12-15",
    "stage": "draait",
    "stageHistory": [
     {
