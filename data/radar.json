@@ -11507,6 +11507,20 @@
    "date": "2026-12-15"
   },
   {
+   "key": "forum:delvingbitcoin.org:3720",
+   "title": "[BIP Draft] PSBT fields for BIP 445 FROST signing",
+   "url": "https://delvingbitcoin.org/t/bip-draft-psbt-fields-for-bip-445-frost-signing/3720",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 23
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30787",
    "title": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
    "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
@@ -11582,6 +11596,34 @@
    "key": "forum:ethresear.ch:26440",
    "title": "Nova : A Proof of Human Work Protocol",
    "url": "https://ethresear.ch/t/nova-a-proof-of-human-work-protocol/26440",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "forum:ethresear.ch:26443",
+   "title": "What should native SLH-DSA verification cost? Timings on three CPUs and hash counts for all twelve FIPS 205 parameter sets",
+   "url": "https://ethresear.ch/t/what-should-native-slh-dsa-verification-cost-timings-on-three-cpus-and-hash-counts-for-all-twelve-fips-205-parameter-sets/26443",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-15",
+    "posts": 3,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "forum:ethresear.ch:26444",
+   "title": "Verifying leanVM's Rust Verifier in Verus (Z3/SMT)",
+   "url": "https://ethresear.ch/t/verifying-leanvms-rust-verifier-in-verus-z3-smt/26444",
    "meta": {
     "forum": "ethresear.ch",
     "created": "2026-12-15",
@@ -13044,6 +13086,7 @@
    "forum:delvingbitcoin.org:3706",
    "forum:delvingbitcoin.org:3709",
    "forum:delvingbitcoin.org:3710",
+   "forum:delvingbitcoin.org:3720",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13291,6 +13334,8 @@
    "forum:ethresear.ch:26431",
    "forum:ethresear.ch:26439",
    "forum:ethresear.ch:26440",
+   "forum:ethresear.ch:26443",
+   "forum:ethresear.ch:26444",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
