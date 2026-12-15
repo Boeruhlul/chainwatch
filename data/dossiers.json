@@ -2130,6 +2130,15 @@
      "what": "ethlists-commit: mainnet · ID 7777002",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7777002.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/arithmos-labs/testnet",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -2146,7 +2155,8 @@
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 7777002)"
    ],
    "families": [
-    "register"
+    "register",
+    "github"
    ],
    "liveRpc": "https://rpc.arithmos.fun",
    "mainnetSince": "2026-12-15"
