@@ -39285,6 +39285,45 @@
     "https://api.xpexpex.com"
    ]
   },
+  "xprnetwork": {
+   "id": "xprnetwork",
+   "name": "XPR Network",
+   "aliases": [
+    "XPR Network"
+   ],
+   "keys": [
+    "n:xprnetwork"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "coingecko",
+     "family": "markt",
+     "kind": "mainnet",
+     "what": "coingecko: mainnet",
+     "url": "https://www.coingecko.com/en/chains/xpr-network",
+     "noRpc": true,
+     "strength": "technical"
+    }
+   ],
+   "mainnetSince": "2026-12-15",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (markt)"
+   ],
+   "families": [
+    "markt"
+   ]
+  },
   "yentria": {
    "id": "yentria",
    "name": "YENTRIA",
