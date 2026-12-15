@@ -9517,6 +9517,54 @@
     "register"
    ]
   },
+  "egoldchain": {
+   "id": "egoldchain",
+   "name": "EGoldChain",
+   "aliases": [
+    "EGoldChain"
+   ],
+   "keys": [
+    "d:testnet.gold",
+    "id:1933",
+    "n:egoldchain"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 1933",
+     "url": "https://github.com/ethereum-lists/chains/pull/9265",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "1933"
+   ],
+   "website": "https://testnet.gold",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.testnet.gold"
+   ],
+   "explorer": "https://testnet.gold",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "ekichain": {
    "id": "ekichain",
    "name": "EKI Chain",

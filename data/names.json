@@ -1575,6 +1575,7 @@
   "egmtester:test",
   "egochain:main",
   "egoldchain:main",
+  "egoldchain:pre",
   "egoldchain:test",
   "egoncoin:main",
   "egoncoin:test",
