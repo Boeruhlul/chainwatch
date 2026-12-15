@@ -2097,6 +2097,15 @@
     },
     {
      "date": "2026-12-15",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 7777002",
+     "url": "https://chainlist.org/chain/7777002",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -14439,8 +14448,8 @@
     "n:intainmarketstest"
    ],
    "firstSeen": "2026-11-04",
-   "lastActivity": "2026-12-14",
-   "stage": "testnet",
+   "lastActivity": "2026-12-15",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -14449,6 +14458,10 @@
     {
      "stage": "testnet",
      "date": "2026-11-04"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-15"
     }
    ],
    "evidence": [
@@ -14497,6 +14510,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 151122",
      "url": "https://github.com/ethereum-lists/chains/pull/9251",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 151122",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-151122.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -14515,7 +14538,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "http://20.253.174.32:80/ext/bc/2ALtzRYgRpRWnTgjdrMArkMvU6RTpcjs7VWmupqYaPrHDrHLSd/rpc"
+   "liveRpc": "http://20.253.174.32:80/ext/bc/2ALtzRYgRpRWnTgjdrMArkMvU6RTpcjs7VWmupqYaPrHDrHLSd/rpc",
+   "mainnetSince": "2026-12-15"
   },
   "iotaevm": {
    "id": "iotaevm",
