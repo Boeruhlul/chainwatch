@@ -11244,6 +11244,20 @@
    "dossier": null
   },
   {
+   "key": "forum:forum.polygon.technology:22818",
+   "title": "Announcement: Heimdall v0.14.4",
+   "url": "https://forum.polygon.technology/t/announcement-heimdall-v0-14-4/22818",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
    "key": "pr:bitcoin/bips#2420",
    "title": "BIP360: allow empty leaf scripts in the reference implementation",
    "url": "https://github.com/bitcoin/bips/pull/2420",
@@ -12842,6 +12856,7 @@
    "forum:forum.polygon.technology:22757",
    "forum:forum.polygon.technology:22771",
    "forum:forum.polygon.technology:22817",
+   "forum:forum.polygon.technology:22818",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
