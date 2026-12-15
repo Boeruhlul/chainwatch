@@ -11213,6 +11213,34 @@
    "date": "2026-12-15"
   },
   {
+   "key": "forum:delvingbitcoin.org:3706",
+   "title": "Agent-based tools for thinking about Bitcoin and AI",
+   "url": "https://delvingbitcoin.org/t/agent-based-tools-for-thinking-about-bitcoin-and-ai/3706",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 15
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3709",
+   "title": "Quality Assurance in Bitcoin's Post-Quantum Efforts",
+   "url": "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-15",
+    "posts": 2,
+    "views": 26
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30787",
    "title": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
    "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
@@ -11340,6 +11368,30 @@
    "url": "https://github.com/ethereum/EIPs/pull/12932",
    "meta": {
     "repo": "ethereum/EIPs",
+    "created": "2026-12-15"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "pr:ethereum/ercs#2379",
+   "title": "Update ERC-8373: leanSPHINCS profile extension (draft, stacked on #2361)",
+   "url": "https://github.com/ethereum/ERCs/pull/2379",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-15"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "pr:ethereum/ercs#2380",
+   "title": "Update ERC-7746: Align layer function names and fix test assets",
+   "url": "https://github.com/ethereum/ERCs/pull/2380",
+   "meta": {
+    "repo": "ethereum/ERCs",
     "created": "2026-12-15"
    },
    "cat": "techniek",
@@ -12546,6 +12598,8 @@
    "forum:delvingbitcoin.org:3698",
    "forum:delvingbitcoin.org:3700",
    "forum:delvingbitcoin.org:3703",
+   "forum:delvingbitcoin.org:3706",
+   "forum:delvingbitcoin.org:3709",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13707,6 +13761,8 @@
    "pr:ethereum/ercs#2376",
    "pr:ethereum/ercs#2377",
    "pr:ethereum/ercs#2378",
+   "pr:ethereum/ercs#2379",
+   "pr:ethereum/ercs#2380",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
