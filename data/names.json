@@ -3342,6 +3342,7 @@
   "noble:test",
   "nodechain:research",
   "nodeflarepublicrpcendpointsfor15chains:pre",
+  "nodeloc:pre",
   "noion:pre",
   "noion:test",
   "nois:main",

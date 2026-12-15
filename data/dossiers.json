@@ -24387,6 +24387,55 @@
     "onderzoek"
    ]
   },
+  "nodeloc": {
+   "id": "nodeloc",
+   "name": "NodeLoc",
+   "aliases": [
+    "NodeLoc"
+   ],
+   "keys": [
+    "d:nloc.cc",
+    "id:20261212",
+    "n:nodeloc"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 20261212",
+     "url": "https://github.com/ethereum-lists/chains/pull/9258",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "20261212"
+   ],
+   "website": "https://nloc.cc",
+   "architecture": "EVM",
+   "github": "https://github.com/lezi-fun",
+   "rpc": [
+    "https://rpc.nloc.cc"
+   ],
+   "explorer": "https://explorer.nloc.cc",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "noion": {
    "id": "noion",
    "name": "Noion",
