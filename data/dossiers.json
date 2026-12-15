@@ -14433,6 +14433,43 @@
     "github"
    ]
   },
+  "independentqms": {
+   "id": "independentqms",
+   "name": "Independent QMS",
+   "aliases": [
+    "Independent QMS"
+   ],
+   "keys": [
+    "n:independentqms"
+   ],
+   "firstSeen": "2026-12-15",
+   "lastActivity": "2026-12-15",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-15"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-15",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/bars26/qms-finality-monitor",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "injectivecypheros": {
    "id": "injectivecypheros",
    "name": "Injective CypherOS",
