@@ -11109,6 +11109,34 @@
     "addr": "0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3"
    },
    "date": "2026-12-15"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30787",
+   "title": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
+   "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30788",
+   "title": "ERC: Relayable Vouches for Restricted ecRecover",
+   "url": "https://ethereum-magicians.org/t/erc-relayable-vouches-for-restricted-ecrecover/30788",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-15",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-15"
   }
  ],
  "seen": {
@@ -12465,6 +12493,8 @@
    "forum:ethereum-magicians.org:30777",
    "forum:ethereum-magicians.org:30778",
    "forum:ethereum-magicians.org:30779",
+   "forum:ethereum-magicians.org:30787",
+   "forum:ethereum-magicians.org:30788",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
