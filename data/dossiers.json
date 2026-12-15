@@ -2060,8 +2060,8 @@
     "n:arithmos"
    ],
    "firstSeen": "2026-12-13",
-   "lastActivity": "2026-12-13",
-   "stage": "draait",
+   "lastActivity": "2026-12-15",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -2070,6 +2070,10 @@
     {
      "stage": "draait",
      "date": "2026-12-13"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-15"
     }
    ],
    "evidence": [
@@ -2090,6 +2094,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 7777002",
      "url": "https://github.com/ethereum-lists/chains/pull/9247",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 7777002",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7777002.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -2108,7 +2121,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.arithmos.fun"
+   "liveRpc": "https://rpc.arithmos.fun",
+   "mainnetSince": "2026-12-15"
   },
   "armchain": {
    "id": "armchain",
@@ -12500,15 +12514,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v2-fork) 0xfd1903c8…",
-     "url": "https://sepolia-explorer.giwa.io/address/0xfd1903c8e8eb75f0acb6e1e7530d1c98006765cb",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-10",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v3-fork) 0x1c62ca0c…",
      "url": "https://sepolia-explorer.giwa.io/address/0x1c62ca0cbd73edf5288a29dbb69e5d850cc963eb",
      "strength": "running"
@@ -12736,6 +12741,15 @@
      "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0x5a1aebbf…",
      "url": "https://sepolia-explorer.giwa.io/address/0x5a1aebbf39753a346fa99536fd123abbbcdb859a",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0x2ca82c91…",
+     "url": "https://sepolia-explorer.giwa.io/address/0x2ca82c919b6b980ef6978137c31b246d537ddad5",
      "strength": "running"
     },
     {
