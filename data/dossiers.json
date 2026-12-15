@@ -16080,10 +16080,14 @@
    ],
    "firstSeen": "2026-12-15",
    "lastActivity": "2026-12-15",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-15"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-15"
     }
    ],
@@ -16096,6 +16100,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 88101",
      "url": "https://github.com/ethereum-lists/chains/pull/9261",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-15",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 88101",
+     "url": "https://github.com/ethereum-lists/chains/pull/9261",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -16107,13 +16121,14 @@
     "https://zircon-rpc.kubrix.network"
    ],
    "explorer": "https://explorer.kubrix.network",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 88101)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://zircon-rpc.kubrix.network"
   },
   "kuspinchain": {
    "id": "kuspinchain",
