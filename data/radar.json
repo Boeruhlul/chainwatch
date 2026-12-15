@@ -11099,6 +11099,18 @@
    "date": "2026-12-14"
   },
   {
+   "key": "chaincontract:giwasepolia:0xa14259a0621201913947e15a1666510052dbfc1c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xa14259a0621201913947e15a1666510052dbfc1c",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xa14259a0621201913947e15a1666510052dbfc1c"
+   },
+   "date": "2026-12-15"
+  },
+  {
    "key": "chaincontract:qms:0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11617,6 +11629,7 @@
    "chaincontract:giwasepolia:0xa0b00025cdb75cf3429517d3a7cb3a4d58318090",
    "chaincontract:giwasepolia:0xa0d6454c23d012e1292ec7990742a80e768fbb6e",
    "chaincontract:giwasepolia:0xa13a8ab1523b175f8ac5e618d831bdfa0eabb089",
+   "chaincontract:giwasepolia:0xa14259a0621201913947e15a1666510052dbfc1c",
    "chaincontract:giwasepolia:0xa16c57dc50c585d0779c27c0c823336117e942b9",
    "chaincontract:giwasepolia:0xa19f0866b610bc1db92251bcf70d447b119af031",
    "chaincontract:giwasepolia:0xa1c2f94f1bc1575bdc25fb332bec9e9b5d812e1f",
