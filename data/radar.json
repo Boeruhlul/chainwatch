@@ -11422,6 +11422,20 @@
    "dossier": null
   },
   {
+   "key": "forum:community.starknet.io:116564",
+   "title": "Starknet Future for Memes",
+   "url": "https://community.starknet.io/t/starknet-future-for-memes/116564",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3723",
    "title": "Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
    "url": "https://delvingbitcoin.org/t/exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2/3723",
@@ -12706,6 +12720,7 @@
    "forum:community.starknet.io:116545",
    "forum:community.starknet.io:116547",
    "forum:community.starknet.io:116552",
+   "forum:community.starknet.io:116564",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
