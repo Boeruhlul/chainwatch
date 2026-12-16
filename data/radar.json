@@ -11513,6 +11513,20 @@
    "date": "2026-12-16"
   },
   {
+   "key": "forum:delvingbitcoin.org:3748",
+   "title": "A case for standardizing the Taproot annex: BitVM watchtower proofs",
+   "url": "https://delvingbitcoin.org/t/a-case-for-standardizing-the-taproot-annex-bitvm-watchtower-proofs/3748",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 12
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30795",
    "title": "P2P networking #13 December 16, 2026",
    "url": "https://ethereum-magicians.org/t/p2p-networking-13-december-16-2026/30795",
@@ -11542,6 +11556,34 @@
    "date": "2026-12-16"
   },
   {
+   "key": "forum:ethereum-magicians.org:30802",
+   "title": "EIP-8561: Raise Maximum Effective Balance to 8192 ETH",
+   "url": "https://ethereum-magicians.org/t/eip-8561-raise-maximum-effective-balance-to-8192-eth/30802",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30803",
+   "title": "PQ Stealth Account Bootstrap: spend a stealth address with one frame transaction (draft ERC)",
+   "url": "https://ethereum-magicians.org/t/pq-stealth-account-bootstrap-spend-a-stealth-address-with-one-frame-transaction-draft-erc/30803",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:ethresear.ch:26447",
    "title": "Migrating Ethereum's state live, in an afternoon, on half the recommended hardware",
    "url": "https://ethresear.ch/t/migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware/26447",
@@ -11550,6 +11592,20 @@
     "created": "2026-12-16",
     "posts": 1,
     "views": 31
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "forum:ethresear.ch:26451",
+   "title": "160-Bit leanSPHINCS Parameter Cliffs: 17 vs. 18 FORS Trees, 16+6+6 Hypertrees, and the 5x Calldata-Floor Overhang",
+   "url": "https://ethresear.ch/t/160-bit-leansphincs-parameter-cliffs-17-vs-18-fors-trees-16-6-6-hypertrees-and-the-5x-calldata-floor-overhang/26451",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 12
    },
    "cat": "techniek",
    "src": "forums",
@@ -13028,6 +13084,7 @@
    "forum:delvingbitcoin.org:3720",
    "forum:delvingbitcoin.org:3723",
    "forum:delvingbitcoin.org:3742",
+   "forum:delvingbitcoin.org:3748",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13194,6 +13251,8 @@
    "forum:ethereum-magicians.org:30792",
    "forum:ethereum-magicians.org:30795",
    "forum:ethereum-magicians.org:30800",
+   "forum:ethereum-magicians.org:30802",
+   "forum:ethereum-magicians.org:30803",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13280,6 +13339,7 @@
    "forum:ethresear.ch:26443",
    "forum:ethresear.ch:26444",
    "forum:ethresear.ch:26447",
+   "forum:ethresear.ch:26451",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
