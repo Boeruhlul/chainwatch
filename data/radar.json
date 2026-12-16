@@ -11609,6 +11609,20 @@
    "date": "2026-12-16"
   },
   {
+   "key": "forum:delvingbitcoin.org:3761",
+   "title": "TheGreyCow: UTXO lineage tracking and coin selection across KYC and non-KYC origins",
+   "url": "https://delvingbitcoin.org/t/thegreycow-utxo-lineage-tracking-and-coin-selection-across-kyc-and-non-kyc-origins/3761",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 12
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30795",
    "title": "P2P networking #13 December 16, 2026",
    "url": "https://ethereum-magicians.org/t/p2p-networking-13-december-16-2026/30795",
@@ -11666,6 +11680,20 @@
    "date": "2026-12-16"
   },
   {
+   "key": "forum:ethereum-magicians.org:30805",
+   "title": "ARCOS Ownership Module: programmable, operational ownership for ERC-721 tokens",
+   "url": "https://ethereum-magicians.org/t/arcos-ownership-module-programmable-operational-ownership-for-erc-721-tokens/30805",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:ethresear.ch:26447",
    "title": "Migrating Ethereum's state live, in an afternoon, on half the recommended hardware",
    "url": "https://ethresear.ch/t/migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware/26447",
@@ -11688,6 +11716,20 @@
     "created": "2026-12-16",
     "posts": 1,
     "views": 12
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "forum:forum.arbitrum.foundation:31812",
+   "title": "Rewarding Active Delegates - December 2026 Results",
+   "url": "https://forum.arbitrum.foundation/t/rewarding-active-delegates-december-2026-results/31812",
+   "meta": {
+    "forum": "forum.arbitrum.foundation",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 1
    },
    "cat": "techniek",
    "src": "forums",
@@ -13259,6 +13301,7 @@
    "forum:delvingbitcoin.org:3754",
    "forum:delvingbitcoin.org:3757",
    "forum:delvingbitcoin.org:3758",
+   "forum:delvingbitcoin.org:3761",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13427,6 +13470,7 @@
    "forum:ethereum-magicians.org:30800",
    "forum:ethereum-magicians.org:30802",
    "forum:ethereum-magicians.org:30803",
+   "forum:ethereum-magicians.org:30805",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13536,6 +13580,7 @@
    "forum:forum.arbitrum.foundation:31798",
    "forum:forum.arbitrum.foundation:31799",
    "forum:forum.arbitrum.foundation:31808",
+   "forum:forum.arbitrum.foundation:31812",
    "forum:forum.celestia.org:2324",
    "forum:forum.celestia.org:2328",
    "forum:forum.celestia.org:2340",
