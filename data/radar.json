@@ -11050,6 +11050,18 @@
    "date": "2026-12-15"
   },
   {
+   "key": "chaincontract:qms:0x5f3dbaa1d284a27a14e87fe3f421286059abda0c",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QuantumSafeAccountFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x5f3dbaa1d284a27a14e87fe3f421286059abda0c",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x5f3dbaa1d284a27a14e87fe3f421286059abda0c"
+   },
+   "date": "2026-12-16"
+  },
+  {
    "key": "chaincontract:qms:0xce6d9d40359d78a6028c108ecd3fa7e2a87109e7",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12063,6 +12075,7 @@
    "chaincontract:qms:0x5beed74362601874039ab23e52418ff591077dca",
    "chaincontract:qms:0x5cef4936a15b8831027f447b18daededf8fd5817",
    "chaincontract:qms:0x5d219ddbc30c2928e4f3d17b1250052798919973",
+   "chaincontract:qms:0x5f3dbaa1d284a27a14e87fe3f421286059abda0c",
    "chaincontract:qms:0x60dd805d0af155dd34cbaee4cc9b9019832f83db",
    "chaincontract:qms:0x63bc2009bf6bc07fdc1aeeae04ffbf827104d374",
    "chaincontract:qms:0x63f2f329e7d16c24a1e4c9cab5bb4fcd4a604f3a",
