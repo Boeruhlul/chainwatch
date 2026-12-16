@@ -12878,24 +12878,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: launchpad-kandidaat 0x294d0bdc…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x294d0bdc102c66fb0c24c978153d885190e05695",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-11",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: launchpad-kandidaat 0x4a4c5fea…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x4a4c5fea13a18d86d0462d75d538d88edd57eacc",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-11",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0xaeefccd3…",
      "url": "https://sepolia-explorer.giwa.io/address/0xaeefccd34e21128b4e3fb35421fb47cbf46db433",
      "strength": "running"
@@ -13112,6 +13094,15 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0x9d18e800…",
+     "url": "https://sepolia-explorer.giwa.io/address/0x9d18e8009977eda227cd621c465d36666a3435e0",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0xe77b351c…",
      "url": "https://sepolia-explorer.giwa.io/address/0xe77b351cea67e0fd812a13a787e67988096e3c8a",
      "strength": "running"
@@ -13123,6 +13114,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0xf11a3a7d…",
      "url": "https://sepolia-explorer.giwa.io/address/0xf11a3a7d67cf4f1dd18dade719542a54a90fa807",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0x1ed276ed…",
+     "url": "https://sepolia-explorer.giwa.io/address/0x1ed276eda471a9d65cbe8bd7f784b5691b51dd5b",
      "strength": "running"
     },
     {
