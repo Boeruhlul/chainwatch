@@ -11694,6 +11694,20 @@
    "date": "2026-12-16"
   },
   {
+   "key": "forum:forum.cosmos.network:17766",
+   "title": "Is a 1500W oscillating tower heater worth it for a cold home office?",
+   "url": "https://forum.cosmos.network/t/is-a-1500w-oscillating-tower-heater-worth-it-for-a-cold-home-office/17766",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:gov.optimism.io:11038",
    "title": "Security Council Cohort A Appointments: Timeline and What to Expect",
    "url": "https://gov.optimism.io/t/security-council-cohort-a-appointments-timeline-and-what-to-expect/11038",
@@ -13561,6 +13575,7 @@
    "forum:forum.cosmos.network:17716",
    "forum:forum.cosmos.network:17721",
    "forum:forum.cosmos.network:17754",
+   "forum:forum.cosmos.network:17766",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",

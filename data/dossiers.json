@@ -41845,6 +41845,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 7652",
      "url": "https://github.com/ethereum-lists/chains/pull/9293",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 7652",
+     "url": "https://github.com/ethereum-lists/chains/pull/9293",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "suspect": {
@@ -41862,7 +41872,7 @@
     "https://129-221-199-191.sslip.io/rest",
     "https://84-235-175-36.sslip.io/rpc"
    ],
-   "liveRpc": "https://129-221-199-191.sslip.io/rest",
+   "liveRpc": "https://84-235-175-36.sslip.io/rpc",
    "confidence": "C",
    "reasons": [
     "⚠️ mogelijke imitatie van ZETAPHY: domein wijkt af van het officiële",
