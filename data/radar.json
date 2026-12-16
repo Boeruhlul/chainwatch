@@ -11421,6 +11421,18 @@
    "date": "2026-12-16"
   },
   {
+   "key": "chaincontract:qms:0xc0e3f6e65979466694c74e10a09019a3279ded21",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "PQAccountV2Factory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xc0e3f6e65979466694c74e10a09019a3279ded21",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xc0e3f6e65979466694c74e10a09019a3279ded21"
+   },
+   "date": "2026-12-16"
+  },
+  {
    "key": "chaincontract:qms:0xc376032e9f2daa9ad0813c6c3d8e2306744b5b3b",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11444,6 +11456,18 @@
    },
    "date": "2026-12-16",
    "dossier": null
+  },
+  {
+   "key": "chaincontract:qms:0xe20d32b19767642988a5994ec2c72ac6c98d5d8a",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "PQAccountV2Factory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xe20d32b19767642988a5994ec2c72ac6c98d5d8a",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xe20d32b19767642988a5994ec2c72ac6c98d5d8a"
+   },
+   "date": "2026-12-16"
   },
   {
    "key": "forum:community.starknet.io:116564",
@@ -12653,6 +12677,7 @@
    "chaincontract:qms:0xb8d3f08c49018d8302d868077c5a1dc72620d717",
    "chaincontract:qms:0xbb92204312007d08a1568ed67afb877034e9023a",
    "chaincontract:qms:0xc0a6af37a7f210900f107d8a3c5db0d6e9f50c9f",
+   "chaincontract:qms:0xc0e3f6e65979466694c74e10a09019a3279ded21",
    "chaincontract:qms:0xc169996ad1d41f29e04654b255b190c8f1f0ded1",
    "chaincontract:qms:0xc376032e9f2daa9ad0813c6c3d8e2306744b5b3b",
    "chaincontract:qms:0xc443b86882c67f42eafc136591964ffc82997154",
@@ -12667,6 +12692,7 @@
    "chaincontract:qms:0xd89a5e86f82bd80cad84f58b42aac5e24962c5ea",
    "chaincontract:qms:0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71",
    "chaincontract:qms:0xdf7ed9c0a8eef6eadf1fbb90ba118130db5bf9ff",
+   "chaincontract:qms:0xe20d32b19767642988a5994ec2c72ac6c98d5d8a",
    "chaincontract:qms:0xe22c54dfed544a0c5731ed67b8f80dac5e989e90",
    "chaincontract:qms:0xe28b660d434d4279cf50871f7fba8963877a4937",
    "chaincontract:qms:0xe2bbd63b0eb6055ad3d6c8b66961f4a403bc7825",
