@@ -33256,7 +33256,8 @@
     "sepolia-devnet-5",
     "sepolia-devnet-6",
     "op-int-0",
-    "uni-int-0"
+    "uni-int-0",
+    "compliance-0"
    ],
    "keys": [
     "d:optimism.io",
@@ -33265,6 +33266,8 @@
     "id:420130021",
     "id:420130023",
     "id:420130024",
+    "id:420130026",
+    "n:compliance0",
     "n:opint0",
     "n:sepoliadevnet4",
     "n:sepoliadevnet5",
@@ -33272,7 +33275,7 @@
     "n:uniint0"
    ],
    "firstSeen": "2026-11-06",
-   "lastActivity": "2026-11-19",
+   "lastActivity": "2026-12-16",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -33325,6 +33328,15 @@
      "what": "superchain: testnet · ID 420130024",
      "url": "https://github.com/ethereum-optimism/superchain-registry/tree/main/superchain/configs/sepolia-devnets/uni-int-0",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "superchain",
+     "family": "register",
+     "kind": "testnet",
+     "what": "superchain: testnet · ID 420130026",
+     "url": "https://github.com/ethereum-optimism/superchain-registry/tree/main/superchain/configs/sepolia-devnets/compliance-0",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -33332,7 +33344,8 @@
     "420130020",
     "420130021",
     "420130023",
-    "420130024"
+    "420130024",
+    "420130026"
    ],
    "website": "https://optimism.io",
    "architecture": "EVM (OP Stack)",
