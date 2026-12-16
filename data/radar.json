@@ -11490,6 +11490,20 @@
    "dossier": null
   },
   {
+   "key": "forum:ethresear.ch:26447",
+   "title": "Migrating Ethereum's state live, in an afternoon, on half the recommended hardware",
+   "url": "https://ethresear.ch/t/migrating-ethereums-state-live-in-an-afternoon-on-half-the-recommended-hardware/26447",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 31
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:gov.optimism.io:11038",
    "title": "Security Council Cohort A Appointments: Timeline and What to Expect",
    "url": "https://gov.optimism.io/t/security-council-cohort-a-appointments-timeline-and-what-to-expect/11038",
@@ -11503,6 +11517,18 @@
    "src": "forums",
    "date": "2026-12-16",
    "dossier": null
+  },
+  {
+   "key": "pr:bitcoin/bips#2424",
+   "title": "BIP445: address PR #2070 review follow-ups",
+   "url": "https://github.com/bitcoin/bips/pull/2424",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
   },
   {
    "key": "pr:ethereum/eips#12937",
@@ -11529,6 +11555,18 @@
    "src": "proposals",
    "date": "2026-12-16",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#12939",
+   "title": "Update EIP-7981: align Rationale with the specified gas formula",
+   "url": "https://github.com/ethereum/EIPs/pull/12939",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
   },
   {
    "key": "pr:ethereum/ercs#2383",
@@ -11558,6 +11596,18 @@
    "key": "pr:ethereum/ercs#2385",
    "title": "update ERC-8165: Move to Review",
    "url": "https://github.com/ethereum/ERCs/pull/2385",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "pr:ethereum/ercs#2386",
+   "title": "Update ERC-8226: Constrain approvals and add a standalone executor",
+   "url": "https://github.com/ethereum/ERCs/pull/2386",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-16"
@@ -13101,6 +13151,7 @@
    "forum:ethresear.ch:26440",
    "forum:ethresear.ch:26443",
    "forum:ethresear.ch:26444",
+   "forum:ethresear.ch:26447",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13416,6 +13467,7 @@
    "pr:bitcoin/bips#2421",
    "pr:bitcoin/bips#2422",
    "pr:bitcoin/bips#2423",
+   "pr:bitcoin/bips#2424",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13762,6 +13814,7 @@
    "pr:ethereum/eips#12936",
    "pr:ethereum/eips#12937",
    "pr:ethereum/eips#12938",
+   "pr:ethereum/eips#12939",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14037,6 +14090,7 @@
    "pr:ethereum/ercs#2383",
    "pr:ethereum/ercs#2384",
    "pr:ethereum/ercs#2385",
+   "pr:ethereum/ercs#2386",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
