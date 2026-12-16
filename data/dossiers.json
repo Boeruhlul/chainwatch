@@ -39848,8 +39848,8 @@
     "n:xitchain"
    ],
    "firstSeen": "2026-12-12",
-   "lastActivity": "2026-12-14",
-   "stage": "testnet",
+   "lastActivity": "2026-12-16",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -39858,6 +39858,10 @@
     {
      "stage": "testnet",
      "date": "2026-12-12"
+    },
+    {
+     "stage": "draait",
+     "date": "2026-12-16"
     }
    ],
    "evidence": [
@@ -39897,6 +39901,15 @@
      "what": "ethlists-commit: testnet · ID 101090",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-101090.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0x39c4a68d…",
+     "url": "https://evm-explorer-testnet.xitchain.com/address/0x39c4a68deb4c8a0d7224e09ab6d44f411b07b222",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -39910,12 +39923,24 @@
    "explorer": "https://evm-explorer-testnet.xitchain.com",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 101090)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 101090)",
+    "DEX op de chain gevonden"
    ],
    "families": [
-    "register"
+    "register",
+    "onchain"
    ],
-   "liveRpc": "https://evm-rpc-testnet.xitchain.com"
+   "liveRpc": "https://evm-rpc-testnet.xitchain.com",
+   "eco": {
+    "dex": [
+     {
+      "addr": "0x39c4a68deb4c8a0d7224e09ab6d44f411b07b222",
+      "type": "Uniswap v2-fork",
+      "date": "2026-12-16"
+     }
+    ],
+    "launchpad": []
+   }
   },
   "xode": {
    "id": "xode",
