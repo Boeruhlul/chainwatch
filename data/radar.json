@@ -11048,6 +11048,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-15"
+  },
+  {
+   "key": "pr:ethereum/eips#12937",
+   "title": "Update EIP-8526: Switch to SHAKE256/320",
+   "url": "https://github.com/ethereum/EIPs/pull/12937",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-15"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
   }
  ],
  "seen": {
@@ -13182,6 +13194,7 @@
    "pr:ethereum/eips#12934",
    "pr:ethereum/eips#12935",
    "pr:ethereum/eips#12936",
+   "pr:ethereum/eips#12937",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
