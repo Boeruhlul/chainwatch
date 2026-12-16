@@ -2686,16 +2686,19 @@
    "id": "atheronlab",
    "name": "Atheron Lab",
    "aliases": [
-    "Atheron Lab"
+    "Atheron Lab",
+    "ATON Lab"
    ],
    "keys": [
     "d:aton-chain.com",
     "id:28662",
-    "n:atheronlab"
+    "id:28667",
+    "n:atheronlab",
+    "n:atonlab"
    ],
    "firstSeen": "2026-11-25",
-   "lastActivity": "2026-11-25",
-   "stage": "draait",
+   "lastActivity": "2026-12-16",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -2704,6 +2707,10 @@
     {
      "stage": "draait",
      "date": "2026-11-25"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-16"
     }
    ],
    "evidence": [
@@ -2724,15 +2731,26 @@
      "what": "ethlists-pr: RPC antwoordt · ID 28662",
      "url": "https://github.com/ethereum-lists/chains/pull/9158",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 28667",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-28667.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
-    "28662"
+    "28662",
+    "28667"
    ],
    "website": "https://aton-chain.com",
    "architecture": "EVM",
    "rpc": [
-    "https://rpc-lab.aton-chain.com/public"
+    "https://rpc-lab.aton-chain.com/public",
+    "https://wallet-rpc-lab.aton-chain.com/wallet"
    ],
    "confidence": "A",
    "reasons": [
@@ -2741,7 +2759,10 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc-lab.aton-chain.com/public"
+   "liveRpc": "https://rpc-lab.aton-chain.com/public",
+   "github": "https://github.com/Atheron-ATON-Network",
+   "explorer": "https://explorer.aton-chain.com/lab",
+   "mainnetSince": "2026-12-16"
   },
   "atlantic": {
    "id": "atlantic",
