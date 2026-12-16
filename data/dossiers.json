@@ -41800,14 +41800,17 @@
    "name": "ZETAPHY",
    "aliases": [
     "ZETAPHY",
-    "elcrazycol/mabed"
+    "elcrazycol/mabed",
+    "KarChain"
    ],
    "keys": [
     "d:sslip.io",
-    "gh:elcrazycol"
+    "gh:elcrazycol",
+    "id:7652",
+    "n:karchain"
    ],
    "firstSeen": "2026-11-14",
-   "lastActivity": "2026-12-10",
+   "lastActivity": "2026-12-16",
    "stage": "draait",
    "stageHistory": [
     {
@@ -41833,6 +41836,15 @@
      "what": "github-discovery: aanwijzing · github-config",
      "url": "https://github.com/elcrazycol/mabed",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 7652",
+     "url": "https://github.com/ethereum-lists/chains/pull/9293",
+     "strength": "technical"
     }
    ],
    "suspect": {
@@ -41847,7 +41859,8 @@
    },
    "architecture": "Cosmos",
    "rpc": [
-    "https://129-221-199-191.sslip.io/rest"
+    "https://129-221-199-191.sslip.io/rest",
+    "https://84-235-175-36.sslip.io/rpc"
    ],
    "liveRpc": "https://129-221-199-191.sslip.io/rest",
    "confidence": "C",
@@ -41859,7 +41872,12 @@
     "register",
     "github"
    ],
-   "website": "https://wallet.87-232-123-210.sslip.io"
+   "website": "https://wallet.87-232-123-210.sslip.io",
+   "chainIds": [
+    "7652"
+   ],
+   "github": "https://github.com/cunnie",
+   "explorer": "https://karchain.vercel.app/#/explorer"
   },
   "zetrixl2": {
    "id": "zetrixl2",

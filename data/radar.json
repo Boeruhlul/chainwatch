@@ -11567,6 +11567,48 @@
    "date": "2026-12-16"
   },
   {
+   "key": "forum:delvingbitcoin.org:3754",
+   "title": "CRABS: An idea for dealerless coalition signatures for SHRINCS",
+   "url": "https://delvingbitcoin.org/t/crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs/3754",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 33
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3757",
+   "title": "A small SHRINCS signature verification lab with fixed test vectors (regtest, offline)",
+   "url": "https://delvingbitcoin.org/t/a-small-shrincs-signature-verification-lab-with-fixed-test-vectors-regtest-offline/3757",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3758",
+   "title": "BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?",
+   "url": "https://delvingbitcoin.org/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30795",
    "title": "P2P networking #13 December 16, 2026",
    "url": "https://ethereum-magicians.org/t/p2p-networking-13-december-16-2026/30795",
@@ -13176,6 +13218,9 @@
    "forum:delvingbitcoin.org:3748",
    "forum:delvingbitcoin.org:3750",
    "forum:delvingbitcoin.org:3753",
+   "forum:delvingbitcoin.org:3754",
+   "forum:delvingbitcoin.org:3757",
+   "forum:delvingbitcoin.org:3758",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
