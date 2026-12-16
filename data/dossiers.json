@@ -26155,6 +26155,45 @@
     "github"
    ]
   },
+  "origintestnet": {
+   "id": "origintestnet",
+   "name": "origintestnet",
+   "aliases": [
+    "origintestnet"
+   ],
+   "keys": [
+    "n:origin"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastActivity": "2026-12-16",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-16"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-16",
+     "source": "cosmos",
+     "family": "register",
+     "kind": "testnet",
+     "what": "cosmos: testnet",
+     "url": "https://github.com/cosmos/chain-registry/tree/master/testnets/origintestnet",
+     "noRpc": true,
+     "strength": "technical"
+    }
+   ],
+   "architecture": "Cosmos",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "ostia": {
    "id": "ostia",
    "name": "Ostia",
