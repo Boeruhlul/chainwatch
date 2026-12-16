@@ -37970,6 +37970,46 @@
    "org": "Variational",
    "mainnetSince": "2026-12-07"
   },
+  "vazhameladzetalva": {
+   "id": "vazhameladzetalva",
+   "name": "vazhameladze/talva",
+   "aliases": [
+    "vazhameladze/talva"
+   ],
+   "keys": [
+    "d:talvachain.com",
+    "gh:vazhameladze"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastActivity": "2026-12-16",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-16"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-16",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/vazhameladze/talva",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://talvachain.com",
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "vearl": {
    "id": "vearl",
    "name": "Vearl",
