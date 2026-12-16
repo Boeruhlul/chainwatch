@@ -11074,6 +11074,20 @@
    "date": "2026-12-16"
   },
   {
+   "key": "forum:delvingbitcoin.org:3723",
+   "title": "Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
+   "url": "https://delvingbitcoin.org/t/exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2/3723",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 37
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30795",
    "title": "P2P networking #13 December 16, 2026",
    "url": "https://ethereum-magicians.org/t/p2p-networking-13-december-16-2026/30795",
@@ -12355,6 +12369,7 @@
    "forum:delvingbitcoin.org:3709",
    "forum:delvingbitcoin.org:3710",
    "forum:delvingbitcoin.org:3720",
+   "forum:delvingbitcoin.org:3723",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
