@@ -2734,6 +2734,15 @@
     },
     {
      "date": "2026-12-16",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 28667",
+     "url": "https://chainlist.org/chain/28667",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-16",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
@@ -9095,8 +9104,8 @@
     "n:drooxchain"
    ],
    "firstSeen": "2026-12-10",
-   "lastActivity": "2026-12-10",
-   "stage": "draait",
+   "lastActivity": "2026-12-16",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -9105,6 +9114,10 @@
     {
      "stage": "draait",
      "date": "2026-12-10"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-16"
     }
    ],
    "evidence": [
@@ -9125,6 +9138,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 888999",
      "url": "https://github.com/ethereum-lists/chains/pull/9229",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 888999",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-888999.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -9143,7 +9165,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://rpc.droox.app"
+   "liveRpc": "https://rpc.droox.app",
+   "mainnetSince": "2026-12-16"
   },
   "eas": {
    "id": "eas",
@@ -29672,6 +29695,15 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 7358",
      "url": "https://github.com/ethereum-lists/chains/pull/9260",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 7358",
+     "url": "https://chainlist.org/chain/7358",
      "strength": "technical"
     },
     {
