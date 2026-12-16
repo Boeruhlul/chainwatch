@@ -26113,10 +26113,14 @@
    ],
    "firstSeen": "2026-12-16",
    "lastActivity": "2026-12-16",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-16"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-16"
     }
    ],
@@ -26129,6 +26133,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 67727",
      "url": "https://github.com/ethereum-lists/chains/pull/9291",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 67727",
+     "url": "https://github.com/ethereum-lists/chains/pull/9291",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -26139,13 +26152,14 @@
    "rpc": [
     "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc"
    ],
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 67727)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc"
   },
   "orangepanelibbitcoinbsconfiggenerator": {
    "id": "orangepanelibbitcoinbsconfiggenerator",
