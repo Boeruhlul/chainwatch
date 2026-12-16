@@ -7451,6 +7451,44 @@
    ],
    "liveRpc": "https://rpc.curveyield.org"
   },
+  "cyphertrooperspqcypherbfttestnet": {
+   "id": "cyphertrooperspqcypherbfttestnet",
+   "name": "CypherTroopers/PQ-CypherBFT_testnet",
+   "aliases": [
+    "CypherTroopers/PQ-CypherBFT_testnet"
+   ],
+   "keys": [
+    "gh:cyphertroopers"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastActivity": "2026-12-16",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-16"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-16",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/CypherTroopers/PQ-CypherBFT_testnet",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "d": {
    "id": "d",
    "name": "D",
