@@ -24589,6 +24589,43 @@
     "overig"
    ]
   },
+  "nile": {
+   "id": "nile",
+   "name": "Nile",
+   "aliases": [
+    "Nile"
+   ],
+   "keys": [
+    "n:nile"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastActivity": "2026-12-16",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-16"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-16",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/Tether36/Tether-USD-metadata",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "nilly": {
    "id": "nilly",
    "name": "Nilly",
