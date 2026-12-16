@@ -11493,6 +11493,42 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/ercs#2383",
+   "title": "update ERC-8234: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2383",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "pr:ethereum/ercs#2384",
+   "title": "update ERC-8382: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2384",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "pr:ethereum/ercs#2385",
+   "title": "update ERC-8165: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2385",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
+  },
+  {
    "key": "vc:eth.blockscout.com:0x099b29e84909a2d8c3d3a3d4836a4ebaff4feeee",
    "title": "EdgeChallengeManager geverifieerd op eth",
    "url": "https://eth.blockscout.com/address/0x099B29e84909a2D8C3d3A3d4836a4ebafF4FeeEE",
@@ -13957,6 +13993,9 @@
    "pr:ethereum/ercs#2380",
    "pr:ethereum/ercs#2381",
    "pr:ethereum/ercs#2382",
+   "pr:ethereum/ercs#2383",
+   "pr:ethereum/ercs#2384",
+   "pr:ethereum/ercs#2385",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
