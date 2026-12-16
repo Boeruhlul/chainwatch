@@ -11499,6 +11499,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3742",
+   "title": "Licash: ecash with a unilateral exit to Bitcoin",
+   "url": "https://delvingbitcoin.org/t/licash-ecash-with-a-unilateral-exit-to-bitcoin/3742",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 22
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30795",
    "title": "P2P networking #13 December 16, 2026",
    "url": "https://ethereum-magicians.org/t/p2p-networking-13-december-16-2026/30795",
@@ -11512,6 +11526,20 @@
    "src": "forums",
    "date": "2026-12-16",
    "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30800",
+   "title": "Limit Attester Slashing Size",
+   "url": "https://ethereum-magicians.org/t/limit-attester-slashing-size/30800",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
   },
   {
    "key": "forum:ethresear.ch:26447",
@@ -12927,6 +12955,7 @@
    "forum:delvingbitcoin.org:3710",
    "forum:delvingbitcoin.org:3720",
    "forum:delvingbitcoin.org:3723",
+   "forum:delvingbitcoin.org:3742",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13092,6 +13121,7 @@
    "forum:ethereum-magicians.org:30791",
    "forum:ethereum-magicians.org:30792",
    "forum:ethereum-magicians.org:30795",
+   "forum:ethereum-magicians.org:30800",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
