@@ -9428,6 +9428,44 @@
    ],
    "mainnetSince": "2026-12-03"
   },
+  "edumar111capybaranftcontract": {
+   "id": "edumar111capybaranftcontract",
+   "name": "edumar111/capybara-nft-contract",
+   "aliases": [
+    "edumar111/capybara-nft-contract"
+   ],
+   "keys": [
+    "gh:edumar111"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastActivity": "2026-12-16",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-16"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-16",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/edumar111/capybara-nft-contract",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "eezrollupx": {
    "id": "eezrollupx",
    "name": "EEZ Rollup X",
@@ -38058,10 +38096,12 @@
    "id": "vazhameladzetalva",
    "name": "vazhameladze/talva",
    "aliases": [
-    "vazhameladze/talva"
+    "vazhameladze/talva",
+    "talvalab/talva"
    ],
    "keys": [
     "d:talvachain.com",
+    "gh:talvalab",
     "gh:vazhameladze"
    ],
    "firstSeen": "2026-12-16",
@@ -38081,6 +38121,15 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · github-config",
      "url": "https://github.com/vazhameladze/talva",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/talvalab/talva",
      "strength": "technical"
     }
    ],
