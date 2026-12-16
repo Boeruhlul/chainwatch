@@ -3546,6 +3546,7 @@
   "openzk:main",
   "opint0:test",
   "opjfinchain:main",
+  "oppar:pre",
   "opsepolia:test",
   "opside:test",
   "optimism:main",

@@ -26100,6 +26100,53 @@
     "github"
    ]
   },
+  "oppar": {
+   "id": "oppar",
+   "name": "Oppar",
+   "aliases": [
+    "Oppar"
+   ],
+   "keys": [
+    "d:lovable.app",
+    "id:67727",
+    "n:oppar"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastActivity": "2026-12-16",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-16"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-16",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 67727",
+     "url": "https://github.com/ethereum-lists/chains/pull/9291",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "67727"
+   ],
+   "website": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app",
+   "architecture": "EVM",
+   "rpc": [
+    "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "orangepanelibbitcoinbsconfiggenerator": {
    "id": "orangepanelibbitcoinbsconfiggenerator",
    "name": "orangepane/libbitcoin-bs-config-generator",
