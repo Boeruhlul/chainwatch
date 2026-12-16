@@ -29631,12 +29631,16 @@
     "n:qeltchain"
    ],
    "firstSeen": "2026-12-15",
-   "lastActivity": "2026-12-15",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-16",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-15"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-16"
     }
    ],
    "evidence": [
@@ -29647,6 +29651,16 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 7358",
      "url": "https://github.com/ethereum-lists/chains/pull/9260",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 7358",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7358.json",
+     "noRpc": true,
      "strength": "technical"
     }
    ],
@@ -29661,7 +29675,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-16"
   },
   "qie": {
    "id": "qie",
