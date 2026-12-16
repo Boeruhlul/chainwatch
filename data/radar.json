@@ -11062,6 +11062,20 @@
    "date": "2026-12-16"
   },
   {
+   "key": "forum:ethereum-magicians.org:30795",
+   "title": "P2P networking #13 December 16, 2026",
+   "url": "https://ethereum-magicians.org/t/p2p-networking-13-december-16-2026/30795",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-16",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-16"
+  },
+  {
    "key": "pr:ethereum/eips#12937",
    "title": "Update EIP-8526: Switch to SHAKE256/320",
    "url": "https://github.com/ethereum/EIPs/pull/12937",
@@ -11071,6 +11085,34 @@
    },
    "cat": "techniek",
    "src": "proposals",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0x099b29e84909a2d8c3d3a3d4836a4ebaff4feeee",
+   "title": "EdgeChallengeManager geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x099B29e84909a2D8C3d3A3d4836a4ebafF4FeeEE",
+   "meta": {
+    "name": "EdgeChallengeManager",
+    "chain": "eth",
+    "addr": "0x099B29e84909a2D8C3d3A3d4836a4ebafF4FeeEE",
+    "verified": "2026-12-16"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0xa3dc45e5f983b510458ffd496f2cb4c19bde422c",
+   "title": "DisputeGameFactory geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0xa3dC45E5F983b510458ffD496f2cb4c19BdE422c",
+   "meta": {
+    "name": "DisputeGameFactory",
+    "chain": "eth",
+    "addr": "0xa3dC45E5F983b510458ffD496f2cb4c19BdE422c",
+    "verified": "2026-12-16"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
    "date": "2026-12-16"
   }
  ],
@@ -12464,6 +12506,7 @@
    "forum:ethereum-magicians.org:30788",
    "forum:ethereum-magicians.org:30791",
    "forum:ethereum-magicians.org:30792",
+   "forum:ethereum-magicians.org:30795",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13515,6 +13558,7 @@
    "vc:eth.blockscout.com:0x04d71be16ee83dd961a267a90bd9feeab0c412eb",
    "vc:eth.blockscout.com:0x0701c1f08380c22b53e0c56d71a0fe520ea22959",
    "vc:eth.blockscout.com:0x0721f0ea608d136de5c8eedd119120c9d13f3c72",
+   "vc:eth.blockscout.com:0x099b29e84909a2d8c3d3a3d4836a4ebaff4feeee",
    "vc:eth.blockscout.com:0x09c2e7401c21177f463427775886220ac8536387",
    "vc:eth.blockscout.com:0x0e267c5ead9232b361c69de550a6dd110fa949ea",
    "vc:eth.blockscout.com:0x0f7a26b7704202caf00f57634fce89aabc79491e",
@@ -13546,6 +13590,7 @@
    "vc:eth.blockscout.com:0x9960a754280932ca28dfcefe5e6054577cd54532",
    "vc:eth.blockscout.com:0x9efa8ec468882944f08ea76b813186cc38bd0681",
    "vc:eth.blockscout.com:0xa20891d3670f39aad6291c1cd5261bdc8a70261f",
+   "vc:eth.blockscout.com:0xa3dc45e5f983b510458ffd496f2cb4c19bde422c",
    "vc:eth.blockscout.com:0xa406ae3ad950ba064e7545954e7f632722cd10b3",
    "vc:eth.blockscout.com:0xade27248542c0f3e89b49e4eb76155e267f14377",
    "vc:eth.blockscout.com:0xb11be60743211fde36786e4a27f07fab11f94165",
