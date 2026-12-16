@@ -11759,6 +11759,18 @@
    "date": "2026-12-16"
   },
   {
+   "key": "pr:bitcoin/bips#2427",
+   "title": "bip-3400..3429: draft proposals for Bitbux relay",
+   "url": "https://github.com/bitcoin/bips/pull/2427",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
+  },
+  {
    "key": "pr:ethereum/eips#12937",
    "title": "Update EIP-8526: Switch to SHAKE256/320",
    "url": "https://github.com/ethereum/EIPs/pull/12937",
@@ -11872,6 +11884,18 @@
    "key": "pr:ethereum/eips#12946",
    "title": "Update EIP-8141: ban SELFDESTRUCT in frame transactions",
    "url": "https://github.com/ethereum/EIPs/pull/12946",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-16"
+  },
+  {
+   "key": "pr:ethereum/eips#12947",
+   "title": "Update EIP-7851: allow SETSELFDELEGATE in initcode",
+   "url": "https://github.com/ethereum/EIPs/pull/12947",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-16"
@@ -13809,6 +13833,7 @@
    "pr:bitcoin/bips#2424",
    "pr:bitcoin/bips#2425",
    "pr:bitcoin/bips#2426",
+   "pr:bitcoin/bips#2427",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -14163,6 +14188,7 @@
    "pr:ethereum/eips#12944",
    "pr:ethereum/eips#12945",
    "pr:ethereum/eips#12946",
+   "pr:ethereum/eips#12947",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
