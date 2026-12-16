@@ -8067,13 +8067,14 @@
    "id": "de0la0cruzedgarsaiappsagng2studio",
    "name": "de0la0cruz/edgars-ai-apps-agng2-Studio",
    "aliases": [
-    "de0la0cruz/edgars-ai-apps-agng2-Studio"
+    "de0la0cruz/edgars-ai-apps-agng2-Studio",
+    "de0la0cruz/agng2-Studio"
    ],
    "keys": [
     "gh:de0la0cruz"
    ],
    "firstSeen": "2026-12-15",
-   "lastActivity": "2026-12-15",
+   "lastActivity": "2026-12-16",
    "stage": "lead",
    "stageHistory": [
     {
@@ -8089,6 +8090,15 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · github-config",
      "url": "https://github.com/de0la0cruz/edgars-ai-apps-agng2-Studio",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-16",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/de0la0cruz/agng2-Studio",
      "strength": "technical"
     }
    ],
@@ -15449,7 +15459,7 @@
     "d:kinetiq.xyz"
    ],
    "firstSeen": "2026-11-11",
-   "lastActivity": "2026-12-15",
+   "lastActivity": "2026-12-16",
    "stage": "draait",
    "stageHistory": [
     {
