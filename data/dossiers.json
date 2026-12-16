@@ -17378,7 +17378,7 @@
     "n:lightchainai"
    ],
    "firstSeen": "2026-10-27",
-   "lastActivity": "2026-10-27",
+   "lastActivity": "2026-12-16",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -17396,15 +17396,25 @@
      "url": "https://www.coingecko.com/en/chains/lightchain-ai",
      "strength": "technical",
      "noRpc": true
+    },
+    {
+     "date": "2026-12-16",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/Buruhcrypto777/hello-lightchain-deploy",
+     "strength": "technical"
     }
    ],
    "mainnetSince": "2026-10-27",
-   "confidence": "C",
+   "confidence": "B",
    "reasons": [
-    "één technisch signaal (markt)"
+    "2 onafhankelijke bronfamilies: markt, github"
    ],
    "families": [
-    "markt"
+    "markt",
+    "github"
    ]
   },
   "lighterevm": {
