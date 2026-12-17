@@ -11259,6 +11259,34 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3768",
+   "title": "A Thoughtful Gesture from a Man Who Knew",
+   "url": "https://delvingbitcoin.org/t/a-thoughtful-gesture-from-a-man-who-knew/3768",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3769",
+   "title": "The VEEF vote that nobody voted for",
+   "url": "https://delvingbitcoin.org/t/the-veef-vote-that-nobody-voted-for/3769",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "forum:forum.polygon.technology:22830",
    "title": "A Practical Gas Checklist Before You Deploy a Contract on Polygon PoS",
    "url": "https://forum.polygon.technology/t/a-practical-gas-checklist-before-you-deploy-a-contract-on-polygon-pos/22830",
@@ -11272,6 +11300,20 @@
    "src": "forums",
    "date": "2026-12-17",
    "dossier": null
+  },
+  {
+   "key": "forum:forum.polygon.technology:22833",
+   "title": "Offshore vs Local Transportation Software Developer: A 2027 Buying Guide",
+   "url": "https://forum.polygon.technology/t/offshore-vs-local-transportation-software-developer-a-2027-buying-guide/22833",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 0
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
   },
   {
    "key": "pr:ethereum/eips#12948",
@@ -12597,6 +12639,8 @@
    "forum:delvingbitcoin.org:3758",
    "forum:delvingbitcoin.org:3761",
    "forum:delvingbitcoin.org:3764",
+   "forum:delvingbitcoin.org:3768",
+   "forum:delvingbitcoin.org:3769",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -12976,6 +13020,7 @@
    "forum:forum.polygon.technology:22817",
    "forum:forum.polygon.technology:22818",
    "forum:forum.polygon.technology:22830",
+   "forum:forum.polygon.technology:22833",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
