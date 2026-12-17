@@ -2388,6 +2388,44 @@
     "github"
    ]
   },
+  "arrancarceroprojectnimbus": {
+   "id": "arrancarceroprojectnimbus",
+   "name": "arrancarcero/ProjectNimbus",
+   "aliases": [
+    "arrancarcero/ProjectNimbus"
+   ],
+   "keys": [
+    "gh:arrancarcero"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/arrancarcero/ProjectNimbus",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "arunjot12nila": {
    "id": "arunjot12nila",
    "name": "arunjot12/Nila",
@@ -42561,6 +42599,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-16"
+  "lastSent": "2026-12-17"
  }
 }
