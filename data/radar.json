@@ -11493,6 +11493,20 @@
    "date": "2026-12-17"
   },
   {
+   "key": "forum:delvingbitcoin.org:3789",
+   "title": "Waystone: Bitcoin cryptography upgrade proposal",
+   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-17",
+    "posts": 3,
+    "views": 360
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30827",
    "title": "Add EIP: keccak-f opcode",
    "url": "https://ethereum-magicians.org/t/add-eip-keccak-f-opcode/30827",
@@ -13360,6 +13374,7 @@
    "forum:delvingbitcoin.org:3768",
    "forum:delvingbitcoin.org:3769",
    "forum:delvingbitcoin.org:3771",
+   "forum:delvingbitcoin.org:3789",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
