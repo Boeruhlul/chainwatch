@@ -40487,6 +40487,44 @@
     "markt"
    ]
   },
+  "xwindpaywindpaytestnet": {
+   "id": "xwindpaywindpaytestnet",
+   "name": "xwindpay/windpay-testnet",
+   "aliases": [
+    "xwindpay/windpay-testnet"
+   ],
+   "keys": [
+    "gh:xwindpay"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/xwindpay/windpay-testnet",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "yentria": {
    "id": "yentria",
    "name": "YENTRIA",
