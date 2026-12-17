@@ -11311,6 +11311,20 @@
    "date": "2026-12-17"
   },
   {
+   "key": "forum:delvingbitcoin.org:3771",
+   "title": "Cryptographic review request: ark0-rescue, VOLE-in-the-head seed-preimage proofs on the Ark-0 signet",
+   "url": "https://delvingbitcoin.org/t/cryptographic-review-request-ark0-rescue-vole-in-the-head-seed-preimage-proofs-on-the-ark-0-signet/3771",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "forum:forum.arbitrum.foundation:31813",
    "title": "PGA update on Arbitrum One: removing the anti-starvation priority boost",
    "url": "https://forum.arbitrum.foundation/t/pga-update-on-arbitrum-one-removing-the-anti-starvation-priority-boost/31813",
@@ -11393,9 +11407,81 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/eips#12951",
+   "title": "Update EIP-8141: document replay through an address collision",
+   "url": "https://github.com/ethereum/EIPs/pull/12951",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12952",
+   "title": "Add EIP: eth/XX - Relay Frame Validity Conditions",
+   "url": "https://github.com/ethereum/EIPs/pull/12952",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12953",
+   "title": "Add EIP: State Conditions for Frame Transactions",
+   "url": "https://github.com/ethereum/EIPs/pull/12953",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12954",
+   "title": "Update EIP-8141: Take the signing hash with SHAKE256",
+   "url": "https://github.com/ethereum/EIPs/pull/12954",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12955",
+   "title": "Add EIP: P-384 and P-521 verifiers for proof frames",
+   "url": "https://github.com/ethereum/EIPs/pull/12955",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:ethereum/ercs#2388",
    "title": "Update ERC-8354: state the relayed consume griefing vector",
    "url": "https://github.com/ethereum/ERCs/pull/2388",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/ercs#2389",
+   "title": "Update ERC-8373: sequencer-set anchor times; relation to EIP-7851",
+   "url": "https://github.com/ethereum/ERCs/pull/2389",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-17"
@@ -12693,6 +12779,7 @@
    "forum:delvingbitcoin.org:3764",
    "forum:delvingbitcoin.org:3768",
    "forum:delvingbitcoin.org:3769",
+   "forum:delvingbitcoin.org:3771",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13631,6 +13718,11 @@
    "pr:ethereum/eips#12948",
    "pr:ethereum/eips#12949",
    "pr:ethereum/eips#12950",
+   "pr:ethereum/eips#12951",
+   "pr:ethereum/eips#12952",
+   "pr:ethereum/eips#12953",
+   "pr:ethereum/eips#12954",
+   "pr:ethereum/eips#12955",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13909,6 +14001,7 @@
    "pr:ethereum/ercs#2386",
    "pr:ethereum/ercs#2387",
    "pr:ethereum/ercs#2388",
+   "pr:ethereum/ercs#2389",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
