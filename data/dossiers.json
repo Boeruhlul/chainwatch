@@ -12131,10 +12131,14 @@
    ],
    "firstSeen": "2026-12-17",
    "lastActivity": "2026-12-17",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-17"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-17"
     }
    ],
@@ -12147,6 +12151,16 @@
      "what": "keplr-pr: chain-ID-aanvraag · ID fluentum-testnet-1",
      "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1625",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-17",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "keplr-pr: RPC antwoordt · ID fluentum-testnet-1",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1625",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -12158,13 +12172,14 @@
    "rpc": [
     "https://seed.fluentum.tech"
    ],
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (keplr-pr: RPC antwoordt · ID fluentum-testnet-1)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://seed.fluentum.tech"
   },
   "fobixnetwork": {
    "id": "fobixnetwork",
