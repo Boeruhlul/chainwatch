@@ -11199,6 +11199,20 @@
    "date": "2026-12-17"
   },
   {
+   "key": "forum:forum.polygon.technology:22830",
+   "title": "A Practical Gas Checklist Before You Deploy a Contract on Polygon PoS",
+   "url": "https://forum.polygon.technology/t/a-practical-gas-checklist-before-you-deploy-a-contract-on-polygon-pos/22830",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:ethereum/eips#12948",
    "title": "Update EIP-1: Allow links to SLIPs",
    "url": "https://github.com/ethereum/EIPs/pull/12948",
@@ -12895,6 +12909,7 @@
    "forum:forum.polygon.technology:22771",
    "forum:forum.polygon.technology:22817",
    "forum:forum.polygon.technology:22818",
+   "forum:forum.polygon.technology:22830",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
