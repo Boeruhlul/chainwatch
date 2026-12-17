@@ -11849,6 +11849,18 @@
    "date": "2026-12-17"
   },
   {
+   "key": "pr:ethereum/eips#12969",
+   "title": "Update EIP-8337: link the files its Lean pages name",
+   "url": "https://github.com/ethereum/EIPs/pull/12969",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:ethereum/ercs#2388",
    "title": "Update ERC-8354: state the relayed consume griefing vector",
    "url": "https://github.com/ethereum/ERCs/pull/2388",
@@ -14160,6 +14172,7 @@
    "pr:ethereum/eips#12966",
    "pr:ethereum/eips#12967",
    "pr:ethereum/eips#12968",
+   "pr:ethereum/eips#12969",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
