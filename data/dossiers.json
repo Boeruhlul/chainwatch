@@ -1620,6 +1620,50 @@
    },
    "org": "Alta (gesteund door Airwallex)"
   },
+  "ancorex": {
+   "id": "ancorex",
+   "name": "Ancorex",
+   "aliases": [
+    "Ancorex"
+   ],
+   "keys": [
+    "d:ancorex.net",
+    "id:2510",
+    "n:ancorex"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 2510",
+     "url": "https://github.com/ethereum-lists/chains/pull/9298",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "2510"
+   ],
+   "website": "https://ancorex.net",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "animica": {
    "id": "animica",
    "name": "Animica",
