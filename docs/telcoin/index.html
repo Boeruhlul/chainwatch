@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telcoin pool dApp</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1114;--card:#131c21;--ink:#e8f0f2;--mute:#8da3ab;--acc:#2fd3a5;--warn:#ffb547;--bad:#ff5d5d;--line:#22323a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:16px 14px 60px}
+h1{font-size:24px;margin:4px 0 2px}h2{font-size:17px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+.mute{color:var(--mute);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.kv{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:4px 10px;font-size:15px}
+.kv div:nth-child(odd){color:var(--mute)}
+code{overflow-wrap:anywhere;font-size:13px}
+input,select{width:100%;font-size:16px;padding:11px;border-radius:10px;border:1px solid var(--line);background:#0e161a;color:var(--ink)}
+label{display:block;font-size:14px;color:var(--mute);margin:8px 0 4px}
+button{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--acc);color:#04221a;font-weight:600;font-size:16px}
+button.sec{background:#22323a;color:var(--ink)}
+button:disabled{opacity:.4}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.banner{border-radius:12px;padding:10px 12px;font-size:14px;margin:8px 0}
+.warn{background:#3a2a0c;color:#ffd79a}.bad{background:#3d1414;color:#ffb3b3}.ok{background:#0f3328;color:#9ff0d3}
+.check{font-size:14px;margin:3px 0}
+.tabs{display:flex;gap:6px}.tabs button{flex:1}
+ul{padding-left:18px;margin:6px 0}
+</style>
+</head>
+<body>
+<main id="app"><h1>Telcoin pool dApp</h1><p class="mute">Laden…</p></main>
+<script type="module">
+import React from 'https://esm.sh/react@18.3.1';
+import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client';
+import htm from 'https://esm.sh/htm@3.1.1';
+import { createPublicClient, createWalletClient, http, custom, defineChain, parseAbi, parseEther, parseUnits, formatUnits, isAddress, getAddress } from 'https://esm.sh/viem@2.21.55';
+
+const html = htm.bind(React.createElement);
+const { useState, useEffect, useCallback, useRef } = React;
+
+const RPC = 'https://rpc.telcoin.network';
+const CHAIN_ID = 731;
+const EXPLORER = 'https://telscan.io';
+const FACTORY = '0x73b96dfa45dd668579e700f09e2aa3c11e2670fb';
+const TEST_POOL = '0xde8e982f7fa141bd82eb2c6981a7169cb006ffae';
+const TEST_TOKEN = '0xc57e95e048a7b7d9c68084c215ecc257aae63522';
+
+const telcoin = defineChain({
+  id: CHAIN_ID, name: 'Telcoin Network',
+  nativeCurrency: { name: 'Telcoin', symbol: 'TEL', decimals: 18 },
+  rpcUrls: { default: { http: [RPC] } },
+  blockExplorers: { default: { name: 'Telscan', url: EXPLORER } },
+});
+
+// Reconstructed (unverified) pool interface. Selectors checked: d6febde8, d3c9727c, 4beb394c, a64190c4.
+const POOL = parseAbi([
+  'function buy(uint256,uint256) payable',
+  'function sell(uint256,uint256,uint256)',
+  'function quoteBuy(uint256) view returns (uint256)',
+  'function quoteSell(uint256) view returns (uint256)',
+  'function reserveTel() view returns (uint256)',
+  'function reserveToken() view returns (uint256)',
+  'function token() view returns (address)',
+]);
+const ERC20 = parseAbi([
+  'function name() view returns (string)',
+  'function symbol() view returns (string)',
+  'function decimals() view returns (uint8)',
+  'function totalSupply() view returns (uint256)',
+  'function balanceOf(address) view returns (uint256)',
+  'function allowance(address,address) view returns (uint256)',
+  'function approve(address,uint256) returns (bool)',
+]);
+
+const eth = window.ethereum;
+const fmt = (v, d = 18, dp = 6) => v == null ? '–' : Number(formatUnits(v, d)).toLocaleString('nl-NL', { maximumFractionDigits: dp });
+const short = a => a ? a.slice(0, 6) + '…' + a.slice(-4) : '';
+const errMsg = e => (e && (e.shortMessage || e.details || e.message) || String(e)).split('\n')[0];
+const now = () => BigInt(Math.floor(Date.now() / 1000));
+
+function makePublic(onChain) {
+  return createPublicClient({ chain: telcoin, transport: eth && onChain ? custom(eth) : http(RPC) });
+}
+
+function App() {
+  const [account, setAccount] = useState(null);
+  const [chainId, setChainId] = useState(null);
+  const onChain = chainId === CHAIN_ID;
+  const pubRef = useRef(makePublic(false));
+  const [poolAddr, setPoolAddr] = useState(TEST_POOL);
+  const [info, setInfo] = useState(null);
+  const [res, setRes] = useState(null);
+  const [hist, setHist] = useState([]);
+  const [pools, setPools] = useState(null);
+  const [tab, setTab] = useState('buy');
+  const [status, setStatus] = useState('');
+
+  useEffect(() => { pubRef.current = makePublic(onChain); }, [onChain]);
+
+  useEffect(() => {
+    if (!eth) return;
+    eth.request({ method: 'eth_accounts' }).then(a => setAccount(a[0] ? getAddress(a[0]) : null)).catch(() => {});
+    eth.request({ method: 'eth_chainId' }).then(c => setChainId(parseInt(c, 16))).catch(() => {});
+    const ac = a => setAccount(a[0] ? getAddress(a[0]) : null);
+    const cc = c => setChainId(parseInt(c, 16));
+    eth.on?.('accountsChanged', ac); eth.on?.('chainChanged', cc);
+    return () => { eth.removeListener?.('accountsChanged', ac); eth.removeListener?.('chainChanged', cc); };
+  }, []);
+
+  const connect = async () => {
+    if (!eth) { setStatus('Geen wallet gevonden. Open deze pagina in de dApp-browser van Rabby.'); return; }
+    try {
+      const a = await eth.request({ method: 'eth_requestAccounts' });
+      setAccount(getAddress(a[0]));
+      try {
+        await eth.request({ method: 'wallet_switchEthereumChain', params: [{ chainId: '0x2db' }] });
+      } catch (e) {
+        if (e.code === 4902 || /unrecognized|not added|unknown chain/i.test(e.message || '')) {
+          await eth.request({ method: 'wallet_addEthereumChain', params: [{
+            chainId: '0x2db', chainName: 'Telcoin Network',
+            nativeCurrency: { name: 'Telcoin', symbol: 'TEL', decimals: 18 },
+            rpcUrls: [RPC], blockExplorerUrls: [EXPLORER] }] });
+        } else throw e;
+      }
+      setChainId(parseInt(await eth.request({ method: 'eth_chainId' }), 16));
+      setStatus('');
+    } catch (e) { setStatus('Verbinden mislukt: ' + errMsg(e)); }
+  };
+
+  const loadPool = useCallback(async () => {
+    if (!isAddress(poolAddr)) { setStatus('Ongeldig pooladres.'); return; }
+    const pub = pubRef.current, pool = getAddress(poolAddr);
+    setStatus('Pool laden…');
+    try {
+      const code = await pub.getBytecode({ address: pool });
+      if (!code || code === '0x') { setInfo(null); setStatus('Op dit adres staat geen contract.'); return; }
+      const token = await pub.readContract({ address: pool, abi: POOL, functionName: 'token' });
+      const r = q => pub.readContract({ address: token, abi: ERC20, functionName: q }).catch(() => null);
+      const [name, symbol, decimals, supply, telBal] = await Promise.all([r('name'), r('symbol'), r('decimals'), r('totalSupply'), pub.getBalance({ address: pool })]);
+      setInfo({ pool, token, name, symbol, decimals: decimals ?? 18, supply, telBal, codeSize: (code.length - 2) / 2,
+        matchesTest: token.toLowerCase() === TEST_TOKEN });
+      setStatus('');
+    } catch (e) { setInfo(null); setStatus('Dit lijkt geen pool met deze interface: ' + errMsg(e)); }
+  }, [poolAddr]);
+
+  useEffect(() => { loadPool(); }, [onChain]);
+
+  // Reserve monitoring
+  useEffect(() => {
+    if (!info) return;
+    let alive = true;
+    const tick = async () => {
+      try {
+        const pub = pubRef.current;
+        const [t, k] = await Promise.all([
+          pub.readContract({ address: info.pool, abi: POOL, functionName: 'reserveTel' }),
+          pub.readContract({ address: info.pool, abi: POOL, functionName: 'reserveToken' })]);
+        if (!alive) return;
+        setRes(prev => {
+          if (!prev || prev.t !== t || prev.k !== k) setHist(h => [{ at: new Date().toLocaleTimeString('nl-NL'), t, k }, ...h].slice(0, 20));
+          return { t, k, at: new Date().toLocaleTimeString('nl-NL') };
+        });
+      } catch (e) { if (alive) setStatus('Reserves lezen mislukt: ' + errMsg(e)); }
+    };
+    tick(); const id = setInterval(tick, 5000);
+    return () => { alive = false; clearInterval(id); };
+  }, [info]);
+
+  // Pool discovery: scan factory logs for addresses that answer reserveTel() and token()
+  const discover = async () => {
+    setPools('loading');
+    try {
+      const pub = pubRef.current;
+      const logs = await pub.getLogs({ address: getAddress(FACTORY), fromBlock: 0n, toBlock: 'latest' });
+      const cands = new Set();
+      for (const l of logs) {
+        const words = [...l.topics.slice(1), ...(l.data.slice(2).match(/.{64}/g) || []).map(w => '0x' + w)];
+        for (const w of words) if (w && /^0x0{24}[0-9a-f]{40}$/i.test(w) && !/^0x0+$/.test(w)) cands.add('0x' + w.slice(26).toLowerCase());
+      }
+      const found = [];
+      for (const a of cands) {
+        try {
+          const [tok, t] = await Promise.all([
+            pub.readContract({ address: a, abi: POOL, functionName: 'token' }),
+            pub.readContract({ address: a, abi: POOL, functionName: 'reserveTel' })]);
+          const sym = await pub.readContract({ address: tok, abi: ERC20, functionName: 'symbol' }).catch(() => '?');
+          found.push({ pool: getAddress(a), token: tok, sym, t });
+        } catch {}
+      }
+      setPools({ logs: logs.length, found });
+    } catch (e) { setPools({ error: errMsg(e) }); }
+  };
+
+  const spot = res && res.t > 0n ? { t: res.t, k: res.k } : null;
+
+  return html`<${React.Fragment}>
+    <h1>Telcoin pool dApp</h1>
+    <p className="mute">Telcoin Network · chain 731 · alleen jij tekent, in je eigen wallet. Deze pagina vraagt nooit om een private key en voert nooit zelf trades uit.</p>
+
+    <div className="card">
+      <h2>Wallet</h2>
+      ${account
+        ? html`<div className="kv"><div>Account</div><div><code>${account}</code></div><div>Netwerk</div><div>${onChain ? 'Telcoin Network (731)' : html`<span style=${{color:"var(--warn)"}}>Verkeerd netwerk (${chainId})</span>`}</div></div>
+               ${!onChain && html`<p><button onClick=${connect}>Wissel naar Telcoin Network</button></p>`}`
+        : html`<button onClick=${connect}>Verbind wallet</button><p className="mute">Voegt Telcoin Network (RPC ${RPC}) automatisch toe aan Rabby.</p>`}
+    </div>
+
+    <div className="banner bad">De broncode van deze pool is niet geverifieerd. De functies zijn nagebouwd uit selectors. Kopen en verkopen gaan pas aan als de simulaties hieronder de betekenis van de parameters bevestigen.</div>
+
+    <div className="card">
+      <h2>Pool</h2>
+      <label htmlFor="pool">Pooladres</label>
+      <input id="pool" value=${poolAddr} onInput=${e => setPoolAddr(e.target.value.trim())} autoComplete="off" spellCheck="false" />
+      <div className="row" style=${{marginTop:8}}><button className="sec" onClick=${loadPool}>Laden</button><button className="sec" onClick=${discover}>Pools zoeken via factory</button></div>
+      ${pools === 'loading' && html`<p className="mute">Factory-logs scannen…</p>`}
+      ${pools && pools !== 'loading' && (pools.error ? html`<p className="mute">Zoeken mislukt: ${pools.error}</p>` :
+        html`<p className="mute">${pools.logs} logs van de factory, ${pools.found.length} pool(s) gevonden.</p>
+        <ul>${pools.found.map(p => html`<li key=${p.pool}><button className="sec" style=${{minHeight:36,margin:"3px 0"}} onClick=${() => setPoolAddr(p.pool)}>${p.sym} · ${fmt(p.t, 18, 4)} TEL</button> <code>${short(p.pool)}</code></li>`)}</ul>`)}
+      ${info && html`<div className="kv" style=${{marginTop:10}}>
+        <div>Token</div><div>${info.name ?? '?'} (${info.symbol ?? '?'})</div>
+        <div>Tokenadres</div><div><a href=${EXPLORER + '/address/' + info.token} style=${{color:"var(--acc)"}}><code>${info.token}</code></a></div>
+        <div>Supply</div><div>${fmt(info.supply, info.decimals, 0)}</div>
+        <div>Contractgrootte</div><div>${info.codeSize} bytes</div>
+        <div>TEL-saldo pool</div><div>${fmt(info.telBal, 18, 6)} TEL</div>
+      </div>`}
+    </div>
+
+    ${info && html`<div className="card">
+      <h2>Reserves (elke 5 s)</h2>
+      ${res ? html`<div className="kv">
+          <div>reserveTel</div><div>${fmt(res.t, 18, 6)} TEL</div>
+          <div>reserveToken</div><div>${fmt(res.k, info.decimals, 0)} ${info.symbol}</div>
+          <div>Prijs</div><div>${spot ? fmt((res.k * 10n ** 18n) / res.t, info.decimals, 2) + ' ' + info.symbol + ' per TEL' : '–'}</div>
+          <div>Bijgewerkt</div><div>${res.at}</div></div>
+          ${res.t < parseEther('100') && html`<div className="banner warn">Heel weinig liquiditeit (${fmt(res.t, 18, 4)} TEL). Elke koop verschuift de prijs sterk en verkopen levert bijna niets op.</div>`}
+          ${info.telBal !== res.t && html`<p className="mute">Let op: reserveTel wijkt af van het echte TEL-saldo van de pool.</p>`}
+          ${hist.length > 1 && html`<p className="mute" style=${{marginBottom:0}}>Wijzigingen:</p><ul className="mute">${hist.map((h, i) => html`<li key=${i}>${h.at}: ${fmt(h.t, 18, 4)} TEL / ${fmt(h.k, info.decimals, 0)} ${info.symbol}</li>`)}</ul>`}`
+        : html`<p className="mute">Laden…</p>`}
+    </div>
+
+    <div className="card">
+      <div className="tabs"><button className=${tab === 'buy' ? '' : 'sec'} onClick=${() => setTab('buy')}>Kopen</button><button className=${tab === 'sell' ? '' : 'sec'} onClick=${() => setTab('sell')}>Verkopen</button></div>
+      ${tab === 'buy'
+        ? html`<${Trade} key="buy" side="buy" info=${info} res=${res} account=${account} onChain=${onChain} pubRef=${pubRef} />`
+        : html`<${Trade} key="sell" side="sell" info=${info} res=${res} account=${account} onChain=${onChain} pubRef=${pubRef} />`}
+    </div>`}
+
+    ${status && html`<div className="banner warn">${status}</div>`}
+  <//>`;
+}
+
+function Trade({ side, info, res, account, onChain, pubRef }) {
+  const buy = side === 'buy';
+  const [amt, setAmt] = useState(buy ? '0.1' : '');
+  const [slip, setSlip] = useState('3');
+  const [q, setQ] = useState(null);
+  const [checks, setChecks] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [ok, setOk] = useState(false);
+  const [msg, setMsg] = useState('');
+  const [bal, setBal] = useState(null);
+
+  const inDec = buy ? 18 : info.decimals, outDec = buy ? info.decimals : 18;
+  const inSym = buy ? 'TEL' : info.symbol, outSym = buy ? info.symbol : 'TEL';
+
+  useEffect(() => {
+    if (!account) return;
+    const pub = pubRef.current;
+    (buy ? pub.getBalance({ address: account }) : pub.readContract({ address: info.token, abi: ERC20, functionName: 'balanceOf', args: [account] }))
+      .then(setBal).catch(() => setBal(null));
+  }, [account, buy, info, res]);
+
+  const parseIn = () => { try { const v = parseUnits(amt || '0', inDec); return v > 0n ? v : null; } catch { return null; } };
+  const slipBps = () => { const s = Math.round(parseFloat(slip) * 100); return s >= 0 && s <= 5000 ? BigInt(s) : null; };
+
+  // Reset verification whenever inputs change
+  useEffect(() => { setChecks(null); setOk(false); setQ(null); setMsg(''); }, [amt, slip, info, account]);
+
+  const simulate = async () => {
+    const amount = parseIn(), bps = slipBps();
+    if (!amount) { setMsg('Vul een geldig bedrag in.'); return; }
+    if (bps == null) { setMsg('Slippage moet tussen 0 en 50% liggen.'); return; }
+    if (!account || !onChain) { setMsg('Verbind eerst je wallet op Telcoin Network; simulaties draaien vanaf jouw adres.'); return; }
+    setBusy(true); setMsg(''); setChecks(null); setOk(false);
+    const pub = pubRef.current, pool = info.pool;
+    try {
+      const quote = await pub.readContract({ address: pool, abi: POOL, functionName: buy ? 'quoteBuy' : 'quoteSell', args: [amount] });
+      const minOut = quote * (10000n - bps) / 10000n;
+      const dl = now() + 300n;
+      // Price impact vs. spot
+      let impact = null;
+      if (res && res.t > 0n && res.k > 0n) {
+        const ideal = buy ? amount * res.k / res.t : amount * res.t / res.k;
+        if (ideal > 0n) impact = Number(10000n - quote * 10000n / ideal) / 100;
+      }
+      const sim = async (args) => {
+        try {
+          await pub.simulateContract({ address: pool, abi: POOL, functionName: side, args, account, ...(buy ? { value: amount } : {}) });
+          return { ok: true };
+        } catch (e) { return { ok: false, err: errMsg(e) }; }
+      };
+      let allowance = null;
+      if (!buy) allowance = await pub.readContract({ address: info.token, abi: ERC20, functionName: 'allowance', args: [account, pool] });
+      const a = buy ? [minOut, dl] : [amount, minOut, dl];
+      const tooHigh = buy ? [quote * 2n + 1n, dl] : [amount, quote * 2n + 1n, dl];
+      const expired = buy ? [minOut, 1n] : [amount, minOut, 1n];
+      const [r1, r2, r3] = await Promise.all([sim(a), sim(tooHigh), sim(expired)]);
+      const list = [
+        { label: `Transactie met minOut = quote − ${slip}% en deadline over 5 min slaagt`, pass: r1.ok, note: r1.err },
+        { label: 'Transactie met minOut = 2× quote faalt (bevestigt slippagebescherming op die parameter)', pass: !r2.ok },
+        { label: 'Transactie met verlopen deadline faalt (bevestigt de deadline-parameter)', pass: !r3.ok },
+      ];
+      let gas = null, gasPrice = null;
+      if (r1.ok) {
+        try {
+          gas = await pub.estimateContractGas({ address: pool, abi: POOL, functionName: side, args: a, account, ...(buy ? { value: amount } : {}) });
+          gasPrice = await pub.getGasPrice();
+        } catch (e) { list.push({ label: 'Gasschatting', pass: false, note: errMsg(e) }); }
+      }
+      const verified = list.every(c => c.pass) && gas != null;
+      setQ({ amount, quote, minOut, impact, gas, gasPrice, args: a, allowance });
+      setChecks(list); setOk(verified);
+      if (!buy && !r1.ok && allowance < amount) setMsg('Simulatie faalt mogelijk door ontbrekende goedkeuring (approve). Keur eerst precies dit bedrag goed en simuleer opnieuw.');
+    } catch (e) { setMsg('Quote of simulatie mislukt: ' + errMsg(e)); }
+    setBusy(false);
+  };
+
+  const wallet = () => createWalletClient({ chain: telcoin, transport: custom(eth), account });
+
+  const approve = async () => {
+    const amount = parseIn(); if (!amount) return;
+    setBusy(true);
+    try {
+      const hash = await wallet().writeContract({ address: info.token, abi: ERC20, functionName: 'approve', args: [info.pool, amount] });
+      setMsg('Approve verstuurd: ' + hash + '. Wachten op bevestiging…');
+      await pubRef.current.waitForTransactionReceipt({ hash });
+      setMsg('Approve bevestigd. Simuleer nu opnieuw.');
+    } catch (e) { setMsg('Approve geannuleerd of mislukt: ' + errMsg(e)); }
+    setBusy(false);
+  };
+
+  const send = async () => {
+    if (!ok || !q) return;
+    setBusy(true);
+    try {
+      // Fresh deadline, same verified minOut
+      const args = buy ? [q.minOut, now() + 300n] : [q.amount, q.minOut, now() + 300n];
+      const hash = await wallet().writeContract({ address: info.pool, abi: POOL, functionName: side, args,
+        gas: q.gas * 12n / 10n, ...(buy ? { value: q.amount } : {}) });
+      setMsg('Verstuurd: ' + hash + '. Wachten op bevestiging…');
+      const rc = await pubRef.current.waitForTransactionReceipt({ hash });
+      setMsg(rc.status === 'success' ? 'Bevestigd in block ' + rc.blockNumber + '.' : 'Transactie is gerevert.');
+    } catch (e) { setMsg('Geannuleerd of mislukt: ' + errMsg(e)); }
+    setOk(false); setChecks(null); setBusy(false);
+  };
+
+  if (!info) return html`<p className="mute">Laad eerst een pool.</p>`;
+  return html`<${React.Fragment}>
+    <label htmlFor=${side + 'amt'}>Bedrag in ${inSym} ${bal != null && html`<span>(saldo ${fmt(bal, inDec, 4)})</span>`}</label>
+    <input id=${side + 'amt'} inputMode="decimal" value=${amt} onInput=${e => setAmt(e.target.value.replace(',', '.'))} />
+    <label htmlFor=${side + 'slip'}>Max. slippage (%)</label>
+    <input id=${side + 'slip'} inputMode="decimal" value=${slip} onInput=${e => setSlip(e.target.value.replace(',', '.'))} />
+    <div className="row" style=${{marginTop:10}}>
+      <button className="sec" disabled=${busy} onClick=${simulate}>${busy ? 'Bezig…' : 'Simuleer'}</button>
+      ${!buy && q && q.allowance != null && q.allowance < q.amount && html`<button className="sec" disabled=${busy} onClick=${approve}>Approve exact bedrag</button>`}
+    </div>
+    ${q && html`<div className="kv" style=${{marginTop:12}}>
+      <div>Quote</div><div>${fmt(q.quote, outDec, 4)} ${outSym}</div>
+      <div>Minimaal</div><div>${fmt(q.minOut, outDec, 4)} ${outSym}</div>
+      <div>Prijsimpact</div><div style=${q.impact > 10 ? {color:"var(--bad)"} : null}>${q.impact == null ? '–' : q.impact.toFixed(2) + '%'}</div>
+      <div>Gas</div><div>${q.gas ? q.gas.toString() + ' ≈ ' + fmt(q.gas * q.gasPrice, 18, 6) + ' TEL' : '–'}</div>
+    </div>`}
+    ${checks && html`<div style=${{marginTop:10}}>${checks.map((c, i) => html`<div className="check" key=${i}>${c.pass ? '✓' : '✗'} ${c.label}${c.note ? html`<div className="mute">${c.note}</div>` : ''}</div>`)}</div>
+      <div className=${'banner ' + (ok ? 'ok' : 'bad')}>${ok ? 'Parameters geverifieerd: (' + (buy ? 'minOut, deadline' : 'amountIn, minOut, deadline') + '). Ondertekenen is vrijgegeven.' : 'Niet geverifieerd: ondertekenen blijft uit.'}</div>`}
+    ${q && q.impact > 10 && html`<div className="banner warn">Prijsimpact boven 10%. Je betaalt veel meer dan de spotprijs.</div>`}
+    <button style=${{width:"100%",marginTop:8}} disabled=${!ok || busy} onClick=${send}>${buy ? 'Koop' : 'Verkoop'} — bevestigen in wallet</button>
+    ${msg && html`<p className="mute" style=${{overflowWrap:"anywhere"}}>${msg}</p>`}
+  <//>`;
+}
+
+createRoot(document.getElementById('app')).render(html`<${App} />`);
+</script>
+</body>
+</html>
