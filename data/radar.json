@@ -11173,6 +11173,20 @@
    "date": "2026-12-17"
   },
   {
+   "key": "forum:delvingbitcoin.org:3764",
+   "title": "Rayan Cherki, but I remember a different night",
+   "url": "https://delvingbitcoin.org/t/rayan-cherki-but-i-remember-a-different-night/3764",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:ethereum/eips#12948",
    "title": "Update EIP-1: Allow links to SLIPs",
    "url": "https://github.com/ethereum/EIPs/pull/12948",
@@ -12489,6 +12503,7 @@
    "forum:delvingbitcoin.org:3757",
    "forum:delvingbitcoin.org:3758",
    "forum:delvingbitcoin.org:3761",
+   "forum:delvingbitcoin.org:3764",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
