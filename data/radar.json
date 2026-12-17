@@ -11400,6 +11400,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:qms:0xbb4cd4fc7f9c4387a6681cafa10d77efa0b1ef69",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "LegacyVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xbb4cd4fc7f9c4387a6681cafa10d77efa0b1ef69",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xbb4cd4fc7f9c4387a6681cafa10d77efa0b1ef69"
+   },
+   "date": "2026-12-17"
+  },
+  {
    "key": "forum:delvingbitcoin.org:3764",
    "title": "Rayan Cherki, but I remember a different night",
    "url": "https://delvingbitcoin.org/t/rayan-cherki-but-i-remember-a-different-night/3764",
@@ -12944,6 +12956,7 @@
    "chaincontract:qms:0xb788bc6b56d3350ec74bd9a052fbba7c8de8354b",
    "chaincontract:qms:0xb7d4a0f9ed64c717d7f5b28f405bc6636c8f2115",
    "chaincontract:qms:0xb8d3f08c49018d8302d868077c5a1dc72620d717",
+   "chaincontract:qms:0xbb4cd4fc7f9c4387a6681cafa10d77efa0b1ef69",
    "chaincontract:qms:0xbb92204312007d08a1568ed67afb877034e9023a",
    "chaincontract:qms:0xc0a6af37a7f210900f107d8a3c5db0d6e9f50c9f",
    "chaincontract:qms:0xc0e3f6e65979466694c74e10a09019a3279ded21",
