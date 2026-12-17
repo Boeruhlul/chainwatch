@@ -11211,6 +11211,44 @@
     "register"
    ]
   },
+  "erichalenibccontracts": {
+   "id": "erichalenibccontracts",
+   "name": "erichalen/ibc-contracts",
+   "aliases": [
+    "erichalen/ibc-contracts"
+   ],
+   "keys": [
+    "gh:erichalen"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/erichalen/ibc-contracts",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "ert1981brier": {
    "id": "ert1981brier",
    "name": "ert1981/brier",
