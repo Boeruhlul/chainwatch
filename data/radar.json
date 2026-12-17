@@ -11185,6 +11185,18 @@
    "date": "2026-12-17"
   },
   {
+   "key": "pr:ethereum/eips#12950",
+   "title": "Update EIP-7495: Define Merkle proof paths",
+   "url": "https://github.com/ethereum/EIPs/pull/12950",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#772",
    "title": "SIMD 0772: Post Quantum Consensus Safety",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772",
@@ -13398,6 +13410,7 @@
    "pr:ethereum/eips#12947",
    "pr:ethereum/eips#12948",
    "pr:ethereum/eips#12949",
+   "pr:ethereum/eips#12950",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
