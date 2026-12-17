@@ -11911,6 +11911,78 @@
    "date": "2026-12-17"
   },
   {
+   "key": "pr:ethereum/eips#12970",
+   "title": "Update EIP-8449: correct EIP-8198's slot duration",
+   "url": "https://github.com/ethereum/EIPs/pull/12970",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12971",
+   "title": "Update EIP-7851: include ERC-7562 deployment frame in mempool exception",
+   "url": "https://github.com/ethereum/EIPs/pull/12971",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12972",
+   "title": "Update EIP-8141: keep data costs out of MAX_VERIFY_GAS",
+   "url": "https://github.com/ethereum/EIPs/pull/12972",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12973",
+   "title": "Update EIP-8141: price protocol verifier signatures at a signature floor",
+   "url": "https://github.com/ethereum/EIPs/pull/12973",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12974",
+   "title": "Update EIP-8141: use the signature hash as the transaction hash",
+   "url": "https://github.com/ethereum/EIPs/pull/12974",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12975",
+   "title": "Update EIP-8141: delegate to the default code with a key in state",
+   "url": "https://github.com/ethereum/EIPs/pull/12975",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:ethereum/ercs#2388",
    "title": "Update ERC-8354: state the relayed consume griefing vector",
    "url": "https://github.com/ethereum/ERCs/pull/2388",
@@ -11959,6 +12031,18 @@
    "date": "2026-12-17"
   },
   {
+   "key": "pr:ethereum/ercs#2392",
+   "title": "Fix auto review failures on unrelated comments",
+   "url": "https://github.com/ethereum/ERCs/pull/2392",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#772",
    "title": "SIMD 0772: Post Quantum Consensus Safety",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772",
@@ -11970,6 +12054,20 @@
    "src": "proposals",
    "date": "2026-12-17",
    "dossier": "postquantum"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0x5b1675342b332a43b89b6afc3e505d61ca0a6632",
+   "title": "AnchorStateRegistry geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x5B1675342b332A43B89b6aFC3E505d61Ca0a6632",
+   "meta": {
+    "name": "AnchorStateRegistry",
+    "chain": "eth",
+    "addr": "0x5B1675342b332A43B89b6aFC3E505d61Ca0a6632",
+    "verified": "2026-12-17"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-17"
   }
  ],
  "seen": {
@@ -14227,6 +14325,12 @@
    "pr:ethereum/eips#12967",
    "pr:ethereum/eips#12968",
    "pr:ethereum/eips#12969",
+   "pr:ethereum/eips#12970",
+   "pr:ethereum/eips#12971",
+   "pr:ethereum/eips#12972",
+   "pr:ethereum/eips#12973",
+   "pr:ethereum/eips#12974",
+   "pr:ethereum/eips#12975",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14508,6 +14612,7 @@
    "pr:ethereum/ercs#2389",
    "pr:ethereum/ercs#2390",
    "pr:ethereum/ercs#2391",
+   "pr:ethereum/ercs#2392",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -14564,6 +14669,7 @@
    "vc:eth.blockscout.com:0x4ade7a13b55c7e06c80046003ebab147270ead2d",
    "vc:eth.blockscout.com:0x4fd44c320f28e9cdb7cf0f5490434494fbd4c7b4",
    "vc:eth.blockscout.com:0x59cde86f1a538a7a2329269d3704ca302df23736",
+   "vc:eth.blockscout.com:0x5b1675342b332a43b89b6afc3e505d61ca0a6632",
    "vc:eth.blockscout.com:0x622861aa707eba61294ee6bbef7c522c9dde8a96",
    "vc:eth.blockscout.com:0x66b88c1303a1c2ff4af31626f59b44a3a9ee85a4",
    "vc:eth.blockscout.com:0x6779a8a56a817df8718015c1898eade453a76495",
