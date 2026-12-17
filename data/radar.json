@@ -11255,6 +11255,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:midas:0x0dcd1bf9a1b36ce34237eeafef220932846bcd82",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "MidasVault op Midas",
+   "url": "https://explorer.testnet.onmidas.xyz/address/0x0dcd1bf9a1b36ce34237eeafef220932846bcd82",
+   "meta": {
+    "chain": "Midas",
+    "addr": "0x0dcd1bf9a1b36ce34237eeafef220932846bcd82"
+   },
+   "date": "2026-12-17"
+  },
+  {
    "key": "chaincontract:qms:0xa0a8a41cdd34e0eff2cac254f72717f6add109d3",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12346,6 +12358,7 @@
    "chaincontract:kuspinchain:0xa12a6a6543bb607bb6993af6fcac216937ffb2e1",
    "chaincontract:kuspinchain:0xde6ae0890fd2a94267cec23abb6e899f905992b2",
    "chaincontract:latheon:0x0000000000000000000000000000000000000068",
+   "chaincontract:midas:0x0dcd1bf9a1b36ce34237eeafef220932846bcd82",
    "chaincontract:midas:0x3a89e725ad72659cd3134d78da1979514721b7ba",
    "chaincontract:midas:0x3d02f93e8a336def07c8abde5072ad36e8ed29aa",
    "chaincontract:midas:0x63653308abecf76cae8a946cedd36eb06eae9f0a",
