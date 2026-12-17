@@ -11549,6 +11549,20 @@
    "date": "2026-12-17"
   },
   {
+   "key": "forum:ethresear.ch:26464",
+   "title": "Zero-DKG Hash-Only Post-Quantum Threshold Quorums on Today's EVM (4.69M gas, t*=5 break-even)",
+   "url": "https://ethresear.ch/t/zero-dkg-hash-only-post-quantum-threshold-quorums-on-todays-evm-4-69m-gas-t-5-break-even/26464",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-17",
+    "posts": 2,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "forum:forum.arbitrum.foundation:31813",
    "title": "PGA update on Arbitrum One: removing the anti-starvation priority boost",
    "url": "https://forum.arbitrum.foundation/t/pga-update-on-arbitrum-one-removing-the-anti-starvation-priority-boost/31813",
@@ -13508,6 +13522,7 @@
    "forum:ethresear.ch:26447",
    "forum:ethresear.ch:26451",
    "forum:ethresear.ch:26462",
+   "forum:ethresear.ch:26464",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
