@@ -11471,6 +11471,34 @@
    "date": "2026-12-17"
   },
   {
+   "key": "forum:ethereum-magicians.org:30828",
+   "title": "EIP-8565: VOUCH Instruction for ecRecover",
+   "url": "https://ethereum-magicians.org/t/eip-8565-vouch-instruction-for-ecrecover/30828",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30829",
+   "title": "Reference benchmark and worst-case vectors for PQ signature precompiles (EIP-8051, EIP-8355, EIP-8538)",
+   "url": "https://ethereum-magicians.org/t/reference-benchmark-and-worst-case-vectors-for-pq-signature-precompiles-eip-8051-eip-8355-eip-8538/30829",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "forum:ethresear.ch:26462",
    "title": "The GF(2^192) 160-Bit Soundness Wall in leanVM and leanPCS (MULFIELD)",
    "url": "https://ethresear.ch/t/the-gf-2-192-160-bit-soundness-wall-in-leanvm-and-leanpcs-mulfield/26462",
@@ -11545,6 +11573,18 @@
    "key": "pr:bitcoin/bips#2428",
    "title": "bip360: count depth-m witness bytes in order",
    "url": "https://github.com/bitcoin/bips/pull/2428",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:bitcoin/bips#2429",
+   "title": "BIP 118: fix tag name in the 64-byte verification rule",
+   "url": "https://github.com/bitcoin/bips/pull/2429",
    "meta": {
     "repo": "bitcoin/bips",
     "created": "2026-12-17"
@@ -11737,6 +11777,78 @@
    "date": "2026-12-17"
   },
   {
+   "key": "pr:ethereum/eips#12963",
+   "title": "Update EIP-8337: link the assets it names",
+   "url": "https://github.com/ethereum/EIPs/pull/12963",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12964",
+   "title": "Update EIP-8151: Specify that the authorization recovery cost is unchanged",
+   "url": "https://github.com/ethereum/EIPs/pull/12964",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12965",
+   "title": "Add EIP: VOUCH Instruction for ecRecover",
+   "url": "https://github.com/ethereum/EIPs/pull/12965",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12966",
+   "title": "Update EIP-8141: lower FRAME_TX_INTRINSIC_COST to 9000",
+   "url": "https://github.com/ethereum/EIPs/pull/12966",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12967",
+   "title": "Update EIP-8151: drop `TXPARAM(0x08)` digest split and canonical paymaster rule",
+   "url": "https://github.com/ethereum/EIPs/pull/12967",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12968",
+   "title": "Update EIP-8394: Prevent Validator Deposit Front-Running",
+   "url": "https://github.com/ethereum/EIPs/pull/12968",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:ethereum/ercs#2388",
    "title": "Update ERC-8354: state the relayed consume griefing vector",
    "url": "https://github.com/ethereum/ERCs/pull/2388",
@@ -11752,6 +11864,30 @@
    "key": "pr:ethereum/ercs#2389",
    "title": "Update ERC-8373: sequencer-set anchor times; relation to EIP-7851",
    "url": "https://github.com/ethereum/ERCs/pull/2389",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/ercs#2390",
+   "title": "Update ERC-8441: Clarify multichain scanning and tracking key layout",
+   "url": "https://github.com/ethereum/ERCs/pull/2390",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/ercs#2391",
+   "title": "[WIP] Update ERC-8499: Adopt SLIP-0028 for post-quantum Ethereum wallet key derivation",
+   "url": "https://github.com/ethereum/ERCs/pull/2391",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-17"
@@ -13231,6 +13367,8 @@
    "forum:ethereum-magicians.org:30803",
    "forum:ethereum-magicians.org:30805",
    "forum:ethereum-magicians.org:30827",
+   "forum:ethereum-magicians.org:30828",
+   "forum:ethereum-magicians.org:30829",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13645,6 +13783,7 @@
    "pr:bitcoin/bips#2426",
    "pr:bitcoin/bips#2427",
    "pr:bitcoin/bips#2428",
+   "pr:bitcoin/bips#2429",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -14015,6 +14154,12 @@
    "pr:ethereum/eips#12960",
    "pr:ethereum/eips#12961",
    "pr:ethereum/eips#12962",
+   "pr:ethereum/eips#12963",
+   "pr:ethereum/eips#12964",
+   "pr:ethereum/eips#12965",
+   "pr:ethereum/eips#12966",
+   "pr:ethereum/eips#12967",
+   "pr:ethereum/eips#12968",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14294,6 +14439,8 @@
    "pr:ethereum/ercs#2387",
    "pr:ethereum/ercs#2388",
    "pr:ethereum/ercs#2389",
+   "pr:ethereum/ercs#2390",
+   "pr:ethereum/ercs#2391",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
