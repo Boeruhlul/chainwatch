@@ -11355,6 +11355,18 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/ercs#2388",
+   "title": "Update ERC-8354: state the relayed consume griefing vector",
+   "url": "https://github.com/ethereum/ERCs/pull/2388",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#772",
    "title": "SIMD 0772: Post Quantum Consensus Safety",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772",
@@ -13855,6 +13867,7 @@
    "pr:ethereum/ercs#2385",
    "pr:ethereum/ercs#2386",
    "pr:ethereum/ercs#2387",
+   "pr:ethereum/ercs#2388",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",

@@ -1909,6 +1909,7 @@
   "fluent:main",
   "fluent:test",
   "fluentdeveloperpreview:test",
+  "fluentum:pre",
   "fluidkey:main",
   "flynet:main",
   "fncy:test",

@@ -12118,6 +12118,54 @@
     "github"
    ]
   },
+  "fluentum": {
+   "id": "fluentum",
+   "name": "Fluentum",
+   "aliases": [
+    "Fluentum"
+   ],
+   "keys": [
+    "d:fluentum.tech",
+    "id:fluentum-testnet-1",
+    "n:fluentum"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "keplr-pr: chain-ID-aanvraag · ID fluentum-testnet-1",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1625",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "fluentum-testnet-1"
+   ],
+   "website": "https://fluentum.tech",
+   "architecture": "Cosmos",
+   "github": "https://github.com/fluentum-chain",
+   "rpc": [
+    "https://seed.fluentum.tech"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "fobixnetwork": {
    "id": "fobixnetwork",
    "name": "FOBIX Network",
