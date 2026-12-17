@@ -11135,6 +11135,42 @@
    "src": "verified-contracts",
    "date": "2026-12-16",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#12948",
+   "title": "Update EIP-1: Allow links to SLIPs",
+   "url": "https://github.com/ethereum/EIPs/pull/12948",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:ethereum/eips#12949",
+   "title": "Update EIP-8151: Use a `VOUCH` precompile instead of TSTORE",
+   "url": "https://github.com/ethereum/EIPs/pull/12949",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#772",
+   "title": "SIMD 0772: Post Quantum Consensus Safety",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-16"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-17"
   }
  ],
  "seen": {
@@ -13334,6 +13370,8 @@
    "pr:ethereum/eips#12945",
    "pr:ethereum/eips#12946",
    "pr:ethereum/eips#12947",
+   "pr:ethereum/eips#12948",
+   "pr:ethereum/eips#12949",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -13639,7 +13677,8 @@
    "pr:solana-foundation/solana-improvement-documents#765",
    "pr:solana-foundation/solana-improvement-documents#766",
    "pr:solana-foundation/solana-improvement-documents#767",
-   "pr:solana-foundation/solana-improvement-documents#768"
+   "pr:solana-foundation/solana-improvement-documents#768",
+   "pr:solana-foundation/solana-improvement-documents#772"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
