@@ -36743,6 +36743,44 @@
     ]
    }
   },
+  "tentechtopsuperfast": {
+   "id": "tentechtopsuperfast",
+   "name": "tentechtop/superfast",
+   "aliases": [
+    "tentechtop/superfast"
+   ],
+   "keys": [
+    "gh:tentechtop"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/tentechtop/superfast",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "tenzro": {
    "id": "tenzro",
    "name": "Tenzro",
