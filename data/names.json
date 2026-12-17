@@ -5046,6 +5046,8 @@
   "ultron:main",
   "ultron:test",
   "umbra:main",
+  "umbramainnetstealth:pre",
+  "umbrastealth:pre",
   "umee:main",
   "unichain:main",
   "unichain:test",

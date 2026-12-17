@@ -6636,15 +6636,17 @@
    "id": "collect",
    "name": "Collect",
    "aliases": [
-    "Collect"
+    "Collect",
+    "Umbra Mainnet Stealth"
    ],
    "keys": [
     "d:collectscan.com",
     "id:201400007",
-    "n:collect"
+    "n:collect",
+    "n:umbramainnetstealth"
    ],
    "firstSeen": "2026-11-20",
-   "lastActivity": "2026-11-20",
+   "lastActivity": "2026-12-17",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -6661,6 +6663,15 @@
      "what": "hyperlane: mainnet · ID 201400007",
      "url": "https://github.com/hyperlane-xyz/hyperlane-registry/tree/main/chains/collect",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-17",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 201400007",
+     "url": "https://github.com/ethereum-lists/chains/pull/9296",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -37883,6 +37894,48 @@
    ],
    "liveRpc": "https://rpc.ulejra.org",
    "mainnetSince": "2026-12-13"
+  },
+  "umbrastealth": {
+   "id": "umbrastealth",
+   "name": "Umbra stealth",
+   "aliases": [
+    "Umbra stealth"
+   ],
+   "keys": [
+    "id:2080448199",
+    "n:umbrastealth"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 2080448199",
+     "url": "https://github.com/ethereum-lists/chains/pull/9295",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "2080448199"
+   ],
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
   },
   "unykornrecordchain": {
    "id": "unykornrecordchain",
