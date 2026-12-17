@@ -11299,6 +11299,20 @@
    "date": "2026-12-17"
   },
   {
+   "key": "forum:forum.arbitrum.foundation:31813",
+   "title": "PGA update on Arbitrum One: removing the anti-starvation priority boost",
+   "url": "https://forum.arbitrum.foundation/t/pga-update-on-arbitrum-one-removing-the-anti-starvation-priority-boost/31813",
+   "meta": {
+    "forum": "forum.arbitrum.foundation",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "forum:forum.polygon.technology:22830",
    "title": "A Practical Gas Checklist Before You Deploy a Contract on Polygon PoS",
    "url": "https://forum.polygon.technology/t/a-practical-gas-checklist-before-you-deploy-a-contract-on-polygon-pos/22830",
@@ -12945,6 +12959,7 @@
    "forum:forum.arbitrum.foundation:31799",
    "forum:forum.arbitrum.foundation:31808",
    "forum:forum.arbitrum.foundation:31812",
+   "forum:forum.arbitrum.foundation:31813",
    "forum:forum.celestia.org:2324",
    "forum:forum.celestia.org:2328",
    "forum:forum.celestia.org:2340",
