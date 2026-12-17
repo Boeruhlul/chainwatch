@@ -11337,6 +11337,34 @@
    "date": "2026-12-17"
   },
   {
+   "key": "forum:ethereum-magicians.org:30827",
+   "title": "Add EIP: keccak-f opcode",
+   "url": "https://ethereum-magicians.org/t/add-eip-keccak-f-opcode/30827",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "forum:ethresear.ch:26462",
+   "title": "The GF(2^192) 160-Bit Soundness Wall in leanVM and leanPCS (MULFIELD)",
+   "url": "https://ethresear.ch/t/the-gf-2-192-160-bit-soundness-wall-in-leanvm-and-leanpcs-mulfield/26462",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
    "key": "forum:forum.arbitrum.foundation:31813",
    "title": "PGA update on Arbitrum One: removing the anti-starvation priority boost",
    "url": "https://forum.arbitrum.foundation/t/pga-update-on-arbitrum-one-removing-the-anti-starvation-priority-boost/31813",
@@ -11345,6 +11373,20 @@
     "created": "2026-12-17",
     "posts": 1,
     "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-17"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17768",
+   "title": "Hub Weekly Update #28: December 17, 2026",
+   "url": "https://forum.cosmos.network/t/hub-weekly-update-28-december-17-2026/17768",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-17",
+    "posts": 1,
+    "views": 3
    },
    "cat": "techniek",
    "src": "forums",
@@ -13058,6 +13100,7 @@
    "forum:ethereum-magicians.org:30802",
    "forum:ethereum-magicians.org:30803",
    "forum:ethereum-magicians.org:30805",
+   "forum:ethereum-magicians.org:30827",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13145,6 +13188,7 @@
    "forum:ethresear.ch:26444",
    "forum:ethresear.ch:26447",
    "forum:ethresear.ch:26451",
+   "forum:ethresear.ch:26462",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13233,6 +13277,7 @@
    "forum:forum.cosmos.network:17721",
    "forum:forum.cosmos.network:17754",
    "forum:forum.cosmos.network:17766",
+   "forum:forum.cosmos.network:17768",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
