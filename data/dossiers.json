@@ -710,6 +710,53 @@
     "onderzoek"
    ]
   },
+  "aerenetwork": {
+   "id": "aerenetwork",
+   "name": "Aere Network",
+   "aliases": [
+    "Aere Network"
+   ],
+   "keys": [
+    "d:aere.network",
+    "id:28001",
+    "n:aerenetwork"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 28001",
+     "url": "https://github.com/ethereum-lists/chains/pull/9297",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "28001"
+   ],
+   "website": "https://aere.network",
+   "architecture": "EVM",
+   "rpc": [
+    "https://testnet-rpc.aere.network"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "aether": {
    "id": "aether",
    "name": "aether",
