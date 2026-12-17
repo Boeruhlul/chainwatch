@@ -12645,6 +12645,43 @@
    "liveRpc": "https://frostbit.io/rpc",
    "mainnetSince": "2026-12-12"
   },
+  "futures": {
+   "id": "futures",
+   "name": "Futures",
+   "aliases": [
+    "Futures"
+   ],
+   "keys": [
+    "n:futures"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/amithsai07-dev/core-terminal-atr",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "genlayer": {
    "id": "genlayer",
    "name": "GenLayer",
@@ -13477,6 +13514,43 @@
      }
     ]
    }
+  },
+  "gno": {
+   "id": "gno",
+   "name": "Gno",
+   "aliases": [
+    "Gno"
+   ],
+   "keys": [
+    "n:gno"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/duclucky/pairsend",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "gnoland": {
    "id": "gnoland",
