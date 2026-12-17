@@ -38612,6 +38612,43 @@
     "github"
    ]
   },
+  "verifiedbase": {
+   "id": "verifiedbase",
+   "name": "Verified Base",
+   "aliases": [
+    "Verified Base"
+   ],
+   "keys": [
+    "n:verifiedbase"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/jusalion/jusa-onchain-archive",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "version": {
    "id": "version",
    "name": "Version",
