@@ -37494,6 +37494,44 @@
     "onderzoek"
    ]
   },
+  "trustlessprotocolspectregno": {
+   "id": "trustlessprotocolspectregno",
+   "name": "trustless-protocol/spectre-gno",
+   "aliases": [
+    "trustless-protocol/spectre-gno"
+   ],
+   "keys": [
+    "gh:trustless-protocol"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastActivity": "2026-12-17",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-17"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-17",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/trustless-protocol/spectre-gno",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "Cosmos chain.json",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "tsx": {
    "id": "tsx",
    "name": "TSX",
