@@ -925,6 +925,7 @@
   "chadchain:pre",
   "chain4energy:main",
   "chain4energy:test",
+  "chain:lead",
   "chainbase:test",
   "chainbchaounty:main",
   "chainers:main",
