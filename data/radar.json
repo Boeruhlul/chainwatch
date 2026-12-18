@@ -11708,6 +11708,20 @@
    "src": "verified-contracts",
    "date": "2026-12-18",
    "dossier": null
+  },
+  {
+   "key": "vc:eth.blockscout.com:0xd979d394a5aed858b42d91ad4628c1a1338762ad",
+   "title": "SequencerInbox geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0xD979D394A5Aed858b42D91ad4628c1A1338762AD",
+   "meta": {
+    "name": "SequencerInbox",
+    "chain": "eth",
+    "addr": "0xD979D394A5Aed858b42D91ad4628c1A1338762AD",
+    "verified": "2026-12-18"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-18"
   }
  ],
  "seen": {
@@ -14370,6 +14384,7 @@
    "vc:eth.blockscout.com:0xc6dda12f4c504351cfcae34c0d5de4df40569acd",
    "vc:eth.blockscout.com:0xcd63c6beaaedaf7e354a144aa15734aa9c38fccc",
    "vc:eth.blockscout.com:0xd2acabdfc4632e2622790ef953752530a92aa1d9",
+   "vc:eth.blockscout.com:0xd979d394a5aed858b42d91ad4628c1a1338762ad",
    "vc:eth.blockscout.com:0xda5d0fff65481bb2d0faaabbaf72039582c8bc40",
    "vc:eth.blockscout.com:0xdae06e9361bb1d8b8e3b3c2a3d1c4627e425ae62",
    "vc:eth.blockscout.com:0xe5e4ac08f8d111deaff8117dd459ba60a3a6ec5b",
