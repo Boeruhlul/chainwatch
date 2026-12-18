@@ -25361,6 +25361,54 @@
     "github"
    ]
   },
+  "nint": {
+   "id": "nint",
+   "name": "NINT",
+   "aliases": [
+    "NINT"
+   ],
+   "keys": [
+    "d:nint.ch",
+    "id:nint-1",
+    "n:nint"
+   ],
+   "firstSeen": "2026-12-18",
+   "lastActivity": "2026-12-18",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-18"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-18",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "keplr-pr: chain-ID-aanvraag · ID nint-1",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1627",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "nint-1"
+   ],
+   "website": "https://nint.ch",
+   "architecture": "Cosmos",
+   "github": "https://github.com/nint-node",
+   "rpc": [
+    "https://nint.ch/api"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "nirachainnirasmartchaintestnet": {
    "id": "nirachainnirasmartchaintestnet",
    "name": "nirachain/nira-smart-chain-testnet",
