@@ -11657,6 +11657,54 @@
    "date": "2026-12-18"
   },
   {
+   "key": "pr:ethereum/eips#12979",
+   "title": "Update EIP-8483: gas figures for 2,394-byte registrations",
+   "url": "https://github.com/ethereum/EIPs/pull/12979",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/eips#12980",
+   "title": "Update EIP-8151: illustrate the per-address pending transaction limit",
+   "url": "https://github.com/ethereum/EIPs/pull/12980",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/eips#12981",
+   "title": "Update EIP-8141: replace state gas with reservoir gas ",
+   "url": "https://github.com/ethereum/EIPs/pull/12981",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/eips#12982",
+   "title": "Update EIP-8560: Disable attester slashings until Izar",
+   "url": "https://github.com/ethereum/EIPs/pull/12982",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
    "key": "pr:ethereum/ercs#2393",
    "title": "Fix ERC-8281: asset links point to assets/eip-8281/, actual folder is assets/erc-8281/",
    "url": "https://github.com/ethereum/ERCs/pull/2393",
@@ -11686,6 +11734,30 @@
    "url": "https://github.com/ethereum/ERCs/pull/2395",
    "meta": {
     "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/ercs#2396",
+   "title": "Update ERC-8519: Use `leanVM 0.25.0`",
+   "url": "https://github.com/ethereum/ERCs/pull/2396",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#777",
+   "title": "Correct the SIMD-0558 leader lookup reference in SIMD-0676",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/777",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
     "created": "2026-12-18"
    },
    "cat": "techniek",
@@ -11735,6 +11807,20 @@
    "src": "verified-contracts",
    "date": "2026-12-18",
    "dossier": null
+  },
+  {
+   "key": "vc:eth.blockscout.com:0x66d9e95f30f06dd1f3970f1b0bdeeba9d9ddb7b0",
+   "title": "SequencerInbox geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x66D9e95F30F06dD1f3970F1b0BdeebA9D9ddb7b0",
+   "meta": {
+    "name": "SequencerInbox",
+    "chain": "eth",
+    "addr": "0x66D9e95F30F06dD1f3970F1b0BdeebA9D9ddb7b0",
+    "verified": "2026-12-18"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-18"
   },
   {
    "key": "vc:eth.blockscout.com:0x772e32084e4c8a87ae18afc89df2726f4b85269c",
@@ -14058,6 +14144,10 @@
    "pr:ethereum/eips#12975",
    "pr:ethereum/eips#12977",
    "pr:ethereum/eips#12978",
+   "pr:ethereum/eips#12979",
+   "pr:ethereum/eips#12980",
+   "pr:ethereum/eips#12981",
+   "pr:ethereum/eips#12982",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14343,6 +14433,7 @@
    "pr:ethereum/ercs#2393",
    "pr:ethereum/ercs#2394",
    "pr:ethereum/ercs#2395",
+   "pr:ethereum/ercs#2396",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -14372,7 +14463,8 @@
    "pr:solana-foundation/solana-improvement-documents#766",
    "pr:solana-foundation/solana-improvement-documents#767",
    "pr:solana-foundation/solana-improvement-documents#768",
-   "pr:solana-foundation/solana-improvement-documents#772"
+   "pr:solana-foundation/solana-improvement-documents#772",
+   "pr:solana-foundation/solana-improvement-documents#777"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
@@ -14405,6 +14497,7 @@
    "vc:eth.blockscout.com:0x5b1675342b332a43b89b6afc3e505d61ca0a6632",
    "vc:eth.blockscout.com:0x622861aa707eba61294ee6bbef7c522c9dde8a96",
    "vc:eth.blockscout.com:0x66b88c1303a1c2ff4af31626f59b44a3a9ee85a4",
+   "vc:eth.blockscout.com:0x66d9e95f30f06dd1f3970f1b0bdeeba9d9ddb7b0",
    "vc:eth.blockscout.com:0x6779a8a56a817df8718015c1898eade453a76495",
    "vc:eth.blockscout.com:0x772e32084e4c8a87ae18afc89df2726f4b85269c",
    "vc:eth.blockscout.com:0x78e082c6a436fbae2f257dc1ac568aa11cd1ee3b",
