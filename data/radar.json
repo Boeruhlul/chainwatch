@@ -11490,6 +11490,20 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:forum.cosmos.network:17774",
+   "title": "Governance guardrails for Defi token permissions and emissions on Cosmos Hub",
+   "url": "https://forum.cosmos.network/t/governance-guardrails-for-defi-token-permissions-and-emissions-on-cosmos-hub/17774",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "forum:forum.polygon.technology:22842",
    "title": "Auction App Development on Polygon PoS: Building a Fair Sealed-Bid Auction with Commit-Reveal",
    "url": "https://forum.polygon.technology/t/auction-app-development-on-polygon-pos-building-a-fair-sealed-bid-auction-with-commit-reveal/22842",
@@ -11513,6 +11527,34 @@
     "created": "2026-12-18",
     "posts": 1,
     "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:forum.solana.com:5528",
+   "title": "Solana DeFi token architecture: mint authority and metadata tips",
+   "url": "https://forum.solana.com/t/solana-defi-token-architecture-mint-authority-and-metadata-tips/5528",
+   "meta": {
+    "forum": "forum.solana.com",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:forum.solana.com:5529",
+   "title": "Proving a transaction succeeded: SIMD-0064 receipts in the bank hash",
+   "url": "https://forum.solana.com/t/proving-a-transaction-succeeded-simd-0064-receipts-in-the-bank-hash/5529",
+   "meta": {
+    "forum": "forum.solana.com",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 2
    },
    "cat": "techniek",
    "src": "forums",
@@ -13327,6 +13369,7 @@
    "forum:forum.cosmos.network:17754",
    "forum:forum.cosmos.network:17766",
    "forum:forum.cosmos.network:17768",
+   "forum:forum.cosmos.network:17774",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -13377,6 +13420,8 @@
    "forum:forum.solana.com:5500",
    "forum:forum.solana.com:5506",
    "forum:forum.solana.com:5526",
+   "forum:forum.solana.com:5528",
+   "forum:forum.solana.com:5529",
    "forum:forum.zknation.io:1224",
    "forum:forum.zknation.io:1225",
    "forum:forum.zknation.io:1231",
