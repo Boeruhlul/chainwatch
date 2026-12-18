@@ -26608,6 +26608,15 @@
     },
     {
      "date": "2026-12-18",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 67727",
+     "url": "https://chainlist.org/chain/67727",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-18",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "mainnet",
