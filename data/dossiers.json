@@ -14348,6 +14348,43 @@
     "github"
    ]
   },
+  "horizon": {
+   "id": "horizon",
+   "name": "Horizon",
+   "aliases": [
+    "Horizon"
+   ],
+   "keys": [
+    "n:horizon"
+   ],
+   "firstSeen": "2026-12-18",
+   "lastActivity": "2026-12-18",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-18"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-18",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/TOPvn1111/orbitpay-stellar",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "hskchain": {
    "id": "hskchain",
    "name": "HSK Chain",
