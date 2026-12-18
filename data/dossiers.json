@@ -42549,6 +42549,15 @@
     },
     {
      "date": "2026-12-18",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 7652",
+     "url": "https://chainlist.org/chain/7652",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-18",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "testnet",

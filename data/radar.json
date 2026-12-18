@@ -11375,6 +11375,20 @@
    "date": "2026-12-18"
   },
   {
+   "key": "forum:forum.polygon.technology:22842",
+   "title": "Auction App Development on Polygon PoS: Building a Fair Sealed-Bid Auction with Commit-Reveal",
+   "url": "https://forum.polygon.technology/t/auction-app-development-on-polygon-pos-building-a-fair-sealed-bid-auction-with-commit-reveal/22842",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "immunefi:derive-v3",
    "title": "Derive v3",
    "url": "https://immunefi.com/bug-bounty/derive-v3/",
@@ -13135,6 +13149,7 @@
    "forum:forum.polygon.technology:22818",
    "forum:forum.polygon.technology:22830",
    "forum:forum.polygon.technology:22833",
+   "forum:forum.polygon.technology:22842",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
