@@ -1976,6 +1976,53 @@
     "github"
    ]
   },
+  "anychain": {
+   "id": "anychain",
+   "name": "AnyChain",
+   "aliases": [
+    "AnyChain"
+   ],
+   "keys": [
+    "d:anychain.network",
+    "id:5108",
+    "n:anychain"
+   ],
+   "firstSeen": "2026-12-18",
+   "lastActivity": "2026-12-18",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-18"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-18",
+     "source": "blockscout",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "blockscout: mainnet · ID 5108",
+     "url": "https://anychainscan.com",
+     "noRpc": true,
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "5108"
+   ],
+   "website": "https://anychain.network",
+   "architecture": "EVM",
+   "explorer": "https://anychainscan.com",
+   "mainnetSince": "2026-12-18",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "apexfaucethubapexuhichain": {
    "id": "apexfaucethubapexuhichain",
    "name": "apexfaucet-hub/apex-uhi-chain",
