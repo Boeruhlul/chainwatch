@@ -30481,6 +30481,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 16180339",
      "url": "https://github.com/ethereum-lists/chains/pull/9299",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 16180339",
+     "url": "https://github.com/ethereum-lists/chains/pull/9299",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -30489,9 +30499,9 @@
    ],
    "website": "https://qedem.org",
    "architecture": "EVM",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 16180339)"
    ],
    "families": [
     "register"
@@ -30501,7 +30511,8 @@
    "rpc": [
     "https://rpc.qedem.net"
    ],
-   "explorer": "https://explorer.qedem.net"
+   "explorer": "https://explorer.qedem.net",
+   "liveRpc": "https://rpc.qedem.net"
   },
   "qeltchain": {
    "id": "qeltchain",

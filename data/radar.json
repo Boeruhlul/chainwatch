@@ -11535,6 +11535,54 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/eips#12978",
+   "title": "Update EIP-8483: add a fixed BAL allowance for system items",
+   "url": "https://github.com/ethereum/EIPs/pull/12978",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/ercs#2393",
+   "title": "Fix ERC-8281: asset links point to assets/eip-8281/, actual folder is assets/erc-8281/",
+   "url": "https://github.com/ethereum/ERCs/pull/2393",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/ercs#2394",
+   "title": "Update ERC-8319: expand abbreviations and update a reference",
+   "url": "https://github.com/ethereum/ERCs/pull/2394",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/ercs#2395",
+   "title": "Update ERC-8319: Move to Review",
+   "url": "https://github.com/ethereum/ERCs/pull/2395",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
    "key": "vc:eth.blockscout.com:0x1412b5173ab77565ee06e61e96b7090bed89779c",
    "title": "SequencerInbox geverifieerd op eth",
    "url": "https://eth.blockscout.com/address/0x1412b5173ab77565Ee06e61E96b7090bed89779c",
@@ -13863,6 +13911,7 @@
    "pr:ethereum/eips#12974",
    "pr:ethereum/eips#12975",
    "pr:ethereum/eips#12977",
+   "pr:ethereum/eips#12978",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14145,6 +14194,9 @@
    "pr:ethereum/ercs#2390",
    "pr:ethereum/ercs#2391",
    "pr:ethereum/ercs#2392",
+   "pr:ethereum/ercs#2393",
+   "pr:ethereum/ercs#2394",
+   "pr:ethereum/ercs#2395",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
