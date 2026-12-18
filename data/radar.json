@@ -11598,6 +11598,20 @@
    "dossier": null
   },
   {
+   "key": "vc:eth.blockscout.com:0x39d8559f4a2e3b04ed3da7a051f94a8894c53813",
+   "title": "AnchorStateRegistry geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x39D8559f4a2e3b04eD3Da7A051f94A8894C53813",
+   "meta": {
+    "name": "AnchorStateRegistry",
+    "chain": "eth",
+    "addr": "0x39D8559f4a2e3b04eD3Da7A051f94A8894C53813",
+    "verified": "2026-12-18"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-18"
+  },
+  {
    "key": "vc:eth.blockscout.com:0x4c7bf0171bbfae4612e08c0c57c8a5a826eab9b6",
    "title": "AnchorStateRegistry geverifieerd op eth",
    "url": "https://eth.blockscout.com/address/0x4c7bf0171bbFAE4612E08C0C57C8A5a826eAb9B6",
@@ -14248,6 +14262,7 @@
    "vc:eth.blockscout.com:0x2de73bb739840f900a30007e7e144734217a0ac4",
    "vc:eth.blockscout.com:0x32d8ce2d6b94658050c18963637d74ac296c653d",
    "vc:eth.blockscout.com:0x346aa678208f56e4c126462a0b722653b1ae44a4",
+   "vc:eth.blockscout.com:0x39d8559f4a2e3b04ed3da7a051f94a8894c53813",
    "vc:eth.blockscout.com:0x3fdbe48f21e9509f815c7482ab213c16403cd414",
    "vc:eth.blockscout.com:0x41244affa54406daf4016ba43be315312b092342",
    "vc:eth.blockscout.com:0x452b9b61a5810f1f9fddf5f14bfc6d78a49f9b84",
