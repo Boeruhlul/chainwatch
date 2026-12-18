@@ -11614,6 +11614,54 @@
     "github"
    ]
   },
+  "etcclientsmordor": {
+   "id": "etcclientsmordor",
+   "name": "etc-clients/mordor",
+   "aliases": [
+    "etc-clients/mordor",
+    "etc-clients/mainnet"
+   ],
+   "keys": [
+    "gh:etc-clients"
+   ],
+   "firstSeen": "2026-12-18",
+   "lastActivity": "2026-12-18",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-18"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-18",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/etc-clients/mordor",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/etc-clients/mainnet",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "ethereumpqdevnet2": {
    "id": "ethereumpqdevnet2",
    "name": "Ethereum pq-devnet-2",

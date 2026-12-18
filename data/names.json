@@ -1735,6 +1735,8 @@
   "espressoprover:main",
   "esyncnetwork:main",
   "esyncnetwork:test",
+  "etcclientsmainnet:lead",
+  "etcclientsmordor:lead",
   "eteria:main",
   "eternalai:main",
   "ethereal:main",
