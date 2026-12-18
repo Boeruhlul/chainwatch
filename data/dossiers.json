@@ -789,7 +789,8 @@
    "families": [
     "register",
     "github"
-   ]
+   ],
+   "liveRpc": "https://testnet-rpc.aere.network"
   },
   "aether": {
    "id": "aether",
