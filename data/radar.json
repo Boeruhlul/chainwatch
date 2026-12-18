@@ -11299,6 +11299,45 @@
     "addr": "0xd49b2a4d61ad7cb3b163dcba1da5ceec6bea5c16"
    },
    "date": "2026-12-18"
+  },
+  {
+   "key": "immunefi:derive-v3",
+   "title": "Derive v3",
+   "url": "https://immunefi.com/bug-bounty/derive-v3/",
+   "meta": {
+    "launched": "2026-12-17",
+    "ecosystem": "ETH, Base, Solana",
+    "type": "Derivatives, DEX",
+    "max": 250000,
+    "website": "https://derive.xyz"
+   },
+   "cat": "bounty",
+   "src": "immunefi",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "job:greenhouse:okx:8237529003",
+   "title": "OKX: On-Chain Data Operations Specialist",
+   "url": "https://job-boards.greenhouse.io/okx/jobs/8237529003",
+   "meta": {
+    "company": "OKX",
+    "location": "Kuala Lumpur, Malaysia"
+   },
+   "cat": "vacature",
+   "src": "jobs",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/eips#12977",
+   "title": "Update EIP-6493: Switch to SHAKE256/320",
+   "url": "https://github.com/ethereum/EIPs/pull/12977",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-17"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
   }
  ],
  "seen": {
@@ -13048,6 +13087,7 @@
    "immunefi:audit-comp-base-everest",
    "immunefi:audit-comp-intmax-v3",
    "immunefi:audit-comp-polyester",
+   "immunefi:derive-v3",
    "immunefi:lido-lend",
    "immunefi:metric",
    "immunefi:paxos-labs",
@@ -13072,6 +13112,7 @@
    "job:greenhouse:coinbase:8448640",
    "job:greenhouse:okx:7990958003",
    "job:greenhouse:okx:8157974003",
+   "job:greenhouse:okx:8237529003",
    "job:greenhouse:ripple:8206128",
    "job:greenhouse:ripple:8443661",
    "job:greenhouse:robinhood:8189213",
@@ -13572,6 +13613,7 @@
    "pr:ethereum/eips#12973",
    "pr:ethereum/eips#12974",
    "pr:ethereum/eips#12975",
+   "pr:ethereum/eips#12977",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
