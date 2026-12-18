@@ -714,15 +714,17 @@
    "id": "aerenetwork",
    "name": "Aere Network",
    "aliases": [
-    "Aere Network"
+    "Aere Network",
+    "AereNetwork2800/aere-node"
    ],
    "keys": [
     "d:aere.network",
+    "gh:aerenetwork2800",
     "id:28001",
     "n:aerenetwork"
    ],
    "firstSeen": "2026-12-17",
-   "lastActivity": "2026-12-17",
+   "lastActivity": "2026-12-18",
    "stage": "aangekondigd",
    "stageHistory": [
     {
@@ -739,6 +741,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 28001",
      "url": "https://github.com/ethereum-lists/chains/pull/9297",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/AereNetwork2800/aere-node",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -749,12 +760,13 @@
    "rpc": [
     "https://testnet-rpc.aere.network"
    ],
-   "confidence": "C",
+   "confidence": "B",
    "reasons": [
-    "één technisch signaal (register)"
+    "2 onafhankelijke bronfamilies: register, github"
    ],
    "families": [
-    "register"
+    "register",
+    "github"
    ]
   },
   "aether": {
