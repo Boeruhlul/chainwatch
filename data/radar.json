@@ -11374,6 +11374,20 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-18"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0x772e32084e4c8a87ae18afc89df2726f4b85269c",
+   "title": "SequencerInbox geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x772E32084E4C8a87aE18AFc89DF2726f4B85269c",
+   "meta": {
+    "name": "SequencerInbox",
+    "chain": "eth",
+    "addr": "0x772E32084E4C8a87aE18AFc89DF2726f4B85269c",
+    "verified": "2026-12-18"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-18"
   }
  ],
  "seen": {
@@ -13995,6 +14009,7 @@
    "vc:eth.blockscout.com:0x622861aa707eba61294ee6bbef7c522c9dde8a96",
    "vc:eth.blockscout.com:0x66b88c1303a1c2ff4af31626f59b44a3a9ee85a4",
    "vc:eth.blockscout.com:0x6779a8a56a817df8718015c1898eade453a76495",
+   "vc:eth.blockscout.com:0x772e32084e4c8a87ae18afc89df2726f4b85269c",
    "vc:eth.blockscout.com:0x78e082c6a436fbae2f257dc1ac568aa11cd1ee3b",
    "vc:eth.blockscout.com:0x80d50324369524ade17dc149c3f39f9b970824ab",
    "vc:eth.blockscout.com:0x88d4dc2cbb81f0fc5cf1e00bcfc88203d5486a02",
