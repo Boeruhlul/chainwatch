@@ -11205,6 +11205,18 @@
    "date": "2026-12-18"
   },
   {
+   "key": "chaincontract:giwasepolia:0x2e0016ee705dfdbf279bfff15ece7df79b262c9e",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "LaunchFactory op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0x2e0016ee705dfdbf279bfff15ece7df79b262c9e",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0x2e0016ee705dfdbf279bfff15ece7df79b262c9e"
+   },
+   "date": "2026-12-18"
+  },
+  {
    "key": "chaincontract:giwasepolia:0x35d67e18e4ecf052df1d64784b9a8fbccfc9c4ff",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11625,6 +11637,7 @@
    "chaincontract:giwasepolia:0x2ca82c919b6b980ef6978137c31b246d537ddad5",
    "chaincontract:giwasepolia:0x2cb2b4b152b342d1cf04fee22115d48f201991d9",
    "chaincontract:giwasepolia:0x2cf5563c1981b7821cd4fda73bc69756b231528a",
+   "chaincontract:giwasepolia:0x2e0016ee705dfdbf279bfff15ece7df79b262c9e",
    "chaincontract:giwasepolia:0x2e31d8e872f0d24aae43f4355dbcf7e3b07ed530",
    "chaincontract:giwasepolia:0x2e45866e90828f76697184de5ebf87850924cf52",
    "chaincontract:giwasepolia:0x2e900e1e6da8b3f8973387d229818e1f02e7769c",
