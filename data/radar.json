@@ -11461,6 +11461,20 @@
    "dossier": null
   },
   {
+   "key": "forum:community.starknet.io:116568",
+   "title": "Updates to the Starknet Foundation Delegation Program",
+   "url": "https://community.starknet.io/t/updates-to-the-starknet-foundation-delegation-program/116568",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-18",
+    "posts": 3,
+    "views": 102
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30833",
    "title": "Proposal for a threshold quorum verifier interface (IQuorumVerifier)",
    "url": "https://ethereum-magicians.org/t/proposal-for-a-threshold-quorum-verifier-interface-iquorumverifier/30833",
@@ -11490,6 +11504,20 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:ethresear.ch:26469",
+   "title": "I restored the right key. Where is my smart account?",
+   "url": "https://ethresear.ch/t/i-restored-the-right-key-where-is-my-smart-account/26469",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-18",
+    "posts": 3,
+    "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "forum:forum.cosmos.network:17774",
    "title": "Governance guardrails for Defi token permissions and emissions on Cosmos Hub",
    "url": "https://forum.cosmos.network/t/governance-guardrails-for-defi-token-permissions-and-emissions-on-cosmos-hub/17774",
@@ -11498,6 +11526,20 @@
     "created": "2026-12-18",
     "posts": 1,
     "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:forum.cosmos.network:17775",
+   "title": "Prop 1063 explained with numbers: what the ~22% issuance cut means for staking rewards",
+   "url": "https://forum.cosmos.network/t/prop-1063-explained-with-numbers-what-the-22-issuance-cut-means-for-staking-rewards/17775",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 5
    },
    "cat": "techniek",
    "src": "forums",
@@ -12914,6 +12956,7 @@
    "forum:community.starknet.io:116547",
    "forum:community.starknet.io:116552",
    "forum:community.starknet.io:116564",
+   "forum:community.starknet.io:116568",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
@@ -13294,6 +13337,7 @@
    "forum:ethresear.ch:26462",
    "forum:ethresear.ch:26464",
    "forum:ethresear.ch:26467",
+   "forum:ethresear.ch:26469",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13384,6 +13428,7 @@
    "forum:forum.cosmos.network:17766",
    "forum:forum.cosmos.network:17768",
    "forum:forum.cosmos.network:17774",
+   "forum:forum.cosmos.network:17775",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
