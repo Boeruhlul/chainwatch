@@ -2676,6 +2676,7 @@
   "kub:main",
   "kub:test",
   "kubrixzircon:pre",
+  "kubrixzircon:test",
   "kucoincc:main",
   "kucoincommunitychain:main",
   "kudora:main",

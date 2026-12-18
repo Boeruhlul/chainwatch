@@ -16969,7 +16969,7 @@
     "n:kubrixzircon"
    ],
    "firstSeen": "2026-12-15",
-   "lastActivity": "2026-12-15",
+   "lastActivity": "2026-12-18",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -16999,6 +16999,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 88101",
      "url": "https://github.com/ethereum-lists/chains/pull/9261",
      "testnetName": true,
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 88101",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-88101.json",
      "strength": "running"
     }
    ],
