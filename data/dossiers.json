@@ -30428,10 +30428,11 @@
    "keys": [
     "d:qedem.org",
     "id:1618033",
+    "id:16180339",
     "n:qedem"
    ],
    "firstSeen": "2026-12-07",
-   "lastActivity": "2026-12-12",
+   "lastActivity": "2026-12-18",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -30471,10 +30472,20 @@
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-1618033.json",
      "noRpc": true,
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 16180339",
+     "url": "https://github.com/ethereum-lists/chains/pull/9299",
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "1618033"
+    "1618033",
+    "16180339"
    ],
    "website": "https://qedem.org",
    "architecture": "EVM",
@@ -30486,7 +30497,11 @@
     "register"
    ],
    "github": "https://github.com/bitcoin",
-   "mainnetSince": "2026-12-12"
+   "mainnetSince": "2026-12-12",
+   "rpc": [
+    "https://rpc.qedem.net"
+   ],
+   "explorer": "https://explorer.qedem.net"
   },
   "qeltchain": {
    "id": "qeltchain",
