@@ -11479,6 +11479,20 @@
    "dossier": "development"
   },
   {
+   "key": "forum:forum.solana.com:5526",
+   "title": "Post-quantum migration for an SVM layer-2: recovery-key commitments and a cut-off block. Feedback wanted",
+   "url": "https://forum.solana.com/t/post-quantum-migration-for-an-svm-layer-2-recovery-key-commitments-and-a-cut-off-block-feedback-wanted/5526",
+   "meta": {
+    "forum": "forum.solana.com",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "immunefi:derive-v3",
    "title": "Derive v3",
    "url": "https://immunefi.com/bug-bounty/derive-v3/",
@@ -13272,6 +13286,7 @@
    "forum:forum.solana.com:5495",
    "forum:forum.solana.com:5500",
    "forum:forum.solana.com:5506",
+   "forum:forum.solana.com:5526",
    "forum:forum.zknation.io:1224",
    "forum:forum.zknation.io:1225",
    "forum:forum.zknation.io:1231",
