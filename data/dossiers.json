@@ -748,6 +748,15 @@
     },
     {
      "date": "2026-12-18",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 28001",
+     "url": "https://chainlist.org/chain/28001",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-18",
      "source": "ethlists-commit",
      "family": "register",
      "kind": "testnet",
@@ -775,7 +784,7 @@
    ],
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-commit: testnet · ID 28001)"
+    "draaiend netwerk aangetoond (chainlist: testnet · ID 28001)"
    ],
    "families": [
     "register",
@@ -1678,6 +1687,24 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 2510",
      "url": "https://github.com/ethereum-lists/chains/pull/9298",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 2510",
+     "url": "https://chainlist.org/chain/2510",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "chainlist: nieuw in tracking · ID 25100",
+     "url": "https://chainlist.org/chain/25100",
      "strength": "technical"
     },
     {
@@ -6814,6 +6841,16 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 201400007",
      "url": "https://github.com/ethereum-lists/chains/pull/9296",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "chainlist: mainnet · ID 201400007",
+     "url": "https://chainlist.org/chain/201400007",
+     "noRpc": true,
      "strength": "technical"
     },
     {
@@ -38251,6 +38288,16 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 2080448199",
      "url": "https://github.com/ethereum-lists/chains/pull/9295",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "chainlist",
+     "family": "register",
+     "kind": "testnet",
+     "what": "chainlist: testnet · ID 2080448199",
+     "url": "https://chainlist.org/chain/2080448199",
+     "noRpc": true,
      "strength": "technical"
     },
     {
