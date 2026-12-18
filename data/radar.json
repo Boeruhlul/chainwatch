@@ -11448,6 +11448,30 @@
    "date": "2026-12-18"
   },
   {
+   "key": "chaincontract:qms:0xb21681700121d9eb2c0eec36430ac9620d149bab",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QDayVaultFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xb21681700121d9eb2c0eec36430ac9620d149bab",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xb21681700121d9eb2c0eec36430ac9620d149bab"
+   },
+   "date": "2026-12-18"
+  },
+  {
+   "key": "chaincontract:qms:0xbc5c1623aa0b563c449c6fd36bc94aec6e5b0912",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QDayVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xbc5c1623aa0b563c449c6fd36bc94aec6e5b0912",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xbc5c1623aa0b563c449c6fd36bc94aec6e5b0912"
+   },
+   "date": "2026-12-18"
+  },
+  {
    "key": "chaincontract:qms:0xf4a60830e8dd8b847566ef51bb866853ce5a2e40",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -13135,6 +13159,7 @@
    "chaincontract:qms:0xa722df97d8e542ff57a6aefc0ee7f2394183f084",
    "chaincontract:qms:0xab77cb90d04eaa49c945bff4b4fd6d744a37a513",
    "chaincontract:qms:0xb0835ad460270c89dd621a9d29775e01ee89e83e",
+   "chaincontract:qms:0xb21681700121d9eb2c0eec36430ac9620d149bab",
    "chaincontract:qms:0xb31e54a5c2f7c3aad478798f787b0164de76f53a",
    "chaincontract:qms:0xb425a4454917be86c8799daa4101afa53a5fd237",
    "chaincontract:qms:0xb6530355d0f8c18d41b29443bc0deff3be7e65f2",
@@ -13143,6 +13168,7 @@
    "chaincontract:qms:0xb8d3f08c49018d8302d868077c5a1dc72620d717",
    "chaincontract:qms:0xbb4cd4fc7f9c4387a6681cafa10d77efa0b1ef69",
    "chaincontract:qms:0xbb92204312007d08a1568ed67afb877034e9023a",
+   "chaincontract:qms:0xbc5c1623aa0b563c449c6fd36bc94aec6e5b0912",
    "chaincontract:qms:0xc0a6af37a7f210900f107d8a3c5db0d6e9f50c9f",
    "chaincontract:qms:0xc0e3f6e65979466694c74e10a09019a3279ded21",
    "chaincontract:qms:0xc169996ad1d41f29e04654b255b190c8f1f0ded1",
