@@ -11301,6 +11301,18 @@
    "date": "2026-12-18"
   },
   {
+   "key": "chaincontract:qms:0xf4a60830e8dd8b847566ef51bb866853ce5a2e40",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xf4a60830e8dd8b847566ef51bb866853ce5a2e40",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xf4a60830e8dd8b847566ef51bb866853ce5a2e40"
+   },
+   "date": "2026-12-18"
+  },
+  {
    "key": "immunefi:derive-v3",
    "title": "Derive v3",
    "url": "https://immunefi.com/bug-bounty/derive-v3/",
@@ -12405,6 +12417,7 @@
    "chaincontract:qms:0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3",
    "chaincontract:qms:0xf441ac8112bfe5cdf03da829f571a1b6522628af",
    "chaincontract:qms:0xf4705dc3fb6f640d635971a2fde9d9efbbaf636e",
+   "chaincontract:qms:0xf4a60830e8dd8b847566ef51bb866853ce5a2e40",
    "chaincontract:qms:0xf6ea400da6597eb785fbe33de15b2d7ac31cb7af",
    "chaincontract:qms:0xf8168839705f80fa628f484d59b477924124eaea",
    "chaincontract:qms:0xf989ef931cb05d912140f636d812dad2af1b506e",
