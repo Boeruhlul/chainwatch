@@ -11402,6 +11402,20 @@
    "date": "2026-12-18"
   },
   {
+   "key": "vc:eth.blockscout.com:0x4c7bf0171bbfae4612e08c0c57c8a5a826eab9b6",
+   "title": "AnchorStateRegistry geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0x4c7bf0171bbFAE4612E08C0C57C8A5a826eAb9B6",
+   "meta": {
+    "name": "AnchorStateRegistry",
+    "chain": "eth",
+    "addr": "0x4c7bf0171bbFAE4612E08C0C57C8A5a826eAb9B6",
+    "verified": "2026-12-18"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-18"
+  },
+  {
    "key": "vc:eth.blockscout.com:0x772e32084e4c8a87ae18afc89df2726f4b85269c",
    "title": "SequencerInbox geverifieerd op eth",
    "url": "https://eth.blockscout.com/address/0x772E32084E4C8a87aE18AFc89DF2726f4B85269c",
@@ -14031,6 +14045,7 @@
    "vc:eth.blockscout.com:0x41244affa54406daf4016ba43be315312b092342",
    "vc:eth.blockscout.com:0x452b9b61a5810f1f9fddf5f14bfc6d78a49f9b84",
    "vc:eth.blockscout.com:0x4ade7a13b55c7e06c80046003ebab147270ead2d",
+   "vc:eth.blockscout.com:0x4c7bf0171bbfae4612e08c0c57c8a5a826eab9b6",
    "vc:eth.blockscout.com:0x4fd44c320f28e9cdb7cf0f5490434494fbd4c7b4",
    "vc:eth.blockscout.com:0x59cde86f1a538a7a2329269d3704ca302df23736",
    "vc:eth.blockscout.com:0x5b1675342b332a43b89b6afc3e505d61ca0a6632",
