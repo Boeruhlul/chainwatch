@@ -725,11 +725,15 @@
    ],
    "firstSeen": "2026-12-17",
    "lastActivity": "2026-12-18",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-17"
+    },
+    {
+     "stage": "testnet",
+     "date": "2026-12-18"
     }
    ],
    "evidence": [
@@ -741,6 +745,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 28001",
      "url": "https://github.com/ethereum-lists/chains/pull/9297",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 28001",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-28001.json",
+     "strength": "running"
     },
     {
      "date": "2026-12-18",
@@ -760,9 +773,9 @@
    "rpc": [
     "https://testnet-rpc.aere.network"
    ],
-   "confidence": "B",
+   "confidence": "A",
    "reasons": [
-    "2 onafhankelijke bronfamilies: register, github"
+    "draaiend netwerk aangetoond (ethlists-commit: testnet · ID 28001)"
    ],
    "families": [
     "register",
@@ -1641,15 +1654,20 @@
    "keys": [
     "d:ancorex.net",
     "id:2510",
+    "id:25100",
     "n:ancorex"
    ],
    "firstSeen": "2026-12-17",
-   "lastActivity": "2026-12-17",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-18",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-17"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-18"
     }
    ],
    "evidence": [
@@ -1661,10 +1679,31 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 2510",
      "url": "https://github.com/ethereum-lists/chains/pull/9298",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 2510",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2510.json",
+     "noRpc": true,
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 25100",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-25100.json",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "2510"
+    "2510",
+    "25100"
    ],
    "website": "https://ancorex.net",
    "architecture": "EVM",
@@ -1674,7 +1713,8 @@
    ],
    "families": [
     "register"
-   ]
+   ],
+   "mainnetSince": "2026-12-18"
   },
   "animica": {
    "id": "animica",
