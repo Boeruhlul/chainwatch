@@ -11503,6 +11503,48 @@
    "date": "2026-12-18"
   },
   {
+   "key": "forum:delvingbitcoin.org:3808",
+   "title": "SHRINCS SF+SL Key Review",
+   "url": "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-18",
+    "posts": 5,
+    "views": 71
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3809",
+   "title": "SHRINCS Signing Performance on Hardware Wallets",
+   "url": "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 23
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3810",
+   "title": "SHRINCS/SLH-DSA: How to 'Splain your RandGen",
+   "url": "https://delvingbitcoin.org/t/shrincs-slh-dsa-how-to-splain-your-randgen/3810",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30833",
    "title": "Proposal for a threshold quorum verifier interface (IQuorumVerifier)",
    "url": "https://ethereum-magicians.org/t/proposal-for-a-threshold-quorum-verifier-interface-iquorumverifier/30833",
@@ -11582,6 +11624,20 @@
     "created": "2026-12-18",
     "posts": 1,
     "views": 2
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:ethresear.ch:26475",
+   "title": "leanFAEST: FAEST Post-Quantum Signature in leanVM",
+   "url": "https://ethresear.ch/t/leanfaest-faest-post-quantum-signature-in-leanvm/26475",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 10
    },
    "cat": "techniek",
    "src": "forums",
@@ -13320,6 +13376,9 @@
    "forum:delvingbitcoin.org:3789",
    "forum:delvingbitcoin.org:3801",
    "forum:delvingbitcoin.org:3802",
+   "forum:delvingbitcoin.org:3808",
+   "forum:delvingbitcoin.org:3809",
+   "forum:delvingbitcoin.org:3810",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13587,6 +13646,7 @@
    "forum:ethresear.ch:26469",
    "forum:ethresear.ch:26471",
    "forum:ethresear.ch:26474",
+   "forum:ethresear.ch:26475",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
