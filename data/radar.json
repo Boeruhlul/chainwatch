@@ -11424,6 +11424,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:qms:0x208a58c41938e5c5ec50796a69fe2a1e11711251",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "VaryQVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x208a58c41938e5c5ec50796a69fe2a1e11711251",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x208a58c41938e5c5ec50796a69fe2a1e11711251"
+   },
+   "date": "2026-12-18"
+  },
+  {
    "key": "chaincontract:qms:0xf4a60830e8dd8b847566ef51bb866853ce5a2e40",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12531,6 +12543,7 @@
    "chaincontract:qms:0x15774af5f344d5770e234a5d4e76a9f86d4ab59a",
    "chaincontract:qms:0x174ff077fe60e17af3dfcda3b8fbdaf3a504245a",
    "chaincontract:qms:0x1de24a07d0bd287d2d0eee1c646b9ddc2809ed78",
+   "chaincontract:qms:0x208a58c41938e5c5ec50796a69fe2a1e11711251",
    "chaincontract:qms:0x20d23fc1e87525c529e622fd0461a639390d9ef9",
    "chaincontract:qms:0x2654735749d263ae355565a448d75c7d4184646b",
    "chaincontract:qms:0x28ca750aa1bbbe841061f4f1e391e2d94b26ce88",
