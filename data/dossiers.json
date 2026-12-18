@@ -12968,6 +12968,55 @@
     "github"
    ]
   },
+  "galaxanetwork": {
+   "id": "galaxanetwork",
+   "name": "Galaxa Network",
+   "aliases": [
+    "Galaxa Network"
+   ],
+   "keys": [
+    "d:galaxa.org",
+    "id:425292",
+    "n:galaxanetwork"
+   ],
+   "firstSeen": "2026-12-18",
+   "lastActivity": "2026-12-18",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-18"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 425292",
+     "url": "https://github.com/ethereum-lists/chains/pull/9303",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "425292"
+   ],
+   "website": "https://galaxa.org",
+   "architecture": "EVM",
+   "rpc": [
+    "https://galaxa.org/rpc",
+    "https://galaxa.hs.vc/rpc"
+   ],
+   "explorer": "https://galaxa.org/explorer",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "genlayer": {
    "id": "genlayer",
    "name": "GenLayer",
