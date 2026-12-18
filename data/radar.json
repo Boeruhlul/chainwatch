@@ -11475,6 +11475,34 @@
    "date": "2026-12-18"
   },
   {
+   "key": "forum:delvingbitcoin.org:3801",
+   "title": "The ages stuck with me",
+   "url": "https://delvingbitcoin.org/t/the-ages-stuck-with-me/3801",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 15
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3802",
+   "title": "Is public-key confidentiality desirable, important, or even possible?",
+   "url": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30833",
    "title": "Proposal for a threshold quorum verifier interface (IQuorumVerifier)",
    "url": "https://ethereum-magicians.org/t/proposal-for-a-threshold-quorum-verifier-interface-iquorumverifier/30833",
@@ -11512,6 +11540,20 @@
     "created": "2026-12-18",
     "posts": 3,
     "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:forum.arbitrum.foundation:31817",
+   "title": "Arbitrum Roadmap for Post-Quantum and AI-Resistant Security in 2027",
+   "url": "https://forum.arbitrum.foundation/t/arbitrum-roadmap-for-post-quantum-and-ai-resistant-security-in-2027/31817",
+   "meta": {
+    "forum": "forum.arbitrum.foundation",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 6
    },
    "cat": "techniek",
    "src": "forums",
@@ -11845,6 +11887,20 @@
     "name": "SequencerInbox",
     "chain": "eth",
     "addr": "0xD979D394A5Aed858b42D91ad4628c1A1338762AD",
+    "verified": "2026-12-18"
+   },
+   "cat": "contracten",
+   "src": "verified-contracts",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "vc:eth.blockscout.com:0xdf8bb6e0a4a24daccfd8add840f2716bcb67b9df",
+   "title": "SequencerInbox geverifieerd op eth",
+   "url": "https://eth.blockscout.com/address/0xdF8Bb6e0a4A24DaCCFd8ADd840f2716BCb67B9DF",
+   "meta": {
+    "name": "SequencerInbox",
+    "chain": "eth",
+    "addr": "0xdF8Bb6e0a4A24DaCCFd8ADd840f2716BCb67B9DF",
     "verified": "2026-12-18"
    },
    "cat": "contracten",
@@ -13160,6 +13216,8 @@
    "forum:delvingbitcoin.org:3769",
    "forum:delvingbitcoin.org:3771",
    "forum:delvingbitcoin.org:3789",
+   "forum:delvingbitcoin.org:3801",
+   "forum:delvingbitcoin.org:3802",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13448,6 +13506,7 @@
    "forum:forum.arbitrum.foundation:31808",
    "forum:forum.arbitrum.foundation:31812",
    "forum:forum.arbitrum.foundation:31813",
+   "forum:forum.arbitrum.foundation:31817",
    "forum:forum.celestia.org:2324",
    "forum:forum.celestia.org:2328",
    "forum:forum.celestia.org:2340",
@@ -14525,6 +14584,7 @@
    "vc:eth.blockscout.com:0xd979d394a5aed858b42d91ad4628c1a1338762ad",
    "vc:eth.blockscout.com:0xda5d0fff65481bb2d0faaabbaf72039582c8bc40",
    "vc:eth.blockscout.com:0xdae06e9361bb1d8b8e3b3c2a3d1c4627e425ae62",
+   "vc:eth.blockscout.com:0xdf8bb6e0a4a24daccfd8add840f2716bcb67b9df",
    "vc:eth.blockscout.com:0xe5e4ac08f8d111deaff8117dd459ba60a3a6ec5b",
    "vc:eth.blockscout.com:0xf8370b53df6e16a6c4c4bba86d271355cd1930f3",
    "vc:eth.blockscout.com:0xfb12a09b53dd2f5e214ffc7e90b89e356877fd94",
