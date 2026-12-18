@@ -11517,6 +11517,20 @@
    "date": "2026-12-18"
   },
   {
+   "key": "forum:ethereum-magicians.org:30836",
+   "title": "[DRAFT ERC] Swarm Entropy Framework — reproducible entropy measurements and comparison rules for swarm organization, diversity and information propagation",
+   "url": "https://ethereum-magicians.org/t/draft-erc-swarm-entropy-framework-reproducible-entropy-measurements-and-comparison-rules-for-swarm-organization-diversity-and-information-propagation/30836",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "forum:ethresear.ch:26467",
    "title": "ERC-8556: Post-Quantum Privacy Pool for Ethereum",
    "url": "https://ethresear.ch/t/erc-8556-post-quantum-privacy-pool-for-ethereum/26467",
@@ -11540,6 +11554,34 @@
     "created": "2026-12-18",
     "posts": 3,
     "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:ethresear.ch:26471",
+   "title": "SLH-DSA Capability Fragments: delegated spending classes inside standard FIPS 205 signatures",
+   "url": "https://ethresear.ch/t/slh-dsa-capability-fragments-delegated-spending-classes-inside-standard-fips-205-signatures/26471",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:ethresear.ch:26474",
+   "title": "Pricing EIP-8563 (KECCAKF1600) for ZK-EVMs and Hegota SHAKE256-320: The 17W/4 Coupling Invariant",
+   "url": "https://ethresear.ch/t/pricing-eip-8563-keccakf1600-for-zk-evms-and-hegota-shake256-320-the-17w-4-coupling-invariant/26474",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 2
    },
    "cat": "techniek",
    "src": "forums",
@@ -11747,6 +11789,30 @@
    "date": "2026-12-18"
   },
   {
+   "key": "pr:ethereum/eips#12983",
+   "title": "Update EIP-8151: remove vouching (cleanup PR pending consensus on the vouching design)",
+   "url": "https://github.com/ethereum/EIPs/pull/12983",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/eips#12984",
+   "title": "Update EIP-8141: add forward compatibility section",
+   "url": "https://github.com/ethereum/EIPs/pull/12984",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
    "key": "pr:ethereum/ercs#2393",
    "title": "Fix ERC-8281: asset links point to assets/eip-8281/, actual folder is assets/erc-8281/",
    "url": "https://github.com/ethereum/ERCs/pull/2393",
@@ -11786,6 +11852,42 @@
    "key": "pr:ethereum/ercs#2396",
    "title": "Update ERC-8519: Use `leanVM 0.25.0`",
    "url": "https://github.com/ethereum/ERCs/pull/2396",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/ercs#2397",
+   "title": "Update ERC-8404: Clarify recomputation and evidence requirements",
+   "url": "https://github.com/ethereum/ERCs/pull/2397",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/ercs#2399",
+   "title": "Add ERC: Swarm Entropy Framework",
+   "url": "https://github.com/ethereum/ERCs/pull/2399",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-18"
+  },
+  {
+   "key": "pr:ethereum/ercs#2400",
+   "title": "Add ERC: Threshold Quorum Verifiers",
+   "url": "https://github.com/ethereum/ERCs/pull/2400",
    "meta": {
     "repo": "ethereum/ERCs",
     "created": "2026-12-18"
@@ -13391,6 +13493,7 @@
    "forum:ethereum-magicians.org:30828",
    "forum:ethereum-magicians.org:30829",
    "forum:ethereum-magicians.org:30833",
+   "forum:ethereum-magicians.org:30836",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -13482,6 +13585,8 @@
    "forum:ethresear.ch:26464",
    "forum:ethresear.ch:26467",
    "forum:ethresear.ch:26469",
+   "forum:ethresear.ch:26471",
+   "forum:ethresear.ch:26474",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -14207,6 +14312,8 @@
    "pr:ethereum/eips#12980",
    "pr:ethereum/eips#12981",
    "pr:ethereum/eips#12982",
+   "pr:ethereum/eips#12983",
+   "pr:ethereum/eips#12984",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14493,6 +14600,9 @@
    "pr:ethereum/ercs#2394",
    "pr:ethereum/ercs#2395",
    "pr:ethereum/ercs#2396",
+   "pr:ethereum/ercs#2397",
+   "pr:ethereum/ercs#2399",
+   "pr:ethereum/ercs#2400",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
