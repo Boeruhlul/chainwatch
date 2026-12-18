@@ -11325,6 +11325,18 @@
    "date": "2026-12-18"
   },
   {
+   "key": "chaincontract:giwasepolia:0xe2a477184b41496f9fa61cb3d09604cdb6988a91",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BondingCurve op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xe2a477184b41496f9fa61cb3d09604cdb6988a91",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xe2a477184b41496f9fa61cb3d09604cdb6988a91"
+   },
+   "date": "2026-12-18"
+  },
+  {
    "key": "chaincontract:qms:0xf4a60830e8dd8b847566ef51bb866853ce5a2e40",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11334,6 +11346,20 @@
     "chain": "QMS",
     "addr": "0xf4a60830e8dd8b847566ef51bb866853ce5a2e40"
    },
+   "date": "2026-12-18"
+  },
+  {
+   "key": "forum:ethresear.ch:26467",
+   "title": "ERC-8556: Post-Quantum Privacy Pool for Ethereum",
+   "url": "https://ethresear.ch/t/erc-8556-post-quantum-privacy-pool-for-ethereum/26467",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
    "date": "2026-12-18"
   },
   {
@@ -12136,6 +12162,7 @@
    "chaincontract:giwasepolia:0xe1388148ce218f0b93ad524a0ef00de5b69aab73",
    "chaincontract:giwasepolia:0xe1af6e3ddf1e31655742f4061c9e4dd4b3c0d672",
    "chaincontract:giwasepolia:0xe1da5a43cd83c07a0b90dfd6321d5e7be067c4a0",
+   "chaincontract:giwasepolia:0xe2a477184b41496f9fa61cb3d09604cdb6988a91",
    "chaincontract:giwasepolia:0xe306f0ea65cce42462f57e79b7ec203a4e88daee",
    "chaincontract:giwasepolia:0xe30ab7410957e9c0a4922aca23f2e707c05cc932",
    "chaincontract:giwasepolia:0xe32cf9b6a9060763da373338b4a76e341f6d2cd6",
@@ -12954,6 +12981,7 @@
    "forum:ethresear.ch:26451",
    "forum:ethresear.ch:26462",
    "forum:ethresear.ch:26464",
+   "forum:ethresear.ch:26467",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
