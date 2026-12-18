@@ -6749,7 +6749,7 @@
     "n:umbramainnetstealth"
    ],
    "firstSeen": "2026-11-20",
-   "lastActivity": "2026-12-17",
+   "lastActivity": "2026-12-18",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -6774,6 +6774,16 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 201400007",
      "url": "https://github.com/ethereum-lists/chains/pull/9296",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 201400007",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-201400007.json",
+     "noRpc": true,
      "strength": "technical"
     }
    ],
@@ -26561,8 +26571,8 @@
     "n:oppar"
    ],
    "firstSeen": "2026-12-16",
-   "lastActivity": "2026-12-16",
-   "stage": "draait",
+   "lastActivity": "2026-12-18",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -26571,6 +26581,10 @@
     {
      "stage": "draait",
      "date": "2026-12-16"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-18"
     }
    ],
    "evidence": [
@@ -26591,6 +26605,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 67727",
      "url": "https://github.com/ethereum-lists/chains/pull/9291",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "ethlists-commit: mainnet · ID 67727",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-67727.json",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -26608,7 +26631,8 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc"
+   "liveRpc": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc",
+   "mainnetSince": "2026-12-18"
   },
   "orangepanelibbitcoinbsconfiggenerator": {
    "id": "orangepanelibbitcoinbsconfiggenerator",
@@ -38158,12 +38182,16 @@
     "n:umbrastealth"
    ],
    "firstSeen": "2026-12-17",
-   "lastActivity": "2026-12-17",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-18",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-17"
+    },
+    {
+     "stage": "testnet",
+     "date": "2026-12-18"
     }
    ],
    "evidence": [
@@ -38174,6 +38202,16 @@
      "kind": "proposal",
      "what": "ethlists-pr: chain-ID-aanvraag · ID 2080448199",
      "url": "https://github.com/ethereum-lists/chains/pull/9295",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 2080448199",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-2080448199.json",
+     "noRpc": true,
      "strength": "technical"
     }
    ],
@@ -42463,7 +42501,7 @@
     "n:karchain"
    ],
    "firstSeen": "2026-11-14",
-   "lastActivity": "2026-12-16",
+   "lastActivity": "2026-12-18",
    "stage": "draait",
    "stageHistory": [
     {
@@ -42507,6 +42545,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 7652",
      "url": "https://github.com/ethereum-lists/chains/pull/9293",
      "testnetName": true,
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-18",
+     "source": "ethlists-commit",
+     "family": "register",
+     "kind": "testnet",
+     "what": "ethlists-commit: testnet · ID 7652",
+     "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7652.json",
      "strength": "running"
     }
    ],
