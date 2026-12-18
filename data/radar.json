@@ -11449,6 +11449,20 @@
    "dossier": null
   },
   {
+   "key": "forum:ethereum-magicians.org:30833",
+   "title": "Proposal for a threshold quorum verifier interface (IQuorumVerifier)",
+   "url": "https://ethereum-magicians.org/t/proposal-for-a-threshold-quorum-verifier-interface-iquorumverifier/30833",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-18"
+  },
+  {
    "key": "forum:ethresear.ch:26467",
    "title": "ERC-8556: Post-Quantum Privacy Pool for Ethereum",
    "url": "https://ethresear.ch/t/erc-8556-post-quantum-privacy-pool-for-ethereum/26467",
@@ -13120,6 +13134,7 @@
    "forum:ethereum-magicians.org:30827",
    "forum:ethereum-magicians.org:30828",
    "forum:ethereum-magicians.org:30829",
+   "forum:ethereum-magicians.org:30833",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
