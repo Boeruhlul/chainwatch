@@ -179,6 +179,54 @@
     "github"
    ]
   },
+  "abiumnetwork": {
+   "id": "abiumnetwork",
+   "name": "Abium Network",
+   "aliases": [
+    "Abium Network"
+   ],
+   "keys": [
+    "d:abiumhub.ru",
+    "id:7177",
+    "n:abiumnetwork"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastActivity": "2026-12-19",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-19"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-19",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 7177",
+     "url": "https://github.com/ethereum-lists/chains/pull/9310",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "7177"
+   ],
+   "website": "https://abiumhub.ru",
+   "architecture": "EVM",
+   "rpc": [
+    "https://abiumhub.ru/rpc"
+   ],
+   "explorer": "https://abiumhub.ru/network",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "acechain": {
    "id": "acechain",
    "name": "ACE Chain",

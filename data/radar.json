@@ -11595,6 +11595,20 @@
    "dossier": null
   },
   {
+   "key": "forum:delvingbitcoin.org:3827",
+   "title": "New Pos-Quantum Future",
+   "url": "https://delvingbitcoin.org/t/new-pos-quantum-future/3827",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-19",
+    "posts": 1,
+    "views": 32
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-19"
+  },
+  {
    "key": "forum:ethereum-magicians.org:30840",
    "title": "All Core Devs - Execution (ACDE) #252, December 31, 2026",
    "url": "https://ethereum-magicians.org/t/all-core-devs-execution-acde-252-december-31-2026/30840",
@@ -13070,6 +13084,7 @@
    "forum:delvingbitcoin.org:3808",
    "forum:delvingbitcoin.org:3809",
    "forum:delvingbitcoin.org:3810",
+   "forum:delvingbitcoin.org:3827",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
