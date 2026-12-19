@@ -27049,6 +27049,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 4752387",
      "url": "https://github.com/ethereum-lists/chains/pull/9305",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-19",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 4752387",
+     "url": "https://github.com/ethereum-lists/chains/pull/9305",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -27068,7 +27077,7 @@
    "families": [
     "register"
    ],
-   "liveRpc": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc",
+   "liveRpc": "https://iskbets.lovable.app/api/public/rpc",
    "mainnetSince": "2026-12-18"
   },
   "orangepanelibbitcoinbsconfiggenerator": {

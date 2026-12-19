@@ -11663,6 +11663,18 @@
    "dossier": null
   },
   {
+   "key": "pr:ethereum/ercs#2403",
+   "title": "Update ERC-8281: renumber vector 33, define provider_mode, missing transactionHash",
+   "url": "https://github.com/ethereum/ERCs/pull/2403",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-19"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-19"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#778",
    "title": "Revert \"SIMD-0759: Typed Transaction Signers (#759)\"",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/778",
@@ -14298,6 +14310,7 @@
    "pr:ethereum/ercs#2400",
    "pr:ethereum/ercs#2401",
    "pr:ethereum/ercs#2402",
+   "pr:ethereum/ercs#2403",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
