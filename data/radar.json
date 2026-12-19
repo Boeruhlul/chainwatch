@@ -11622,6 +11622,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-19"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#779",
+   "title": "Bump the npm_and_yarn group across 1 directory with 5 updates",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/779",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-19"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-19"
   }
  ],
  "seen": {
@@ -14264,7 +14276,8 @@
    "pr:solana-foundation/solana-improvement-documents#768",
    "pr:solana-foundation/solana-improvement-documents#772",
    "pr:solana-foundation/solana-improvement-documents#777",
-   "pr:solana-foundation/solana-improvement-documents#778"
+   "pr:solana-foundation/solana-improvement-documents#778",
+   "pr:solana-foundation/solana-improvement-documents#779"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
