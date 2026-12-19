@@ -11526,6 +11526,18 @@
    "date": "2026-12-18"
   },
   {
+   "key": "chaincontract:qms:0x77f1e0b5a700b7562d87c38e2ede3b31c92bd47f",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x77f1e0b5a700b7562d87c38e2ede3b31c92bd47f",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x77f1e0b5a700b7562d87c38e2ede3b31c92bd47f"
+   },
+   "date": "2026-12-19"
+  },
+  {
    "key": "forum:ethresear.ch:26477",
    "title": "Advice for a new Ethereum focused Wallet",
    "url": "https://ethresear.ch/t/advice-for-a-new-ethereum-focused-wallet/26477",
@@ -12626,6 +12638,7 @@
    "chaincontract:qms:0x6cd49611a92714d6c554c76e7e1fe5a740b97db3",
    "chaincontract:qms:0x6ff0c02d280e7dc3ed1a1287e087a47e1b3b4b8d",
    "chaincontract:qms:0x753ad529f7bd85c36590231023e4e395626b0878",
+   "chaincontract:qms:0x77f1e0b5a700b7562d87c38e2ede3b31c92bd47f",
    "chaincontract:qms:0x7c0c64ae0e5a6bf6206d7f71461a8669a7979dad",
    "chaincontract:qms:0x7f627910ecd3e89aab79519c90cb6caa96e327c1",
    "chaincontract:qms:0x832ce0be4079ec09fba228bd08295392ccd3bf35",
