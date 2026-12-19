@@ -11588,6 +11588,18 @@
    "date": "2026-12-19"
   },
   {
+   "key": "pr:ethereum/ercs#2402",
+   "title": "Update ERC-8281: receipt must be for tx_hash, add vector 34",
+   "url": "https://github.com/ethereum/ERCs/pull/2402",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-19"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-19"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#778",
    "title": "Revert \"SIMD-0759: Typed Transaction Signers (#759)\"",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/778",
@@ -14207,6 +14219,7 @@
    "pr:ethereum/ercs#2399",
    "pr:ethereum/ercs#2400",
    "pr:ethereum/ercs#2401",
+   "pr:ethereum/ercs#2402",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
