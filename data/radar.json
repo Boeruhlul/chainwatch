@@ -11637,6 +11637,20 @@
    "date": "2026-12-19"
   },
   {
+   "key": "forum:ethereum-magicians.org:30851",
+   "title": "SPA-Resistant Constant-Time G1 Arithmetic on Even-Cofactor BLS12 Curves (6M+6S / 5M+6S per bit via Differential Jacobi Ladders)",
+   "url": "https://ethereum-magicians.org/t/spa-resistant-constant-time-g1-arithmetic-on-even-cofactor-bls12-curves-6m-6s-5m-6s-per-bit-via-differential-jacobi-ladders/30851",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-19",
+    "posts": 1,
+    "views": 4
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-19"
+  },
+  {
    "key": "forum:ethresear.ch:26477",
    "title": "Advice for a new Ethereum focused Wallet",
    "url": "https://ethresear.ch/t/advice-for-a-new-ethereum-focused-wallet/26477",
@@ -13261,6 +13275,7 @@
    "forum:ethereum-magicians.org:30836",
    "forum:ethereum-magicians.org:30840",
    "forum:ethereum-magicians.org:30842",
+   "forum:ethereum-magicians.org:30851",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
