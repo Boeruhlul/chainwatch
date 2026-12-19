@@ -11524,6 +11524,80 @@
    "cat": "contracten",
    "src": "verified-contracts",
    "date": "2026-12-18"
+  },
+  {
+   "key": "forum:ethresear.ch:26477",
+   "title": "Advice for a new Ethereum focused Wallet",
+   "url": "https://ethresear.ch/t/advice-for-a-new-ethereum-focused-wallet/26477",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-18",
+    "posts": 1,
+    "views": 13
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-19"
+  },
+  {
+   "key": "job:lever:anchorage:e5d0f1ac-3126-481e-857f-db6ae8eb67e9",
+   "title": "Anchorage Digital: Member of Technical Staff, Security Engineering - Cryptography",
+   "url": "https://jobs.lever.co/anchorage/e5d0f1ac-3126-481e-857f-db6ae8eb67e9",
+   "meta": {
+    "company": "Anchorage Digital",
+    "location": "United States"
+   },
+   "cat": "vacature",
+   "src": "jobs",
+   "date": "2026-12-19"
+  },
+  {
+   "key": "pr:ethereum/eips#12989",
+   "title": "Update EIP-8081: Decisions from ACDE251",
+   "url": "https://github.com/ethereum/EIPs/pull/12989",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-19"
+  },
+  {
+   "key": "pr:ethereum/eips#12990",
+   "title": "Update EIP-8526: Name test vectors in sequence, Union path in proofs",
+   "url": "https://github.com/ethereum/EIPs/pull/12990",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-19"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-19"
+  },
+  {
+   "key": "pr:ethereum/ercs#2401",
+   "title": "Add ERC: leanXMSS Leaf Management",
+   "url": "https://github.com/ethereum/ERCs/pull/2401",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-18"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-19"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#778",
+   "title": "Revert \"SIMD-0759: Typed Transaction Signers (#759)\"",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/778",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-19"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-19"
   }
  ],
  "seen": {
@@ -13109,6 +13183,7 @@
    "forum:ethresear.ch:26471",
    "forum:ethresear.ch:26474",
    "forum:ethresear.ch:26475",
+   "forum:ethresear.ch:26477",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13343,7 +13418,8 @@
    "job:greenhouse:stripe:8412977",
    "job:greenhouse:stripe:8412983",
    "job:lever:anchorage:09b2b0d1-fb52-431c-b617-2fb74b595b1d",
-   "job:lever:anchorage:2241b52b-da64-4626-9abc-c8ff5fb58009"
+   "job:lever:anchorage:2241b52b-da64-4626-9abc-c8ff5fb58009",
+   "job:lever:anchorage:e5d0f1ac-3126-481e-857f-db6ae8eb67e9"
   ],
   "npm-sdk": [
    "npm:@gitlab/orbit",
@@ -13839,6 +13915,8 @@
    "pr:ethereum/eips#12985",
    "pr:ethereum/eips#12986",
    "pr:ethereum/eips#12987",
+   "pr:ethereum/eips#12989",
+   "pr:ethereum/eips#12990",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14128,6 +14206,7 @@
    "pr:ethereum/ercs#2397",
    "pr:ethereum/ercs#2399",
    "pr:ethereum/ercs#2400",
+   "pr:ethereum/ercs#2401",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -14158,7 +14237,8 @@
    "pr:solana-foundation/solana-improvement-documents#767",
    "pr:solana-foundation/solana-improvement-documents#768",
    "pr:solana-foundation/solana-improvement-documents#772",
-   "pr:solana-foundation/solana-improvement-documents#777"
+   "pr:solana-foundation/solana-improvement-documents#777",
+   "pr:solana-foundation/solana-improvement-documents#778"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
