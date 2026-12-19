@@ -26977,15 +26977,18 @@
    "id": "oppar",
    "name": "Oppar",
    "aliases": [
-    "Oppar"
+    "Oppar",
+    "ISKBets Coin"
    ],
    "keys": [
     "d:lovable.app",
+    "id:4752387",
     "id:67727",
+    "n:iskbetscoin",
     "n:oppar"
    ],
    "firstSeen": "2026-12-16",
-   "lastActivity": "2026-12-18",
+   "lastActivity": "2026-12-19",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -27037,15 +27040,26 @@
      "what": "ethlists-commit: mainnet · ID 67727",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-67727.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-19",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 4752387",
+     "url": "https://github.com/ethereum-lists/chains/pull/9305",
+     "strength": "technical"
     }
    ],
    "chainIds": [
-    "67727"
+    "67727",
+    "4752387"
    ],
    "website": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app",
    "architecture": "EVM",
    "rpc": [
-    "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc"
+    "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc",
+    "https://iskbets.lovable.app/api/public/rpc"
    ],
    "confidence": "A",
    "reasons": [
