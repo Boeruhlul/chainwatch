@@ -13,8 +13,10 @@
     "lastNotifiedAt": "2026-11-23T12:45:50.151Z"
   },
   "blob-submitters": {
-    "ok": true,
-    "lastNotifiedAt": "2026-12-13T15:31:03.536Z"
+    "ok": false,
+    "error": "HTTP 503 voor https://api.blobscan.com/transactions?ps=100",
+    "failingSince": "2026-12-19T09:06:14.412Z",
+    "lastNotifiedAt": "2026-12-19T09:06:14.412Z"
   },
   "ethlists-pr": {
     "ok": true
