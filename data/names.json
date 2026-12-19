@@ -2329,6 +2329,7 @@
   "hydration:main",
   "hyperagi:main",
   "hypercluster:test",
+  "hyperevm:lead",
   "hyperevm:main",
   "hyperevm:test",
   "hyperlanehwr:main",

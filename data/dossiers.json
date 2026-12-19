@@ -14767,6 +14767,43 @@
     "github"
    ]
   },
+  "hyperevm": {
+   "id": "hyperevm",
+   "name": "HyperEVM",
+   "aliases": [
+    "HyperEVM"
+   ],
+   "keys": [
+    "n:hyperevm"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastActivity": "2026-12-19",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-19"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-19",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/AgenticLabs-Ltd/jensen-hyperevm",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "hyve": {
    "id": "hyve",
    "name": "hyve",
