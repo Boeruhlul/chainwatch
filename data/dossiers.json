@@ -9491,7 +9491,7 @@
     "n:drooxchain"
    ],
    "firstSeen": "2026-12-10",
-   "lastActivity": "2026-12-16",
+   "lastActivity": "2026-12-19",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -9543,6 +9543,15 @@
      "what": "ethlists-commit: mainnet · ID 888999",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-888999.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-19",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0xff7f5a41…",
+     "url": "https://scan.droox.app/address/0xff7f5a41cd6b69ae535a9a9b916c966bacc7ab85",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -9556,13 +9565,24 @@
    "explorer": "https://scan.droox.app",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 888999)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 888999)",
+    "launchpad-kandidaat op de chain"
    ],
    "families": [
-    "register"
+    "register",
+    "onchain"
    ],
    "liveRpc": "https://rpc.droox.app",
-   "mainnetSince": "2026-12-16"
+   "mainnetSince": "2026-12-16",
+   "eco": {
+    "dex": [],
+    "launchpad": [
+     {
+      "addr": "0xff7f5a41cd6b69ae535a9a9b916c966bacc7ab85",
+      "date": "2026-12-19"
+     }
+    ]
+   }
   },
   "eas": {
    "id": "eas",
