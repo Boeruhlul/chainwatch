@@ -12155,6 +12155,43 @@
     "github"
    ]
   },
+  "finney": {
+   "id": "finney",
+   "name": "Finney",
+   "aliases": [
+    "Finney"
+   ],
+   "keys": [
+    "n:finney"
+   ],
+   "firstSeen": "2026-12-19",
+   "lastActivity": "2026-12-19",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-19"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-19",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/profit44/subtensor-lens",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "firstaccessexchangechain": {
    "id": "firstaccessexchangechain",
    "name": "firstaccessexchange/chain",
