@@ -11583,6 +11583,34 @@
    "dossier": null
   },
   {
+   "key": "forum:ethereum-magicians.org:30840",
+   "title": "All Core Devs - Execution (ACDE) #252, December 31, 2026",
+   "url": "https://ethereum-magicians.org/t/all-core-devs-execution-acde-252-december-31-2026/30840",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-19",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-19"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30842",
+   "title": "Address-Bound Checksums for Ethereum Names",
+   "url": "https://ethereum-magicians.org/t/address-bound-checksums-for-ethereum-names/30842",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-19",
+    "posts": 1,
+    "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-19"
+  },
+  {
    "key": "forum:ethresear.ch:26477",
    "title": "Advice for a new Ethereum focused Wallet",
    "url": "https://ethresear.ch/t/advice-for-a-new-ethereum-focused-wallet/26477",
@@ -13191,6 +13219,8 @@
    "forum:ethereum-magicians.org:30829",
    "forum:ethereum-magicians.org:30833",
    "forum:ethereum-magicians.org:30836",
+   "forum:ethereum-magicians.org:30840",
+   "forum:ethereum-magicians.org:30842",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
