@@ -11570,6 +11570,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:giwasepolia:0xb81dd5eb37baf8559418893193519ae141e91111",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GeonV4LaunchToken op GIWA Sepolia",
+   "url": "https://sepolia-explorer.giwa.io/address/0xb81dd5eb37baf8559418893193519ae141e91111",
+   "meta": {
+    "chain": "GIWA Sepolia",
+    "addr": "0xb81dd5eb37baf8559418893193519ae141e91111"
+   },
+   "date": "2026-12-19"
+  },
+  {
    "key": "chaincontract:qms:0x77f1e0b5a700b7562d87c38e2ede3b31c92bd47f",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -12350,6 +12362,7 @@
    "chaincontract:giwasepolia:0xb72f101f9702540319ac429b924b3edcbe0f356c",
    "chaincontract:giwasepolia:0xb77279e13778d944bbc08cbef069309a8c2d3b12",
    "chaincontract:giwasepolia:0xb7a16f10c99ed3f8c443d2127661b7558c23f477",
+   "chaincontract:giwasepolia:0xb81dd5eb37baf8559418893193519ae141e91111",
    "chaincontract:giwasepolia:0xb823f449fae893bedc84f6971a326005b31a6a00",
    "chaincontract:giwasepolia:0xb829e017a341681b59c76317ba526c6d21349d91",
    "chaincontract:giwasepolia:0xb8872c08620b501c50062b7a7b8c07c3e1a25922",
