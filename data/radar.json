@@ -11185,6 +11185,18 @@
    "date": "2026-12-20"
   },
   {
+   "key": "chaincontract:qms:0x18595ab5d02508d4098679b9479c2e781758a015",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QusdVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x18595ab5d02508d4098679b9479c2e781758a015",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x18595ab5d02508d4098679b9479c2e781758a015"
+   },
+   "date": "2026-12-20"
+  },
+  {
    "key": "chaincontract:qms:0x1887e2caf82da9a131d94e3ada56fbc73eb23147",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11205,6 +11217,18 @@
    "meta": {
     "chain": "QMS",
     "addr": "0x6d2f6b0a530258572ab7be08a3cd04e0a61b62bb"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:qms:0x78b684838bebca0899e5fd8d10498712012dda09",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QusdVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x78b684838bebca0899e5fd8d10498712012dda09",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x78b684838bebca0899e5fd8d10498712012dda09"
    },
    "date": "2026-12-20"
   },
@@ -12351,6 +12375,7 @@
    "chaincontract:qms:0x11cf478f1836dc69a309977e2d2b8350ce6238fd",
    "chaincontract:qms:0x15774af5f344d5770e234a5d4e76a9f86d4ab59a",
    "chaincontract:qms:0x174ff077fe60e17af3dfcda3b8fbdaf3a504245a",
+   "chaincontract:qms:0x18595ab5d02508d4098679b9479c2e781758a015",
    "chaincontract:qms:0x1887e2caf82da9a131d94e3ada56fbc73eb23147",
    "chaincontract:qms:0x1de24a07d0bd287d2d0eee1c646b9ddc2809ed78",
    "chaincontract:qms:0x208a58c41938e5c5ec50796a69fe2a1e11711251",
@@ -12391,6 +12416,7 @@
    "chaincontract:qms:0x6ff0c02d280e7dc3ed1a1287e087a47e1b3b4b8d",
    "chaincontract:qms:0x753ad529f7bd85c36590231023e4e395626b0878",
    "chaincontract:qms:0x77f1e0b5a700b7562d87c38e2ede3b31c92bd47f",
+   "chaincontract:qms:0x78b684838bebca0899e5fd8d10498712012dda09",
    "chaincontract:qms:0x7c0c64ae0e5a6bf6206d7f71461a8669a7979dad",
    "chaincontract:qms:0x7f627910ecd3e89aab79519c90cb6caa96e327c1",
    "chaincontract:qms:0x832ce0be4079ec09fba228bd08295392ccd3bf35",
