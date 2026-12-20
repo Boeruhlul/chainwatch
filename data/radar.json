@@ -10934,6 +10934,34 @@
     "addr": "0xb60fba5960251fde49b7b32039183cfde958da0e"
    },
    "date": "2026-12-20"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3838",
+   "title": "Stonehedge: secp256k1 on Waystone with spend-time-optional Tripwire",
+   "url": "https://delvingbitcoin.org/t/stonehedge-secp256k1-on-waystone-with-spend-time-optional-tripwire/3838",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-20",
+    "posts": 1,
+    "views": 13
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-20"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3839",
+   "title": "Goldilocks Proposal for Post Quantum",
+   "url": "https://delvingbitcoin.org/t/goldilocks-proposal-for-post-quantum/3839",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-20",
+    "posts": 1,
+    "views": 21
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-20"
   }
  ],
  "seen": {
@@ -12257,6 +12285,8 @@
    "forum:delvingbitcoin.org:3827",
    "forum:delvingbitcoin.org:3834",
    "forum:delvingbitcoin.org:3835",
+   "forum:delvingbitcoin.org:3838",
+   "forum:delvingbitcoin.org:3839",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
