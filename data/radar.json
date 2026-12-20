@@ -10986,6 +10986,30 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-20"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#781",
+   "title": "SIMD-0781: PQ Witness Separation and Byte-Weighted Fees",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/781",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#782",
+   "title": "SIMD-0782: Q-Day Cutover and Two-Stage Recovery Verify",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/782",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
   }
  ],
  "seen": {
@@ -13643,7 +13667,9 @@
    "pr:solana-foundation/solana-improvement-documents#772",
    "pr:solana-foundation/solana-improvement-documents#777",
    "pr:solana-foundation/solana-improvement-documents#778",
-   "pr:solana-foundation/solana-improvement-documents#779"
+   "pr:solana-foundation/solana-improvement-documents#779",
+   "pr:solana-foundation/solana-improvement-documents#781",
+   "pr:solana-foundation/solana-improvement-documents#782"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
