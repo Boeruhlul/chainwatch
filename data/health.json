@@ -2,9 +2,6 @@
   "github-discovery": {
     "ok": true
   },
-  "funding-rss": {
-    "ok": true
-  },
   "rollup-factory": {
     "ok": true
   },
@@ -12,9 +9,7 @@
     "ok": true
   },
   "ct-hostnames": {
-    "ok": false,
-    "error": "crt.sh onbereikbaar — testnet-rpc.%: HTTP 502 voor https://crt.sh/?q=testnet-rpc.%25&output=json; rpc-mainnet.%: This operation was aborted",
-    "failingSince": "2026-12-20T11:15:46.612Z",
+    "ok": true,
     "lastNotifiedAt": "2026-11-23T12:45:50.151Z"
   },
   "blob-submitters": {
@@ -22,13 +17,19 @@
     "lastNotifiedAt": "2026-12-19T09:06:14.412Z"
   },
   "ethlists-pr": {
-    "ok": true
+    "ok": false,
+    "error": "HTTP 503 voor https://api.github.com/repos/ethereum-lists/chains/pulls?state=open&sort=created&direction=desc&per_page=100&page=1",
+    "failingSince": "2026-12-20T11:20:44.842Z",
+    "lastNotifiedAt": "2026-12-20T11:20:44.842Z"
   },
   "ethlists-commit": {
     "ok": true
   },
   "keplr-pr": {
-    "ok": true
+    "ok": false,
+    "error": "HTTP 503 voor https://api.github.com/repos/chainapsis/keplr-chain-registry/pulls?state=open&sort=created&direction=desc&per_page=100&page=1",
+    "failingSince": "2026-12-20T11:20:44.842Z",
+    "lastNotifiedAt": "2026-12-20T11:20:44.842Z"
   },
   "superchain": {
     "ok": true
@@ -66,6 +67,9 @@
   "coingecko": {
     "ok": true,
     "lastNotifiedAt": "2026-12-13T16:16:10.046Z"
+  },
+  "funding-rss": {
+    "ok": true
   },
   "research": {
     "ok": true
