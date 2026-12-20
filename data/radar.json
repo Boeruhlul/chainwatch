@@ -11398,6 +11398,20 @@
    "date": "2026-12-20"
   },
   {
+   "key": "forum:delvingbitcoin.org:3861",
+   "title": "Private proofs of P2MR spending rules before the first deposit",
+   "url": "https://delvingbitcoin.org/t/private-proofs-of-p2mr-spending-rules-before-the-first-deposit/3861",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-20",
+    "posts": 1,
+    "views": 10
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-20"
+  },
+  {
    "key": "pr:bitcoin/bips#2430",
    "title": "bip360: harden p2mr.py structure checks and empty expectations",
    "url": "https://github.com/bitcoin/bips/pull/2430",
@@ -12892,6 +12906,7 @@
    "forum:delvingbitcoin.org:3838",
    "forum:delvingbitcoin.org:3839",
    "forum:delvingbitcoin.org:3858",
+   "forum:delvingbitcoin.org:3861",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
