@@ -255,6 +255,7 @@
   "anubis:main",
   "anvil:main",
   "anychain:main",
+  "anychain:pre",
   "anytypeevmchain:test",
   "ao:main",
   "apechain:main",
