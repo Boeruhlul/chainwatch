@@ -17,18 +17,14 @@
     "lastNotifiedAt": "2026-12-19T09:06:14.412Z"
   },
   "ethlists-pr": {
-    "ok": false,
-    "error": "HTTP 503 voor https://api.github.com/repos/ethereum-lists/chains/pulls?state=open&sort=created&direction=desc&per_page=100&page=1",
-    "failingSince": "2026-12-20T11:20:44.842Z",
+    "ok": true,
     "lastNotifiedAt": "2026-12-20T11:20:44.842Z"
   },
   "ethlists-commit": {
     "ok": true
   },
   "keplr-pr": {
-    "ok": false,
-    "error": "HTTP 503 voor https://api.github.com/repos/chainapsis/keplr-chain-registry/pulls?state=open&sort=created&direction=desc&per_page=100&page=1",
-    "failingSince": "2026-12-20T11:20:44.842Z",
+    "ok": true,
     "lastNotifiedAt": "2026-12-20T11:20:44.842Z"
   },
   "superchain": {
