@@ -16002,6 +16002,44 @@
     "markt"
    ]
   },
+  "jzbzmayanode": {
+   "id": "jzbzmayanode",
+   "name": "jzbz/mayanode",
+   "aliases": [
+    "jzbz/mayanode"
+   ],
+   "keys": [
+    "gh:jzbz"
+   ],
+   "firstSeen": "2026-12-20",
+   "lastActivity": "2026-12-20",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-20"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-20",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/jzbz/mayanode",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "kamikazechasercel2node": {
    "id": "kamikazechasercel2node",
    "name": "kamikazechaser/cel2-node",
