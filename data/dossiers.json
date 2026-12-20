@@ -36050,7 +36050,7 @@
     "n:stapleport"
    ],
    "firstSeen": "2026-11-02",
-   "lastActivity": "2026-11-16",
+   "lastActivity": "2026-12-20",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -36107,6 +36107,15 @@
      "what": "ethlists-commit: testnet · ID 78756",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-78756.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-20",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/ZWJKFLC/craft-stapleport-collect",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -36125,7 +36134,8 @@
     "draaiend netwerk aangetoond (chainlist: mainnet · ID 78753)"
    ],
    "families": [
-    "register"
+    "register",
+    "github"
    ],
    "mainnetSince": "2026-11-16"
   },
