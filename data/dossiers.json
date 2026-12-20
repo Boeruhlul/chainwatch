@@ -29299,6 +29299,54 @@
     "github"
    ]
   },
+  "plucker": {
+   "id": "plucker",
+   "name": "Plucker",
+   "aliases": [
+    "Plucker"
+   ],
+   "keys": [
+    "d:plucker.network",
+    "id:244",
+    "n:plucker"
+   ],
+   "firstSeen": "2026-12-20",
+   "lastActivity": "2026-12-20",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-20"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-20",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 244",
+     "url": "https://github.com/ethereum-lists/chains/pull/9314",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "244"
+   ],
+   "website": "https://plucker.network",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.plucker.network"
+   ],
+   "explorer": "https://explorer.plucker.network",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "plus": {
    "id": "plus",
    "name": "PLUS",
