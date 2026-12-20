@@ -31020,16 +31020,18 @@
    "id": "qedem",
    "name": "Qedem",
    "aliases": [
-    "Qedem"
+    "Qedem",
+    "qedem-network/qedem"
    ],
    "keys": [
     "d:qedem.org",
+    "gh:qedem-network",
     "id:1618033",
     "id:16180339",
     "n:qedem"
    ],
    "firstSeen": "2026-12-07",
-   "lastActivity": "2026-12-18",
+   "lastActivity": "2026-12-20",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -31088,6 +31090,15 @@
      "url": "https://github.com/ethereum-lists/chains/pull/9299",
      "testnetName": true,
      "strength": "running"
+    },
+    {
+     "date": "2026-12-20",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/qedem-network/qedem",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -31101,7 +31112,8 @@
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 16180339)"
    ],
    "families": [
-    "register"
+    "register",
+    "github"
    ],
    "github": "https://github.com/bitcoin",
    "mainnetSince": "2026-12-12",
@@ -43866,6 +43878,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-19"
+  "lastSent": "2026-12-20"
  }
 }

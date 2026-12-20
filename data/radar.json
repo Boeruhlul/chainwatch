@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-19",
+ "lastSent": "2026-12-20",
  "health": {
   "verified-contracts": {
    "ok": true
@@ -10694,7 +10694,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xb81dd5eb37baf8559418893193519ae141e91111"
    },
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "chaincontract:qms:0x77f1e0b5a700b7562d87c38e2ede3b31c92bd47f",
@@ -10721,7 +10722,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3834",
@@ -10735,7 +10737,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3835",
@@ -10749,7 +10752,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30840",
@@ -10763,7 +10767,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30842",
@@ -10777,7 +10782,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30851",
@@ -10791,7 +10797,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26477",
@@ -10857,7 +10864,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2401",
@@ -10895,7 +10903,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "dossier": null
   },
   {
    "key": "pr:solana-foundation/solana-improvement-documents#778",
@@ -10933,7 +10942,8 @@
     "chain": "QMS",
     "addr": "0xb60fba5960251fde49b7b32039183cfde958da0e"
    },
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3838",
@@ -10947,7 +10957,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3839",
@@ -10961,7 +10972,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "dossier": "postquantum"
   },
   {
    "key": "pr:bitcoin/bips#2430",
@@ -10973,7 +10985,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "dossier": null
   },
   {
    "key": "pr:bitcoin/bips#2431",
@@ -10985,7 +10998,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "dossier": "version"
   },
   {
    "key": "pr:solana-foundation/solana-improvement-documents#781",
@@ -10997,7 +11011,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "dossier": null
   },
   {
    "key": "pr:solana-foundation/solana-improvement-documents#782",
@@ -11009,7 +11024,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "dossier": null
   }
  ],
  "seen": {
