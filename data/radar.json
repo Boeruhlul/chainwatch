@@ -11424,6 +11424,20 @@
    "date": "2026-12-20"
   },
   {
+   "key": "forum:delvingbitcoin.org:3862",
+   "title": "A cryptographic bill of materials (CBOM) for Bitcoin Core v32.1",
+   "url": "https://delvingbitcoin.org/t/a-cryptographic-bill-of-materials-cbom-for-bitcoin-core-v32-1/3862",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-20",
+    "posts": 1,
+    "views": 1
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-20"
+  },
+  {
    "key": "pr:bitcoin/bips#2430",
    "title": "bip360: harden p2mr.py structure checks and empty expectations",
    "url": "https://github.com/bitcoin/bips/pull/2430",
@@ -12920,6 +12934,7 @@
    "forum:delvingbitcoin.org:3839",
    "forum:delvingbitcoin.org:3858",
    "forum:delvingbitcoin.org:3861",
+   "forum:delvingbitcoin.org:3862",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
