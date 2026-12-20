@@ -5066,6 +5066,43 @@
     "onderzoek"
    ]
   },
+  "bittensor": {
+   "id": "bittensor",
+   "name": "Bittensor",
+   "aliases": [
+    "Bittensor"
+   ],
+   "keys": [
+    "n:bittensor"
+   ],
+   "firstSeen": "2026-12-20",
+   "lastActivity": "2026-12-20",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-20"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-20",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/GautamBytes/GridShift-Subnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "bittensorfinney": {
    "id": "bittensorfinney",
    "name": "Bittensor Finney",
@@ -28892,6 +28929,43 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "pinancial": {
+   "id": "pinancial",
+   "name": "PINANCIAL",
+   "aliases": [
+    "PINANCIAL"
+   ],
+   "keys": [
+    "n:pinancial"
+   ],
+   "firstSeen": "2026-12-20",
+   "lastActivity": "2026-12-20",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-20"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-20",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/simsungmin749-dev/pinancial-mainnet-landing",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "pinch": {
