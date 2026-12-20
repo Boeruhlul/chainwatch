@@ -10933,6 +10933,246 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:anychain:0x26b17c5309e7e56b6f128d78096fbd22b5b989d2",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x26b17c5309e7e56b6f128d78096fbd22b5b989d2",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x26b17c5309e7e56b6f128d78096fbd22b5b989d2"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x37dcfe2aa10cc12ba9265fbc85f0cade9acf3b58",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x37dcfe2aa10cc12ba9265fbc85f0cade9acf3b58",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x37dcfe2aa10cc12ba9265fbc85f0cade9acf3b58"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x4748596edb66545c669f786e7c04161f55b7088f",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x4748596edb66545c669f786e7c04161f55b7088f",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x4748596edb66545c669f786e7c04161f55b7088f"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x4a42a7119a2bbaa5d9c6fee48cf60bf77a4c248d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x4a42a7119a2bbaa5d9c6fee48cf60bf77a4c248d",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x4a42a7119a2bbaa5d9c6fee48cf60bf77a4c248d"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x50727e69aeecee871a6be624a29aa7b473eb9269",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x50727e69aeecee871a6be624a29aa7b473eb9269",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x50727e69aeecee871a6be624a29aa7b473eb9269"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x57c4a2cb403650f9aa447eab2c8ee61743ae5c46",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV2Router02 op AnyChain",
+   "url": "https://anychainscan.com/address/0x57c4a2cb403650f9aa447eab2c8ee61743ae5c46",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x57c4a2cb403650f9aa447eab2c8ee61743ae5c46"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x5c83d16a50b8edc6a61c0e50467bdfaf26510f43",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV2Pair op AnyChain",
+   "url": "https://anychainscan.com/address/0x5c83d16a50b8edc6a61c0e50467bdfaf26510f43",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x5c83d16a50b8edc6a61c0e50467bdfaf26510f43"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x75debbf2d800411555ff31016de1cf34d6e3f2f6",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x75debbf2d800411555ff31016de1cf34d6e3f2f6",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x75debbf2d800411555ff31016de1cf34d6e3f2f6"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x803437c954c3b85cf5db09a3ac334661186a1910",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "ClaimRegistryProxy op AnyChain",
+   "url": "https://anychainscan.com/address/0x803437c954c3b85cf5db09a3ac334661186a1910",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x803437c954c3b85cf5db09a3ac334661186a1910"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x890044757a9608f3b4da6dd61e1bb8ce490a490b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x890044757a9608f3b4da6dd61e1bb8ce490a490b",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x890044757a9608f3b4da6dd61e1bb8ce490a490b"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x89b62c34b1c12513713f7462eb1792661dc94637",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x89b62c34b1c12513713f7462eb1792661dc94637",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x89b62c34b1c12513713f7462eb1792661dc94637"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0x8ec4ebada080bf5d5bc2b2504f0891547862d485",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0x8ec4ebada080bf5d5bc2b2504f0891547862d485",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0x8ec4ebada080bf5d5bc2b2504f0891547862d485"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0xa4da13c51f5b0f9b9f4e4c8ae5ad70793be581c2",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AnyDexRouterShim op AnyChain",
+   "url": "https://anychainscan.com/address/0xa4da13c51f5b0f9b9f4e4c8ae5ad70793be581c2",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0xa4da13c51f5b0f9b9f4e4c8ae5ad70793be581c2"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0xa6608e53369564cef0430a34a61f924dace57544",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StakingFarm op AnyChain",
+   "url": "https://anychainscan.com/address/0xa6608e53369564cef0430a34a61f924dace57544",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0xa6608e53369564cef0430a34a61f924dace57544"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0xab385fa33a1b9b3c5dd34807abcb37e86c5d4079",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0xab385fa33a1b9b3c5dd34807abcb37e86c5d4079",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0xab385fa33a1b9b3c5dd34807abcb37e86c5d4079"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0xb50763c9fef6bec50f2200fbcebade139717d6d8",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0xb50763c9fef6bec50f2200fbcebade139717d6d8",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0xb50763c9fef6bec50f2200fbcebade139717d6d8"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0xcd41949204d44e78f73668723fb8ddf2ca3e88ed",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AnyDexQuoterShim op AnyChain",
+   "url": "https://anychainscan.com/address/0xcd41949204d44e78f73668723fb8ddf2ca3e88ed",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0xcd41949204d44e78f73668723fb8ddf2ca3e88ed"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0xe2d40233db57f8efde57534fa9cb61b2ce2eecaa",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "ClaimRegistryProxy op AnyChain",
+   "url": "https://anychainscan.com/address/0xe2d40233db57f8efde57534fa9cb61b2ce2eecaa",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0xe2d40233db57f8efde57534fa9cb61b2ce2eecaa"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0xea2ecdfb6cc34402db7e88934e799066d9afc491",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "UniswapV2Factory op AnyChain",
+   "url": "https://anychainscan.com/address/0xea2ecdfb6cc34402db7e88934e799066d9afc491",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0xea2ecdfb6cc34402db7e88934e799066d9afc491"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:anychain:0xef364e2cfcb64bd07018bade712cc991e760b7b9",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "AirdropToken op AnyChain",
+   "url": "https://anychainscan.com/address/0xef364e2cfcb64bd07018bade712cc991e760b7b9",
+   "meta": {
+    "chain": "AnyChain",
+    "addr": "0xef364e2cfcb64bd07018bade712cc991e760b7b9"
+   },
+   "date": "2026-12-20"
+  },
+  {
    "key": "chaincontract:qms:0xb60fba5960251fde49b7b32039183cfde958da0e",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -11044,6 +11284,26 @@
    "chaincontract:alpen:0xaceb3bb6c75488b5b806b9de4dcf78814465bdae",
    "chaincontract:alpen:0xe7b84d8846c96bb83155da5537625c75e42d6e42",
    "chaincontract:alpen:0xe89573812135f6aba945a63b13cd98ce761caefc",
+   "chaincontract:anychain:0x26b17c5309e7e56b6f128d78096fbd22b5b989d2",
+   "chaincontract:anychain:0x37dcfe2aa10cc12ba9265fbc85f0cade9acf3b58",
+   "chaincontract:anychain:0x4748596edb66545c669f786e7c04161f55b7088f",
+   "chaincontract:anychain:0x4a42a7119a2bbaa5d9c6fee48cf60bf77a4c248d",
+   "chaincontract:anychain:0x50727e69aeecee871a6be624a29aa7b473eb9269",
+   "chaincontract:anychain:0x57c4a2cb403650f9aa447eab2c8ee61743ae5c46",
+   "chaincontract:anychain:0x5c83d16a50b8edc6a61c0e50467bdfaf26510f43",
+   "chaincontract:anychain:0x75debbf2d800411555ff31016de1cf34d6e3f2f6",
+   "chaincontract:anychain:0x803437c954c3b85cf5db09a3ac334661186a1910",
+   "chaincontract:anychain:0x890044757a9608f3b4da6dd61e1bb8ce490a490b",
+   "chaincontract:anychain:0x89b62c34b1c12513713f7462eb1792661dc94637",
+   "chaincontract:anychain:0x8ec4ebada080bf5d5bc2b2504f0891547862d485",
+   "chaincontract:anychain:0xa4da13c51f5b0f9b9f4e4c8ae5ad70793be581c2",
+   "chaincontract:anychain:0xa6608e53369564cef0430a34a61f924dace57544",
+   "chaincontract:anychain:0xab385fa33a1b9b3c5dd34807abcb37e86c5d4079",
+   "chaincontract:anychain:0xb50763c9fef6bec50f2200fbcebade139717d6d8",
+   "chaincontract:anychain:0xcd41949204d44e78f73668723fb8ddf2ca3e88ed",
+   "chaincontract:anychain:0xe2d40233db57f8efde57534fa9cb61b2ce2eecaa",
+   "chaincontract:anychain:0xea2ecdfb6cc34402db7e88934e799066d9afc491",
+   "chaincontract:anychain:0xef364e2cfcb64bd07018bade712cc991e760b7b9",
    "chaincontract:blenonetwork:0x03e74f5cf51a8c5ed87d60f2ebb1da96b66ec427",
    "chaincontract:blenonetwork:0x25e981bceb057875f050d8ccf3e053479a5d2bd6",
    "chaincontract:blenonetwork:0xdf8bf9a78e76fe08dfd96029218546b830d21ceb",

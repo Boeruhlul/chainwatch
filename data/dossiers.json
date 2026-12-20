@@ -2095,7 +2095,8 @@
    ],
    "rpc": [
     "https://mainnet.anychainscan.org"
-   ]
+   ],
+   "liveRpc": "https://mainnet.anychainscan.org"
   },
   "apexfaucethubapexuhichain": {
    "id": "apexfaucethubapexuhichain",
