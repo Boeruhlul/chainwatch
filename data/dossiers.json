@@ -19457,6 +19457,50 @@
     "github"
    ]
   },
+  "luxechain": {
+   "id": "luxechain",
+   "name": "LuxeChain",
+   "aliases": [
+    "LuxeChain"
+   ],
+   "keys": [
+    "d:luxecoin.co",
+    "id:5893",
+    "n:luxechain"
+   ],
+   "firstSeen": "2026-12-20",
+   "lastActivity": "2026-12-20",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-20"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-20",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 5893",
+     "url": "https://github.com/ethereum-lists/chains/pull/9312",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "5893"
+   ],
+   "website": "https://luxecoin.co",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "lwher200archeternanode": {
    "id": "lwher200archeternanode",
    "name": "lwher200-arch/eterna-node",
