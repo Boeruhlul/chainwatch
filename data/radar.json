@@ -11326,6 +11326,18 @@
    "date": "2026-12-20"
   },
   {
+   "key": "pr:bitcoin/bips#2433",
+   "title": "BIP-374: fail GenerateProof when generator G is infinity",
+   "url": "https://github.com/bitcoin/bips/pull/2433",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
+  },
+  {
    "key": "pr:ethereum/eips#12992",
    "title": "EIP-4881: Add a dark-mode background to the EIP-4881 diagram",
    "url": "https://github.com/ethereum/EIPs/pull/12992",
@@ -11341,6 +11353,18 @@
    "key": "pr:ethereum/eips#12993",
    "title": "Add EIP: Codeless Default Frame Transaction Account",
    "url": "https://github.com/ethereum/EIPs/pull/12993",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
+  },
+  {
+   "key": "pr:ethereum/eips#12994",
+   "title": "Hide Discuss links when an EIP has no discussion URL",
+   "url": "https://github.com/ethereum/EIPs/pull/12994",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-20"
@@ -13337,6 +13361,7 @@
    "pr:bitcoin/bips#2430",
    "pr:bitcoin/bips#2431",
    "pr:bitcoin/bips#2432",
+   "pr:bitcoin/bips#2433",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -13736,6 +13761,7 @@
    "pr:ethereum/eips#12991",
    "pr:ethereum/eips#12992",
    "pr:ethereum/eips#12993",
+   "pr:ethereum/eips#12994",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
