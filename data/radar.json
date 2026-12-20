@@ -11336,6 +11336,20 @@
    "dossier": "postquantum"
   },
   {
+   "key": "forum:delvingbitcoin.org:3858",
+   "title": "Querying For Balances Without Public Keys",
+   "url": "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-20",
+    "posts": 1,
+    "views": 15
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-20"
+  },
+  {
    "key": "pr:bitcoin/bips#2430",
    "title": "bip360: harden p2mr.py structure checks and empty expectations",
    "url": "https://github.com/bitcoin/bips/pull/2430",
@@ -11422,6 +11436,18 @@
    "date": "2026-12-20"
   },
   {
+   "key": "pr:ethereum/eips#12995",
+   "title": "Update EIP-8483: Add a two-block registration queue example",
+   "url": "https://github.com/ethereum/EIPs/pull/12995",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#781",
    "title": "SIMD-0781: PQ Witness Separation and Byte-Weighted Fees",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/781",
@@ -11446,6 +11472,18 @@
    "src": "proposals",
    "date": "2026-12-20",
    "dossier": null
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#784",
+   "title": "SIMD-0784: Increase TxV1/TxV2 Size Limit to 12288 Bytes",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/784",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
   }
  ],
  "seen": {
@@ -12801,6 +12839,7 @@
    "forum:delvingbitcoin.org:3835",
    "forum:delvingbitcoin.org:3838",
    "forum:delvingbitcoin.org:3839",
+   "forum:delvingbitcoin.org:3858",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13814,6 +13853,7 @@
    "pr:ethereum/eips#12992",
    "pr:ethereum/eips#12993",
    "pr:ethereum/eips#12994",
+   "pr:ethereum/eips#12995",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14140,7 +14180,8 @@
    "pr:solana-foundation/solana-improvement-documents#778",
    "pr:solana-foundation/solana-improvement-documents#779",
    "pr:solana-foundation/solana-improvement-documents#781",
-   "pr:solana-foundation/solana-improvement-documents#782"
+   "pr:solana-foundation/solana-improvement-documents#782",
+   "pr:solana-foundation/solana-improvement-documents#784"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
