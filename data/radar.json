@@ -11536,6 +11536,30 @@
    "date": "2026-12-20"
   },
   {
+   "key": "pr:ethereum/eips#12996",
+   "title": "Update EIP-8559: Use 40-byte leanXMSS public keys in the example",
+   "url": "https://github.com/ethereum/EIPs/pull/12996",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
+  },
+  {
+   "key": "pr:ethereum/ercs#2404",
+   "title": "Update ERC-8519: Link signing state to EIP-8559",
+   "url": "https://github.com/ethereum/ERCs/pull/2404",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
+  },
+  {
    "key": "pr:solana-foundation/solana-improvement-documents#781",
    "title": "SIMD-0781: PQ Witness Separation and Byte-Weighted Fees",
    "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/781",
@@ -13949,6 +13973,7 @@
    "pr:ethereum/eips#12993",
    "pr:ethereum/eips#12994",
    "pr:ethereum/eips#12995",
+   "pr:ethereum/eips#12996",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -14241,6 +14266,7 @@
    "pr:ethereum/ercs#2401",
    "pr:ethereum/ercs#2402",
    "pr:ethereum/ercs#2403",
+   "pr:ethereum/ercs#2404",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
