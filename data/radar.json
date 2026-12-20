@@ -10962,6 +10962,30 @@
    "cat": "techniek",
    "src": "forums",
    "date": "2026-12-20"
+  },
+  {
+   "key": "pr:bitcoin/bips#2430",
+   "title": "bip360: harden p2mr.py structure checks and empty expectations",
+   "url": "https://github.com/bitcoin/bips/pull/2430",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
+  },
+  {
+   "key": "pr:bitcoin/bips#2431",
+   "title": "bip360: note the tapscript sigops budget difference and leaf version 0x50",
+   "url": "https://github.com/bitcoin/bips/pull/2431",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-20"
   }
  ],
  "seen": {
@@ -12896,6 +12920,8 @@
    "pr:bitcoin/bips#2427",
    "pr:bitcoin/bips#2428",
    "pr:bitcoin/bips#2429",
+   "pr:bitcoin/bips#2430",
+   "pr:bitcoin/bips#2431",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
