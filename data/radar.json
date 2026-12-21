@@ -11098,6 +11098,18 @@
    "cat": "techniek",
    "src": "proposals",
    "date": "2026-12-20"
+  },
+  {
+   "key": "chaincontract:qms:0xccde64031d8af5fcfaed1ccd60fa24808a0a1d78",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "TaskMarketplace op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xccde64031d8af5fcfaed1ccd60fa24808a0a1d78",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xccde64031d8af5fcfaed1ccd60fa24808a0a1d78"
+   },
+   "date": "2026-12-21"
   }
  ],
  "seen": {
@@ -12190,6 +12202,7 @@
    "chaincontract:qms:0xc86ce1f0193942bd32854077b2a58a1b03ed948c",
    "chaincontract:qms:0xc92ae54a4bf3ebab9bcc88cdff3b6b4f77b50bc4",
    "chaincontract:qms:0xc9bd3a95efa7448bd3b1ddb5a814c0d6013eb5b7",
+   "chaincontract:qms:0xccde64031d8af5fcfaed1ccd60fa24808a0a1d78",
    "chaincontract:qms:0xcda89098e8fd7499e6918a39f1468b3beef0fb52",
    "chaincontract:qms:0xce6d9d40359d78a6028c108ecd3fa7e2a87109e7",
    "chaincontract:qms:0xce8c258fdc41b794aaa7927caba2b1ec39f339ad",
