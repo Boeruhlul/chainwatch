@@ -11150,6 +11150,20 @@
    "date": "2026-12-21"
   },
   {
+   "key": "forum:delvingbitcoin.org:3868",
+   "title": "UR3: repair frames for animated QR codes, for post-quantum PSBTs",
+   "url": "https://delvingbitcoin.org/t/ur3-repair-frames-for-animated-qr-codes-for-post-quantum-psbts/3868",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-21",
+    "posts": 1,
+    "views": 7
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-21"
+  },
+  {
    "key": "pr:ethereum/eips#12997",
    "title": "Add EIP: EOA-like Default Frame Transaction Account",
    "url": "https://github.com/ethereum/EIPs/pull/12997",
@@ -12531,6 +12545,7 @@
    "forum:delvingbitcoin.org:3863",
    "forum:delvingbitcoin.org:3864",
    "forum:delvingbitcoin.org:3867",
+   "forum:delvingbitcoin.org:3868",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
