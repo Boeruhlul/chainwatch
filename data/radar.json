@@ -11187,6 +11187,46 @@
    "date": "2026-12-21"
   },
   {
+   "key": "forum:delvingbitcoin.org:3871",
+   "title": "Verifiable XOR key splitting: checking 2-of-2 XOR backups against a public key without recombining",
+   "url": "https://delvingbitcoin.org/t/verifiable-xor-key-splitting-checking-2-of-2-xor-backups-against-a-public-key-without-recombining/3871",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-21",
+    "posts": 1,
+    "views": 12
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-21"
+  },
+  {
+   "key": "npm:@giwa-io/cli",
+   "title": "@giwa-io/cli",
+   "url": "https://www.npmjs.com/package/@giwa-io/cli",
+   "meta": {
+    "version": "0.1.0",
+    "about": "CLI for GIWA chain interactions",
+    "keyword": "op-stack"
+   },
+   "cat": "sdk",
+   "src": "npm-sdk",
+   "date": "2026-12-21"
+  },
+  {
+   "key": "npm:@giwa-io/core",
+   "title": "@giwa-io/core",
+   "url": "https://www.npmjs.com/package/@giwa-io/core",
+   "meta": {
+    "version": "0.1.0",
+    "about": "Core SDK for GIWA chain interactions",
+    "keyword": "op-stack"
+   },
+   "cat": "sdk",
+   "src": "npm-sdk",
+   "date": "2026-12-21"
+  },
+  {
    "key": "pr:ethereum/eips#12997",
    "title": "Add EIP: EOA-like Default Frame Transaction Account",
    "url": "https://github.com/ethereum/EIPs/pull/12997",
@@ -12593,6 +12633,7 @@
    "forum:delvingbitcoin.org:3864",
    "forum:delvingbitcoin.org:3867",
    "forum:delvingbitcoin.org:3868",
+   "forum:delvingbitcoin.org:3871",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13104,6 +13145,8 @@
   ],
   "npm-sdk": [
    "npm:@gitlab/orbit",
+   "npm:@giwa-io/cli",
+   "npm:@giwa-io/core",
    "npm:@hardkas/bridge-local",
    "npm:@hardkas/cli",
    "npm:@johnmorrisdotca/kazoku-ui",
