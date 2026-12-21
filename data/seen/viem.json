@@ -233,6 +233,7 @@
   "viem:fusion.ts",
   "viem:fusionTestnet.ts",
   "viem:garnet.ts",
+  "viem:gateLayer.ts",
   "viem:gatechain.ts",
   "viem:geist.ts",
   "viem:genesys.ts",

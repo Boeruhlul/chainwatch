@@ -13200,6 +13200,53 @@
    ],
    "liveRpc": "https://galaxa.org/rpc"
   },
+  "gatelayer": {
+   "id": "gatelayer",
+   "name": "Gate Layer",
+   "aliases": [
+    "Gate Layer"
+   ],
+   "keys": [
+    "id:10088",
+    "n:gatelayer"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "viem",
+     "family": "code",
+     "kind": "mainnet",
+     "what": "viem: mainnet · ID 10088",
+     "url": "https://github.com/wevm/viem/blob/main/src/chains/definitions/gateLayer.ts",
+     "strength": "running"
+    }
+   ],
+   "chainIds": [
+    "10088"
+   ],
+   "architecture": "EVM",
+   "rpc": [
+    "https://gatelayer-mainnet.gatenode.cc"
+   ],
+   "explorer": "https://www.gatescan.org/gatelayer",
+   "mainnetSince": "2026-12-21",
+   "confidence": "A",
+   "reasons": [
+    "draaiend netwerk aangetoond (viem: mainnet · ID 10088)"
+   ],
+   "families": [
+    "code"
+   ]
+  },
   "genlayer": {
    "id": "genlayer",
    "name": "GenLayer",
