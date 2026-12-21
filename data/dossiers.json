@@ -14718,6 +14718,50 @@
     "register"
    ]
   },
+  "gsx": {
+   "id": "gsx",
+   "name": "GSX",
+   "aliases": [
+    "GSX"
+   ],
+   "keys": [
+    "d:globalsettlement.com",
+    "id:6779768",
+    "n:gsx"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 6779768",
+     "url": "https://github.com/ethereum-lists/chains/pull/9317",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "6779768"
+   ],
+   "website": "https://globalsettlement.com",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "hashi": {
    "id": "hashi",
    "name": "Hashi",
@@ -16989,6 +17033,50 @@
    ],
    "liveRpc": "https://rpc.kdartechnologies.io",
    "mainnetSince": "2026-12-12"
+  },
+  "kin": {
+   "id": "kin",
+   "name": "Kin",
+   "aliases": [
+    "Kin"
+   ],
+   "keys": [
+    "d:kinidentity.com",
+    "id:5960",
+    "n:kin"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 5960",
+     "url": "https://github.com/ethereum-lists/chains/pull/9318",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "5960"
+   ],
+   "website": "https://kinidentity.com",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
   },
   "kinetiqelysium": {
    "id": "kinetiqelysium",
@@ -25978,6 +26066,55 @@
    ],
    "families": [
     "onchain"
+   ]
+  },
+  "nabreus": {
+   "id": "nabreus",
+   "name": "Nabreus",
+   "aliases": [
+    "Nabreus"
+   ],
+   "keys": [
+    "d:nabreus.com",
+    "id:2743",
+    "n:nabreus"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 2743",
+     "url": "https://github.com/ethereum-lists/chains/pull/9316",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "2743"
+   ],
+   "website": "https://nabreus.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://evm.nabreus.com/rpc",
+    "https://explorer.nabreus.com/evm-rpc"
+   ],
+   "explorer": "https://explorer.nabreus.com",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "neutronx": {
