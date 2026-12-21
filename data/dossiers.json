@@ -13222,6 +13222,15 @@
    "evidence": [
     {
      "date": "2026-12-21",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0x20c003c5…",
+     "url": "https://www.gatescan.org/gatelayer/address/0x20c003c52b538882a28fa06b687ddfb31b7bcf4e",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-21",
      "source": "viem",
      "family": "code",
      "kind": "mainnet",
@@ -13241,11 +13250,23 @@
    "mainnetSince": "2026-12-21",
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (viem: mainnet · ID 10088)"
+    "draaiend netwerk aangetoond (ecosystem: launchpad-kandidaat 0x20c003c5…)",
+    "launchpad-kandidaat op de chain"
    ],
    "families": [
+    "onchain",
     "code"
-   ]
+   ],
+   "liveRpc": "https://gatelayer-mainnet.gatenode.cc",
+   "eco": {
+    "dex": [],
+    "launchpad": [
+     {
+      "addr": "0x20c003c52b538882a28fa06b687ddfb31b7bcf4e",
+      "date": "2026-12-21"
+     }
+    ]
+   }
   },
   "genlayer": {
    "id": "genlayer",
