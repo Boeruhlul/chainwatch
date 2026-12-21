@@ -4858,6 +4858,79 @@
     "onderzoek"
    ]
   },
+  "bitcoinquantumbtqtechnologies": {
+   "id": "bitcoinquantumbtqtechnologies",
+   "name": "Bitcoin Quantum (BTQ Technologies)",
+   "aliases": [
+    "Bitcoin Quantum (BTQ Technologies)",
+    "Bitcoin Quantum",
+    "BTQ"
+   ],
+   "keys": [
+    "n:bitcoinquantum",
+    "n:bitcoinquantumbtqtechnologies",
+    "n:btq"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://blockonomi.com/btqs-post-quantum-bitcoin-network-sets-q1-2027-mainnet-after-external-audit/",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "PoW-chain op Bitcoin-ontwerp · SHA-256 · ML-DSA-signatures",
+   "research": {
+    "confidence": "C",
+    "org": "BTQ Technologies (beursgenoteerd)",
+    "why": "Nieuw voor het systeem: een beursgenoteerd bedrijf met een post-quantum Bitcoin-fork. Het testnet draait al en de externe audit door Quarkslab (Airbus) is afgerond. Het mainnetdoel is Q1 2027.",
+    "facts": [
+     {
+      "claim": "BTQ meldde op 7 december de afronding van een externe security-audit door Quarkslab en mikt op een mainnet in Q1 2027. Het auditrapport is nog niet openbaar.",
+      "url": "https://blockonomi.com/btqs-post-quantum-bitcoin-network-sets-q1-2027-mainnet-after-external-audit/",
+      "date": "2026-12-08"
+     },
+     {
+      "claim": "CryptoRank noemt Bitcoin Quantum een aparte blockchain van BTQ Technologies, met mainnet in Q1 2027.",
+      "url": "https://cryptorank.io/insights/blog/6-upcoming-blockchain-mainnets-in-2027",
+      "date": "2026-12-18"
+     }
+    ],
+    "hypotheses": [
+     "BTQ noemt de datum zelf verschuifbaar; volgens een eerdere melding (17 november) lag het venster in H1 2027."
+    ],
+    "nextSignals": [
+     "publicatie van het auditrapport",
+     "mainnet-genesis",
+     "exchange-integraties"
+    ],
+    "expectedLaunch": "Q1 2027 (volgens BTQ, verschuifbaar)",
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "BTQ Technologies (beursgenoteerd)",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "bitcoinswap": {
    "id": "bitcoinswap",
    "name": "Bitcoin Swap",
@@ -5430,6 +5503,73 @@
    ],
    "mainnetSince": "2026-10-29"
   },
+  "blockzero": {
+   "id": "blockzero",
+   "name": "Block Zero",
+   "aliases": [
+    "Block Zero",
+    "BLOZ",
+    "wBLOZ"
+   ],
+   "keys": [
+    "n:blockzero",
+    "n:bloz",
+    "n:wbloz"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.webdisclosure.com/press-release/bloz-block-zero-announces-community-driven-blockchain-initiative-to-advance-decentralized-innovation-and-ecosystem-growth-7Lgy4ZEMEjS",
+     "stage": "mainnet",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "PoW L1 · Bitcoin Core v31-fork · RandomX (CPU-mining) · BEP-20-bridge",
+   "research": {
+    "confidence": "D",
+    "org": "Block Zero",
+    "why": "Nieuw voor het systeem: een CPU-mineable Bitcoin-fork die sinds 6 juni draait, met een bridge naar BSC (wBLOZ). Er is net een betaald persbericht verschenen. Interessant als 'community PoW'-trend, maar het komt uit één betaalde bron.",
+    "facts": [
+     {
+      "claim": "Betaald persbericht: het mainnet ging live op 6 juni 2026; RandomX, max. 21M, geen premine of presale, 20% van de blockrewards naar een ontwikkelfonds; wBLOZ-bridge 1:1 naar BNB Smart Chain.",
+      "url": "https://www.webdisclosure.com/press-release/bloz-block-zero-announces-community-driven-blockchain-initiative-to-advance-decentralized-innovation-and-ecosystem-growth-7Lgy4ZEMEjS",
+      "date": "2026-12-08"
+     }
+    ],
+    "hypotheses": [
+     "De claims zijn niet onafhankelijk geverifieerd. De default-dev-fee van 20% is opvallend hoog voor 'community-driven'."
+    ],
+    "nextSignals": [
+     "explorer en hashrate",
+     "exchange-listing"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "Block Zero",
+   "mainnetSince": "2026-12-21",
+   "confidence": "D",
+   "reasons": [
+    "alleen onderzoek"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "bloclabs": {
    "id": "bloclabs",
    "name": "blocLabs",
@@ -5666,7 +5806,8 @@
     "NewL1",
     "BNB next-gen L1",
     "BNB New L1",
-    "BNBChain NewL1"
+    "BNBChain NewL1",
+    "BNB new L1"
    ],
    "keys": [
     "d:bnbchain.org",
@@ -5676,7 +5817,7 @@
     "n:newl1"
    ],
    "firstSeen": "2026-10-28",
-   "lastActivity": "2026-12-14",
+   "lastActivity": "2026-12-21",
    "stage": "devnet",
    "stageHistory": [
     {
@@ -5714,6 +5855,16 @@
      "url": "https://crypto.news/bnb-chain-schedules-devnet-3-rollout-for-new-layer-1-on-december-14/",
      "stage": "devnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://crypto.news/bnb-chain-privacy-whitepaper-new-layer-1-2027-launch/",
+     "stage": "devnet",
+     "strength": "soft"
     }
    ],
    "website": "https://forum.bnbchain.org/t/about-the-bnbchain-newl1-category/5437",
@@ -5721,36 +5872,29 @@
    "research": {
     "confidence": "B",
     "org": "BNB Chain",
-    "why": "Vandaag (14 december, 02:00 UTC) vervangt Devnet-3 Devnet-2. Nieuw zijn de EVM2-engine, transaction bundles, shielded transfers voor ERC-20-testtokens en post-quantum handtekeningen zonder adreswissel. Het publieke testnet komt pas na Devnet-4.",
+    "why": "Nieuw bewijs bij een dossier van vorige week. Er is een privacy-whitepaper ('Public Settlement, Private Books') en het tijdpad is verschoven: publiek testnet in Q1 2027 en mainnet in H2 2027, later dan het eerdere doel van begin 2027. Er komt geen nieuw token; BNB blijft de native asset.",
     "facts": [
      {
-      "claim": "Devnet-2 wordt om 02:00 UTC op 14 december gereset als onderdeel van Devnet-3; tBNB moet eerst terug naar BSC Testnet. Publieke test Q1 2027, mainnet H2 2027",
-      "url": "https://crypto.news/bnb-chain-schedules-devnet-3-rollout-for-new-layer-1-on-december-14/",
-      "date": "2026-12-10"
+      "claim": "BNB Chain publiceerde een privacy-whitepaper voor de nieuwe L1. Publieke tests zijn gepland voor Q1 2027 en het mainnet voor H2 2027; BNB blijft het native token en er komt geen nieuw token.",
+      "url": "https://crypto.news/bnb-chain-privacy-whitepaper-new-layer-1-2027-launch/",
+      "date": "2026-12-14"
      },
      {
-      "claim": "Devnet-3 'debuts the EVM2 execution engine, which runs 2x faster than revm'; post-quantum handtekeningen 'for existing accounts without changing addresses'; 'A public testnet is planned following Devnet-4'",
-      "url": "https://phemex.com/news/article/bnb-chain-new-l1-devnet3-goes-live-dec-14-with-evm2-engine-and-postquantum-signatures-106105",
-      "date": "2026-12-10"
-     },
-     {
-      "claim": "Het netwerk heeft nog geen officiële naam (netwerkinfo staat op 'TBD'); er is geen faucet op New L1 en de bridge vervoert alleen tBNB",
-      "url": "https://www.cryptotimes.io/2026/12/10/bnb-chain-sets-new-l1-devnet-3-for-dec-14-with-post-quantum-signing/",
-      "date": "2026-12-10"
+      "claim": "CryptoRank: publiek testnet gericht op Q1 2027, mainnet in H2 2027.",
+      "url": "https://cryptorank.io/insights/blog/6-upcoming-blockchain-mainnets-in-2027",
+      "date": "2026-12-18"
      }
     ],
     "hypotheses": [
-     "Er komt geen nieuw token (BNB blijft native); een eventuele beloning ligt eerder bij vroege dApps op het testnet dan bij de chain zelf.",
-     "De officiële naam van de chain kan via een merkregistratie lekken vóór de testnetaankondiging."
+     "Omdat er geen nieuw token komt, is een directe chain-airdrop onwaarschijnlijk. Vroege dApps op het testnet kunnen wel eigen campagnes starten."
     ],
     "nextSignals": [
-     "Devnet-4-aankondiging op forum.bnbchain.org",
-     "naam en chain ID op docs.bnbchain.org/newl1",
-     "merkaanvraag voor de nieuwe chainnaam"
+     "chain ID van het publieke testnet",
+     "eerste DEX/launchpad op het testnet"
     ],
-    "expectedLaunch": "publiek testnet Q1 2027 (na Devnet-4), mainnet H2 2027",
+    "expectedLaunch": "publiek testnet Q1 2027, mainnet H2 2027 (volgens BNB Chain…",
     "ecosystem": null,
-    "file": "2026-12-14-weekly.json"
+    "file": "2026-12-21-weekly.json"
    },
    "org": "BNB Chain (Binance ecosystem)",
    "confidence": "B",
@@ -5964,6 +6108,84 @@
    ],
    "liveRpc": "https://rpc.bronkxbank.com",
    "mainnetSince": "2026-12-09"
+  },
+  "btcq": {
+   "id": "btcq",
+   "name": "BTCQ",
+   "aliases": [
+    "BTCQ",
+    "BTCQ Core",
+    "Bitcoin Quantum Proof",
+    "btcqproof"
+   ],
+   "keys": [
+    "n:bitcoinquantumproof",
+    "n:btcq",
+    "n:btcqcore",
+    "n:btcqproof"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261220",
+     "stage": "mainnet",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "Bitcoin Core-fork · PoW met AuxPoW (merged mining) · ML-DSA-65-adressen",
+   "research": {
+    "confidence": "C",
+    "org": "btcqproof (anoniem GitHub-account)",
+    "why": "Nieuw voor het systeem: gisteren (20 december) ging een post-quantum Bitcoin-fork met eigen genesis en merged mining live, met een testnet via -testnet4. Het staat los van BTQ's 'Bitcoin Quantum' en van Bitcoin2x. De naam ligt er dichtbij, dus let op verwarring.",
+    "facts": [
+     {
+      "claim": "Release 'BTCQ Core mainnet (5f54069)': 'Mainnet opened on Sunday 20 December 2026 at 16:00 UTC.' Adressen zijn btcq1z… (ML-DSA-65); Bitcoin-adressen worden niet geaccepteerd.",
+      "url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261220",
+      "date": "2026-12-20"
+     },
+     {
+      "claim": "Merged mining (AuxPoW) met chain ID 0x7333; P2P-seed seed.btcquantumproof.com op poort 7333; er is een publieke mining-pool.",
+      "url": "https://github.com/btcqproof/bitcoin/releases/tag/mainnet-20261220",
+      "date": "2026-12-20"
+     }
+    ],
+    "hypotheses": [
+     "Het team is niet bij naam bekend en er is geen explorer genoemd. Behandel dit als experimenteel en mogelijk eenmanswerk tot er meer bewijs is.",
+     "btcquantumproof.com is waarschijnlijk het projectdomein (afgeleid uit de seed- en pool-hostnamen, niet als website vermeld).",
+     "De naam lijkt sterk op BTQ Technologies' 'Bitcoin Quantum'. Ik heb geen aanwijzing gevonden dat ze iets met elkaar te maken hebben."
+    ],
+    "nextSignals": [
+     "explorer of hashrate-data",
+     "exchange- of pool-listings",
+     "identiteit van het team"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "btcqproof (anoniem GitHub-account)",
+   "mainnetSince": "2026-12-21",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
   },
   "bulk": {
    "id": "bulk",
@@ -11918,6 +12140,71 @@
     "github"
    ]
   },
+  "evedex": {
+   "id": "evedex",
+   "name": "EVEDEX",
+   "aliases": [
+    "EVEDEX",
+    "EventHorizon"
+   ],
+   "keys": [
+    "n:evedex",
+    "n:eventhorizon"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.airdroptracker.io/blog/new-airdrops-listed-30-nov-12-dec-2026",
+     "stage": "mainnet",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "Perp-DEX op eigen netwerk · Arbitrum-technologie (Orbit)",
+   "research": {
+    "confidence": "D",
+    "org": "EVEDEX",
+    "why": "Nieuw voor het systeem: een perp-DEX op een eigen netwerk dat met Arbitrum-technologie is gebouwd. 6% van de vaste EVE-supply van 100 mln is gereserveerd voor een retroactieve airdrop (Early Bird XP).",
+    "facts": [
+     {
+      "claim": "EVEDEX is 'a self-custodial perpetual futures exchange on its own network built with Arbitrum technology'. Er is 6% van 100 mln EVE voor een retroactieve airdrop; de token volgt 'roughly 6 to 18 months after mainnet launch'.",
+      "url": "https://www.airdroptracker.io/blog/new-airdrops-listed-30-nov-12-dec-2026",
+      "date": "2026-12-12"
+     }
+    ],
+    "hypotheses": [
+     "Chain ID en RPC van het eigen netwerk heb ik niet gevonden; mogelijk staat het op een RaaS-platform. De campagne vraagt een USDT-deposit, dus niet risicoloos."
+    ],
+    "nextSignals": [
+     "chain ID of chainlist-registratie van het EVEDEX-netwerk",
+     "datum van de EVE-TGE"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "EVEDEX",
+   "mainnetSince": "2026-12-21",
+   "confidence": "D",
+   "reasons": [
+    "alleen onderzoek"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "experimental": {
    "id": "experimental",
    "name": "Experimental",
@@ -13689,15 +13976,6 @@
      "source": "ecosystem",
      "family": "onchain",
      "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v2-fork) 0xbc0647fb…",
-     "url": "https://sepolia-explorer.giwa.io/address/0xbc0647fbda7a6fb76adfc591788ec1ab26e9501f",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-16",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v3-fork) 0x5be6c14c…",
      "url": "https://sepolia-explorer.giwa.io/address/0x5be6c14cfb88f1c62f090f1d6ba0f627629c40f5",
      "strength": "running"
@@ -13944,6 +14222,16 @@
      "what": "ecosystem: DEX (Uniswap v4) 0xd2e9b125…",
      "url": "https://sepolia-explorer.giwa.io/address/0xd2e9b125aa80f61c39f458547b1bf5afa2b412c9",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://airdropalert.com/airdrops/gama-first-firing/",
+     "stage": "testnet",
+     "strength": "soft"
     }
    ],
    "chainIds": [
@@ -13962,45 +14250,48 @@
    ],
    "families": [
     "register",
-    "onchain"
+    "onchain",
+    "onderzoek"
    ],
    "website": "https://giwa.io",
    "research": {
     "confidence": "A",
-    "org": "Upbit / Dunamu",
-    "why": "Nieuw: een derde partij, giwa.markets, draait al een bonding-curve-launchpad op GIWA Sepolia. Tegelijk staat er op Robinhood Chain een '$GIWA'-token dat zich 'official' noemt, terwijl GIWA zegt geen token te hebben. Dat is een imitatie-waarschuwing, geen kans.",
+    "org": "Dunamu (Upbit)",
+    "why": "Ecosysteemupdate. GAMA is een benoemde launchpad met een pointscampagne op GIWA Sepolia (deadline 24 december) en Writ Fi een Bitcoin-optieprotocol met Writ Points. Dit zijn de eerste benoemde launchpad en dApp met een campagne vóór het mainnet, precies het noxa.fun-patroon.",
     "facts": [
      {
-      "claim": "giwa.markets / 기와마켓: 'Live on GIWA Sepolia testnet'; eerlijke bonding curve met graduation naar gelockte liquiditeit en een '$GIWA burn' (Furnace); noemt ook Robinhood Chain",
-      "url": "https://giwa.markets/",
-      "date": null
+      "claim": "GAMA is een 'permissionless token launchpad and social trading platform' op GIWA Sepolia. 'The campaign runs until December 24, 2026, at 04:56 UTC.' Heat telt mee naar het mainnet; GAMA-prijzen worden na de mainnetlancering uitgekeerd.",
+      "url": "https://airdropalert.com/airdrops/gama-first-firing/",
+      "date": "2026-12-14"
      },
      {
-      "claim": "Token 'GIWA ($GIWA)' op het Pons-launchpad (Robinhood Chain) noemt zich 'Official GIWA 기와마켓 launchpad token'",
-      "url": "https://www.ponsfamily.com/launchpad/0xdaB0E8CE3b999D16898709A6DfC44c953bFc43b1",
-      "date": null
+      "claim": "Writ Fi bouwt volledig gedekte Bitcoin-opties op GIWA en draait op het GIWA Sepolia-testnet met testfondsen (Writ Points-quests).",
+      "url": "https://www.airdroptracker.io/blog/new-airdrops-listed-30-nov-12-dec-2026",
+      "date": "2026-12-12"
      },
      {
-      "claim": "GIWA zegt dat mainnet niet live is, ontkent een RPC-lek en waarschuwt voor scams",
-      "url": "https://crypto.news/upbit-backed-giwa-says-mainnet-is-not-live-denies-rpc-leak/",
-      "date": "2026-09-27"
+      "claim": "In de lijst van mid-december staan GAMA en Writ Fi allebei als actieve campagnes op GIWA zonder aangekondigd token.",
+      "url": "https://www.airdroptracker.io/blog/what-to-farm-now-december-2026",
+      "date": null
      }
     ],
     "hypotheses": [
-     "WAARSCHUWING: $GIWA op Robinhood Chain gebruikt de merknaam terwijl GIWA zelf geen token heeft; zeer waarschijnlijk niet officieel. Er is geen steun van Upbit voor giwa.markets gevonden.",
-     "De GiwaLaunchpad- en GamaLaunchpad-contracten die de bot deze week op GIWA Sepolia zag, kunnen bij giwa.markets horen; onbevestigd."
+     "Het dossier 'crn4/writ' (GitHub-lead van 15 december) is mogelijk Writ Fi. Dat is niet bevestigd.",
+     "De contracten die de bot op GIWA Sepolia zag (GeonV4LaunchToken, BondingCurve, ZeroPad) horen mogelijk bij GAMA of een andere launchpad.",
+     "WAARSCHUWING: een zoekresultaat toont een dexscreener-pagina op Robinhood Chain met de titel 'GIWA - launchpad for upcoming Upbit's L2' (https://dexscreener.com/robinhood/0x745045066ba99702b2a65c9a0c94d48eba50fdfe). Dat is een token op een…"
     ],
     "nextSignals": [
-     "officiële mainnet-datum van Dunamu",
-     "afstand nemen van of erkenning door Upbit van giwa.markets"
+     "GIWA-mainnetaankondiging",
+     "GAMA-deploy op het mainnet",
+     "Writ Fi-mainnet"
     ],
     "expectedLaunch": null,
     "ecosystem": {
      "dex": null,
-     "launchpad": "giwa.markets (onofficieel, Sepolia)",
+     "launchpad": "GAMA (gamatiles.com), testnet",
      "bridge": null
     },
-    "file": "2026-11-09-weekly.json"
+    "file": "2026-12-21-weekly.json"
    },
    "org": "Dunamu (Upbit) / Naver Financial",
    "liveRpc": "https://sepolia-rpc.giwa.io",
@@ -15166,6 +15457,92 @@
     "github"
    ]
   },
+  "icerootnetwork": {
+   "id": "icerootnetwork",
+   "name": "IceRoot Network",
+   "aliases": [
+    "IceRoot Network",
+    "IceRoot",
+    "Heartwood Core"
+   ],
+   "keys": [
+    "d:iceroot.com",
+    "n:heartwoodcore",
+    "n:iceroot",
+    "n:icerootnetwork"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://docs.iceroot.com/network/root/",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://iceroot.com",
+   "architecture": "Post-quantum L1 · Rust (Heartwood Core) · QDPoS · ML-DSA-65",
+   "research": {
+    "confidence": "C",
+    "org": "IceRoot",
+    "why": "Nieuw voor het systeem: een post-quantum L1 waarvan het publieke testnet op 11 december live ging. Er is 10 miljoen ROOT (10% van de genesis-supply) gereserveerd voor validators, testers en builders, en er is geen tokenverkoop. Dat is een airdropkans in een vroeg stadium.",
+    "facts": [
+     {
+      "claim": "De publieke testnet ging live op 11 december 2026 om 18:00 UTC; mainnet-ROOT is nog niet live.",
+      "url": "https://docs.iceroot.com/network/root/",
+      "date": "2026-12-21"
+     },
+     {
+      "claim": "Voorgestelde verdeling: 100.000.000 ROOT bij genesis, waarvan 10M voor 'testnet and launch participation'. IceRoot zegt geen ROOT te verkopen; bindende regels en deadlines voor de testnetbeloningen zijn nog niet gepubliceerd.",
+      "url": "https://docs.iceroot.com/network/root/",
+      "date": "2026-12-21"
+     },
+     {
+      "claim": "CryptoRank noemt IceRoot een post-quantum L1 voor transfers en settlement, met een mainnetdoel van 5 februari 2027, onder voorbehoud van testnetresultaten en onafhankelijke audits.",
+      "url": "https://cryptorank.io/insights/blog/6-upcoming-blockchain-mainnets-in-2027",
+      "date": "2026-12-18"
+     },
+     {
+      "claim": "Op GitHub staat een niet-custodial post-quantum desktopwallet voor IceRoot L1 met ML-DSA-65-signing.",
+      "url": "https://github.com/iceroot-network/desktop-wallet",
+      "date": null
+     }
+    ],
+    "hypotheses": [
+     "De datum van 5 februari 2027 komt alleen uit CryptoRank; in de eigen docs heb ik geen mainnetdatum gevonden.",
+     "Met 53 validatorplekken kan het testnet een validatorprogramma met beloningen worden; dat is nog niet bevestigd."
+    ],
+    "nextSignals": [
+     "publicatie van de testnetbeloningsregels",
+     "explorer of chainregistratie",
+     "auditrapport"
+    ],
+    "expectedLaunch": "5 februari 2027 (doel volgens CryptoRank, onder voorbehoud)",
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "IceRoot",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "identitymdlaunchesgoal3718buildpersonalf": {
    "id": "identitymdlaunchesgoal3718buildpersonalf",
    "name": "identity-md-launches/goal-3718-build-personal-flash-loan-arbitrage",
@@ -15725,6 +16102,81 @@
    "reasons": [
     "alleen onderzoek",
     "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
+  "ink": {
+   "id": "ink",
+   "name": "Ink",
+   "aliases": [
+    "Ink",
+    "Ink L2",
+    "INK"
+   ],
+   "keys": [
+    "d:inkonchain.com",
+    "n:ink",
+    "n:inkl2"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "mainnet",
+   "stageHistory": [
+    {
+     "stage": "mainnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://onchainrecord.substack.com/p/ink-foundation-announces-plans-for",
+     "stage": "mainnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://inkonchain.com",
+   "architecture": "EVM L2 · OP Stack",
+   "research": {
+    "confidence": "A",
+    "org": "Kraken / Ink Foundation",
+    "why": "Airdropkans met een concreet tijdpad: de Ink Foundation kondigde op 16 december de TGE van INK aan voor Q1 2027. 50% gaat naar ecosysteem en community en Kraken zegt dat INK geairdropt wordt aan actieve klanten en ecosysteemdeelnemers.",
+    "facts": [
+     {
+      "claim": "De 2027-tokenpreview van de Ink Foundation mikt op de generatie van INK in Q1 2027. INK wordt een ERC-20 met 1 mld supply: 50% ecosysteem (partners en community), 37% netwerkbeheer, 10% contributors en 3% publieke verkoop.",
+      "url": "https://onchainrecord.substack.com/p/ink-foundation-announces-plans-for",
+      "date": "2026-12-17"
+     },
+     {
+      "claim": "Kraken: INK 'will be airdropped to eligible, active Kraken clients and ecosystem participants.'",
+      "url": "https://onchainrecord.substack.com/p/kraken-didnt-just-launch-a-chain",
+      "date": "2026-08-31"
+     }
+    ],
+    "hypotheses": [
+     "De eligibility-regels zijn nog niet bekend. Activiteit op Ink-dApps die in de ecosysteempot genoemd worden (Nado, Tydro) telt mogelijk mee."
+    ],
+    "nextSignals": [
+     "eligibility-checker",
+     "snapshotdatum",
+     "Kraken Drops-aankondiging"
+    ],
+    "expectedLaunch": "Q1 2027 (TGE, volgens de Ink Foundation)",
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "Kraken / Ink Foundation",
+   "mainnetSince": "2026-12-21",
+   "confidence": "A",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel A"
    ],
    "families": [
     "onderzoek"
@@ -25644,6 +26096,75 @@
    ],
    "liveRpc": "https://rpc.getnexwallet.com"
   },
+  "nhnkcppaymentsl1": {
+   "id": "nhnkcppaymentsl1",
+   "name": "NHN KCP payments L1",
+   "aliases": [
+    "NHN KCP payments L1",
+    "NHN KCP Avalanche L1"
+   ],
+   "keys": [
+    "n:nhnkcpavalanchel1",
+    "n:nhnkcppaymentsl1"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.theblock.co/news/ecosystems/2026-04-13-south-korea-nhn-kcp-avalanche-397153",
+     "stage": "aangekondigd",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "Avalanche L1 (payments)",
+   "research": {
+    "confidence": "D",
+    "org": "NHN KCP",
+    "why": "Een gemiste lead die nog niet in het systeem stond: een Koreaanse betaaldienstverlener bouwt met Ava Labs een eigen payments-L1 voor merchants. Dat past in de race tussen GIWA, Maroo en Toss.",
+    "facts": [
+     {
+      "claim": "NHN KCP bouwt een eigen Layer 1 op Avalanche.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-04-13-south-korea-nhn-kcp-avalanche-397153",
+      "date": "2026-04-13"
+     },
+     {
+      "claim": "Herald Business noemt NHN KCP (met Ava Labs) en Hanwha Investment & Securities (eigen platform/mainnet voor on-chain trading, mogelijk eerst in Abu Dhabi) naast GIWA en Maroo in de Koreaanse mainnetrace.",
+      "url": "https://biz.heraldcorp.com/article/10718707",
+      "date": "2026-04-16"
+     }
+    ],
+    "hypotheses": [
+     "Timing hangt waarschijnlijk af van de Koreaanse Digital Asset Basic Act, waarvan het regeringsvoorstel binnenkort verwacht wordt. Hanwha is een aparte lead zonder chainnaam."
+    ],
+    "nextSignals": [
+     "testnet of chain ID van NHN KCP",
+     "Koreaanse merkregistraties door NHN KCP of Hanwha"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "NHN KCP",
+   "confidence": "D",
+   "reasons": [
+    "alleen onderzoek"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "nickwestzkpoptimism": {
    "id": "nickwestzkpoptimism",
    "name": "nickwest-zkp/optimism",
@@ -31742,6 +32263,94 @@
     "launchpad": []
    }
   },
+  "qms-2": {
+   "id": "qms-2",
+   "name": "QMS",
+   "aliases": [
+    "QMS",
+    "QMS Network"
+   ],
+   "keys": [
+    "d:qmsscan.io",
+    "n:qmsnetwork"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://thequantuminsider.com/2026/12/14/dwf-labs-makes-2-5-million-investment-in-qms-network/",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "suspect": {
+    "type": "imitatie",
+    "other": "QMS",
+    "official": [
+     "qms.finance"
+    ],
+    "own": [
+     "qmsscan.io"
+    ]
+   },
+   "architecture": "EVM L1 · Proof-of-Useful-Work · hybride post-quantum finality (ML-DSA-44 + Ed25…",
+   "explorer": "http://testnet1-snapshot.qmsscan.io",
+   "research": {
+    "confidence": "B",
+    "org": "QMS Network",
+    "why": "Nieuw bewijs bij een bestaand dossier, dat de bot al kende via contracten op QMS: DWF Labs investeerde $2,5 mln (gemeld op 14 december) en Testnet 2 ging op 2 december live. Er loopt een testnet-airdropcampagne en er is nog geen token.",
+    "facts": [
+     {
+      "claim": "DWF Labs doet een investering van $2,5 mln in QMS Network, een 'EVM-compatible Layer-1'. Testnet 1 startte op 30 september 2026 en Testnet 2 op 2 december 2026; voor het mainnet is nog geen datum.",
+      "url": "https://thequantuminsider.com/2026/12/14/dwf-labs-makes-2-5-million-investment-in-qms-network/",
+      "date": "2026-12-14"
+     },
+     {
+      "claim": "Volgens CryptoRank ging de tweede publieke testnet in december 2026 live en volgt het mainnet in H1 2027.",
+      "url": "https://cryptorank.io/insights/blog/6-upcoming-blockchain-mainnets-in-2027",
+      "date": "2026-12-18"
+     },
+     {
+      "claim": "CryptoRank meldt de deal als pre-seed van 14 december 2026.",
+      "url": "https://cryptorank.io/insights/deals/qms-network-pre-seed-2026-12-14",
+      "date": "2026-12-14"
+     }
+    ],
+    "hypotheses": [
+     "Het Builder Program (tweede cohort open) kan de eerste DEX en launchpad op QMS opleveren. De QwapTwapOracle-contracten die de bot zag, wijzen op een vroege DEX ('Qwap')."
+    ],
+    "nextSignals": [
+     "mainnetdatum",
+     "Qwap DEX-lancering",
+     "auditresultaten"
+    ],
+    "expectedLaunch": "H1 2027 (volgens CryptoRank)",
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "QMS Network",
+   "confidence": "C",
+   "reasons": [
+    "⚠️ mogelijke imitatie van QMS: domein wijkt af van het officiële",
+    "alleen onderzoek",
+    "onderzoeksoordeel B"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "qom": {
    "id": "qom",
    "name": "QOM",
@@ -34645,6 +35254,76 @@
     "register"
    ],
    "liveRpc": "https://rpc.t2net.jaios-governance.org"
+  },
+  "seigiga": {
+   "id": "seigiga",
+   "name": "Sei Giga",
+   "aliases": [
+    "Sei Giga",
+    "giga-testnet-1",
+    "Sei Giga testnet"
+   ],
+   "keys": [
+    "id:1330",
+    "n:gigatestnet1",
+    "n:seigiga"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.hokanews.com/2026/12/sei-opens-giga-testnet-to-public-after.html",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "chainIds": [
+    "1330"
+   ],
+   "architecture": "EVM L1 · Autobahn-consensus",
+   "research": {
+    "confidence": "C",
+    "org": "Sei Labs",
+    "why": "Nieuwe techniek: sinds 16 december is er een publiek testnet van de herontworpen Sei (Giga) met Autobahn-consensus, gericht op on-chain orderboeken. Het heeft een eigen chain ID (1330) en de mainnetdatum is onbekend.",
+    "facts": [
+     {
+      "claim": "Het publieke Giga-testnet is sinds 16 december 2026 live (giga-testnet-1, EVM chain ID 1330). Er is geen mainnetdatum en het testnet kan worden gereset.",
+      "url": "https://www.hokanews.com/2026/12/sei-opens-giga-testnet-to-public-after.html",
+      "date": "2026-12-16"
+     }
+    ],
+    "hypotheses": [
+     "De vermelde 200k TPS komt uit interne tests en is niet onafhankelijk geverifieerd."
+    ],
+    "nextSignals": [
+     "mainnetdatum van Giga",
+     "eerste orderboek-DEX op het Giga-testnet"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "Sei Labs",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
   },
   "seismic": {
    "id": "seismic",
@@ -41568,6 +42247,70 @@
     "github"
    ]
   },
+  "xeris": {
+   "id": "xeris",
+   "name": "Xeris",
+   "aliases": [
+    "Xeris",
+    "XerisCoin"
+   ],
+   "keys": [
+    "n:xeris",
+    "n:xeriscoin"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://x.com/xeriscoin/status/2127458364745449761",
+     "stage": "aangekondigd",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "L1",
+   "research": {
+    "confidence": "D",
+    "org": "Xeris",
+    "why": "Nieuw voor het systeem: Xeris kondigde aan dat het mainnet in december 2026 lanceert, na eerdere uitstel. Alleen de zoekresultaattitel is gelezen; de post zelf was niet bereikbaar.",
+    "facts": [
+     {
+      "claim": "X-post van @xeriscoin (volgens de titel van het zoekresultaat): 'Mainnet launches December 2026.'",
+      "url": "https://x.com/xeriscoin/status/2127458364745449761",
+      "date": null
+     }
+    ],
+    "hypotheses": [
+     "De inhoud kon niet worden geverifieerd (X blokkeert het ophalen). Het aantal eerdere vertragingen maakt de datum onzeker."
+    ],
+    "nextSignals": [
+     "mainnet-genesis of chain ID",
+     "officiële website met RPC"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "Xeris",
+   "confidence": "D",
+   "reasons": [
+    "alleen onderzoek"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "xetestnetwork": {
    "id": "xetestnetwork",
    "name": "XE (test.network)",
@@ -42962,7 +43705,8 @@
     "Zero (ATLAS Zone)",
     "Zero (Payments Zone)",
     "ATLAS",
-    "Open ATLAS"
+    "Open ATLAS",
+    "Zero Chain"
    ],
    "keys": [
     "d:layerzero.network",
@@ -42985,8 +43729,11 @@
     "n:layerzerozero",
     "n:lzatlas",
     "n:openatlas",
+    "n:tzer0",
+    "n:tzero",
     "n:zeroatlaszone",
     "n:zerobeaconchain",
+    "n:zerochain",
     "n:zeroevmzone",
     "n:zerol1",
     "n:zerolayerzero",
@@ -42994,7 +43741,7 @@
     "n:zerosystemzone"
    ],
    "firstSeen": "2026-10-28",
-   "lastActivity": "2026-11-30",
+   "lastActivity": "2026-12-21",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -43024,15 +43771,6 @@
      "url": "https://www.enidnews.com/region/layerzero-announces-zero-blockchain-to-build-global-market-infrastructure-in-collaboration-with-citadel-securities-the/article_d438094d-c029-593a-8b8b-117fa26e9141.html",
      "stage": "aangekondigd",
      "strength": "soft"
-    },
-    {
-     "date": "2026-11-15",
-     "source": "chainlist",
-     "family": "register",
-     "kind": "upcoming",
-     "what": "chainlist: nieuw in tracking · ID 33002",
-     "url": "https://chainlist.org/chain/33002",
-     "strength": "technical"
     },
     {
      "date": "2026-11-15",
@@ -43301,43 +44039,49 @@
      "url": "https://crypto.news/layerzero-zero-mainnet-atlas-november-30-launch/",
      "stage": "testnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.airdroptracker.io/blog/what-to-farm-now-december-2026",
+     "stage": "mainnet",
+     "strength": "soft"
     }
    ],
    "architecture": "L1 · ZK-verified heterogeneous 'Atomicity Zones'",
    "research": {
     "confidence": "B",
     "org": "LayerZero Labs",
-    "why": "Nieuw bewijs bij een dossier dat sinds 28 oktober stil was. Mainnet en de eerste app, de 'headless exchange' ATLAS, staan gepland voor vandaag (30 november). Sinds 23 november kan ZRO gestaked worden en Flare is genesis-validator.",
+    "why": "Ecosysteemupdate en airdropkans: Tzero is de eerste benoemde launchpad die voor Zero gebouwd wordt. Season 0 Pre-flight Points loopt op Base Sepolia, met 5% van de T0-supply voor Season 0 en geen presale.",
     "facts": [
      {
-      "claim": "'LayerZero has set Nov. 30 for the launch of its Zero mainnet and ATLAS trading infrastructure'; 'LayerZero ATLAS is the first application launching on Zero'; initiële capaciteit 200.000 TPS; een deel van de fees gaat naar 'buying and burn…",
-      "url": "https://crypto.news/layerzero-zero-mainnet-atlas-november-30-launch/",
-      "date": "2026-10-20"
-     },
-     {
-      "claim": "'Flare has joined LayerZero's Zero blockchain as a genesis validator'; Zero gebruikt delegated proof-of-stake; ZRO-staking opende op 23 november; op 25 november werden meer genesis-validators genoemd; het mainnet 'is planned to launch Mond…",
-      "url": "https://wisevoter.com/world/2026/11/27/flare-joins-layerzero-zero-genesis-validator",
-      "date": "2026-11-27"
-     },
-     {
-      "claim": "In de docs: 'Zero was announced on February 10, 2026'; tijdlijn 'Mainnet | 2026', 'Testnet | Prior to mainnet'; doel '2 million transactions per second (TPS) per Zone'",
-      "url": "https://docs.layerzero.network/chain",
+      "claim": "Tzero is een token-launchpad 'planned for LayerZero's Zero chain' en draait nu op het Base Sepolia-testnet.",
+      "url": "https://www.airdroptracker.io/blog/what-to-farm-now-december-2026",
       "date": null
+     },
+     {
+      "claim": "Van de T0-supply is 11% voor punten (5% Season 0, 6% toekomstige mainnetseizoenen), met een maximum van 0,1% per wallet. De snapshot wordt zeven dagen vooraf aangekondigd; T0 heeft 'no presale or private round'.",
+      "url": "https://airdropalert.com/airdrops/tzero/",
+      "date": "2026-12-14"
      }
     ],
     "hypotheses": [
-     "Er is (nog) geen bron die bevestigt dat het mainnet vandaag echt live ging. De fase is daarom 'testnet' en niet 'mainnet'.",
-     "ZRO bestaat al, dus een klassieke airdrop ligt niet voor de hand. Wel kan de eerste 'trading venue' bovenop ATLAS een vroege kans zijn.",
-     "Let op imitaties: geen bron noemt een chain ID of mainnet-RPC. Duikt die op buiten layerzero.network, behandel het dan als waarschuwing."
+     "Tzero is niet aantoonbaar een officieel LayerZero-project; behandel het als derde partij."
     ],
     "nextSignals": [
-     "officiële bevestiging mainnet live en een chain ID in chainlist/ethereum-lists",
-     "eerste trading venues op Open ATLAS",
-     "volledige lijst genesis-validators"
+     "Tzero-deploy op het Zero-mainnet",
+     "snapshotaankondiging"
     ],
-    "expectedLaunch": "2026-11-30 (gepland, volgens crypto.news en wisevoter)",
-    "ecosystem": null,
-    "file": "2026-11-30-weekly.json"
+    "expectedLaunch": null,
+    "ecosystem": {
+     "dex": null,
+     "launchpad": "Tzero (tzer0.fun), testnet op Base Sepolia",
+     "bridge": null
+    },
+    "file": "2026-12-21-weekly.json"
    },
    "org": "LayerZero Labs (with Citadel Securities, DTCC, ICE, ARK)",
    "confidence": "B",
@@ -44223,6 +44967,68 @@
    ],
    "families": [
     "github"
+   ]
+  },
+  "zoobc": {
+   "id": "zoobc",
+   "name": "ZooBC",
+   "aliases": [
+    "ZooBC"
+   ],
+   "keys": [
+    "n:zoobc"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastActivity": "2026-12-21",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-21"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-21",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://cryptorank.io/insights/blog/6-upcoming-blockchain-mainnets-in-2027",
+     "stage": "aangekondigd",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "L1 · Proof-of-Participation",
+   "research": {
+    "confidence": "D",
+    "org": "ZooBC",
+    "why": "Nieuw voor het systeem: CryptoRank noemt een genesisdoel van 14 februari 2027. Dat hangt wel af van funding, community en nodenregistratie.",
+    "facts": [
+     {
+      "claim": "ZooBC (Proof-of-Participation) mikt op 14 februari 2027 voor de genesis, afhankelijk van funding-, community- en nodenregistratiemijlpalen.",
+      "url": "https://cryptorank.io/insights/blog/6-upcoming-blockchain-mainnets-in-2027",
+      "date": "2026-12-18"
+     }
+    ],
+    "hypotheses": [
+     "Er is maar één bron en ik vond geen eigen website of repo. Het is een zwakke lead."
+    ],
+    "nextSignals": [
+     "website of GitHub",
+     "nodenregistratie"
+    ],
+    "expectedLaunch": "14 februari 2027 (doel, voorwaardelijk)",
+    "ecosystem": null,
+    "file": "2026-12-21-weekly.json"
+   },
+   "org": "ZooBC",
+   "confidence": "D",
+   "reasons": [
+    "alleen onderzoek"
+   ],
+   "families": [
+    "onderzoek"
    ]
   }
  },

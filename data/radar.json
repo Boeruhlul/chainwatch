@@ -28,6 +28,18 @@
  },
  "airdrops": [
   {
+   "id": "giwasepolia",
+   "name": "GIWA Sepolia",
+   "score": 6,
+   "why": [
+    "points/airdrop genoemd",
+    "nog geen mainnet (draait (status onduidelijk))",
+    "DEX/launchpad aanwezig"
+   ],
+   "stage": "draait",
+   "website": "https://giwa.io"
+  },
+  {
    "id": "variational",
    "name": "Variational",
    "score": 6,
@@ -71,6 +83,17 @@
    ],
    "stage": "testnet",
    "website": "https://superintelligence.io"
+  },
+  {
+   "id": "bnbchainnewl1",
+   "name": "BNB Chain NewL1",
+   "score": 5,
+   "why": [
+    "points/airdrop genoemd",
+    "nog geen mainnet (devnet)"
+   ],
+   "stage": "devnet",
+   "website": "https://forum.bnbchain.org/t/about-the-bnbchain-newl1-category/5437"
   },
   {
    "id": "bulk",
