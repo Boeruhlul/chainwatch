@@ -34597,10 +34597,14 @@
    ],
    "firstSeen": "2026-12-21",
    "lastActivity": "2026-12-21",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-21"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-21"
     }
    ],
@@ -34613,6 +34617,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 326797837",
      "url": "https://github.com/ethereum-lists/chains/pull/9315",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-21",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 326797837",
+     "url": "https://github.com/ethereum-lists/chains/pull/9315",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -34624,13 +34637,14 @@
     "https://rpc.t2net.jaios-governance.org"
    ],
    "explorer": "https://explorer.t2net.jaios-governance.org",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 326797837)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.t2net.jaios-governance.org"
   },
   "seismic": {
    "id": "seismic",
