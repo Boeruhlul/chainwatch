@@ -11110,6 +11110,32 @@
     "addr": "0xccde64031d8af5fcfaed1ccd60fa24808a0a1d78"
    },
    "date": "2026-12-21"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:3867",
+   "title": "Bitcoin quantum upgrade",
+   "url": "https://delvingbitcoin.org/t/bitcoin-quantum-upgrade/3867",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-20",
+    "posts": 1,
+    "views": 23
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-21"
+  },
+  {
+   "key": "pr:ethereum/eips#12997",
+   "title": "Add EIP: EOA-like Default Frame Transaction Account",
+   "url": "https://github.com/ethereum/EIPs/pull/12997",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-20"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-21"
   }
  ],
  "seen": {
@@ -12478,6 +12504,7 @@
    "forum:delvingbitcoin.org:3862",
    "forum:delvingbitcoin.org:3863",
    "forum:delvingbitcoin.org:3864",
+   "forum:delvingbitcoin.org:3867",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -13493,6 +13520,7 @@
    "pr:ethereum/eips#12994",
    "pr:ethereum/eips#12995",
    "pr:ethereum/eips#12996",
+   "pr:ethereum/eips#12997",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
