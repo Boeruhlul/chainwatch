@@ -19102,7 +19102,7 @@
     "n:logchain"
    ],
    "firstSeen": "2026-12-13",
-   "lastActivity": "2026-12-16",
+   "lastActivity": "2026-12-21",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -19181,6 +19181,15 @@
      "what": "ecosystem: DEX (Uniswap v2-fork) 0x9a5979ec…",
      "url": "https://explorer.uselog.xyz/address/0x9a5979ecb335e8cdda610ed13814d34926f2ffa7",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-21",
+     "source": "viem",
+     "family": "code",
+     "kind": "mainnet",
+     "what": "viem: mainnet · ID 76401",
+     "url": "https://github.com/wevm/viem/blob/main/src/chains/definitions/logChain.ts",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -19201,7 +19210,8 @@
    ],
    "families": [
     "register",
-    "onchain"
+    "onchain",
+    "code"
    ],
    "liveRpc": "https://rpc.uselog.xyz",
    "mainnetSince": "2026-12-15",

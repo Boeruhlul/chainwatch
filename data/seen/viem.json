@@ -367,6 +367,7 @@
   "viem:liskSepolia.ts",
   "viem:loadAlphanet.ts",
   "viem:localhost.ts",
+  "viem:logChain.ts",
   "viem:loop.ts",
   "viem:lukso.ts",
   "viem:luksoTestnet.ts",
