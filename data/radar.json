@@ -11363,6 +11363,18 @@
    "src": "proposals",
    "date": "2026-12-21",
    "dossier": null
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#788",
+   "title": "SIMD-0788: SHAKE256 Syscall",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/788",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-21"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-21"
   }
  ],
  "seen": {
@@ -14087,7 +14099,8 @@
    "pr:solana-foundation/solana-improvement-documents#779",
    "pr:solana-foundation/solana-improvement-documents#781",
    "pr:solana-foundation/solana-improvement-documents#782",
-   "pr:solana-foundation/solana-improvement-documents#784"
+   "pr:solana-foundation/solana-improvement-documents#784",
+   "pr:solana-foundation/solana-improvement-documents#788"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",
