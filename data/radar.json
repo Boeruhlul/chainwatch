@@ -11270,6 +11270,34 @@
    "dossier": "verifiable"
   },
   {
+   "key": "forum:delvingbitcoin.org:3881",
+   "title": "Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
+   "url": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-21",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-21"
+  },
+  {
+   "key": "forum:ethresear.ch:26490",
+   "title": "Same-address post-quantum migration on Hegotá (EIP-7851, EIP-8151, EIP-8565, EIP-8141 and EIP-8563)",
+   "url": "https://ethresear.ch/t/same-address-post-quantum-migration-on-hegota-eip-7851-eip-8151-eip-8565-eip-8141-and-eip-8563/26490",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-21",
+    "posts": 1,
+    "views": 3
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-21"
+  },
+  {
    "key": "npm:@giwa-io/cli",
    "title": "@giwa-io/cli",
    "url": "https://www.npmjs.com/package/@giwa-io/cli",
@@ -12709,6 +12737,7 @@
    "forum:delvingbitcoin.org:3867",
    "forum:delvingbitcoin.org:3868",
    "forum:delvingbitcoin.org:3871",
+   "forum:delvingbitcoin.org:3881",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -12981,6 +13010,7 @@
    "forum:ethresear.ch:26474",
    "forum:ethresear.ch:26475",
    "forum:ethresear.ch:26477",
+   "forum:ethresear.ch:26490",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
