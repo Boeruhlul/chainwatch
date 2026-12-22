@@ -64,6 +64,81 @@
    ],
    "liveRpc": "https://0feeswap.com/rpc-testnet"
   },
+  "0xavigrom": {
+   "id": "0xavigrom",
+   "name": "0x-avi/grom",
+   "aliases": [
+    "0x-avi/grom"
+   ],
+   "keys": [
+    "gh:0x-avi"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/0x-avi/grom",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://playgrom.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "0xleetvmatchchain": {
+   "id": "0xleetvmatchchain",
+   "name": "0xleetv/match-chain",
+   "aliases": [
+    "0xleetv/match-chain"
+   ],
+   "keys": [
+    "gh:0xleetv"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/0xleetv/match-chain",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "0xlogiclabember": {
    "id": "0xlogiclabember",
    "name": "0xLogicLab/Ember",
@@ -94,6 +169,117 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "0xnoramiyaproofofcare": {
+   "id": "0xnoramiyaproofofcare",
+   "name": "0xNoramiya/proofofcare",
+   "aliases": [
+    "0xNoramiya/proofofcare"
+   ],
+   "keys": [
+    "gh:0xnoramiya"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/0xNoramiya/proofofcare",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "0xpsychelobforecastbench": {
+   "id": "0xpsychelobforecastbench",
+   "name": "0x-psyche/lob-forecast-bench",
+   "aliases": [
+    "0x-psyche/lob-forecast-bench"
+   ],
+   "keys": [
+    "gh:0x-psyche"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/0x-psyche/lob-forecast-bench",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "1kurahubtestpilot": {
+   "id": "1kurahubtestpilot",
+   "name": "1KURA-hub/TestPilot",
+   "aliases": [
+    "1KURA-hub/TestPilot"
+   ],
+   "keys": [
+    "gh:1kura-hub"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/1KURA-hub/TestPilot",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -171,6 +357,82 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "4bade3orchestrate": {
+   "id": "4bade3orchestrate",
+   "name": "4bade3/orchestrate",
+   "aliases": [
+    "4bade3/orchestrate"
+   ],
+   "keys": [
+    "gh:4bade3"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/4bade3/orchestrate",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "4oko4owliquidate": {
+   "id": "4oko4owliquidate",
+   "name": "4oko4ow/Liquidate",
+   "aliases": [
+    "4oko4ow/Liquidate"
+   ],
+   "keys": [
+    "d:larpers.work",
+    "gh:4oko4ow"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/4oko4ow/Liquidate",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://larpers.work",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -480,6 +742,82 @@
      "strength": "technical"
     }
    ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "ad1tya07mockel": {
+   "id": "ad1tya07mockel",
+   "name": "Ad1tya-07/Mock-EL",
+   "aliases": [
+    "Ad1tya-07/Mock-EL"
+   ],
+   "keys": [
+    "gh:ad1tya-07"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Ad1tya-07/Mock-EL",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "adminnull0candleclash": {
+   "id": "adminnull0candleclash",
+   "name": "AdminNull0/candleclash",
+   "aliases": [
+    "AdminNull0/candleclash"
+   ],
+   "keys": [
+    "d:dpdns.org",
+    "gh:adminnull0"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/AdminNull0/candleclash",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://candleclash.null0.dpdns.org",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -1367,6 +1705,43 @@
    ],
    "liveRpc": "https://rpc.aistchain.org"
   },
+  "aladringorgon": {
+   "id": "aladringorgon",
+   "name": "aladrin/gorgon",
+   "aliases": [
+    "aladrin/gorgon"
+   ],
+   "keys": [
+    "gh:aladrin"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/aladrin/gorgon",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "alchemyl2": {
    "id": "alchemyl2",
    "name": "Alchemy L2",
@@ -1531,6 +1906,44 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "alike001menko": {
+   "id": "alike001menko",
+   "name": "Alike001/menko",
+   "aliases": [
+    "Alike001/menko"
+   ],
+   "keys": [
+    "gh:alike001"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Alike001/menko",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://menko-eight.vercel.app",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -1806,6 +2219,43 @@
    ],
    "mainnetSince": "2026-12-18"
   },
+  "andjroo111nimiqhybridsignatures": {
+   "id": "andjroo111nimiqhybridsignatures",
+   "name": "Andjroo111/nimiq-hybrid-signatures",
+   "aliases": [
+    "Andjroo111/nimiq-hybrid-signatures"
+   ],
+   "keys": [
+    "gh:andjroo111"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Andjroo111/nimiq-hybrid-signatures",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "animica": {
    "id": "animica",
    "name": "Animica",
@@ -1853,6 +2303,44 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "anki0476spacesthelimit": {
+   "id": "anki0476spacesthelimit",
+   "name": "anki0476/spaces-the-limit",
+   "aliases": [
+    "anki0476/spaces-the-limit"
+   ],
+   "keys": [
+    "gh:anki0476"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/anki0476/spaces-the-limit",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://anki0476.github.io/spaces-the-limit/?booth",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "ankr": {
@@ -2359,6 +2847,44 @@
    "github": "https://github.com/arficoin",
    "mainnetSince": "2026-12-06"
   },
+  "argenestelfloor": {
+   "id": "argenestelfloor",
+   "name": "argenestel/floor",
+   "aliases": [
+    "argenestel/floor"
+   ],
+   "keys": [
+    "gh:argenestel"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/argenestel/floor",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://floor-stellar.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "arithmos": {
    "id": "arithmos",
    "name": "Arithmos",
@@ -2453,6 +2979,43 @@
    ],
    "liveRpc": "https://rpc.arithmos.fun",
    "mainnetSince": "2026-12-15"
+  },
+  "armbookcodeexamplesmptcprace98432": {
+   "id": "armbookcodeexamplesmptcprace98432",
+   "name": "armBookCodeExamples/mptcp-race-98432",
+   "aliases": [
+    "armBookCodeExamples/mptcp-race-98432"
+   ],
+   "keys": [
+    "gh:armbookcodeexamples"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/armBookCodeExamples/mptcp-race-98432",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "armchain": {
    "id": "armchain",
@@ -2681,6 +3244,43 @@
     "github"
    ]
   },
+  "arpithusarpithus": {
+   "id": "arpithusarpithus",
+   "name": "arpithus/arpithus",
+   "aliases": [
+    "arpithus/arpithus"
+   ],
+   "keys": [
+    "gh:arpithus"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/arpithus/arpithus",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "arrancarceroprojectnimbus": {
    "id": "arrancarceroprojectnimbus",
    "name": "arrancarcero/ProjectNimbus",
@@ -2711,6 +3311,63 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "artablokartawallet": {
+   "id": "artablokartawallet",
+   "name": "artablok/arta-wallet",
+   "aliases": [
+    "artablok/arta-wallet",
+    "artablok/arta-quantum",
+    "artablok/artablok-arta-quantum"
+   ],
+   "keys": [
+    "gh:artablok"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/artablok/arta-wallet",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/artablok/arta-quantum",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/artablok/artablok-arta-quantum",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -2779,6 +3436,43 @@
     }
    ],
    "architecture": "OP rollup-config, genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "arvidwolfnocl1troubleshootinglab": {
+   "id": "arvidwolfnocl1troubleshootinglab",
+   "name": "Arvid-Wolf/noc-l1-troubleshooting-lab",
+   "aliases": [
+    "Arvid-Wolf/noc-l1-troubleshooting-lab"
+   ],
+   "keys": [
+    "gh:arvid-wolf"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Arvid-Wolf/noc-l1-troubleshooting-lab",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -3952,6 +4646,43 @@
     "register"
    ]
   },
+  "banezzzopenbet": {
+   "id": "banezzzopenbet",
+   "name": "Banezzz/OpenBet",
+   "aliases": [
+    "Banezzz/OpenBet"
+   ],
+   "keys": [
+    "gh:banezzz"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Banezzz/OpenBet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "bankchain": {
    "id": "bankchain",
    "name": "BankChain",
@@ -4141,6 +4872,44 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "barisparlakksnatchers": {
+   "id": "barisparlakksnatchers",
+   "name": "barisparlakk/snatchers",
+   "aliases": [
+    "barisparlakk/snatchers"
+   ],
+   "keys": [
+    "gh:barisparlakk"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/barisparlakk/snatchers",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://playsnatchers.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "bav": {
@@ -4427,6 +5196,44 @@
    ],
    "families": [
     "markt"
+   ]
+  },
+  "biggamer123closelinestellar": {
+   "id": "biggamer123closelinestellar",
+   "name": "biggamer123/closeline-stellar",
+   "aliases": [
+    "biggamer123/closeline-stellar"
+   ],
+   "keys": [
+    "gh:biggamer123"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/biggamer123/closeline-stellar",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://biggamer123.github.io/closeline-stellar/",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "bighive": {
@@ -4897,6 +5704,43 @@
     "onderzoek"
    ]
   },
+  "bitcoinclassicsolbitcoinclassic": {
+   "id": "bitcoinclassicsolbitcoinclassic",
+   "name": "BitcoinClassicsol/bitcoin-classic",
+   "aliases": [
+    "BitcoinClassicsol/bitcoin-classic"
+   ],
+   "keys": [
+    "gh:bitcoinclassicsol"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/BitcoinClassicsol/bitcoin-classic",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "bitcoinquantumbtqtechnologies": {
    "id": "bitcoinquantumbtqtechnologies",
    "name": "Bitcoin Quantum (BTQ Technologies)",
@@ -5092,6 +5936,43 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/bitgold-network/bitgold-mcp",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "bitnormie01outflowcircuitbreaker": {
+   "id": "bitnormie01outflowcircuitbreaker",
+   "name": "bitnormie01/outflow-circuit-breaker",
+   "aliases": [
+    "bitnormie01/outflow-circuit-breaker"
+   ],
+   "keys": [
+    "gh:bitnormie01"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/bitnormie01/outflow-circuit-breaker",
      "strength": "technical"
     }
    ],
@@ -5372,6 +6253,55 @@
     "register"
    ],
    "liveRpc": "https://bleno.com.br/hub/rpc"
+  },
+  "blixtradeethrugchecker": {
+   "id": "blixtradeethrugchecker",
+   "name": "blixtrade/eth-rug-checker",
+   "aliases": [
+    "blixtrade/eth-rug-checker",
+    "blixtrade/robinhood-rug-checker"
+   ],
+   "keys": [
+    "d:blixvip.com",
+    "gh:blixtrade"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/blixtrade/eth-rug-checker",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/blixtrade/robinhood-rug-checker",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://blixvip.com/rug-pull-scanner",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "block52pokerchainreleases": {
    "id": "block52pokerchainreleases",
@@ -6361,6 +7291,82 @@
     "onderzoek"
    ]
   },
+  "bunko666cloudkuanwei": {
+   "id": "bunko666cloudkuanwei",
+   "name": "bunko666-cloud/kuanwei",
+   "aliases": [
+    "bunko666-cloud/kuanwei"
+   ],
+   "keys": [
+    "gh:bunko666-cloud"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/bunko666-cloud/kuanwei",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "buynnexcorpbyx": {
+   "id": "buynnexcorpbyx",
+   "name": "Buynnex-corp/byx",
+   "aliases": [
+    "Buynnex-corp/byx"
+   ],
+   "keys": [
+    "d:buynnex.org",
+    "gh:buynnex-corp"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Buynnex-corp/byx",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://buynnex.org",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "bybit": {
    "id": "bybit",
    "name": "Bybit",
@@ -6533,6 +7539,43 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/ozzchain1/flop-testnet-miners",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "calmon1cleanrollupddl": {
+   "id": "calmon1cleanrollupddl",
+   "name": "calmon1/clean-rollup-ddl",
+   "aliases": [
+    "calmon1/clean-rollup-ddl"
+   ],
+   "keys": [
+    "gh:calmon1"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/calmon1/clean-rollup-ddl",
      "strength": "technical"
     }
    ],
@@ -6808,6 +7851,137 @@
     "github"
    ]
   },
+  "cf2750714093robobridge": {
+   "id": "cf2750714093robobridge",
+   "name": "cf2750714093/RoboBridge",
+   "aliases": [
+    "cf2750714093/RoboBridge"
+   ],
+   "keys": [
+    "gh:cf2750714093"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/cf2750714093/RoboBridge",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "charlesacekerbgate": {
+   "id": "charlesacekerbgate",
+   "name": "Charles-ace/kerbgate",
+   "aliases": [
+    "Charles-ace/kerbgate"
+   ],
+   "keys": [
+    "gh:charles-ace"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Charles-ace/kerbgate",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "chatgpt009qmoosaoptimism": {
+   "id": "chatgpt009qmoosaoptimism",
+   "name": "Chatgpt009/qmoosa-optimism",
+   "aliases": [
+    "Chatgpt009/qmoosa-optimism",
+    "Chatgpt009/qmoosa-cosmos",
+    "Chatgpt009/qmoosa-pqc-omniverse-factory"
+   ],
+   "keys": [
+    "gh:chatgpt009"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Chatgpt009/qmoosa-optimism",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Chatgpt009/qmoosa-cosmos",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Chatgpt009/qmoosa-pqc-omniverse-factory",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "cheqd": {
    "id": "cheqd",
    "name": "Cheqd",
@@ -7057,6 +8231,43 @@
     "github"
    ]
   },
+  "cleitonmarquesossorbitguardstellar": {
+   "id": "cleitonmarquesossorbitguardstellar",
+   "name": "CleitonMarques-oss/orbitguard-stellar",
+   "aliases": [
+    "CleitonMarques-oss/orbitguard-stellar"
+   ],
+   "keys": [
+    "gh:cleitonmarques-oss"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/CleitonMarques-oss/orbitguard-stellar",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "cluster1900leak": {
    "id": "cluster1900leak",
    "name": "cluster1900/leak",
@@ -7185,6 +8396,44 @@
     "register"
    ]
   },
+  "codeswithrohhindsight": {
+   "id": "codeswithrohhindsight",
+   "name": "codeswithroh/hindsight",
+   "aliases": [
+    "codeswithroh/hindsight"
+   ],
+   "keys": [
+    "gh:codeswithroh"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/codeswithroh/hindsight",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://hindsight-tawny.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "codex": {
    "id": "codex",
    "name": "codex",
@@ -7221,6 +8470,45 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "coldtillthorswapapi": {
+   "id": "coldtillthorswapapi",
+   "name": "Coldtill/thorswapapi",
+   "aliases": [
+    "Coldtill/thorswapapi"
+   ],
+   "keys": [
+    "d:thorchain.org",
+    "gh:coldtill"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Coldtill/thorswapapi",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://thorchain.org",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "collect": {
@@ -7673,6 +8961,43 @@
     "github"
    ]
   },
+  "croeseid": {
+   "id": "croeseid",
+   "name": "Croeseid",
+   "aliases": [
+    "Croeseid"
+   ],
+   "keys": [
+    "n:croeseid"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/vergeseniorshack/avhnox",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "cronos": {
    "id": "cronos",
    "name": "Cronos",
@@ -7969,6 +9294,43 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "cryptophilbittensoragentdemo": {
+   "id": "cryptophilbittensoragentdemo",
+   "name": "Crypto-Phil/bittensor-agent-demo",
+   "aliases": [
+    "Crypto-Phil/bittensor-agent-demo"
+   ],
+   "keys": [
+    "gh:crypto-phil"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Crypto-Phil/bittensor-agent-demo",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "ctdn": {
@@ -8298,6 +9660,43 @@
    ],
    "liveRpc": "https://eth-testnet.platformd.io",
    "mainnetSince": "2026-11-18"
+  },
+  "dabldabldapsealpocketiosunofficial": {
+   "id": "dabldabldapsealpocketiosunofficial",
+   "name": "dabldabldap/seal-pocket-ios-unofficial",
+   "aliases": [
+    "dabldabldap/seal-pocket-ios-unofficial"
+   ],
+   "keys": [
+    "gh:dabldabldap"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/dabldabldap/seal-pocket-ios-unofficial",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "dacinterstellar": {
    "id": "dacinterstellar",
@@ -8839,6 +10238,43 @@
     "github"
    ]
   },
+  "deibsonsf1mclarenmp461991v2": {
+   "id": "deibsonsf1mclarenmp461991v2",
+   "name": "DeibsonS/F1-Mclaren-MP46-1991v2",
+   "aliases": [
+    "DeibsonS/F1-Mclaren-MP46-1991v2"
+   ],
+   "keys": [
+    "gh:deibsons"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/DeibsonS/F1-Mclaren-MP46-1991v2",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "dendritic": {
    "id": "dendritic",
    "name": "Dendritic",
@@ -9175,6 +10611,43 @@
     "github"
    ]
   },
+  "devnettiewarddevnettiewardpython": {
+   "id": "devnettiewarddevnettiewardpython",
+   "name": "devnettieward/devnettieward-python",
+   "aliases": [
+    "devnettieward/devnettieward-python"
+   ],
+   "keys": [
+    "gh:devnettieward"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/devnettieward/devnettieward-python",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "dexorachain": {
    "id": "dexorachain",
    "name": "DEXORA Chain",
@@ -9300,6 +10773,43 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "dinusamantadebugsherubhai3d": {
+   "id": "dinusamantadebugsherubhai3d",
+   "name": "dinusamanta-debug/sheru-bhai-3d",
+   "aliases": [
+    "dinusamanta-debug/sheru-bhai-3d"
+   ],
+   "keys": [
+    "gh:dinusamanta-debug"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/dinusamanta-debug/sheru-bhai-3d",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -9895,6 +11405,43 @@
     ]
    }
   },
+  "dziesjecbalpi89primocachedesktoplatestve": {
+   "id": "dziesjecbalpi89primocachedesktoplatestve",
+   "name": "dziesjecbalpi89/Primocache-Desktop-Latest-Version-2026",
+   "aliases": [
+    "dziesjecbalpi89/Primocache-Desktop-Latest-Version-2026"
+   ],
+   "keys": [
+    "gh:dziesjecbalpi89"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/dziesjecbalpi89/Primocache-Desktop-Latest-Version-2026",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "eas": {
    "id": "eas",
    "name": "eas",
@@ -10107,6 +11654,80 @@
     "register"
    ],
    "mainnetSince": "2026-12-03"
+  },
+  "eday25candleclashmini": {
+   "id": "eday25candleclashmini",
+   "name": "Eday25/candleclash-mini",
+   "aliases": [
+    "Eday25/candleclash-mini"
+   ],
+   "keys": [
+    "gh:eday25"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Eday25/candleclash-mini",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "ediviewpointlexbolivialegalaios": {
+   "id": "ediviewpointlexbolivialegalaios",
+   "name": "ediviewpoint/lexbolivia-legal-ai-os",
+   "aliases": [
+    "ediviewpoint/lexbolivia-legal-ai-os"
+   ],
+   "keys": [
+    "gh:ediviewpoint"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/ediviewpoint/lexbolivia-legal-ai-os",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "edumar111capybaranftcontract": {
    "id": "edumar111capybaranftcontract",
@@ -12244,6 +13865,44 @@
     "onderzoek"
    ]
   },
+  "evoziosksolarchain": {
+   "id": "evoziosksolarchain",
+   "name": "evoziosk/solarchain",
+   "aliases": [
+    "evoziosk/solarchain"
+   ],
+   "keys": [
+    "gh:evoziosk"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/evoziosk/solarchain",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://solarchain-green.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "experimental": {
    "id": "experimental",
    "name": "Experimental",
@@ -12452,6 +14111,43 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/lodestarprotocol/fely-testnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "ffxrqyzby954createaccumulatingjumpsinthe": {
+   "id": "ffxrqyzby954createaccumulatingjumpsinthe",
+   "name": "ffxrqyzby954-create/Accumulating-Jumps-in-the-Zakai-Equation",
+   "aliases": [
+    "ffxrqyzby954-create/Accumulating-Jumps-in-the-Zakai-Equation"
+   ],
+   "keys": [
+    "gh:ffxrqyzby954-create"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/ffxrqyzby954-create/Accumulating-Jumps-in-the-Zakai-Equation",
      "strength": "technical"
     }
    ],
@@ -12741,6 +14437,45 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "flashwareink20cli": {
+   "id": "flashwareink20cli",
+   "name": "Flash-ware/ink20-cli",
+   "aliases": [
+    "Flash-ware/ink20-cli"
+   ],
+   "keys": [
+    "d:ink20.xyz",
+    "gh:flash-ware"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Flash-ware/ink20-cli",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://ink20.xyz",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -15483,6 +17218,43 @@
     "github"
    ]
   },
+  "hunjyeongmainnetnodeupdates": {
+   "id": "hunjyeongmainnetnodeupdates",
+   "name": "hunjyeong/mainnet-node-updates",
+   "aliases": [
+    "hunjyeong/mainnet-node-updates"
+   ],
+   "keys": [
+    "gh:hunjyeong"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/hunjyeong/mainnet-node-updates",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "hyperevm": {
    "id": "hyperevm",
    "name": "HyperEVM",
@@ -15605,6 +17377,43 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "iaqdam45rangroadweb3tokengame": {
+   "id": "iaqdam45rangroadweb3tokengame",
+   "name": "iaqdam45/Rang-Road---Web3-Token-Game",
+   "aliases": [
+    "iaqdam45/Rang-Road---Web3-Token-Game"
+   ],
+   "keys": [
+    "gh:iaqdam45"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/iaqdam45/Rang-Road---Web3-Token-Game",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "ibal3233evidencerecoveryartifact": {
@@ -15840,6 +17649,43 @@
     "onderzoek"
    ]
   },
+  "ilaynu10pioneeryieldmainnet": {
+   "id": "ilaynu10pioneeryieldmainnet",
+   "name": "ilaynu10/pioneeryield-mainnet",
+   "aliases": [
+    "ilaynu10/pioneeryield-mainnet"
+   ],
+   "keys": [
+    "gh:ilaynu10"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/ilaynu10/pioneeryield-mainnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "imadegoodstuffagentchain": {
    "id": "imadegoodstuffagentchain",
    "name": "imadegoodstuff/agent-chain",
@@ -15870,6 +17716,43 @@
     }
    ],
    "architecture": "OP rollup-config",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "immrkpaseomatterboard": {
+   "id": "immrkpaseomatterboard",
+   "name": "immrk/paseo-matter-board",
+   "aliases": [
+    "immrk/paseo-matter-board"
+   ],
+   "keys": [
+    "gh:immrk"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/immrk/paseo-matter-board",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -15941,6 +17824,43 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "importecuadorsamakerx402baseguard": {
+   "id": "importecuadorsamakerx402baseguard",
+   "name": "importecuadorsa-maker/x402-base-guard",
+   "aliases": [
+    "importecuadorsa-maker/x402-base-guard"
+   ],
+   "keys": [
+    "gh:importecuadorsa-maker"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/importecuadorsa-maker/x402-base-guard",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "incentium": {
@@ -16525,6 +18445,44 @@
    "liveRpc": "http://20.253.174.32:80/ext/bc/2ALtzRYgRpRWnTgjdrMArkMvU6RTpcjs7VWmupqYaPrHDrHLSd/rpc",
    "mainnetSince": "2026-12-15"
   },
+  "investor567768lastcard": {
+   "id": "investor567768lastcard",
+   "name": "investor567768/last-card",
+   "aliases": [
+    "investor567768/last-card"
+   ],
+   "keys": [
+    "gh:investor567768"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/investor567768/last-card",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://playlastcard.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "iotaevm": {
    "id": "iotaevm",
    "name": "IOTA EVM",
@@ -16679,6 +18637,43 @@
     "register"
    ]
   },
+  "ivanlee1007uninusrolluptestfixture": {
+   "id": "ivanlee1007uninusrolluptestfixture",
+   "name": "ivanlee1007/uninus-rollup-test-fixture",
+   "aliases": [
+    "ivanlee1007/uninus-rollup-test-fixture"
+   ],
+   "keys": [
+    "gh:ivanlee1007"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/ivanlee1007/uninus-rollup-test-fixture",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "ivansolana": {
    "id": "ivansolana",
    "name": "Ivan Solana",
@@ -16705,6 +18700,80 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/russtolioss/pepe-ivan-devnet-assets",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "jherrm1ahcallout": {
+   "id": "jherrm1ahcallout",
+   "name": "jherrm1ah/callout",
+   "aliases": [
+    "jherrm1ah/callout"
+   ],
+   "keys": [
+    "gh:jherrm1ah"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/jherrm1ah/callout",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "jiusiprobasescopeapi": {
+   "id": "jiusiprobasescopeapi",
+   "name": "jiusipro/basescope-api",
+   "aliases": [
+    "jiusipro/basescope-api"
+   ],
+   "keys": [
+    "gh:jiusipro"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/jiusipro/basescope-api",
      "strength": "technical"
     }
    ],
@@ -16758,6 +18827,118 @@
    ],
    "families": [
     "markt"
+   ]
+  },
+  "johncapzzexodustreasuryarena": {
+   "id": "johncapzzexodustreasuryarena",
+   "name": "John-Capzz/exodus-treasury-arena",
+   "aliases": [
+    "John-Capzz/exodus-treasury-arena"
+   ],
+   "keys": [
+    "gh:john-capzz"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/John-Capzz/exodus-treasury-arena",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://exodus-treasury-arena.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "johnykid123cacheforge": {
+   "id": "johnykid123cacheforge",
+   "name": "JohnyKid123/CacheForge",
+   "aliases": [
+    "JohnyKid123/CacheForge"
+   ],
+   "keys": [
+    "gh:johnykid123"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/JohnyKid123/CacheForge",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "juanbrujounrollyou": {
+   "id": "juanbrujounrollyou",
+   "name": "juanbrujo/unrollyou",
+   "aliases": [
+    "juanbrujo/unrollyou"
+   ],
+   "keys": [
+    "gh:juanbrujo"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/juanbrujo/unrollyou",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "jzbzmayanode": {
@@ -16940,6 +19121,44 @@
     }
    ],
    "architecture": "Cosmos chain.json",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "karansinghbishtanimalspirits": {
+   "id": "karansinghbishtanimalspirits",
+   "name": "KaranSinghBisht/animal-spirits",
+   "aliases": [
+    "KaranSinghBisht/animal-spirits"
+   ],
+   "keys": [
+    "gh:karansinghbisht"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/KaranSinghBisht/animal-spirits",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://animalspirits.vercel.app",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -17232,7 +19451,7 @@
     "d:kinetiq.xyz"
    ],
    "firstSeen": "2026-11-11",
-   "lastActivity": "2026-12-21",
+   "lastActivity": "2026-12-22",
    "stage": "draait",
    "stageHistory": [
     {
@@ -17252,15 +19471,6 @@
      "kind": "eco",
      "what": "ecosystem: launchpad-kandidaat 0x8366a39c…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0x8366a39cc670b4001a1121b8f6a443a643e40951",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-09",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v4) 0xf1c974dc…",
-     "url": "https://testnet.elysium.kinetiq.xyz/address/0xf1c974dc8a0f7e4feaf0ac2894a06991611f47ee",
      "strength": "running"
     },
     {
@@ -17513,6 +19723,15 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0x99bb1e32…",
      "url": "https://testnet.elysium.kinetiq.xyz/address/0x99bb1e323d0ad326ce84fa4b11f25bebef4bdf02",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0xe2e105d3…",
+     "url": "https://testnet.elysium.kinetiq.xyz/address/0xe2e105d3f7209a9da11f83ccf3e7398a753823f1",
      "strength": "running"
     }
    ],
@@ -18230,6 +20449,44 @@
    ],
    "liveRpc": "https://zircon-rpc.kubrix.network"
   },
+  "kunaldralluncross": {
+   "id": "kunaldralluncross",
+   "name": "kunal-drall/uncross",
+   "aliases": [
+    "kunal-drall/uncross"
+   ],
+   "keys": [
+    "gh:kunal-drall"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/kunal-drall/uncross",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://uncross-markets.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "kuspinchain": {
    "id": "kuspinchain",
    "name": "KuSpin Chain",
@@ -18774,6 +21031,43 @@
     "register"
    ]
   },
+  "leanclassic": {
+   "id": "leanclassic",
+   "name": "Lean Classic",
+   "aliases": [
+    "Lean Classic"
+   ],
+   "keys": [
+    "n:leanclassic"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/solanaleanapp/sollc-mainnet-observer",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "lemniscate": {
    "id": "lemniscate",
    "name": "Lemniscate",
@@ -18863,6 +21157,43 @@
     "register"
    ],
    "mainnetSince": "2026-12-12"
+  },
+  "leonardoryutaweekendbell": {
+   "id": "leonardoryutaweekendbell",
+   "name": "LeonardoRyuta/weekend-bell",
+   "aliases": [
+    "LeonardoRyuta/weekend-bell"
+   ],
+   "keys": [
+    "gh:leonardoryuta"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/LeonardoRyuta/weekend-bell",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "lgelectronicsadchain": {
    "id": "lgelectronicsadchain",
@@ -19217,6 +21548,53 @@
    ],
    "chainIds": [
     "19529"
+   ]
+  },
+  "limenialabslimenia": {
+   "id": "limenialabslimenia",
+   "name": "limenialabs/limenia",
+   "aliases": [
+    "limenialabs/limenia",
+    "limenialabs/limenia-contracts"
+   ],
+   "keys": [
+    "gh:limenialabs"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/limenialabs/limenia",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/limenialabs/limenia-contracts",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "linera": {
@@ -19799,7 +22177,8 @@
    "id": "logchain",
    "name": "LOG Chain",
    "aliases": [
-    "LOG Chain"
+    "LOG Chain",
+    "logchain"
    ],
    "keys": [
     "d:uselog.xyz",
@@ -19807,7 +22186,7 @@
     "n:logchain"
    ],
    "firstSeen": "2026-12-13",
-   "lastActivity": "2026-12-21",
+   "lastActivity": "2026-12-22",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -19895,6 +22274,16 @@
      "what": "viem: mainnet · ID 76401",
      "url": "https://github.com/wevm/viem/blob/main/src/chains/definitions/logChain.ts",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "cosmos",
+     "family": "register",
+     "kind": "mainnet",
+     "what": "cosmos: mainnet",
+     "url": "https://github.com/cosmos/chain-registry/tree/master/logchain",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -20045,6 +22434,158 @@
     "launchpad": []
    }
   },
+  "lopeselioparkwrightblitz": {
+   "id": "lopeselioparkwrightblitz",
+   "name": "lopeselio/parkwright-blitz",
+   "aliases": [
+    "lopeselio/parkwright-blitz"
+   ],
+   "keys": [
+    "gh:lopeselio"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/lopeselio/parkwright-blitz",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://parkwright-blitz.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "lordgnomishplatform": {
+   "id": "lordgnomishplatform",
+   "name": "LordGnomish/Platform",
+   "aliases": [
+    "LordGnomish/Platform"
+   ],
+   "keys": [
+    "gh:lordgnomish"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/LordGnomish/Platform",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "lspx1halfkeystellar": {
+   "id": "lspx1halfkeystellar",
+   "name": "lspx-1/halfkey-stellar",
+   "aliases": [
+    "lspx-1/halfkey-stellar"
+   ],
+   "keys": [
+    "d:lspx.org",
+    "gh:lspx-1"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/lspx-1/halfkey-stellar",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://halfkey-stellar.lspx.org",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "lsudokoclawstreet": {
+   "id": "lsudokoclawstreet",
+   "name": "LSUDOKO/claw-street",
+   "aliases": [
+    "LSUDOKO/claw-street"
+   ],
+   "keys": [
+    "gh:lsudoko"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/LSUDOKO/claw-street",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://claw-street.adoranto737.workers.dev",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "ltc": {
    "id": "ltc",
    "name": "LTC",
@@ -20191,6 +22732,43 @@
    ],
    "mainnetSince": "2026-12-04",
    "liveRpc": "https://evm-rpc.lumera.io"
+  },
+  "luminasoulslsaixdex": {
+   "id": "luminasoulslsaixdex",
+   "name": "LuminaSouls/lsaix-dex",
+   "aliases": [
+    "LuminaSouls/lsaix-dex"
+   ],
+   "keys": [
+    "gh:luminasouls"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/LuminaSouls/lsaix-dex",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "luxa": {
    "id": "luxa",
@@ -20489,6 +23067,82 @@
    ],
    "liveRpc": "https://rpc.lxon.in"
   },
+  "magicianhaxrivermarketholdem": {
+   "id": "magicianhaxrivermarketholdem",
+   "name": "Magicianhax/river-market-holdem",
+   "aliases": [
+    "Magicianhax/river-market-holdem"
+   ],
+   "keys": [
+    "gh:magicianhax"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Magicianhax/river-market-holdem",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://river-market-holdem.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "maixuancanhlythara": {
+   "id": "maixuancanhlythara",
+   "name": "maixuancanh/lythara",
+   "aliases": [
+    "maixuancanh/lythara"
+   ],
+   "keys": [
+    "gh:maixuancanh"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/maixuancanh/lythara",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://lythara-blitz-v11.vercel.app/shore.html?mode=story&er=devnet",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "maiyasahmedamino": {
    "id": "maiyasahmedamino",
    "name": "Maiyas-Ahmed/amino",
@@ -20519,6 +23173,80 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "marcuskaramsourcesemroute": {
+   "id": "marcuskaramsourcesemroute",
+   "name": "MarcusKaram-source/semroute",
+   "aliases": [
+    "MarcusKaram-source/semroute"
+   ],
+   "keys": [
+    "gh:marcuskaram-source"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/MarcusKaram-source/semroute",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "mariuszroguskicatalystcenterinventoryrep": {
+   "id": "mariuszroguskicatalystcenterinventoryrep",
+   "name": "mariuszroguski/catalyst-center-inventory-report",
+   "aliases": [
+    "mariuszroguski/catalyst-center-inventory-report"
+   ],
+   "keys": [
+    "gh:mariuszroguski"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/mariuszroguski/catalyst-center-inventory-report",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -20658,6 +23386,43 @@
    ],
    "website": "https://maroo.io",
    "mainnetSince": "2026-11-21"
+  },
+  "martijnwiptangoagenda": {
+   "id": "martijnwiptangoagenda",
+   "name": "martijnwip/tango-agenda",
+   "aliases": [
+    "martijnwip/tango-agenda"
+   ],
+   "keys": [
+    "gh:martijnwip"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/martijnwip/tango-agenda",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "marvinparanoidyapchain": {
    "id": "marvinparanoidyapchain",
@@ -20912,6 +23677,44 @@
    "liveRpc": "https://rpc.mcnblockchain.com",
    "mainnetSince": "2026-12-02"
   },
+  "mdjahid09inktus": {
+   "id": "mdjahid09inktus",
+   "name": "mdjahid09/inktus",
+   "aliases": [
+    "mdjahid09/inktus"
+   ],
+   "keys": [
+    "gh:mdjahid09"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/mdjahid09/inktus",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://inktus.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "memento": {
    "id": "memento",
    "name": "Memento",
@@ -21002,6 +23805,43 @@
     "register"
    ],
    "mainnetSince": "2026-12-04"
+  },
+  "merghenimedmoetezenterprisenetworksecuri": {
+   "id": "merghenimedmoetezenterprisenetworksecuri",
+   "name": "Mergheni-Med-Moetez/enterprise-network-security-lab",
+   "aliases": [
+    "Mergheni-Med-Moetez/enterprise-network-security-lab"
+   ],
+   "keys": [
+    "gh:mergheni-med-moetez"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Mergheni-Med-Moetez/enterprise-network-security-lab",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "mersennet": {
    "id": "mersennet",
@@ -21430,6 +24270,43 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "mhsohel198langarbpulsespotscanner": {
+   "id": "mhsohel198langarbpulsespotscanner",
+   "name": "mhsohel198-lang/arbpulse-spot-scanner",
+   "aliases": [
+    "mhsohel198-lang/arbpulse-spot-scanner"
+   ],
+   "keys": [
+    "gh:mhsohel198-lang"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/mhsohel198-lang/arbpulse-spot-scanner",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "miamachain202610": {
@@ -22810,6 +25687,43 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "muhammadhashim10azuretaskflowcosmosdb": {
+   "id": "muhammadhashim10azuretaskflowcosmosdb",
+   "name": "Muhammadhashim10/azure-taskflow-cosmos-db",
+   "aliases": [
+    "Muhammadhashim10/azure-taskflow-cosmos-db"
+   ],
+   "keys": [
+    "gh:muhammadhashim10"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Muhammadhashim10/azure-taskflow-cosmos-db",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "multialgo": {
@@ -26460,6 +29374,43 @@
     "onderzoek"
    ]
   },
+  "nickthelegendcrasho": {
+   "id": "nickthelegendcrasho",
+   "name": "nickthelegend/crasho",
+   "aliases": [
+    "nickthelegend/crasho"
+   ],
+   "keys": [
+    "gh:nickthelegend"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/nickthelegend/crasho",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "nickwestzkpoptimism": {
    "id": "nickwestzkpoptimism",
    "name": "nickwest-zkp/optimism",
@@ -26693,6 +29644,43 @@
     "overig"
    ]
   },
+  "nightloomdevledge": {
+   "id": "nightloomdevledge",
+   "name": "nightloom-dev/ledge",
+   "aliases": [
+    "nightloom-dev/ledge"
+   ],
+   "keys": [
+    "gh:nightloom-dev"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/nightloom-dev/ledge",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "nile": {
    "id": "nile",
    "name": "Nile",
@@ -26892,6 +29880,81 @@
     "github"
    ]
   },
+  "nizarsyahmi37hush": {
+   "id": "nizarsyahmi37hush",
+   "name": "nizarsyahmi37/hush",
+   "aliases": [
+    "nizarsyahmi37/hush"
+   ],
+   "keys": [
+    "gh:nizarsyahmi37"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/nizarsyahmi37/hush",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://hush-magicblock.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "nlqdesigncaillouzamaconfidentialallowanc": {
+   "id": "nlqdesigncaillouzamaconfidentialallowanc",
+   "name": "nlq-design/caillou-zama-confidential-allowance",
+   "aliases": [
+    "nlq-design/caillou-zama-confidential-allowance"
+   ],
+   "keys": [
+    "gh:nlq-design"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/nlq-design/caillou-zama-confidential-allowance",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "noahgoadfoxoplazashowdown": {
    "id": "noahgoadfoxoplazashowdown",
    "name": "noahgoad/foxo-plaza-showdown",
@@ -26922,6 +29985,43 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "node101iopqvalidatorbindings": {
+   "id": "node101iopqvalidatorbindings",
+   "name": "node101-io/pq-validator-bindings",
+   "aliases": [
+    "node101-io/pq-validator-bindings"
+   ],
+   "keys": [
+    "gh:node101-io"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/node101-io/pq-validator-bindings",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -27162,6 +30262,43 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "noirvelabsnoirvecontracts": {
+   "id": "noirvelabsnoirvecontracts",
+   "name": "noirve-labs/noirve-contracts",
+   "aliases": [
+    "noirve-labs/noirve-contracts"
+   ],
+   "keys": [
+    "gh:noirve-labs"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/noirve-labs/noirve-contracts",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "nowafinance": {
@@ -27765,6 +30902,81 @@
     "github"
    ]
   },
+  "okdurdipixelrealtimeanalyticsengine": {
+   "id": "okdurdipixelrealtimeanalyticsengine",
+   "name": "okdurdi-pixel/realtime-analytics-engine",
+   "aliases": [
+    "okdurdi-pixel/realtime-analytics-engine"
+   ],
+   "keys": [
+    "gh:okdurdi-pixel"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/okdurdi-pixel/realtime-analytics-engine",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://okdurdi-pixel.github.io/realtime-analytics-engine/web/",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "olsols4thawticket": {
+   "id": "olsols4thawticket",
+   "name": "OlsOls4/thaw-ticket",
+   "aliases": [
+    "OlsOls4/thaw-ticket"
+   ],
+   "keys": [
+    "gh:olsols4"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/OlsOls4/thaw-ticket",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "omnicoin": {
    "id": "omnicoin",
    "name": "Omnicoin",
@@ -28110,6 +31322,55 @@
      "strength": "technical"
     }
    ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "opengranttechpqbandwidth": {
+   "id": "opengranttechpqbandwidth",
+   "name": "opengrant-tech/pq-bandwidth",
+   "aliases": [
+    "opengrant-tech/pq-bandwidth",
+    "opengrant-tech/slot-timechain"
+   ],
+   "keys": [
+    "d:opengrant.tech",
+    "gh:opengrant-tech"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/opengrant-tech/pq-bandwidth",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/opengrant-tech/slot-timechain",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://www.opengrant.tech/slot",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -29138,6 +32399,80 @@
     "github"
    ]
   },
+  "parsa4523routekit": {
+   "id": "parsa4523routekit",
+   "name": "parsa4523/route-kit",
+   "aliases": [
+    "parsa4523/route-kit"
+   ],
+   "keys": [
+    "gh:parsa4523"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/parsa4523/route-kit",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "patelyashgokulopsgtmrpoperationcostrollu": {
+   "id": "patelyashgokulopsgtmrpoperationcostrollu",
+   "name": "patelyashgokul-ops/gt_mrp_operation_cost_rollup",
+   "aliases": [
+    "patelyashgokul-ops/gt_mrp_operation_cost_rollup"
+   ],
+   "keys": [
+    "gh:patelyashgokul-ops"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/patelyashgokul-ops/gt_mrp_operation_cost_rollup",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "paymosethereum": {
    "id": "paymosethereum",
    "name": "Paymos Ethereum",
@@ -29275,6 +32610,80 @@
     "register"
    ]
   },
+  "penguinpeckerstreetdex": {
+   "id": "penguinpeckerstreetdex",
+   "name": "penguinpecker/streetdex",
+   "aliases": [
+    "penguinpecker/streetdex"
+   ],
+   "keys": [
+    "gh:penguinpecker"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/penguinpecker/streetdex",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "pennywalletpenny": {
+   "id": "pennywalletpenny",
+   "name": "PennyWallet/Penny",
+   "aliases": [
+    "PennyWallet/Penny"
+   ],
+   "keys": [
+    "gh:pennywallet"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/PennyWallet/Penny",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "pentagonchain": {
    "id": "pentagonchain",
    "name": "Pentagon Chain",
@@ -29386,6 +32795,43 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "perfectappstmoohdevnet": {
+   "id": "perfectappstmoohdevnet",
+   "name": "PerfectAppstm/ooh-devnet",
+   "aliases": [
+    "PerfectAppstm/ooh-devnet"
+   ],
+   "keys": [
+    "gh:perfectappstm"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/PerfectAppstm/ooh-devnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "pesosolana": {
@@ -31090,6 +34536,45 @@
    ],
    "website": "https://aethrion.pages.dev",
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "prashantthakur77sealedcall": {
+   "id": "prashantthakur77sealedcall",
+   "name": "Prashant-thakur77/sealed-call",
+   "aliases": [
+    "Prashant-thakur77/sealed-call"
+   ],
+   "keys": [
+    "d:prashantthakur.dev",
+    "gh:prashant-thakur77"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Prashant-thakur77/sealed-call",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://sealedcall.prashantthakur.dev",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -33821,6 +37306,127 @@
     "launchpad": []
    }
   },
+  "ragiibcarsimgame": {
+   "id": "ragiibcarsimgame",
+   "name": "ragiib/Car_Sim_Game",
+   "aliases": [
+    "ragiib/Car_Sim_Game"
+   ],
+   "keys": [
+    "gh:ragiib"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/ragiib/Car_Sim_Game",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "randomlbsgqmswatch": {
+   "id": "randomlbsgqmswatch",
+   "name": "Randomlbsg/qms-watch",
+   "aliases": [
+    "Randomlbsg/qms-watch"
+   ],
+   "keys": [
+    "gh:randomlbsg"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Randomlbsg/qms-watch",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "raselindapolystertestnet": {
+   "id": "raselindapolystertestnet",
+   "name": "raselinda/Polyster-testnet-",
+   "aliases": [
+    "raselinda/Polyster-testnet-",
+    "raselinda/Flop-testnet-"
+   ],
+   "keys": [
+    "gh:raselinda"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/raselinda/Polyster-testnet-",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/raselinda/Flop-testnet-",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "rayls": {
    "id": "rayls",
    "name": "Rayls",
@@ -33872,6 +37478,43 @@
    ],
    "families": [
     "markt",
+    "github"
+   ]
+  },
+  "rayyansyed248cyberretailordersetlpipelin": {
+   "id": "rayyansyed248cyberretailordersetlpipelin",
+   "name": "rayyansyed248-cyber/retail-orders-etl-pipeline",
+   "aliases": [
+    "rayyansyed248-cyber/retail-orders-etl-pipeline"
+   ],
+   "keys": [
+    "gh:rayyansyed248-cyber"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/rayyansyed248-cyber/retail-orders-etl-pipeline",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
     "github"
    ]
   },
@@ -34076,6 +37719,43 @@
      "kind": "lead",
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/himanshu-rawat77/LanaAI-CLI",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "redababadelbombermancmlv": {
+   "id": "redababadelbombermancmlv",
+   "name": "redababa-del/Bomberman-C-MLV",
+   "aliases": [
+    "redababa-del/Bomberman-C-MLV"
+   ],
+   "keys": [
+    "gh:redababa-del"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/redababa-del/Bomberman-C-MLV",
      "strength": "technical"
     }
    ],
@@ -34378,6 +38058,43 @@
    },
    "org": "Subzero Labs"
   },
+  "rinto02devilmaycry5android": {
+   "id": "rinto02devilmaycry5android",
+   "name": "Rinto02/devil-may-cry-5-android",
+   "aliases": [
+    "Rinto02/devil-may-cry-5-android"
+   ],
+   "keys": [
+    "gh:rinto02"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Rinto02/devil-may-cry-5-android",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "riverbit": {
    "id": "riverbit",
    "name": "Riverbit",
@@ -34647,6 +38364,44 @@
    },
    "org": "Robinhood",
    "mainnetSince": "2026-10-28"
+  },
+  "rohitamalrajsolduel": {
+   "id": "rohitamalrajsolduel",
+   "name": "Rohitamalraj/Sol-Duel",
+   "aliases": [
+    "Rohitamalraj/Sol-Duel"
+   ],
+   "keys": [
+    "gh:rohitamalraj"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Rohitamalraj/Sol-Duel",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://sol-duel-eta.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "rsweth": {
    "id": "rsweth",
@@ -35046,6 +38801,81 @@
     "github"
    ]
   },
+  "saaidbasha84atitechnologiesmainnet": {
+   "id": "saaidbasha84atitechnologiesmainnet",
+   "name": "saaidbasha84/ATITechnologies-MainNet",
+   "aliases": [
+    "saaidbasha84/ATITechnologies-MainNet"
+   ],
+   "keys": [
+    "gh:saaidbasha84"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/saaidbasha84/ATITechnologies-MainNet",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://atitechnologies-mainnet.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "safelife4200shipitefficiencylivechecks": {
+   "id": "safelife4200shipitefficiencylivechecks",
+   "name": "safelife4200-ship-it/efficiency-live-checks",
+   "aliases": [
+    "safelife4200-ship-it/efficiency-live-checks"
+   ],
+   "keys": [
+    "gh:safelife4200-ship-it"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/safelife4200-ship-it/efficiency-live-checks",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "safeneytavchain": {
    "id": "safeneytavchain",
    "name": "safeney/Tavchain",
@@ -35084,6 +38914,118 @@
     "github"
    ]
   },
+  "saigawadevitlogisticspodmst": {
+   "id": "saigawadevitlogisticspodmst",
+   "name": "saigawade-vit/logistics-pod-mst",
+   "aliases": [
+    "saigawade-vit/logistics-pod-mst"
+   ],
+   "keys": [
+    "gh:saigawade-vit"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/saigawade-vit/logistics-pod-mst",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "sakshamuniyaldive": {
+   "id": "sakshamuniyaldive",
+   "name": "sakshamuniyal/dive",
+   "aliases": [
+    "sakshamuniyal/dive"
+   ],
+   "keys": [
+    "gh:sakshamuniyal"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/sakshamuniyal/dive",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "sametxzorbitpropstellar": {
+   "id": "sametxzorbitpropstellar",
+   "name": "Sametxz/orbitprop-stellar",
+   "aliases": [
+    "Sametxz/orbitprop-stellar"
+   ],
+   "keys": [
+    "gh:sametxz"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Sametxz/orbitprop-stellar",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://orbitprop.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "sampaisiap": {
    "id": "sampaisiap",
    "name": "Sampai Siap",
@@ -35113,6 +39055,44 @@
      "strength": "technical"
     }
    ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "samyadebbluffex": {
+   "id": "samyadebbluffex",
+   "name": "SamyaDeb/bluffex",
+   "aliases": [
+    "SamyaDeb/bluffex"
+   ],
+   "keys": [
+    "gh:samyadeb"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/SamyaDeb/bluffex",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://bluffex.vercel.app",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -36276,6 +40256,91 @@
    ],
    "mainnetSince": "2026-11-17"
   },
+  "shreeeaishreeesproject": {
+   "id": "shreeeaishreeesproject",
+   "name": "shreeeai/shreeesproject",
+   "aliases": [
+    "shreeeai/shreeesproject",
+    "shreeeai/shreesproject"
+   ],
+   "keys": [
+    "gh:shreeeai"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/shreeeai/shreeesproject",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/shreeeai/shreesproject",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "siddupatel005carracing3d": {
+   "id": "siddupatel005carracing3d",
+   "name": "siddupatel005/CAR-RACING-3D",
+   "aliases": [
+    "siddupatel005/CAR-RACING-3D"
+   ],
+   "keys": [
+    "gh:siddupatel005"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/siddupatel005/CAR-RACING-3D",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://car-racing-3d-ten.vercel.app",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "simplechain": {
    "id": "simplechain",
    "name": "SimpleChain",
@@ -36348,6 +40413,80 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "singmingeeapexracing": {
+   "id": "singmingeeapexracing",
+   "name": "Singmingee/apex-racing",
+   "aliases": [
+    "Singmingee/apex-racing"
+   ],
+   "keys": [
+    "gh:singmingee"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Singmingee/apex-racing",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "skaabroach853skylinetitans": {
+   "id": "skaabroach853skylinetitans",
+   "name": "SkaaBroach853/Skyline-Titans",
+   "aliases": [
+    "SkaaBroach853/Skyline-Titans"
+   ],
+   "keys": [
+    "gh:skaabroach853"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/SkaaBroach853/Skyline-Titans",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "skygold": {
@@ -36594,6 +40733,45 @@
     "github"
    ]
   },
+  "so0kawscdkcloudflareterraformpoc": {
+   "id": "so0kawscdkcloudflareterraformpoc",
+   "name": "so0k/awscdk-cloudflare-terraform-poc",
+   "aliases": [
+    "so0k/awscdk-cloudflare-terraform-poc"
+   ],
+   "keys": [
+    "d:sheesh.host",
+    "gh:so0k"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/so0k/awscdk-cloudflare-terraform-poc",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://bridge.sheesh.host",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "sobya": {
    "id": "sobya",
    "name": "SOBYA",
@@ -36685,6 +40863,43 @@
     "github"
    ]
   },
+  "softsecopaperdevnet": {
+   "id": "softsecopaperdevnet",
+   "name": "softseco/paper-devnet",
+   "aliases": [
+    "softseco/paper-devnet"
+   ],
+   "keys": [
+    "gh:softseco"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/softseco/paper-devnet",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "sol": {
    "id": "sol",
    "name": "SOL",
@@ -36754,6 +40969,43 @@
    ],
    "website": "https://solanaclassic.net",
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "solanaleanappsollcmainnetobserver": {
+   "id": "solanaleanappsollcmainnetobserver",
+   "name": "solanaleanapp/sollc-mainnet-observer",
+   "aliases": [
+    "solanaleanapp/sollc-mainnet-observer"
+   ],
+   "keys": [
+    "gh:solanaleanapp"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/solanaleanapp/sollc-mainnet-observer",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -38048,6 +42300,43 @@
     "register"
    ]
   },
+  "sunjacobil2stencil": {
+   "id": "sunjacobil2stencil",
+   "name": "sun-jacobi/l2-stencil",
+   "aliases": [
+    "sun-jacobi/l2-stencil"
+   ],
+   "keys": [
+    "gh:sun-jacobi"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/sun-jacobi/l2-stencil",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "superiorhealth": {
    "id": "superiorhealth",
    "name": "Superior Health",
@@ -38219,6 +42508,43 @@
     ],
     "launchpad": []
    }
+  },
+  "swatantrachainswatantrachain": {
+   "id": "swatantrachainswatantrachain",
+   "name": "swatantrachain/swatantrachain",
+   "aliases": [
+    "swatantrachain/swatantrachain"
+   ],
+   "keys": [
+    "gh:swatantrachain"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/swatantrachain/swatantrachain",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
   },
   "sweth": {
    "id": "sweth",
@@ -39222,6 +43548,53 @@
     "onderzoek"
    ]
   },
+  "terramikexrplinscribeskill": {
+   "id": "terramikexrplinscribeskill",
+   "name": "terramike/xrpl-inscribe-skill",
+   "aliases": [
+    "terramike/xrpl-inscribe-skill",
+    "terramike/xahau-inscribe-skill"
+   ],
+   "keys": [
+    "gh:terramike"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/terramike/xrpl-inscribe-skill",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/terramike/xahau-inscribe-skill",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "thanachaitpluksomainnetrpc": {
    "id": "thanachaitpluksomainnetrpc",
    "name": "thanachaiTP/lukso-mainnet-rpc",
@@ -39252,6 +43625,43 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "theapemachineobservatory": {
+   "id": "theapemachineobservatory",
+   "name": "TheApeMachine/observatory",
+   "aliases": [
+    "TheApeMachine/observatory"
+   ],
+   "keys": [
+    "gh:theapemachine"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/TheApeMachine/observatory",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -39325,6 +43735,82 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "tobiknxtarrow": {
+   "id": "tobiknxtarrow",
+   "name": "Tobiknx/T-Arrow",
+   "aliases": [
+    "Tobiknx/T-Arrow"
+   ],
+   "keys": [
+    "gh:tobiknx"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Tobiknx/T-Arrow",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "tokendepotkcc20indexer": {
+   "id": "tokendepotkcc20indexer",
+   "name": "token-depot/kcc20-indexer",
+   "aliases": [
+    "token-depot/kcc20-indexer"
+   ],
+   "keys": [
+    "d:token-depot.com",
+    "gh:token-depot"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/token-depot/kcc20-indexer",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://token-depot.com/kcc20-api/",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "tosschainvivarepublica": {
@@ -39598,6 +44084,44 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "trankhacvyjustdice": {
+   "id": "trankhacvyjustdice",
+   "name": "trankhacvy/just-dice",
+   "aliases": [
+    "trankhacvy/just-dice"
+   ],
+   "keys": [
+    "gh:trankhacvy"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/trankhacvy/just-dice",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://dice-duel.weship.workers.dev",
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -40291,6 +44815,43 @@
    ],
    "families": [
     "register"
+   ]
+  },
+  "unauditedstellar": {
+   "id": "unauditedstellar",
+   "name": "Unaudited Stellar",
+   "aliases": [
+    "Unaudited Stellar"
+   ],
+   "keys": [
+    "n:unauditedstellar"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · naam-in-repo",
+     "url": "https://github.com/bitnormie01/outflow-circuit-breaker",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "unykornrecordchain": {
@@ -41337,6 +45898,43 @@
    ],
    "liveRpc": "https://testnet.virbicoin.com/rpc"
   },
+  "vivekpal1taperunner": {
+   "id": "vivekpal1taperunner",
+   "name": "vivekpal1/taperunner",
+   "aliases": [
+    "vivekpal1/taperunner"
+   ],
+   "keys": [
+    "gh:vivekpal1"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/vivekpal1/taperunner",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "vorachain": {
    "id": "vorachain",
    "name": "VORA Chain",
@@ -41833,6 +46431,44 @@
     "github"
    ]
   },
+  "wenwattqws": {
+   "id": "wenwattqws",
+   "name": "wen-watt/qws",
+   "aliases": [
+    "wen-watt/qws"
+   ],
+   "keys": [
+    "gh:wen-watt"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/wen-watt/qws",
+     "strength": "technical"
+    }
+   ],
+   "website": "https://wen-watt.github.io/lab/qws.html",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
   "whitechain": {
    "id": "whitechain",
    "name": "whitechain",
@@ -41978,6 +46614,43 @@
    "rpc": [
     "https://rpc.testnet.whitechain.io",
     "https://rpc.whitechain.io"
+   ]
+  },
+  "whitechainhunterblockchainbughunter": {
+   "id": "whitechainhunterblockchainbughunter",
+   "name": "WhiteChainHunter/Blockchain-Bug-Hunter",
+   "aliases": [
+    "WhiteChainHunter/Blockchain-Bug-Hunter"
+   ],
+   "keys": [
+    "gh:whitechainhunter"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/WhiteChainHunter/Blockchain-Bug-Hunter",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "wirefluid": {
@@ -42502,6 +47175,43 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "xavio2495ysen": {
+   "id": "xavio2495ysen",
+   "name": "xavio2495/ysen",
+   "aliases": [
+    "xavio2495/ysen"
+   ],
+   "keys": [
+    "gh:xavio2495"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/xavio2495/ysen",
+     "strength": "technical"
+    }
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
    ]
   },
   "xdcindiaxdcpqdevnet": {
@@ -43279,6 +47989,43 @@
     }
    ],
    "architecture": "genesis",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (github)"
+   ],
+   "families": [
+    "github"
+   ]
+  },
+  "yoiioy700bugbountysecurityskills": {
+   "id": "yoiioy700bugbountysecurityskills",
+   "name": "yoiioy700/bug-bounty-security-skills",
+   "aliases": [
+    "yoiioy700/bug-bounty-security-skills"
+   ],
+   "keys": [
+    "gh:yoiioy700"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "lead",
+   "stageHistory": [
+    {
+     "stage": "lead",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/yoiioy700/bug-bounty-security-skills",
+     "strength": "technical"
+    }
+   ],
    "confidence": "C",
    "reasons": [
     "één technisch signaal (github)"
@@ -44623,16 +49370,37 @@
    "aliases": [
     "ZETAPHY",
     "elcrazycol/mabed",
-    "KarChain"
+    "KarChain",
+    "ChieftainDisconnect/hqjybe",
+    "huntersenseirope/lueveg",
+    "Decicliraise/ckiqoy",
+    "SeniorOvercome/ubbqxn",
+    "speedalchemistremain/utdurs",
+    "nadirblazesoar/ojbftt",
+    "groundmasterwhisper/dnfnbr",
+    "LabelLevelTongs41/vygagx",
+    "CrossProductionSense/sytquv"
    ],
    "keys": [
     "d:sslip.io",
+    "gh:chieftaindisconnect",
+    "gh:cosmicstudentload",
+    "gh:crossproductionsense",
+    "gh:decicliraise",
     "gh:elcrazycol",
+    "gh:groundmasterwhisper",
+    "gh:huntersenseirope",
+    "gh:labelleveltongs41",
+    "gh:mergekhanconcentrate",
+    "gh:nadirblazesoar",
+    "gh:seniorovercome",
+    "gh:speedalchemistremain",
+    "gh:vergeseniorshack",
     "id:7652",
     "n:karchain"
    ],
    "firstSeen": "2026-11-14",
-   "lastActivity": "2026-12-18",
+   "lastActivity": "2026-12-22",
    "stage": "draait",
    "stageHistory": [
     {
@@ -44695,6 +49463,123 @@
      "what": "ethlists-commit: testnet · ID 7652",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7652.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/ChieftainDisconnect/hqjybe",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/huntersenseirope/lueveg",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/Decicliraise/ckiqoy",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/SeniorOvercome/ubbqxn",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/speedalchemistremain/utdurs",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/nadirblazesoar/ojbftt",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/groundmasterwhisper/dnfnbr",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/LabelLevelTongs41/vygagx",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/CrossProductionSense/sytquv",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/nadirblazesoar/tccwmb",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/vergeseniorshack/avhnox",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/cosmicstudentload/mzkfme",
+     "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "github-discovery",
+     "family": "github",
+     "kind": "lead",
+     "what": "github-discovery: aanwijzing · github-config",
+     "url": "https://github.com/mergekhanconcentrate/dclkat",
+     "strength": "technical"
     }
    ],
    "suspect": {
