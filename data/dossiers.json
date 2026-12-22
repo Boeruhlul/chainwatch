@@ -1964,7 +1964,7 @@
     "n:alpen"
    ],
    "firstSeen": "2026-11-26",
-   "lastActivity": "2026-12-03",
+   "lastActivity": "2026-12-22",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -2016,6 +2016,15 @@
      "what": "ethlists-commit: mainnet · ID 29032",
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-29032.json",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "lifi",
+     "family": "markt",
+     "kind": "mainnet",
+     "what": "lifi: mainnet · ID 29032",
+     "url": "https://explorer.mainnet.alpen.org/",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -2033,7 +2042,8 @@
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 29032)"
    ],
    "families": [
-    "register"
+    "register",
+    "markt"
    ],
    "liveRpc": "https://alpen.mainnet.alpen.org",
    "mainnetSince": "2026-12-03"
@@ -5079,6 +5089,54 @@
     "file": "2026-12-07-weekly.json"
    },
    "org": "BB84"
+  },
+  "bcos": {
+   "id": "bcos",
+   "name": "BCOS",
+   "aliases": [
+    "BCOS"
+   ],
+   "keys": [
+    "id:32902",
+    "n:bcos"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 32902",
+     "url": "https://github.com/ethereum-lists/chains/pull/9325",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "32902"
+   ],
+   "website": "https://workers.dev",
+   "architecture": "EVM",
+   "github": "https://github.com/cloudflare",
+   "rpc": [
+    "https://8086.sementsulms.workers.dev"
+   ],
+   "explorer": "https://sementsul.github.io/BCOS/rpc.html",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
   },
   "bdagcommunity": {
    "id": "bdagcommunity",
@@ -34859,6 +34917,51 @@
     "register"
    ]
   },
+  "prividium1401": {
+   "id": "prividium1401",
+   "name": "Prividium 1401",
+   "aliases": [
+    "Prividium 1401"
+   ],
+   "keys": [
+    "d:prividium.com",
+    "id:1401",
+    "n:prividium1401"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 1401",
+     "url": "https://github.com/ethereum-lists/chains/pull/9327",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "1401"
+   ],
+   "website": "https://prividium.com",
+   "architecture": "EVM",
+   "github": "https://github.com/matter-labs",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "progamer": {
    "id": "progamer",
    "name": "ProGamer",
@@ -46349,6 +46452,50 @@
    "confidence": "A",
    "reasons": [
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 22356)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
+  "wcchain": {
+   "id": "wcchain",
+   "name": "WCChain",
+   "aliases": [
+    "WCChain"
+   ],
+   "keys": [
+    "d:wcchain.org",
+    "id:922",
+    "n:wcchain"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 922",
+     "url": "https://github.com/ethereum-lists/chains/pull/9326",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "922"
+   ],
+   "website": "https://wcchain.org",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
    ],
    "families": [
     "register"

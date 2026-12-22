@@ -10607,6 +10607,174 @@
     "addr": "0xb08ce21402c647c25399bc0a588770fd8444a009"
    },
    "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x25a2518a69e06b5f814ef9c9c5cce35558e091ce",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StabilityPool op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x25a2518a69e06b5f814ef9c9c5cce35558e091ce",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x25a2518a69e06b5f814ef9c9c5cce35558e091ce"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x566d3b67bffc8503e53ea849f971c08f30c2f314",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QimisyuMarketplace op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x566d3b67bffc8503e53ea849f971c08f30c2f314",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x566d3b67bffc8503e53ea849f971c08f30c2f314"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x63b8db21f404188d47ec5a0157d4f2e67afc5a9d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "NexusAccountFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x63b8db21f404188d47ec5a0157d4f2e67afc5a9d",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x63b8db21f404188d47ec5a0157d4f2e67afc5a9d"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x6daa700c2857f61fdeaef6f46da21641214005cd",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "HybridOracle op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x6daa700c2857f61fdeaef6f46da21641214005cd",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x6daa700c2857f61fdeaef6f46da21641214005cd"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x77a9cec0d19b577b777f2483a59f580c72147e5d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "ConstantProductPool op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x77a9cec0d19b577b777f2483a59f580c72147e5d",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x77a9cec0d19b577b777f2483a59f580c72147e5d"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x85f723b7c027e964a7ed5f7d53f7b65c6df30ee0",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x85f723b7c027e964a7ed5f7d53f7b65c6df30ee0",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x85f723b7c027e964a7ed5f7d53f7b65c6df30ee0"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x86d45858c46df6708d861dd01937475e0ce2f99f",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "VaultEngine op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x86d45858c46df6708d861dd01937475e0ce2f99f",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x86d45858c46df6708d861dd01937475e0ce2f99f"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x91e60e0613810449d098b0b5ec8b51a0fe8c8985",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleAccountFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x91e60e0613810449d098b0b5ec8b51a0fe8c8985",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x91e60e0613810449d098b0b5ec8b51a0fe8c8985"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x93164b0a22a69a7cc4febbad39db2e1d0f0c88d1",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QuovFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x93164b0a22a69a7cc4febbad39db2e1d0f0c88d1",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x93164b0a22a69a7cc4febbad39db2e1d0f0c88d1"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0x95abbd59674ff5712cbb1f4711d5026b220c8f7d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "StabilityPool op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x95abbd59674ff5712cbb1f4711d5026b220c8f7d",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x95abbd59674ff5712cbb1f4711d5026b220c8f7d"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0xb8d544cf5a6b8a17f105050b6c49498bbe86490d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "VaultEngine op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xb8d544cf5a6b8a17f105050b6c49498bbe86490d",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xb8d544cf5a6b8a17f105050b6c49498bbe86490d"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0xc0285a3396fe14eedf4342b202101ea399864f83",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "TokenFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xc0285a3396fe14eedf4342b202101ea399864f83",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xc0285a3396fe14eedf4342b202101ea399864f83"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0xc3a1c747dd2f088f7519de5890579fa58c362156",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "ConstantProductPool op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xc3a1c747dd2f088f7519de5890579fa58c362156",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xc3a1c747dd2f088f7519de5890579fa58c362156"
+   },
+   "date": "2026-12-22"
+  },
+  {
+   "key": "chaincontract:qms:0xf7df65dc016dbac5da0839389033fdf582225f34",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "HybridOracle op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xf7df65dc016dbac5da0839389033fdf582225f34",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xf7df65dc016dbac5da0839389033fdf582225f34"
+   },
+   "date": "2026-12-22"
   }
  ],
  "seen": {
@@ -11625,6 +11793,7 @@
    "chaincontract:qms:0x1de24a07d0bd287d2d0eee1c646b9ddc2809ed78",
    "chaincontract:qms:0x208a58c41938e5c5ec50796a69fe2a1e11711251",
    "chaincontract:qms:0x20d23fc1e87525c529e622fd0461a639390d9ef9",
+   "chaincontract:qms:0x25a2518a69e06b5f814ef9c9c5cce35558e091ce",
    "chaincontract:qms:0x2654735749d263ae355565a448d75c7d4184646b",
    "chaincontract:qms:0x28ca750aa1bbbe841061f4f1e391e2d94b26ce88",
    "chaincontract:qms:0x2a70f99a1dd9625033e0635733d9d096ea889839",
@@ -11649,12 +11818,14 @@
    "chaincontract:qms:0x51097afed597b1bb7774406705cd39e91296818d",
    "chaincontract:qms:0x51aaa29f6015eba7418ad15135aa94966e887cb0",
    "chaincontract:qms:0x55b2d4821f835f0f6342b36fe34fb5193a3b58e3",
+   "chaincontract:qms:0x566d3b67bffc8503e53ea849f971c08f30c2f314",
    "chaincontract:qms:0x59ca63b6c1e0b42377edb27d93aa9c1a211f1cb1",
    "chaincontract:qms:0x5beed74362601874039ab23e52418ff591077dca",
    "chaincontract:qms:0x5cef4936a15b8831027f447b18daededf8fd5817",
    "chaincontract:qms:0x5d219ddbc30c2928e4f3d17b1250052798919973",
    "chaincontract:qms:0x5f3dbaa1d284a27a14e87fe3f421286059abda0c",
    "chaincontract:qms:0x60dd805d0af155dd34cbaee4cc9b9019832f83db",
+   "chaincontract:qms:0x63b8db21f404188d47ec5a0157d4f2e67afc5a9d",
    "chaincontract:qms:0x63bc2009bf6bc07fdc1aeeae04ffbf827104d374",
    "chaincontract:qms:0x63f2f329e7d16c24a1e4c9cab5bb4fcd4a604f3a",
    "chaincontract:qms:0x681c993939baed7ce5c76f05df5c0592ba4905b1",
@@ -11663,22 +11834,29 @@
    "chaincontract:qms:0x6cb8eacf79acdf8ecf2d42852a032bc2081c32a2",
    "chaincontract:qms:0x6cd49611a92714d6c554c76e7e1fe5a740b97db3",
    "chaincontract:qms:0x6d2f6b0a530258572ab7be08a3cd04e0a61b62bb",
+   "chaincontract:qms:0x6daa700c2857f61fdeaef6f46da21641214005cd",
    "chaincontract:qms:0x6ff0c02d280e7dc3ed1a1287e087a47e1b3b4b8d",
    "chaincontract:qms:0x753ad529f7bd85c36590231023e4e395626b0878",
+   "chaincontract:qms:0x77a9cec0d19b577b777f2483a59f580c72147e5d",
    "chaincontract:qms:0x77f1e0b5a700b7562d87c38e2ede3b31c92bd47f",
    "chaincontract:qms:0x78b684838bebca0899e5fd8d10498712012dda09",
    "chaincontract:qms:0x7c0c64ae0e5a6bf6206d7f71461a8669a7979dad",
    "chaincontract:qms:0x7e42a66fab750b1adb6649a2bd35a6d249e80fea",
    "chaincontract:qms:0x7f627910ecd3e89aab79519c90cb6caa96e327c1",
    "chaincontract:qms:0x832ce0be4079ec09fba228bd08295392ccd3bf35",
+   "chaincontract:qms:0x85f723b7c027e964a7ed5f7d53f7b65c6df30ee0",
+   "chaincontract:qms:0x86d45858c46df6708d861dd01937475e0ce2f99f",
    "chaincontract:qms:0x8c2290caf7d833bc507e20a187c2443e07567926",
    "chaincontract:qms:0x8ca708730ea4bbe57c706cd8edf65ac91f5757f2",
    "chaincontract:qms:0x8f0fd803a29d86a404783d5ea6cf51bddbab9ec3",
+   "chaincontract:qms:0x91e60e0613810449d098b0b5ec8b51a0fe8c8985",
+   "chaincontract:qms:0x93164b0a22a69a7cc4febbad39db2e1d0f0c88d1",
    "chaincontract:qms:0x9336195c9f85275626278db30f508e676669b57b",
    "chaincontract:qms:0x937d03fa1415ac70e5e7f6493d3fa26e03b0e48d",
    "chaincontract:qms:0x93adf0ab244610878f4652fc545dba88d01da23d",
    "chaincontract:qms:0x9415135c0f7ad76d0f5a7206984cfd0bfa8a16bc",
    "chaincontract:qms:0x9433dbed821f51d69fcd0787747fd1c94505d08d",
+   "chaincontract:qms:0x95abbd59674ff5712cbb1f4711d5026b220c8f7d",
    "chaincontract:qms:0x97c305119f5d98afd11bcd19a1ba8c27d68f3546",
    "chaincontract:qms:0x9d7bb79d9c0e79949c1e98c1f5ef35f58439b4a8",
    "chaincontract:qms:0x9f3a527312402f84aa866f8bacfb385ee68c0070",
@@ -11696,13 +11874,16 @@
    "chaincontract:qms:0xb788bc6b56d3350ec74bd9a052fbba7c8de8354b",
    "chaincontract:qms:0xb7d4a0f9ed64c717d7f5b28f405bc6636c8f2115",
    "chaincontract:qms:0xb8d3f08c49018d8302d868077c5a1dc72620d717",
+   "chaincontract:qms:0xb8d544cf5a6b8a17f105050b6c49498bbe86490d",
    "chaincontract:qms:0xbb4cd4fc7f9c4387a6681cafa10d77efa0b1ef69",
    "chaincontract:qms:0xbb92204312007d08a1568ed67afb877034e9023a",
    "chaincontract:qms:0xbc5c1623aa0b563c449c6fd36bc94aec6e5b0912",
+   "chaincontract:qms:0xc0285a3396fe14eedf4342b202101ea399864f83",
    "chaincontract:qms:0xc0a6af37a7f210900f107d8a3c5db0d6e9f50c9f",
    "chaincontract:qms:0xc0e3f6e65979466694c74e10a09019a3279ded21",
    "chaincontract:qms:0xc169996ad1d41f29e04654b255b190c8f1f0ded1",
    "chaincontract:qms:0xc376032e9f2daa9ad0813c6c3d8e2306744b5b3b",
+   "chaincontract:qms:0xc3a1c747dd2f088f7519de5890579fa58c362156",
    "chaincontract:qms:0xc443b86882c67f42eafc136591964ffc82997154",
    "chaincontract:qms:0xc86ce1f0193942bd32854077b2a58a1b03ed948c",
    "chaincontract:qms:0xc92ae54a4bf3ebab9bcc88cdff3b6b4f77b50bc4",
@@ -11732,6 +11913,7 @@
    "chaincontract:qms:0xf4705dc3fb6f640d635971a2fde9d9efbbaf636e",
    "chaincontract:qms:0xf4a60830e8dd8b847566ef51bb866853ce5a2e40",
    "chaincontract:qms:0xf6ea400da6597eb785fbe33de15b2d7ac31cb7af",
+   "chaincontract:qms:0xf7df65dc016dbac5da0839389033fdf582225f34",
    "chaincontract:qms:0xf8168839705f80fa628f484d59b477924124eaea",
    "chaincontract:qms:0xf989ef931cb05d912140f636d812dad2af1b506e",
    "chaincontract:qms:0xfa4eaa0c403e55d70aba03fc9c0066732aff3d33",
