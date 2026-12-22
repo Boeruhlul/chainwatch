@@ -1950,6 +1950,7 @@
   "formnetwork:main",
   "forta:main",
   "fortachain:main",
+  "fortitude:pre",
   "fortyxnetwork:pre",
   "fortyxnetwork:test",
   "foundry:main",

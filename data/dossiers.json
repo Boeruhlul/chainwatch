@@ -3307,7 +3307,7 @@
    ],
    "firstSeen": "2026-12-14",
    "lastActivity": "2026-12-22",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "lead",
@@ -3315,6 +3315,10 @@
     },
     {
      "stage": "aangekondigd",
+     "date": "2026-12-22"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-22"
     }
    ],
@@ -3336,11 +3340,21 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 20261117",
      "url": "https://github.com/ethereum-lists/chains/pull/9320",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 20261117",
+     "url": "https://github.com/ethereum-lists/chains/pull/9320",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
-   "confidence": "B",
+   "confidence": "A",
    "reasons": [
-    "2 onafhankelijke bronfamilies: github, register"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 20261117)"
    ],
    "families": [
     "github",
@@ -3353,7 +3367,8 @@
    "architecture": "EVM",
    "rpc": [
     "https://rpc-testnet.atveno.ai"
-   ]
+   ],
+   "liveRpc": "https://rpc-testnet.atveno.ai"
   },
   "aultblockchain": {
    "id": "aultblockchain",
@@ -12316,10 +12331,14 @@
    ],
    "firstSeen": "2026-12-22",
    "lastActivity": "2026-12-22",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-22"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-22"
     }
    ],
@@ -12332,6 +12351,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 61220",
      "url": "https://github.com/ethereum-lists/chains/pull/9322",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 61220",
+     "url": "https://github.com/ethereum-lists/chains/pull/9322",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -12342,13 +12370,14 @@
    "rpc": [
     "https://rpc.fab.quest"
    ],
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 61220)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.fab.quest"
   },
   "farmchain": {
    "id": "farmchain",
@@ -13138,6 +13167,50 @@
    ],
    "families": [
     "github"
+   ]
+  },
+  "fortitude": {
+   "id": "fortitude",
+   "name": "Fortitude",
+   "aliases": [
+    "Fortitude"
+   ],
+   "keys": [
+    "d:grexie.com",
+    "id:4134",
+    "n:fortitude"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 4134",
+     "url": "https://github.com/ethereum-lists/chains/pull/9323",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "4134"
+   ],
+   "website": "https://grexie.com",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "fortyxnetwork": {
@@ -14020,7 +14093,7 @@
     "n:upbitl2"
    ],
    "firstSeen": "2026-10-15",
-   "lastActivity": "2026-12-21",
+   "lastActivity": "2026-12-22",
    "stage": "draait",
    "stageHistory": [
     {
@@ -14040,15 +14113,6 @@
      "kind": "testnet",
      "what": "superchain: testnet · ID 91342",
      "url": "https://github.com/ethereum-optimism/superchain-registry/tree/main/superchain/configs/sepolia/giwa",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-16",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v4) 0x9d18e800…",
-     "url": "https://sepolia-explorer.giwa.io/address/0x9d18e8009977eda227cd621c465d36666a3435e0",
      "strength": "running"
     },
     {
@@ -14303,6 +14367,15 @@
      "url": "https://airdropalert.com/airdrops/gama-first-firing/",
      "stage": "testnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0xf962ac9d…",
+     "url": "https://sepolia-explorer.giwa.io/address/0xf962ac9d8596908bca96494ea44991ae3c8508c9",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -45256,6 +45329,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-21"
+  "lastSent": "2026-12-22"
  }
 }
