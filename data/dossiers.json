@@ -3301,15 +3301,21 @@
     "Atveno"
    ],
    "keys": [
+    "d:atveno.ai",
+    "id:20261117",
     "n:atveno"
    ],
    "firstSeen": "2026-12-14",
-   "lastActivity": "2026-12-14",
-   "stage": "lead",
+   "lastActivity": "2026-12-22",
+   "stage": "aangekondigd",
    "stageHistory": [
     {
      "stage": "lead",
      "date": "2026-12-14"
+    },
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-22"
     }
    ],
    "evidence": [
@@ -3321,14 +3327,32 @@
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/ExpertVagabond/atveno-mcp",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 20261117",
+     "url": "https://github.com/ethereum-lists/chains/pull/9320",
+     "strength": "technical"
     }
    ],
-   "confidence": "C",
+   "confidence": "B",
    "reasons": [
-    "één technisch signaal (github)"
+    "2 onafhankelijke bronfamilies: github, register"
    ],
    "families": [
-    "github"
+    "github",
+    "register"
+   ],
+   "chainIds": [
+    "20261117"
+   ],
+   "website": "https://atveno.ai",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc-testnet.atveno.ai"
    ]
   },
   "aultblockchain": {
@@ -12277,6 +12301,53 @@
    ],
    "families": [
     "github"
+   ]
+  },
+  "fabchain": {
+   "id": "fabchain",
+   "name": "Fab Chain",
+   "aliases": [
+    "Fab Chain"
+   ],
+   "keys": [
+    "d:fab.quest",
+    "id:61220",
+    "n:fabchain"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastActivity": "2026-12-22",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-22"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 61220",
+     "url": "https://github.com/ethereum-lists/chains/pull/9322",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "61220"
+   ],
+   "website": "https://fab.quest",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.fab.quest"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "farmchain": {
@@ -26080,12 +26151,16 @@
     "n:nabreus"
    ],
    "firstSeen": "2026-12-21",
-   "lastActivity": "2026-12-21",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-22",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-21"
+    },
+    {
+     "stage": "draait",
+     "date": "2026-12-22"
     }
    ],
    "evidence": [
@@ -26097,6 +26172,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 2743",
      "url": "https://github.com/ethereum-lists/chains/pull/9316",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-22",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 2743",
+     "url": "https://github.com/ethereum-lists/chains/pull/9316",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -26109,13 +26193,14 @@
     "https://explorer.nabreus.com/evm-rpc"
    ],
    "explorer": "https://explorer.nabreus.com",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 2743)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://evm.nabreus.com/rpc"
   },
   "neutronx": {
    "id": "neutronx",
