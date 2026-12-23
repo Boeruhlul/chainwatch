@@ -44894,6 +44894,44 @@
     "register"
    ]
   },
+  "starfishprover": {
+   "id": "starfishprover",
+   "name": "starfishprover",
+   "aliases": [
+    "starfishprover"
+   ],
+   "keys": [
+    "n:starfishprover"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastActivity": "2026-12-23",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-23"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-23",
+     "source": "l2beat",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "l2beat: nieuw in tracking",
+     "url": "https://l2beat.com/scaling/projects/starfishprover",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "L2 / rollup",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "starknetindependentl1": {
    "id": "starknetindependentl1",
    "name": "Starknet independent L1",
@@ -46108,6 +46146,44 @@
      "kind": "upcoming",
      "what": "l2beat: nieuw in tracking",
      "url": "https://l2beat.com/scaling/projects/tacit-pay",
+     "strength": "technical"
+    }
+   ],
+   "architecture": "L2 / rollup",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
+  "tacitstarfish": {
+   "id": "tacitstarfish",
+   "name": "tacit-starfish",
+   "aliases": [
+    "tacit-starfish"
+   ],
+   "keys": [
+    "n:tacitstarfish"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastActivity": "2026-12-23",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-23"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-23",
+     "source": "l2beat",
+     "family": "register",
+     "kind": "upcoming",
+     "what": "l2beat: nieuw in tracking",
+     "url": "https://l2beat.com/scaling/projects/tacit-starfish",
      "strength": "technical"
     }
    ],
