@@ -15900,7 +15900,7 @@
     "n:upbitl2"
    ],
    "firstSeen": "2026-10-15",
-   "lastActivity": "2026-12-22",
+   "lastActivity": "2026-12-23",
    "stage": "draait",
    "stageHistory": [
     {
@@ -15920,24 +15920,6 @@
      "kind": "testnet",
      "what": "superchain: testnet · ID 91342",
      "url": "https://github.com/ethereum-optimism/superchain-registry/tree/main/superchain/configs/sepolia/giwa",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-16",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v4) 0xe77b351c…",
-     "url": "https://sepolia-explorer.giwa.io/address/0xe77b351cea67e0fd812a13a787e67988096e3c8a",
-     "strength": "running"
-    },
-    {
-     "date": "2026-12-16",
-     "source": "ecosystem",
-     "family": "onchain",
-     "kind": "eco",
-     "what": "ecosystem: DEX (Uniswap v4) 0xf11a3a7d…",
-     "url": "https://sepolia-explorer.giwa.io/address/0xf11a3a7d67cf4f1dd18dade719542a54a90fa807",
      "strength": "running"
     },
     {
@@ -16182,6 +16164,24 @@
      "kind": "eco",
      "what": "ecosystem: DEX (Uniswap v4) 0xf962ac9d…",
      "url": "https://sepolia-explorer.giwa.io/address/0xf962ac9d8596908bca96494ea44991ae3c8508c9",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-23",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0x1d563307…",
+     "url": "https://sepolia-explorer.giwa.io/address/0x1d5633078482befac53b182ab44a77b01cf38190",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-23",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v4) 0x3bd898e5…",
+     "url": "https://sepolia-explorer.giwa.io/address/0x3bd898e540ea33681f5797e5151a634620aecf30",
      "strength": "running"
     }
    ],
@@ -50422,6 +50422,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-22"
+  "lastSent": "2026-12-23"
  }
 }
