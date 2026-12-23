@@ -5101,12 +5101,16 @@
     "n:bcos"
    ],
    "firstSeen": "2026-12-22",
-   "lastActivity": "2026-12-22",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-23",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-22"
+    },
+    {
+     "stage": "draait",
+     "date": "2026-12-23"
     }
    ],
    "evidence": [
@@ -5118,6 +5122,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 32902",
      "url": "https://github.com/ethereum-lists/chains/pull/9325",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-23",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 32902",
+     "url": "https://github.com/ethereum-lists/chains/pull/9325",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -5130,13 +5143,14 @@
     "https://8086.sementsulms.workers.dev"
    ],
    "explorer": "https://sementsul.github.io/BCOS/rpc.html",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 32902)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://8086.sementsulms.workers.dev"
   },
   "bdagcommunity": {
    "id": "bdagcommunity",
@@ -23124,6 +23138,53 @@
     "register"
    ],
    "liveRpc": "https://rpc.lxon.in"
+  },
+  "m2coin": {
+   "id": "m2coin",
+   "name": "M2 Coin",
+   "aliases": [
+    "M2 Coin"
+   ],
+   "keys": [
+    "d:m2coin.org",
+    "id:metrochain-1",
+    "n:m2coin"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastActivity": "2026-12-23",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-23"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-23",
+     "source": "keplr-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "keplr-pr: chain-ID-aanvraag · ID metrochain-1",
+     "url": "https://github.com/chainapsis/keplr-chain-registry/pull/1629",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "metrochain-1"
+   ],
+   "website": "https://m2coin.org",
+   "architecture": "Cosmos",
+   "rpc": [
+    "https://m2coin.org"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
   },
   "magicianhaxrivermarketholdem": {
    "id": "magicianhaxrivermarketholdem",
