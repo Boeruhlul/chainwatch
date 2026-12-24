@@ -15341,7 +15341,7 @@
     "n:fabchain"
    ],
    "firstSeen": "2026-12-22",
-   "lastActivity": "2026-12-22",
+   "lastActivity": "2026-12-24",
    "stage": "draait",
    "stageHistory": [
     {
@@ -15371,6 +15371,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 61220",
      "url": "https://github.com/ethereum-lists/chains/pull/9322",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-24",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0x76d61052…",
+     "url": null,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -15383,12 +15392,24 @@
    ],
    "confidence": "A",
    "reasons": [
-    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 61220)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 61220)",
+    "DEX op de chain gevonden"
    ],
    "families": [
-    "register"
+    "register",
+    "onchain"
    ],
-   "liveRpc": "https://rpc.fab.quest"
+   "liveRpc": "https://rpc.fab.quest",
+   "eco": {
+    "dex": [
+     {
+      "addr": "0x76d61052b8f214d304ff2c1888ef5acfec0aa583",
+      "type": "Uniswap v2-fork",
+      "date": "2026-12-24"
+     }
+    ],
+    "launchpad": []
+   }
   },
   "farmchain": {
    "id": "farmchain",

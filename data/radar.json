@@ -9821,6 +9821,20 @@
    "date": "2026-12-24"
   },
   {
+   "key": "forum:ethresear.ch:26534",
+   "title": "Borrowing code for one transaction",
+   "url": "https://ethresear.ch/t/borrowing-code-for-one-transaction/26534",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-24",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-24"
+  },
+  {
    "key": "forum:forum.arbitrum.foundation:31822",
    "title": "44th GRC Call - Recording & Transcript",
    "url": "https://forum.arbitrum.foundation/t/44th-grc-call-recording-transcript/31822",
@@ -10339,6 +10353,30 @@
    "key": "pr:ethereum/eips#13024",
    "title": "Add EIP: Post-Quantum Validator Key Rotation",
    "url": "https://github.com/ethereum/EIPs/pull/13024",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-24"
+  },
+  {
+   "key": "pr:ethereum/eips#13025",
+   "title": "Update EIP-8141: use the Keystore for the default account",
+   "url": "https://github.com/ethereum/EIPs/pull/13025",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-24"
+  },
+  {
+   "key": "pr:ethereum/eips#13026",
+   "title": "Update EIP-8209: commit to the REVEAL transaction's signature hash",
+   "url": "https://github.com/ethereum/EIPs/pull/13026",
    "meta": {
     "repo": "ethereum/EIPs",
     "created": "2026-12-24"
@@ -12261,6 +12299,7 @@
    "forum:ethresear.ch:26525",
    "forum:ethresear.ch:26526",
    "forum:ethresear.ch:26527",
+   "forum:ethresear.ch:26534",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -13050,6 +13089,8 @@
    "pr:ethereum/eips#13022",
    "pr:ethereum/eips#13023",
    "pr:ethereum/eips#13024",
+   "pr:ethereum/eips#13025",
+   "pr:ethereum/eips#13026",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
