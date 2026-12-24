@@ -3007,6 +3007,54 @@
    ],
    "liveRpc": "https://apnprotocol.ng/api/rpc"
   },
+  "apxndevnetv2": {
+   "id": "apxndevnetv2",
+   "name": "APXN Devnet V2",
+   "aliases": [
+    "APXN Devnet V2"
+   ],
+   "keys": [
+    "d:apxn.network",
+    "id:88542026",
+    "n:apxndevnetv2"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastActivity": "2026-12-24",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-24"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-24",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 88542026",
+     "url": "https://github.com/ethereum-lists/chains/pull/9332",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "88542026"
+   ],
+   "website": "https://apxn.network",
+   "architecture": "EVM",
+   "rpc": [
+    "https://devnet.apxn.network/rpc"
+   ],
+   "explorer": "https://devnet.apxn.network",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "arfi": {
    "id": "arfi",
    "name": "Arfi",
@@ -40195,6 +40243,55 @@
     "github"
    ]
   },
+  "rapidchain": {
+   "id": "rapidchain",
+   "name": "Rapid Chain",
+   "aliases": [
+    "Rapid Chain"
+   ],
+   "keys": [
+    "d:rapidchain.io",
+    "id:29250",
+    "n:rapidchain"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastActivity": "2026-12-24",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-24"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-24",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 29250",
+     "url": "https://github.com/ethereum-lists/chains/pull/9334",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "29250"
+   ],
+   "website": "https://rapidchain.io",
+   "architecture": "EVM",
+   "github": "https://github.com/RapidChainIO",
+   "rpc": [
+    "https://rpc1.rapidchain.io"
+   ],
+   "explorer": "https://scan.rapidchain.io",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "raselindapolystertestnet": {
    "id": "raselindapolystertestnet",
    "name": "raselinda/Polyster-testnet-",
@@ -54331,10 +54428,54 @@
    "families": [
     "onderzoek"
    ]
+  },
+  "zorasper": {
+   "id": "zorasper",
+   "name": "ZORASPER",
+   "aliases": [
+    "ZORASPER"
+   ],
+   "keys": [
+    "d:zorasper.com",
+    "id:97701",
+    "n:zorasper"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastActivity": "2026-12-24",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-24"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-24",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 97701",
+     "url": "https://github.com/ethereum-lists/chains/pull/9333",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "97701"
+   ],
+   "website": "https://zorasper.com",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
   }
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-23"
+  "lastSent": "2026-12-24"
  }
 }

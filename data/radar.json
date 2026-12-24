@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-23",
+ "lastSent": "2026-12-24",
  "health": {
   "verified-contracts": {
    "ok": false,
@@ -9118,7 +9118,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "starknetindependentl1"
   },
   {
    "key": "forum:delvingbitcoin.org:3884",
@@ -9132,7 +9133,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3885",
@@ -9146,7 +9148,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:delvingbitcoin.org:3886",
@@ -9160,7 +9163,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3898",
@@ -9174,7 +9178,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3916",
@@ -9188,7 +9193,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3921",
@@ -9202,7 +9208,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:delvingbitcoin.org:3925",
@@ -9216,7 +9223,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3942",
@@ -9230,7 +9238,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3951",
@@ -9244,7 +9253,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3953",
@@ -9258,7 +9268,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3958",
@@ -9272,7 +9283,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "bitcoinquantumbtqtechnologies"
   },
   {
    "key": "forum:delvingbitcoin.org:3967",
@@ -9286,7 +9298,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3972",
@@ -9300,7 +9313,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3974",
@@ -9314,7 +9328,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3975",
@@ -9328,7 +9343,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3977",
@@ -9342,7 +9358,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3980",
@@ -9356,7 +9373,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3992",
@@ -9370,7 +9388,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "verifiable"
   },
   {
    "key": "forum:delvingbitcoin.org:3994",
@@ -9384,7 +9403,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3995",
@@ -9398,7 +9418,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:3997",
@@ -9412,7 +9433,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30871",
@@ -9426,7 +9448,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30873",
@@ -9440,7 +9463,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30876",
@@ -9454,7 +9478,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30878",
@@ -9468,7 +9493,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30887",
@@ -9482,7 +9508,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethereum-magicians.org:30891",
@@ -9496,7 +9523,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethereum-magicians.org:30893",
@@ -9510,7 +9538,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "frame"
   },
   {
    "key": "forum:ethereum-magicians.org:30895",
@@ -9524,7 +9553,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30899",
@@ -9538,7 +9568,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30902",
@@ -9552,7 +9583,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30908",
@@ -9566,7 +9598,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30909",
@@ -9580,7 +9613,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30915",
@@ -9594,7 +9628,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "version"
   },
   {
    "key": "forum:ethereum-magicians.org:30917",
@@ -9608,7 +9643,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30931",
@@ -9622,7 +9658,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30932",
@@ -9636,7 +9673,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethresear.ch:26494",
@@ -9650,7 +9688,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26495",
@@ -9664,7 +9703,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26499",
@@ -9678,7 +9718,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26501",
@@ -9692,7 +9733,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethresear.ch:26508",
@@ -9706,7 +9748,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethresear.ch:26514",
@@ -9720,7 +9763,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethresear.ch:26515",
@@ -9734,7 +9778,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26517",
@@ -9748,7 +9793,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26520",
@@ -9762,7 +9808,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26523",
@@ -9776,7 +9823,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26525",
@@ -9790,7 +9838,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26526",
@@ -9804,7 +9853,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26527",
@@ -9818,7 +9868,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethresear.ch:26534",
@@ -9832,7 +9883,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.arbitrum.foundation:31822",
@@ -9846,7 +9898,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.cosmos.network:17788",
@@ -9860,7 +9913,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.cosmos.network:17795",
@@ -9874,7 +9928,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.cosmos.network:17796",
@@ -9888,7 +9943,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.cosmos.network:17802",
@@ -9902,7 +9958,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22859",
@@ -9916,7 +9973,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22861",
@@ -9930,7 +9988,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22862",
@@ -9944,7 +10003,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "development"
   },
   {
    "key": "forum:forum.polygon.technology:22870",
@@ -9958,7 +10018,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22873",
@@ -9972,7 +10033,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22877",
@@ -9986,7 +10048,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22879",
@@ -10000,7 +10063,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.zknation.io:1437",
@@ -10014,7 +10078,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "zksyncera"
   },
   {
    "key": "forum:forum.zknation.io:1439",
@@ -10028,7 +10093,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:forum.zknation.io:1440",
@@ -10042,7 +10108,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "forum:gov.optimism.io:11050",
@@ -10056,7 +10123,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "immunefi:plyra",
@@ -10071,7 +10139,8 @@
    },
    "cat": "bounty",
    "src": "immunefi",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:bitcoin/bips#2434",
@@ -10083,7 +10152,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "pr:bitcoin/bips#2435",
@@ -10095,7 +10165,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:bitcoin/bips#2436",
@@ -10107,7 +10178,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:bitcoin/bips#2437",
@@ -10119,7 +10191,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "pr:ethereum/eips#13005",
@@ -10131,7 +10204,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13006",
@@ -10143,7 +10217,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13007",
@@ -10155,7 +10230,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13008",
@@ -10167,7 +10243,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13009",
@@ -10179,7 +10256,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13010",
@@ -10191,7 +10269,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13011",
@@ -10203,7 +10282,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13012",
@@ -10215,7 +10295,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13013",
@@ -10227,7 +10308,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13014",
@@ -10239,7 +10321,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13015",
@@ -10251,7 +10334,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13016",
@@ -10263,7 +10347,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13017",
@@ -10275,7 +10360,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13018",
@@ -10287,7 +10373,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13019",
@@ -10299,7 +10386,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13020",
@@ -10311,7 +10399,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13021",
@@ -10323,7 +10412,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13022",
@@ -10335,7 +10425,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13023",
@@ -10347,7 +10438,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13024",
@@ -10359,7 +10451,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": "postquantum"
   },
   {
    "key": "pr:ethereum/eips#13025",
@@ -10371,7 +10464,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/eips#13026",
@@ -10383,7 +10477,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2406",
@@ -10395,7 +10490,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2407",
@@ -10407,7 +10503,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2408",
@@ -10419,7 +10516,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2409",
@@ -10431,7 +10529,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2410",
@@ -10443,7 +10542,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2411",
@@ -10455,7 +10555,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2412",
@@ -10467,7 +10568,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2413",
@@ -10479,7 +10581,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2414",
@@ -10491,7 +10594,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2415",
@@ -10503,7 +10607,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2416",
@@ -10515,7 +10620,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2417",
@@ -10527,7 +10633,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:ethereum/ercs#2418",
@@ -10539,7 +10646,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:solana-foundation/solana-improvement-documents#790",
@@ -10551,7 +10659,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   },
   {
    "key": "pr:solana-foundation/solana-improvement-documents#791",
@@ -10563,7 +10672,8 @@
    },
    "cat": "techniek",
    "src": "proposals",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "dossier": null
   }
  ],
  "seen": {
