@@ -36715,7 +36715,7 @@
     "n:ostia"
    ],
    "firstSeen": "2026-10-25",
-   "lastActivity": "2026-12-06",
+   "lastActivity": "2026-12-25",
    "stage": "draait",
    "stageHistory": [
     {
@@ -36810,6 +36810,15 @@
      "what": "ecosystem: DEX (Uniswap v2-fork) 0xd38a8b8f…",
      "url": "https://ostia.devnet.romeprotocol.xyz/address/0xd38a8b8f4622b36781e13b8e4d86c99f035d2abc",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-25",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: launchpad-kandidaat 0x8571fa2b…",
+     "url": "https://ostia.devnet.romeprotocol.xyz/address/0x8571fa2bd9a25dd894748d1380e5b17f92d1469a",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -36826,7 +36835,8 @@
    "confidence": "A",
    "reasons": [
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 770101)",
-    "DEX op de chain gevonden"
+    "DEX op de chain gevonden",
+    "launchpad-kandidaat op de chain"
    ],
    "families": [
     "register",
@@ -36855,7 +36865,12 @@
       "date": "2026-12-06"
      }
     ],
-    "launchpad": []
+    "launchpad": [
+     {
+      "addr": "0x8571fa2bd9a25dd894748d1380e5b17f92d1469a",
+      "date": "2026-12-25"
+     }
+    ]
    }
   },
   "otckas": {
