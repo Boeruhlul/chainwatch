@@ -26127,10 +26127,14 @@
    ],
    "firstSeen": "2026-12-25",
    "lastActivity": "2026-12-25",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-25"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-25"
     }
    ],
@@ -26143,6 +26147,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 232020632",
      "url": "https://github.com/ethereum-lists/chains/pull/9338",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-25",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 232020632",
+     "url": "https://github.com/ethereum-lists/chains/pull/9338",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -26154,13 +26168,14 @@
     "https://rpc-testnet.lobo.network"
    ],
    "explorer": "https://explorer-testnet.lobo.network",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 232020632)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc-testnet.lobo.network"
   },
   "logchain": {
    "id": "logchain",
