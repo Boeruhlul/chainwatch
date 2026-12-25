@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-24",
+ "lastSent": "2026-12-25",
  "health": {
   "verified-contracts": {
    "ok": false,
@@ -9415,6 +9415,494 @@
    "src": "proposals",
    "date": "2026-12-24",
    "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30937",
+   "title": "ERC-8582: Token-Agnostic Credential Verification",
+   "url": "https://ethereum-magicians.org/t/erc-8582-token-agnostic-credential-verification/30937",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-24",
+    "posts": 3,
+    "views": 40
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30939",
+   "title": "Draft ERC-XXXX: Verifiable Abstention and Evidence Binding — feedback and co-authors welcome",
+   "url": "https://ethereum-magicians.org/t/draft-erc-xxxx-verifiable-abstention-and-evidence-binding-feedback-and-co-authors-welcome/30939",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-24",
+    "posts": 13,
+    "views": 62
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": "verifiable"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30941",
+   "title": "ERC-8583: Trade Document Encumbrance Registry",
+   "url": "https://ethereum-magicians.org/t/erc-8583-trade-document-encumbrance-registry/30941",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-24",
+    "posts": 13,
+    "views": 58
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30944",
+   "title": "Draft ERC: Permissionless File Fingerprint Registry",
+   "url": "https://ethereum-magicians.org/t/draft-erc-permissionless-file-fingerprint-registry/30944",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-24",
+    "posts": 2,
+    "views": 63
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30945",
+   "title": "ERC-8584: Agent Random Walk",
+   "url": "https://ethereum-magicians.org/t/erc-8584-agent-random-walk/30945",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-24",
+    "posts": 1,
+    "views": 33
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30949",
+   "title": "EIP: Codeless Post-Quantum EOAs",
+   "url": "https://ethereum-magicians.org/t/eip-codeless-post-quantum-eoas/30949",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-24",
+    "posts": 3,
+    "views": 31
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": "postquantum"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30951",
+   "title": "Paylane — USDC escrow for AI-agent payments on Base (live on testnet, seeking audit sponsor)",
+   "url": "https://ethereum-magicians.org/t/paylane-usdc-escrow-for-ai-agent-payments-on-base-live-on-testnet-seeking-audit-sponsor/30951",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-24",
+    "posts": 6,
+    "views": 29
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30953",
+   "title": "Pre-ERC: Off-chain signature checks after ECDSA deactivation",
+   "url": "https://ethereum-magicians.org/t/pre-erc-off-chain-signature-checks-after-ecdsa-deactivation/30953",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-25",
+    "posts": 3,
+    "views": 19
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "forum:forum.polygon.technology:22888",
+   "title": "Verizon Connect Alternatives With Better Customization in 2027",
+   "url": "https://forum.polygon.technology/t/verizon-connect-alternatives-with-better-customization-in-2027/22888",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-24",
+    "posts": 1,
+    "views": 5
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "forum:gov.optimism.io:11051",
+   "title": "V1.1 Reality-Anchored Triple-Ratcheting Security: Moving Beyond Static Keys in the Post-Quantum Era",
+   "url": "https://gov.optimism.io/t/v1-1-reality-anchored-triple-ratcheting-security-moving-beyond-static-keys-in-the-post-quantum-era/11051",
+   "meta": {
+    "forum": "gov.optimism.io",
+    "created": "2026-12-24",
+    "posts": 1,
+    "views": 23
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-25",
+   "dossier": "postquantum"
+  },
+  {
+   "key": "pr:bitcoin/bips#2438",
+   "title": "bip158: correct the test vector description for block 15007",
+   "url": "https://github.com/bitcoin/bips/pull/2438",
+   "meta": {
+    "repo": "bitcoin/bips",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13027",
+   "title": "Config: check proposal links with fragments in markdown-link-status",
+   "url": "https://github.com/ethereum/EIPs/pull/13027",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13028",
+   "title": "Update EIP-8141: allow a sender to deploy itself in the public mempool",
+   "url": "https://github.com/ethereum/EIPs/pull/13028",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13029",
+   "title": "Update EIP-8571: remove setDelegate",
+   "url": "https://github.com/ethereum/EIPs/pull/13029",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13030",
+   "title": "🧹 chore(EIP-8560): Account for gossip clock disparity",
+   "url": "https://github.com/ethereum/EIPs/pull/13030",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13031",
+   "title": "Update EIP-8141: allow Keystore calls in the public mempool",
+   "url": "https://github.com/ethereum/EIPs/pull/13031",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13032",
+   "title": "Update EIP-7851: vouch for a hash without a signature",
+   "url": "https://github.com/ethereum/EIPs/pull/13032",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13033",
+   "title": "Update EIP-8141: clarify behavior on emptied payer accounts",
+   "url": "https://github.com/ethereum/EIPs/pull/13033",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13034",
+   "title": "Add EIP: Codeless Post-Quantum EOAs",
+   "url": "https://github.com/ethereum/EIPs/pull/13034",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": "postquantum"
+  },
+  {
+   "key": "pr:ethereum/eips#13035",
+   "title": "Update EIP-8141: define the deploy frame and make it independent of the proposer",
+   "url": "https://github.com/ethereum/EIPs/pull/13035",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": "frame"
+  },
+  {
+   "key": "pr:ethereum/eips#13036",
+   "title": "Update EIP-8205: reject 0x00 withdrawal credentials in preregistration",
+   "url": "https://github.com/ethereum/EIPs/pull/13036",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": "withdraw"
+  },
+  {
+   "key": "pr:ethereum/eips#13037",
+   "title": "Update EIP-8390: redistribute the sync committee reward",
+   "url": "https://github.com/ethereum/EIPs/pull/13037",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13038",
+   "title": "Update EIP-8558: remove preregistrations and voluntary exits",
+   "url": "https://github.com/ethereum/EIPs/pull/13038",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2419",
+   "title": "Add ERC: Token-Agnostic Credential Verification",
+   "url": "https://github.com/ethereum/ERCs/pull/2419",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2420",
+   "title": "Add ERC: Trade Document Encumbrance Registry",
+   "url": "https://github.com/ethereum/ERCs/pull/2420",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2421",
+   "title": "Update ERC-7730: reject a space after a comma in a format key in the v3 draft schema",
+   "url": "https://github.com/ethereum/ERCs/pull/2421",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2422",
+   "title": "Add ERC: Agent Random Walk",
+   "url": "https://github.com/ethereum/ERCs/pull/2422",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2423",
+   "title": "Update ERC-7730: define the default iteration mode and array groups",
+   "url": "https://github.com/ethereum/ERCs/pull/2423",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2424",
+   "title": "Update ERC-7984: Add operator spending limits and transfer memos",
+   "url": "https://github.com/ethereum/ERCs/pull/2424",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-24"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2425",
+   "title": "Update ERC-7573: Feature/erc 7573 transfer roles",
+   "url": "https://github.com/ethereum/ERCs/pull/2425",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2426",
+   "title": "Website: Support signed transfers and explicit participants",
+   "url": "https://github.com/ethereum/ERCs/pull/2426",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2427",
+   "title": "Update ERC-6123: Add optional TradeAuthorizable helper for trade operator authorization",
+   "url": "https://github.com/ethereum/ERCs/pull/2427",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2428",
+   "title": "Update ERC-6860: fix the return type grammar",
+   "url": "https://github.com/ethereum/ERCs/pull/2428",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#792",
+   "title": "SIMD-0792: Message Hash Entry Leaves",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/792",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#793",
+   "title": "Mark SIMD-0433, 0449, 0460, 0500, 0512 and 0599 as Activated",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/793",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
+  },
+  {
+   "key": "pr:solana-foundation/solana-improvement-documents#794",
+   "title": "SIMD-0385: document two sanitization rules for v1 transactions",
+   "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/794",
+   "meta": {
+    "repo": "solana-foundation/solana-improvement-documents",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-25",
+   "dossier": null
   }
  ],
  "seen": {
@@ -11041,6 +11529,14 @@
    "forum:ethereum-magicians.org:30917",
    "forum:ethereum-magicians.org:30931",
    "forum:ethereum-magicians.org:30932",
+   "forum:ethereum-magicians.org:30937",
+   "forum:ethereum-magicians.org:30939",
+   "forum:ethereum-magicians.org:30941",
+   "forum:ethereum-magicians.org:30944",
+   "forum:ethereum-magicians.org:30945",
+   "forum:ethereum-magicians.org:30949",
+   "forum:ethereum-magicians.org:30951",
+   "forum:ethereum-magicians.org:30953",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -11293,6 +11789,7 @@
    "forum:forum.polygon.technology:22873",
    "forum:forum.polygon.technology:22877",
    "forum:forum.polygon.technology:22879",
+   "forum:forum.polygon.technology:22888",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
@@ -11353,7 +11850,8 @@
    "forum:gov.optimism.io:11029",
    "forum:gov.optimism.io:11036",
    "forum:gov.optimism.io:11038",
-   "forum:gov.optimism.io:11050"
+   "forum:gov.optimism.io:11050",
+   "forum:gov.optimism.io:11051"
   ],
   "immunefi": [
    "immunefi:aleo",
@@ -11515,6 +12013,7 @@
    "pr:bitcoin/bips#2435",
    "pr:bitcoin/bips#2436",
    "pr:bitcoin/bips#2437",
+   "pr:bitcoin/bips#2438",
    "pr:ethereum/eips#12572",
    "pr:ethereum/eips#12573",
    "pr:ethereum/eips#12574",
@@ -11942,6 +12441,18 @@
    "pr:ethereum/eips#13024",
    "pr:ethereum/eips#13025",
    "pr:ethereum/eips#13026",
+   "pr:ethereum/eips#13027",
+   "pr:ethereum/eips#13028",
+   "pr:ethereum/eips#13029",
+   "pr:ethereum/eips#13030",
+   "pr:ethereum/eips#13031",
+   "pr:ethereum/eips#13032",
+   "pr:ethereum/eips#13033",
+   "pr:ethereum/eips#13034",
+   "pr:ethereum/eips#13035",
+   "pr:ethereum/eips#13036",
+   "pr:ethereum/eips#13037",
+   "pr:ethereum/eips#13038",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -12248,6 +12759,16 @@
    "pr:ethereum/ercs#2416",
    "pr:ethereum/ercs#2417",
    "pr:ethereum/ercs#2418",
+   "pr:ethereum/ercs#2419",
+   "pr:ethereum/ercs#2420",
+   "pr:ethereum/ercs#2421",
+   "pr:ethereum/ercs#2422",
+   "pr:ethereum/ercs#2423",
+   "pr:ethereum/ercs#2424",
+   "pr:ethereum/ercs#2425",
+   "pr:ethereum/ercs#2426",
+   "pr:ethereum/ercs#2427",
+   "pr:ethereum/ercs#2428",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
@@ -12286,7 +12807,10 @@
    "pr:solana-foundation/solana-improvement-documents#784",
    "pr:solana-foundation/solana-improvement-documents#788",
    "pr:solana-foundation/solana-improvement-documents#790",
-   "pr:solana-foundation/solana-improvement-documents#791"
+   "pr:solana-foundation/solana-improvement-documents#791",
+   "pr:solana-foundation/solana-improvement-documents#792",
+   "pr:solana-foundation/solana-improvement-documents#793",
+   "pr:solana-foundation/solana-improvement-documents#794"
   ],
   "verified-contracts": [
    "vc:eth.blockscout.com:0x028576a5e409ab729d2f0027f7d6ddd9dc158911",

@@ -17417,15 +17417,17 @@
    "id": "fobixnetwork",
    "name": "FOBIX Network",
    "aliases": [
-    "FOBIX Network"
+    "FOBIX Network",
+    "FOBIX"
    ],
    "keys": [
     "d:fobix.network",
     "id:20261005",
+    "n:fobix",
     "n:fobixnetwork"
    ],
    "firstSeen": "2026-10-06",
-   "lastActivity": "2026-10-06",
+   "lastActivity": "2026-12-25",
    "stage": "draait",
    "stageHistory": [
     {
@@ -17451,6 +17453,15 @@
      "what": "ethlists-pr: RPC antwoordt · ID 20261005",
      "url": "https://github.com/ethereum-lists/chains/pull/8815",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-25",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 20261005",
+     "url": "https://github.com/ethereum-lists/chains/pull/9337",
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -17459,7 +17470,8 @@
    "website": "https://fobix.network",
    "architecture": "EVM",
    "rpc": [
-    "https://rpc.fobix.network"
+    "https://rpc.fobix.network",
+    "https://rpc-testnet.fobix.network"
    ],
    "explorer": "https://scan.fobix.network",
    "liveRpc": "https://rpc.fobix.network",
@@ -31426,6 +31438,43 @@
      "kind": "stealth",
      "what": "blob-submitters: onaangekondigd · blob",
      "url": "https://blobscan.com/address/0x4c585e14ef46959588714f31cc8e1e60acfa7c5c",
+     "stealthKind": "blob",
+     "strength": "onchain"
+    }
+   ],
+   "architecture": "EVM (rollup op Ethereum)",
+   "confidence": "B",
+   "reasons": [
+    "on-chain activiteit zonder bekende naam"
+   ],
+   "families": [
+    "onchain"
+   ]
+  },
+  "naamlozerollup0x507769bb": {
+   "id": "naamlozerollup0x507769bb",
+   "name": "Naamloze rollup 0x507769bb…",
+   "aliases": [],
+   "keys": [
+    "a:0x507769bb8243a65af8a4c31c4c496bf138b1d375"
+   ],
+   "firstSeen": "2026-12-25",
+   "lastActivity": "2026-12-25",
+   "stage": "draait",
+   "stageHistory": [
+    {
+     "stage": "draait",
+     "date": "2026-12-25"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-25",
+     "source": "blob-submitters",
+     "family": "onchain",
+     "kind": "stealth",
+     "what": "blob-submitters: onaangekondigd · blob",
+     "url": "https://blobscan.com/address/0x507769bb8243a65af8a4c31c4c496bf138b1d375",
      "stealthKind": "blob",
      "strength": "onchain"
     }
@@ -57848,6 +57897,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-24"
+  "lastSent": "2026-12-25"
  }
 }
