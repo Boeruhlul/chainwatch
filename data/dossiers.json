@@ -3336,6 +3336,50 @@
    ],
    "liveRpc": "https://mainnet.anychainscan.org"
   },
+  "aonechain": {
+   "id": "aonechain",
+   "name": "AONE Chain",
+   "aliases": [
+    "AONE Chain"
+   ],
+   "keys": [
+    "d:myaone.ca",
+    "id:261127",
+    "n:aonechain"
+   ],
+   "firstSeen": "2026-12-25",
+   "lastActivity": "2026-12-25",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-25"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-25",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 261127",
+     "url": "https://github.com/ethereum-lists/chains/pull/9342",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "261127"
+   ],
+   "website": "https://myaone.ca",
+   "architecture": "EVM",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "apexfaucethubapexuhichain": {
    "id": "apexfaucethubapexuhichain",
    "name": "apexfaucet-hub/apex-uhi-chain",
@@ -17462,6 +17506,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 20261005",
      "url": "https://github.com/ethereum-lists/chains/pull/9337",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-25",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 20261005",
+     "url": "https://github.com/ethereum-lists/chains/pull/9337",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -17474,7 +17528,7 @@
     "https://rpc-testnet.fobix.network"
    ],
    "explorer": "https://scan.fobix.network",
-   "liveRpc": "https://rpc.fobix.network",
+   "liveRpc": "https://rpc-testnet.fobix.network",
    "confidence": "A",
    "reasons": [
     "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 20261005)"
@@ -26058,6 +26112,54 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "lobonetwork": {
+   "id": "lobonetwork",
+   "name": "LOBO Network",
+   "aliases": [
+    "LOBO Network"
+   ],
+   "keys": [
+    "d:lobo.network",
+    "id:232020632",
+    "n:lobonetwork"
+   ],
+   "firstSeen": "2026-12-25",
+   "lastActivity": "2026-12-25",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-25"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-25",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 232020632",
+     "url": "https://github.com/ethereum-lists/chains/pull/9338",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "232020632"
+   ],
+   "website": "https://lobo.network",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc-testnet.lobo.network"
+   ],
+   "explorer": "https://explorer-testnet.lobo.network",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "logchain": {
