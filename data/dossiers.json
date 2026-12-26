@@ -2146,10 +2146,14 @@
    ],
    "firstSeen": "2026-12-26",
    "lastActivity": "2026-12-26",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-26"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-26"
     }
    ],
@@ -2162,6 +2166,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 210000000",
      "url": "https://github.com/ethereum-lists/chains/pull/9345",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-26",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 210000000",
+     "url": "https://github.com/ethereum-lists/chains/pull/9345",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -2172,13 +2185,14 @@
    "rpc": [
     "https://agentcoin.work/rpc"
    ],
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 210000000)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://agentcoin.work/rpc"
   },
   "agenticplacemarketspace": {
    "id": "agenticplacemarketspace",
@@ -56698,6 +56712,55 @@
     "github"
    ]
   },
+  "windpaychain": {
+   "id": "windpaychain",
+   "name": "WindPay Chain",
+   "aliases": [
+    "WindPay Chain"
+   ],
+   "keys": [
+    "d:windpay.org",
+    "id:5552020",
+    "n:windpaychain"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastActivity": "2026-12-26",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-26"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-26",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 5552020",
+     "url": "https://github.com/ethereum-lists/chains/pull/9346",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "5552020"
+   ],
+   "website": "https://windpay.org",
+   "architecture": "EVM",
+   "github": "https://github.com/xwindpay",
+   "rpc": [
+    "https://rpc.windpay.org/rpc"
+   ],
+   "explorer": "https://explorer.windpay.org",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "wirefluid": {
    "id": "wirefluid",
    "name": "WireFluid",
@@ -57538,10 +57601,14 @@
    ],
    "firstSeen": "2026-12-26",
    "lastActivity": "2026-12-26",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-26"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-26"
     }
    ],
@@ -57554,6 +57621,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 1481200207",
      "url": "https://github.com/ethereum-lists/chains/pull/9344",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-26",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 1481200207",
+     "url": "https://github.com/ethereum-lists/chains/pull/9344",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -57565,13 +57642,14 @@
     "https://rpc.xirochain.xyz/rpc"
    ],
    "explorer": "https://explorer.xirochain.xyz",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 1481200207)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.xirochain.xyz/rpc"
   },
   "xitchain": {
    "id": "xitchain",
