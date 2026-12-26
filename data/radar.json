@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-25",
+ "lastSent": "2026-12-26",
  "health": {
   "verified-contracts": {
    "ok": false,
@@ -8930,6 +8930,71 @@
    "src": "proposals",
    "date": "2026-12-25",
    "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13039",
+   "title": "Update EIP-8571: security considerations",
+   "url": "https://github.com/ethereum/EIPs/pull/13039",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-26",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/eips#13041",
+   "title": "Add EIP: Application Code for Keyed Accounts",
+   "url": "https://github.com/ethereum/EIPs/pull/13041",
+   "meta": {
+    "repo": "ethereum/EIPs",
+    "created": "2026-12-26"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-26",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2429",
+   "title": "Update ERC-7730: specialValues on integer and address formats (2.3.0)",
+   "url": "https://github.com/ethereum/ERCs/pull/2429",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-26",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2430",
+   "title": "Update ERC-8100: Added IXMLRepresentableStatePart and clarified on completeness",
+   "url": "https://github.com/ethereum/ERCs/pull/2430",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-26",
+   "dossier": null
+  },
+  {
+   "key": "pr:ethereum/ercs#2432",
+   "title": "Add ERC: Follower Accounts",
+   "url": "https://github.com/ethereum/ERCs/pull/2432",
+   "meta": {
+    "repo": "ethereum/ERCs",
+    "created": "2026-12-25"
+   },
+   "cat": "techniek",
+   "src": "proposals",
+   "date": "2026-12-26",
+   "dossier": null
   }
  ],
  "seen": {
@@ -11480,6 +11545,8 @@
    "pr:ethereum/eips#13036",
    "pr:ethereum/eips#13037",
    "pr:ethereum/eips#13038",
+   "pr:ethereum/eips#13039",
+   "pr:ethereum/eips#13041",
    "pr:ethereum/ercs#2103",
    "pr:ethereum/ercs#2104",
    "pr:ethereum/ercs#2105",
@@ -11796,6 +11863,9 @@
    "pr:ethereum/ercs#2426",
    "pr:ethereum/ercs#2427",
    "pr:ethereum/ercs#2428",
+   "pr:ethereum/ercs#2429",
+   "pr:ethereum/ercs#2430",
+   "pr:ethereum/ercs#2432",
    "pr:solana-foundation/solana-improvement-documents#706",
    "pr:solana-foundation/solana-improvement-documents#707",
    "pr:solana-foundation/solana-improvement-documents#709",
