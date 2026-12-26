@@ -2133,6 +2133,53 @@
     "onderzoek"
    ]
   },
+  "agentcoin": {
+   "id": "agentcoin",
+   "name": "Agentcoin",
+   "aliases": [
+    "Agentcoin"
+   ],
+   "keys": [
+    "d:agentcoin.work",
+    "id:210000000",
+    "n:agentcoin"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastActivity": "2026-12-26",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-26"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-26",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 210000000",
+     "url": "https://github.com/ethereum-lists/chains/pull/9345",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "210000000"
+   ],
+   "website": "https://agentcoin.work",
+   "architecture": "EVM",
+   "rpc": [
+    "https://agentcoin.work/rpc"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "agenticplacemarketspace": {
    "id": "agenticplacemarketspace",
    "name": "AgenticPlace/marketspace",
@@ -32866,6 +32913,43 @@
     "onchain"
    ]
   },
+  "naamlozerollup0x1a2f2a40": {
+   "id": "naamlozerollup0x1a2f2a40",
+   "name": "Naamloze rollup 0x1a2f2a40…",
+   "aliases": [],
+   "keys": [
+    "a:0x1a2f2a40ea0297dc84e42ba01bbfe55b3bdffcc8"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastActivity": "2026-12-26",
+   "stage": "draait",
+   "stageHistory": [
+    {
+     "stage": "draait",
+     "date": "2026-12-26"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-26",
+     "source": "blob-submitters",
+     "family": "onchain",
+     "kind": "stealth",
+     "what": "blob-submitters: onaangekondigd · blob",
+     "url": "https://blobscan.com/address/0x1a2f2a40ea0297dc84e42ba01bbfe55b3bdffcc8",
+     "stealthKind": "blob",
+     "strength": "onchain"
+    }
+   ],
+   "architecture": "EVM (rollup op Ethereum)",
+   "confidence": "B",
+   "reasons": [
+    "on-chain activiteit zonder bekende naam"
+   ],
+   "families": [
+    "onchain"
+   ]
+  },
   "naamlozerollup0x1a4ac142": {
    "id": "naamlozerollup0x1a4ac142",
    "name": "Naamloze rollup 0x1a4ac142…",
@@ -50406,10 +50490,14 @@
    ],
    "firstSeen": "2026-12-26",
    "lastActivity": "2026-12-26",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-26"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-26"
     }
    ],
@@ -50422,6 +50510,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 27120406",
      "url": "https://github.com/ethereum-lists/chains/pull/9343",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-26",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 27120406",
+     "url": "https://github.com/ethereum-lists/chains/pull/9343",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -50433,13 +50531,14 @@
     "https://atlasrpc.stakonomy.org"
    ],
    "explorer": "https://stakoscan.com",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 27120406)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://atlasrpc.stakonomy.org"
   },
   "stapleport": {
    "id": "stapleport",
@@ -57425,6 +57524,54 @@
     "register"
    ],
    "liveRpc": "https://rpc.xfanss.com"
+  },
+  "xiro": {
+   "id": "xiro",
+   "name": "XIRO",
+   "aliases": [
+    "XIRO"
+   ],
+   "keys": [
+    "d:xirochain.xyz",
+    "id:1481200207",
+    "n:xiro"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastActivity": "2026-12-26",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-26"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-26",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 1481200207",
+     "url": "https://github.com/ethereum-lists/chains/pull/9344",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "1481200207"
+   ],
+   "website": "https://xirochain.xyz",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.xirochain.xyz/rpc"
+   ],
+   "explorer": "https://explorer.xirochain.xyz",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
   },
   "xitchain": {
    "id": "xitchain",

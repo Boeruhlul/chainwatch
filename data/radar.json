@@ -8932,6 +8932,18 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:mstcoral:0xabb25ee04add65ea641430b499013b3c43c2e742",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "BridgeKeyPQAccount op MST Coral",
+   "url": "https://coral.mstscan.com/address/0xabb25ee04add65ea641430b499013b3c43c2e742",
+   "meta": {
+    "chain": "MST Coral",
+    "addr": "0xabb25ee04add65ea641430b499013b3c43c2e742"
+   },
+   "date": "2026-12-26"
+  },
+  {
    "key": "pr:ethereum/eips#13039",
    "title": "Update EIP-8571: security considerations",
    "url": "https://github.com/ethereum/EIPs/pull/13039",
@@ -9924,6 +9936,7 @@
    "chaincontract:mstcoral:0x4bd9ea9f1148021b7cf84035c7073b4cc835b6b2",
    "chaincontract:mstcoral:0x56212144671ea6907d173fc3fc22f5102108f5e3",
    "chaincontract:mstcoral:0x89bef065692ea84d91265eccd85435fb7c8f2e93",
+   "chaincontract:mstcoral:0xabb25ee04add65ea641430b499013b3c43c2e742",
    "chaincontract:mstcoral:0xfec38801643a72ef01780f9c67dda46cdf0f5ae4",
    "chaincontract:mstcoral:0xfffdc1e38496892851f318571ca5106b771941b3",
    "chaincontract:nexchain:0x5663e56f116f453c75e275eb74f2bf5bb8bb1e5c",
