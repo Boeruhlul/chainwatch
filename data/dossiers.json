@@ -2294,7 +2294,7 @@
     "n:agentcoin"
    ],
    "firstSeen": "2026-12-26",
-   "lastActivity": "2026-12-26",
+   "lastActivity": "2026-12-27",
    "stage": "draait",
    "stageHistory": [
     {
@@ -2332,6 +2332,15 @@
      "kind": "launched",
      "what": "ethlists-pr: RPC antwoordt · ID 210000000",
      "url": "https://github.com/ethereum-lists/chains/pull/9345",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-27",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 210000000",
+     "url": "https://github.com/ethereum-lists/chains/pull/9349",
      "strength": "running"
     }
    ],
@@ -15203,12 +15212,16 @@
     "n:dpcchain"
    ],
    "firstSeen": "2026-12-26",
-   "lastActivity": "2026-12-26",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-27",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-26"
+    },
+    {
+     "stage": "testnet",
+     "date": "2026-12-27"
     }
    ],
    "evidence": [
@@ -15220,6 +15233,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 27270",
      "url": "https://github.com/ethereum-lists/chains/pull/9348",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-27",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 27270",
+     "url": "https://github.com/ethereum-lists/chains/pull/9348",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -15230,13 +15253,14 @@
    "rpc": [
     "https://testnet-rpc.dpc-chain.com"
    ],
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 27270)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://testnet-rpc.dpc-chain.com"
   },
   "drama": {
    "id": "drama",
