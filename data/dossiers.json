@@ -2268,10 +2268,14 @@
    ],
    "firstSeen": "2026-12-27",
    "lastActivity": "2026-12-27",
-   "stage": "aangekondigd",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-27"
+    },
+    {
+     "stage": "testnet",
      "date": "2026-12-27"
     }
    ],
@@ -2284,6 +2288,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 731914",
      "url": "https://github.com/ethereum-lists/chains/pull/9350",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-27",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 731914",
+     "url": "https://github.com/ethereum-lists/chains/pull/9350",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -2296,13 +2310,14 @@
     "https://testnet.aevorix.network/"
    ],
    "explorer": "https://explorer.aevorix.network",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 731914)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://testnet.aevorix.network/"
   },
   "aevum": {
    "id": "aevum",
