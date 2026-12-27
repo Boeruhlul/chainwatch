@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-26",
+ "lastSent": "2026-12-27",
  "health": {
   "verified-contracts": {
    "ok": false,
@@ -8423,7 +8423,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x26ea2e552ccf92edd8ab244a33e9bff79974a741"
    },
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x306d44057504b86a944d2deac2ad91d9fad9ae67",
@@ -8435,7 +8436,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x306d44057504b86a944d2deac2ad91d9fad9ae67"
    },
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x48432ca2bf54995bd287efde69df680dc857134c",
@@ -8447,7 +8449,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x48432ca2bf54995bd287efde69df680dc857134c"
    },
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x60c0b42d7570a466e380a28a6fd11ae74c182bbc",
@@ -8459,7 +8462,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x60c0b42d7570a466e380a28a6fd11ae74c182bbc"
    },
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0x7c9843ad3b5441b105da9c734aac8a4b161e75cf",
@@ -8471,7 +8475,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0x7c9843ad3b5441b105da9c734aac8a4b161e75cf"
    },
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xba89c7df35b677bed302e492805fc2276ea003f8",
@@ -8483,7 +8488,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xba89c7df35b677bed302e492805fc2276ea003f8"
    },
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "dossier": null
   },
   {
    "key": "chaincontract:giwasepolia:0xd9d08c4970aaf674ab6c5c2e151408747d5cf5a5",
@@ -8495,7 +8501,8 @@
     "chain": "GIWA Sepolia",
     "addr": "0xd9d08c4970aaf674ab6c5c2e151408747d5cf5a5"
    },
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "dossier": null
   },
   {
    "key": "chaincontract:mstcoral:0xabb25ee04add65ea641430b499013b3c43c2e742",
@@ -8507,7 +8514,8 @@
     "chain": "MST Coral",
     "addr": "0xabb25ee04add65ea641430b499013b3c43c2e742"
    },
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "dossier": "mstcoral"
   },
   {
    "key": "pr:ethereum/eips#13039",
