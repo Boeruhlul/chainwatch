@@ -2894,6 +2894,92 @@
    ],
    "liveRpc": "https://rpc.aistchain.org"
   },
+  "aivonnetwork": {
+   "id": "aivonnetwork",
+   "name": "Aivon Network",
+   "aliases": [
+    "Aivon Network",
+    "Aivon",
+    "VON",
+    "AVN"
+   ],
+   "keys": [
+    "d:aivon.network",
+    "id:20261014",
+    "n:aivon",
+    "n:aivonnetwork",
+    "n:avn",
+    "n:von"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastActivity": "2026-12-28",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.coingabbar.com/en/aivon-network-testnet-guide-faucet-wallet-setup-and-von-tokens",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "chainIds": [
+    "20261014"
+   ],
+   "website": "https://aivon.network",
+   "architecture": "EVM-compatibele L1 (testnet) met mobiele mining-app",
+   "rpc": [
+    "https://api.aivon.network/rpc (volgens CoinGabbar-gids, niet zelf geverifieerd)"
+   ],
+   "research": {
+    "confidence": "C",
+    "org": "Aivon Network",
+    "why": "Nieuw EVM-testnet met gedocumenteerd chain-ID en RPC op het eigen domein, plus een mining/invite-programma. Mainnet + KYC wordt informeel voor oktober 2027 genoemd. Vooral interessant als vroege detectie; het patroon is ook dat van Pi-achtige mining-apps.",
+    "facts": [
+     {
+      "claim": "Aivon Network testnet: chain-ID 20261014, valutasymbool VON, RPC https://api.aivon.network/rpc, faucet met cooldown van een uur; geen notering op CoinGecko/CoinMarketCap per 19 december",
+      "url": "https://www.coingabbar.com/en/aivon-network-testnet-guide-faucet-wallet-setup-and-von-tokens",
+      "date": "2026-12-17"
+     },
+     {
+      "claim": "Aivon verwacht mainnet en KYC in oktober 2027, maar geen officieel document legt die datum vast; testnet en Android-app live; ticker verschilt tussen bronnen (VON vs AVN)",
+      "url": "https://shattered.io/aivon-network-mainnet-kyc-october-2027-expected-not-confirmed-dec-26",
+      "date": "2026-12-26"
+     }
+    ],
+    "hypotheses": [
+     "Mining-app met invite-bonus en zonder funding of bekend team: behandel als laag-vertrouwen tot er onafhankelijke bevestiging is (kan een engagement-/referralmodel zijn in plaats van een serieuze chain).",
+     "Chain-ID en RPC komen via een aggregator (CoinGabbar), niet rechtstreeks uit officiële docs; staan wel op het projectdomein aivon.network, dus geen imitatie-signaal."
+    ],
+    "nextSignals": [
+     "chainlist-aanvraag voor 20261014",
+     "RPC antwoordt op eth_chainId",
+     "officiële roadmap met datums",
+     "eerste DEX/launchpad-contracten op testnet"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "Aivon Network",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "aiyotomythlidostakingriskverifier": {
    "id": "aiyotomythlidostakingriskverifier",
    "name": "aiyoto-myth/lido-staking-risk-verifier",
@@ -10323,6 +10409,80 @@
    ],
    "families": [
     "github"
+   ]
+  },
+  "bralenx": {
+   "id": "bralenx",
+   "name": "Brale Nx",
+   "aliases": [
+    "Brale Nx",
+    "Nx",
+    "Nx Protocol"
+   ],
+   "keys": [
+    "d:nx-protocol.com",
+    "n:bralenx",
+    "n:nxprotocol"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastActivity": "2026-12-28",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://nx-protocol.com",
+   "architecture": "validator-gedragen clearing- en settlementprotocol voor stablecoins · ML-DSA-87…",
+   "research": {
+    "confidence": "C",
+    "org": "Brale (Des Moines, Iowa; CEO Ben Milne)",
+    "why": "Stablecoin-uitgever Brale lanceert een eigen post-quantum settlementnetwerk met validators: een nieuw netwerk van een fintech dat nog geen chain had. Geen token, dus geen airdrop, maar wel nieuwe techniek en een mogelijke basis voor stablecoin-infra.",
+    "facts": [
+     {
+      "claim": "Brale lanceert Nx, 'a post-quantum protocol for stablecoin clearing and settlement', ontworpen 'as a utility to work alongside existing blockchains'; transfers getekend met ML-DSA-87; beschikbaar via de Brale-API, met een testversie op tes…",
+      "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+      "date": "2026-12-24"
+     },
+     {
+      "claim": "'It has no token and offers no financial incentive to run a validator'",
+      "url": "https://chainwire.org/2026/12/24/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+      "date": "2026-12-24"
+     }
+    ],
+    "hypotheses": [
+     "Geen airdropkans; wel relevant als signaal dat stablecoin-uitgevers eigen settlementnetwerken bouwen (vergelijk Tempo, Arc)."
+    ],
+    "nextSignals": [
+     "publieke validatorlijst",
+     "GitHub-repo van Nx",
+     "integraties met bestaande chains"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "Brale (Des Moines, Iowa; CEO Ben Milne)",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
    ]
   },
   "brdposchain": {
@@ -20529,6 +20689,89 @@
     "github"
    ]
   },
+  "florinprotocol": {
+   "id": "florinprotocol",
+   "name": "Florin Protocol",
+   "aliases": [
+    "Florin Protocol",
+    "Florin",
+    "FUSD"
+   ],
+   "keys": [
+    "d:florin.so",
+    "id:46630",
+    "n:florin",
+    "n:florinprotocol",
+    "n:fusd"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastActivity": "2026-12-28",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://airdropalert.com/airdrops/florin-protocol-testnet/",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "chainIds": [
+    "46630"
+   ],
+   "website": "https://florin.so",
+   "architecture": "lending voor tokenized aandelen (Liquity V2-fork) op Robinhood Chain",
+   "research": {
+    "confidence": "C",
+    "org": "Florin",
+    "why": "Nieuw DeFi-protocol op Robinhood Chain testnet (chain-ID 46630) dat SPY als onderpand gebruikt en een FUSD-stablecoin uitgeeft. Het is een vroege ecosysteembouwer op een jonge chain, zonder token of airdrop tot nu toe.",
+    "facts": [
+     {
+      "claim": "Florin is een lendingprotocol voor tokenized equities (SPY-onderpand, FUSD-stablecoin), gebouwd op Liquity V2-code, op Robinhood Chain Testnet met chain-ID 46630; campagne met $500 USDC-raffle en SUPR Points liep tot 13 december 2026",
+      "url": "https://airdropalert.com/airdrops/florin-protocol-testnet/",
+      "date": "2026-12-14"
+     },
+     {
+      "claim": "'No native token or airdrop has been announced'; geen geverifieerde audit of funding",
+      "url": "https://airdropalert.com/airdrops/florin-protocol-testnet/",
+      "date": "2026-12-14"
+     }
+    ],
+    "hypotheses": [
+     "Een Liquity-fork zonder token is een klassiek kandidaat voor een later points-programma bij mainnet-deploy op Robinhood Chain."
+    ],
+    "nextSignals": [
+     "deploy op Robinhood Chain mainnet",
+     "audit of funding",
+     "points-aankondiging"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": {
+     "dex": "geen; lending/stablecoin-protocol",
+     "launchpad": null,
+     "bridge": null
+    },
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "Florin",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "fluentum": {
    "id": "fluentum",
    "name": "Fluentum",
@@ -25575,6 +25818,80 @@
     "onderzoek"
    ]
   },
+  "injectivefrontier": {
+   "id": "injectivefrontier",
+   "name": "Injective Frontier",
+   "aliases": [
+    "Injective Frontier",
+    "Frontier testnet",
+    "IIP-729"
+   ],
+   "keys": [
+    "n:frontier",
+    "n:iip729",
+    "n:injectivefrontier"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastActivity": "2026-12-28",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://cryptobriefing.com/injective-iip-729-post-quantum-frontier-testnet/",
+     "stage": "aangekondigd",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "Cosmos SDK L1 · post-quantum testnet met ML-DSA-65",
+   "research": {
+    "confidence": "C",
+    "org": "Injective",
+    "why": "Nieuw publiek post-quantum testnet van Injective via governancevoorstel IIP-729 (stemming sloot 27 december met ~99% steun). Het is apart van het eerdere CypherOS-dossier en nieuwe techniek: PQ-handtekeningen voor RWA's, orderboek en validators.",
+    "facts": [
+     {
+      "claim": "IIP-729 stelt 'Frontier' voor, een publiek testnet voor quantumbestendige handtekeningen op basis van ML-DSA-65; tests voor RWA's, accountcreatie, transfers, limit-order trading en validatorhandtekeningen",
+      "url": "https://cryptobriefing.com/injective-iip-729-post-quantum-frontier-testnet/",
+      "date": "2026-12-24"
+     },
+     {
+      "claim": "Stemming sluit 27 december 2026 15:32 UTC met ongeveer 99% steun; geen tijdlijn voor mainnet",
+      "url": "https://cryptobriefing.com/injective-iip-729-post-quantum-frontier-testnet/",
+      "date": "2026-12-24"
+     }
+    ],
+    "hypotheses": [
+     "Na de aangenomen stemming verschijnt waarschijnlijk een apart testnet met eigen chain-ID; mogelijk met testnet-incentives voor validators.",
+     "Mogelijk hetzelfde traject als het bestaande dossier 'Injective CypherOS'; koppelen als de docs dat bevestigen."
+    ],
+    "nextSignals": [
+     "definitieve uitslag IIP-729",
+     "Frontier chain-ID/RPC in Injective-docs",
+     "GitHub-release met ML-DSA-65"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "Injective",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "ink": {
    "id": "ink",
    "name": "Ink",
@@ -30243,13 +30560,18 @@
    "id": "lightchainai",
    "name": "Lightchain AI",
    "aliases": [
-    "Lightchain AI"
+    "Lightchain AI",
+    "LCAI",
+    "Lightchain Agents"
    ],
    "keys": [
+    "d:lightchain.ai",
+    "n:lcai",
+    "n:lightchainagents",
     "n:lightchainai"
    ],
    "firstSeen": "2026-10-27",
-   "lastActivity": "2026-12-16",
+   "lastActivity": "2026-12-28",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -30276,17 +30598,54 @@
      "what": "github-discovery: aanwijzing · naam-in-repo",
      "url": "https://github.com/Buruhcrypto777/hello-lightchain-deploy",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.globenewswire.com/news-release/2026/12/02/3413672/0/en/lightchain-ai-targets-early-2027-for-mainnet-launch-of-ai-agents-with-onchain-lcai-names.html",
+     "stage": "testnet",
+     "strength": "soft"
     }
    ],
    "mainnetSince": "2026-10-27",
    "confidence": "B",
    "reasons": [
-    "2 onafhankelijke bronfamilies: markt, github"
+    "3 onafhankelijke bronfamilies: markt, github, onderzoek"
    ],
    "families": [
     "markt",
-    "github"
-   ]
+    "github",
+    "onderzoek"
+   ],
+   "website": "https://lightchain.ai",
+   "architecture": "L1 voor AI · agentcontracten met .lcai-namen",
+   "research": {
+    "confidence": "C",
+    "org": "LCAI DUNA (Wyoming)",
+    "why": "Bekend B-dossier met nieuw bewijs: Lightchain Agents (on-chain AI-agents met .lcai-namen) gaan in januari 2027 naar het testnetwerk, met mainnet begin 2027 na een go/no-go.",
+    "facts": [
+     {
+      "claim": "Lightchain AI mikt op begin 2027 voor de mainnetlancering van AI-agents met on-chain .lcai-namen; generale repetitie 'on the test network in January 2027', daarna een go/no-go; 'The dates are targets'",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413672/0/en/lightchain-ai-targets-early-2027-for-mainnet-launch-of-ai-agents-with-onchain-lcai-names.html",
+      "date": "2026-12-02"
+     }
+    ],
+    "hypotheses": [
+     "Persbericht van het project zelf; nieuwe on-chain activiteit (agentcontracten) op het testnetwerk zou dit moeten bevestigen."
+    ],
+    "nextSignals": [
+     "agentcontracten op testnet in januari",
+     "go/no-go-aankondiging",
+     "nieuwe chain-ID voor agentnetwerk"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "LCAI DUNA (Wyoming)"
   },
   "lighterevm": {
    "id": "lighterevm",
@@ -31186,6 +31545,83 @@
     "register"
    ],
    "liveRpc": "https://rpc-testnet.lobo.network"
+  },
+  "locuschain": {
+   "id": "locuschain",
+   "name": "Locus Chain",
+   "aliases": [
+    "Locus Chain",
+    "로커스체인",
+    "LOCUS"
+   ],
+   "keys": [
+    "n:locus",
+    "n:locuschain"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastActivity": "2026-12-28",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.ddaily.co.kr/page/view/2026122417254870234",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "architecture": "eigen L1 · consensus 'Proved Stake'",
+   "research": {
+    "confidence": "C",
+    "org": "Bloom Technology (블룸테크놀로지, Zuid-Korea)",
+    "why": "Koreaanse L1 die sinds 2017 in ontwikkeling is, nu op testnet V3, en mainnet in Q1 2027 aankondigt met een eigen DEX (LDEX). De ERC-20 LOCUS wordt omgezet naar de native coin: dat is een swap-moment om te volgen.",
+    "facts": [
+     {
+      "claim": "Locus Chain lanceert mainnet in Q1 2027; testnet V3 draait sinds oktober; eerste netwerkoperators worden in januari 2027 geselecteerd",
+      "url": "https://www.ddaily.co.kr/page/view/2026122417254870234",
+      "date": "2026-12-24"
+     },
+     {
+      "claim": "Bestaande ERC-20 token LOCUS wordt omgezet naar de native coin van de eigen mainnet; eigen DEX 'LDEX' gepland na mainnet; node-operatie 'Proved Stake' vanaf mei, open deelname vanaf juni (schema kan wijzigen)",
+      "url": "https://www.ddaily.co.kr/page/view/2026122417254870234",
+      "date": "2026-12-24"
+     }
+    ],
+    "hypotheses": [
+     "De token-swap van ERC-20 naar native coin kan een bridge- of swapcontract op Ethereum opleveren dat de bot on-chain kan zien vóór mainnet."
+    ],
+    "nextSignals": [
+     "chainlist-aanvraag of chain-ID",
+     "swapcontract voor LOCUS ERC-20",
+     "selectie netwerkoperators januari 2027",
+     "LDEX-contracten"
+    ],
+    "expectedLaunch": "Q1 2027 (volgens Digital Daily)",
+    "ecosystem": {
+     "dex": "LDEX (gepland, eigen DEX)",
+     "launchpad": null,
+     "bridge": null
+    },
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "Bloom Technology (블룸테크놀로지, Zuid-Korea)",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
   },
   "logchain": {
    "id": "logchain",
@@ -48961,6 +49397,75 @@
    "liveRpc": "https://rpc.quinvium.com",
    "mainnetSince": "2026-11-23"
   },
+  "quipnetwork": {
+   "id": "quipnetwork",
+   "name": "Quip.Network",
+   "aliases": [
+    "Quip.Network",
+    "Quip",
+    "QUIP"
+   ],
+   "keys": [
+    "d:quip.network",
+    "n:quip",
+    "n:quipnetwork"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastActivity": "2026-12-28",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.prnewswire.com/news-releases/quipnetwork-launches-quantum-classical-blockchain-testnet-opens-doors-to-global-research-community-302732654.html",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://quip.network",
+   "architecture": "quantum-klassieke blockchain · mining via D-Wave Advantage2-annealing plus CPU/…",
+   "research": {
+    "confidence": "D",
+    "org": "Postquant Labs",
+    "why": "Nog niet in de dossiers: publiek testnet waarin deelnemers strijden om QUIP-tokenincentives. Nieuwe techniek (quantum-annealing als mining) en een mogelijke testnet-airdrop; wel al sinds april live.",
+    "facts": [
+     {
+      "claim": "Quip.Network lanceert een quantum-klassiek blockchain-testnet en opent het voor de wereldwijde onderzoeksgemeenschap; deelnemers kunnen 'compete for QUIP token incentives'",
+      "url": "https://www.prnewswire.com/news-releases/quipnetwork-launches-quantum-classical-blockchain-testnet-opens-doors-to-global-research-community-302732654.html",
+      "date": "2026-04-02"
+     }
+    ],
+    "hypotheses": [
+     "Geen mainnetdatum of funding bekend; de omvang (13.000+ aanmeldingen) komt uit een samenvatting en is niet letterlijk geverifieerd."
+    ],
+    "nextSignals": [
+     "mainnetdatum",
+     "funding",
+     "GitHub-activiteit bij quipnetwork",
+     "chain-ID"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": null,
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "Postquant Labs",
+   "confidence": "D",
+   "reasons": [
+    "alleen onderzoek"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "qvtx": {
    "id": "qvtx",
    "name": "QVTX",
@@ -59709,6 +60214,99 @@
     "onderzoek"
    ]
   },
+  "tzero": {
+   "id": "tzero",
+   "name": "Tzero",
+   "aliases": [
+    "Tzero",
+    "T0",
+    "tzer0"
+   ],
+   "keys": [
+    "d:tzer0.fun"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastActivity": "2026-12-28",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.airdroptracker.io/blog/what-to-farm-now-december-2026",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "suspect": {
+    "type": "imitatie",
+    "other": "Zero (LayerZero)",
+    "official": [
+     "layerzero.network"
+    ],
+    "own": [
+     "tzer0.fun"
+    ]
+   },
+   "website": "https://tzer0.fun",
+   "architecture": "token-launchpad voor Zero (LayerZero L1); nu op Base Sepolia",
+   "research": {
+    "confidence": "C",
+    "org": "Tzero",
+    "why": "Eerste launchpad die zich expliciet voor LayerZero's Zero-chain aandient, met points-programma (11% van $T0 voor airdrops). Dit is het noxa.fun-patroon: launchpad vóór of rond de chain-lancering.",
+    "facts": [
+     {
+      "claim": "Tzero is 'a token launchpad planned for LayerZero's Zero chain, currently running on the Base Sepolia testnet'; Pre-flight Points Season 0",
+      "url": "https://www.airdroptracker.io/blog/what-to-farm-now-december-2026",
+      "date": "2026-12-11"
+     },
+     {
+      "claim": "11% van de $T0-supply voor airdrops: 5% Season 0, 6% voor mainnet-seizoenen; minimaal 500 punten; testnetcontract op Base Sepolia 0x15522727F10Ea666Ebb4fD4c23B394580F10FED4; geen presale",
+      "url": "https://airdropalert.com/airdrops/tzero/",
+      "date": "2026-12-14"
+     },
+     {
+      "claim": "$T0-mint opende 7 december 2026 17:01 UTC, 49% van de supply via inscriptions betaald in ZRO (1 ZRO = 3.250 $T0); Tzero wil naar Zero-mainnet verhuizen",
+      "url": "https://airdrops.io/tzero/",
+      "date": "2026-12-08"
+     }
+    ],
+    "hypotheses": [
+     "Bronnen spreken elkaar tegen over of $T0 al live is (airdropalert: distributie niet begonnen; airdrops.io: mint open). Behandel de mint-status als onbevestigd.",
+     "Waarschuwing: rond mints verschijnen nep-mintpagina's; alleen tzer0.fun lijkt het officiële domein. Geen wallets verbinden."
+    ],
+    "nextSignals": [
+     "deploy van Tzero-contracten op Zero-mainnet",
+     "Season 1-regels",
+     "eerste tokens via Tzero op Zero (ecosystem-scan Zero-dossier)"
+    ],
+    "expectedLaunch": null,
+    "ecosystem": {
+     "dex": null,
+     "launchpad": "Tzero (Zero chain, gepland)",
+     "bridge": null
+    },
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "Tzero",
+   "confidence": "C",
+   "reasons": [
+    "⚠️ mogelijke imitatie van Zero (LayerZero): domein wijkt af van het officiële",
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "ugodaistructa": {
    "id": "ugodaistructa",
    "name": "ugodai/structa",
@@ -61761,6 +62359,88 @@
    ],
    "liveRpc": "https://rpc-testnet.vordium.com"
   },
+  "vperp": {
+   "id": "vperp",
+   "name": "VPERP",
+   "aliases": [
+    "VPERP",
+    "VPERP L1",
+    "VCore"
+   ],
+   "keys": [
+    "d:vperp.io",
+    "n:vcore",
+    "n:vperp",
+    "n:vperpl1"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastActivity": "2026-12-28",
+   "stage": "testnet",
+   "stageHistory": [
+    {
+     "stage": "testnet",
+     "date": "2026-12-28"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3426307/0/en/vperp-raises-15m-and-launches-public-testnet-for-native-post-quantum-l1-perpetuals-trading.html",
+     "stage": "testnet",
+     "strength": "soft"
+    }
+   ],
+   "website": "https://vperp.io",
+   "architecture": "eigen L1 · EVM-compatibel · Rust-engine VCore met on-chain orderboek · post-qua…",
+   "research": {
+    "confidence": "C",
+    "org": "VPERP (Singapore)",
+    "why": "Nieuwe perps-L1 die $15M ophaalde en op 18 december een publiek testnet opende; closed-alpha mainnet gepland voor januari 2027. Geen token en geen points-programma bekend, dus nog vroeg.",
+    "facts": [
+     {
+      "claim": "VPERP haalde $15M op bij niet met naam genoemde 'private and strategic investors' en lanceerde een publiek testnet voor on-chain perpetuals op een eigen post-quantum L1",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426307/0/en/vperp-raises-15m-and-launches-public-testnet-for-native-post-quantum-l1-perpetuals-trading.html",
+      "date": "2026-12-22"
+     },
+     {
+      "claim": "Testnet live sinds 18 december met faucet-tokens op vperp.io; wachtlijst voor de 'January 2027 Mainnet Closed Alpha'; testnetgebruikers krijgen voorrang op de mainnet-whitelist",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426307/0/en/vperp-raises-15m-and-launches-public-testnet-for-native-post-quantum-l1-perpetuals-trading.html",
+      "date": "2026-12-22"
+     },
+     {
+      "claim": "Deal ook opgenomen in Cryptorank-deals als financieringsronde met publiek testnet",
+      "url": "https://cryptorank.io/insights/deals/vperp-undisclosed-2026-12-22",
+      "date": "2026-12-22"
+     }
+    ],
+    "hypotheses": [
+     "Een perps-L1 zonder token met testnet-whitelist lijkt sterk op het Hyperliquid/Lighter-patroon: een points- of airdropprogramma volgt mogelijk bij de closed alpha.",
+     "Investeerders zijn niet genoemd; het bericht is een betaald persbericht, dus de omvang van de ronde is niet onafhankelijk bevestigd."
+    ],
+    "nextSignals": [
+     "chain-ID of RPC in docs",
+     "aankondiging points/whitelist",
+     "namen van investeerders",
+     "bridge-contracten op Base/Arbitrum"
+    ],
+    "expectedLaunch": "januari 2027 (closed alpha, volgens persbericht)",
+    "ecosystem": null,
+    "file": "2026-12-28-weekly.json"
+   },
+   "org": "VPERP (Singapore)",
+   "confidence": "C",
+   "reasons": [
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
+   ],
+   "families": [
+    "onderzoek"
+   ]
+  },
   "vwfestagentvault": {
    "id": "vwfestagentvault",
    "name": "vwfest/agentvault",
@@ -63427,11 +64107,12 @@
     "X1Nodes"
    ],
    "keys": [
+    "d:x1ecochain.com",
     "n:x1ecochain",
     "n:x1nodes"
    ],
    "firstSeen": "2026-12-07",
-   "lastActivity": "2026-12-07",
+   "lastActivity": "2026-12-28",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -63449,40 +64130,58 @@
      "url": "https://www.theblock.co/press-releases/x1-ecochain-secures-1-1-million-seed-round-from-quantix-capital-evolution-dao-and-oddiyana-ventures-450729",
      "stage": "testnet",
      "strength": "soft"
+    },
+    {
+     "date": "2026-12-28",
+     "source": "research",
+     "family": "onderzoek",
+     "kind": "research",
+     "what": "research: onderzoek",
+     "url": "https://www.finsmes.com/2026/12/x1-ecochain-raises-1-1m-in-seed-funding.html",
+     "stage": "testnet",
+     "strength": "soft"
     }
    ],
    "architecture": "EVM L1 · Proof of Nodes op energiezuinige X1Nodes (DePIN)",
    "research": {
-    "confidence": "D",
+    "confidence": "C",
     "org": "X1 EcoChain",
-    "why": "Op 4 december maakte X1 EcoChain een seedronde van $1,1 miljoen bekend. Het is een EVM-L1 zonder token, met mainnet en TGE nog in het verschiet. De ronde is klein en de bron is een betaald persbericht.",
+    "why": "Bekend D-dossier met nieuw bewijs: na de seed van $1,1M sloot een publieke ronde van $500k, en het project zegt van testnet naar mainnet over te gaan met een 'Last Epoch'-snapshot op 25 december.",
     "facts": [
      {
-      "claim": "'X1 EcoChain, the energy-efficient Web4 Layer-1 blockchain, today announced the close of a $1.1 million Seed Round.'; 'The round was backed by Quantix Capital, Evolution DAO and Oddiyana Ventures.'; 'It is fully EVM-compatible'",
-      "url": "https://www.theblock.co/press-releases/x1-ecochain-secures-1-1-million-seed-round-from-quantix-capital-evolution-dao-and-oddiyana-ventures-450729",
+      "claim": "X1 EcoChain haalt $1,1M seed op om de energiezuinige L1 klaar te maken voor mainnet",
+      "url": "https://www.finsmes.com/2026/12/x1-ecochain-raises-1-1m-in-seed-funding.html",
       "date": "2026-12-04"
+     },
+     {
+      "claim": "'The X1 EcoChain Public Round is closed. $500,000 raised, following our $1.1M seed round'; project 'transitions from testnet to mainnet'; volgende mijlpaal 'the Dec 25 Last Epoch snapshot'",
+      "url": "https://launcharchive.ai/launches/x1-ecochain-public-round--x_2133821973851406711",
+      "date": "2026-12-17"
      }
     ],
     "hypotheses": [
-     "Er liep eerder al een Galxe-campagne (zie hackernoon over $5M builder grants). Nodes en quests kunnen dus een airdroproute zijn, maar dat is niet bevestigd. De fase 'testnet' is een aanname op basis van 'mainnet is a future step'.",
-     "Betaald persbericht met kleine investeerders: lage prioriteit tot er on-chain bewijs is."
+     "De snapshot van 25 december wijst op een airdrop of conversie voor testnetdeelnemers; uitkomst is niet bevestigd.",
+     "Kleine rondes en een publieke verkoop: kans op een hype-project, dus pas opwaarderen bij werkende mainnet-RPC."
     ],
     "nextSignals": [
-     "mainnetdatum en chain ID",
-     "TGE- of airdropaankondiging"
+     "mainnet-chain-ID en RPC",
+     "uitkomst snapshot 25 december",
+     "eerste DEX op mainnet"
     ],
     "expectedLaunch": null,
     "ecosystem": null,
-    "file": "2026-12-07-weekly.json"
+    "file": "2026-12-28-weekly.json"
    },
    "org": "X1 EcoChain",
-   "confidence": "D",
+   "confidence": "C",
    "reasons": [
-    "alleen onderzoek"
+    "alleen onderzoek",
+    "onderzoeksoordeel C"
    ],
    "families": [
     "onderzoek"
-   ]
+   ],
+   "website": "https://x1ecochain.com"
   },
   "xavio2495ysen": {
    "id": "xavio2495ysen",
