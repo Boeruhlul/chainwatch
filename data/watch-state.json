@@ -71,7 +71,9 @@
       ]
     },
     "firedChainIds": [],
-    "bypassed": []
+    "bypassed": [
+      "dacquantumchain:pre"
+    ]
   },
   "ecx": {
     "hosts": {

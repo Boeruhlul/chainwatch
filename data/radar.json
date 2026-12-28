@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-27",
+ "lastSent": "2026-12-28",
  "health": {
   "verified-contracts": {
    "ok": false,
@@ -8333,7 +8333,8 @@
     "chain": "QMS",
     "addr": "0x0d9af9b8550ffc55b948fea7c097c048f6d0acd4"
    },
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "dossier": null
   },
   {
    "key": "chaincontract:qms:0xb4e63ce20695928c18671bd5b063d490bcc3dd84",
@@ -8345,7 +8346,8 @@
     "chain": "QMS",
     "addr": "0xb4e63ce20695928c18671bd5b063d490bcc3dd84"
    },
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "dossier": null
   },
   {
    "key": "chaincontract:qms:0xdd3b1c654898266aeb8677878b4bb01268d4116e",
@@ -8357,7 +8359,8 @@
     "chain": "QMS",
     "addr": "0xdd3b1c654898266aeb8677878b4bb01268d4116e"
    },
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "dossier": null
   }
  ],
  "seen": {
