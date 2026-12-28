@@ -187,265 +187,6 @@
  ],
  "items": [
   {
-   "key": "chaincontract:qms:0x11cf478f1836dc69a309977e2d2b8350ce6238fd",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "ZonkFactory op QMS",
-   "url": "https://testnet.qmsscan.io/address/0x11cf478f1836dc69a309977e2d2b8350ce6238fd",
-   "meta": {
-    "chain": "QMS",
-    "addr": "0x11cf478f1836dc69a309977e2d2b8350ce6238fd"
-   },
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:qms:0x1de24a07d0bd287d2d0eee1c646b9ddc2809ed78",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "Vault op QMS",
-   "url": "https://testnet.qmsscan.io/address/0x1de24a07d0bd287d2d0eee1c646b9ddc2809ed78",
-   "meta": {
-    "chain": "QMS",
-    "addr": "0x1de24a07d0bd287d2d0eee1c646b9ddc2809ed78"
-   },
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:qms:0x4a5d6ba0af3f4030477b52332750f31118ff8c99",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "MockOracle op QMS",
-   "url": "https://testnet.qmsscan.io/address/0x4a5d6ba0af3f4030477b52332750f31118ff8c99",
-   "meta": {
-    "chain": "QMS",
-    "addr": "0x4a5d6ba0af3f4030477b52332750f31118ff8c99"
-   },
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:qms:0xc0a6af37a7f210900f107d8a3c5db0d6e9f50c9f",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "MockOracle op QMS",
-   "url": "https://testnet.qmsscan.io/address/0xc0a6af37a7f210900f107d8a3c5db0d6e9f50c9f",
-   "meta": {
-    "chain": "QMS",
-    "addr": "0xc0a6af37a7f210900f107d8a3c5db0d6e9f50c9f"
-   },
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:qms:0xea50b9e8f1487ba9e4106549faa61a7a396f723b",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "SimpleVault op QMS",
-   "url": "https://testnet.qmsscan.io/address/0xea50b9e8f1487ba9e4106549faa61a7a396f723b",
-   "meta": {
-    "chain": "QMS",
-    "addr": "0xea50b9e8f1487ba9e4106549faa61a7a396f723b"
-   },
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "forum:delvingbitcoin.org:3637",
-   "title": "What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins",
-   "url": "https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637",
-   "meta": {
-    "forum": "delvingbitcoin.org",
-    "created": "2026-12-13",
-    "posts": 4,
-    "views": 37
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethereum-magicians.org:30755",
-   "title": "RPC Standards #40, December 14, 2026",
-   "url": "https://ethereum-magicians.org/t/rpc-standards-40-december-14-2026/30755",
-   "meta": {
-    "forum": "ethereum-magicians.org",
-    "created": "2026-12-13",
-    "posts": 1,
-    "views": 4
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethresear.ch:26419",
-   "title": "What the realized order reveals: ordering leakage in encrypted mempools",
-   "url": "https://ethresear.ch/t/what-the-realized-order-reveals-ordering-leakage-in-encrypted-mempools/26419",
-   "meta": {
-    "forum": "ethresear.ch",
-    "created": "2026-12-13",
-    "posts": 1,
-    "views": 29
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethresear.ch:26420",
-   "title": "Proof of Personhood by Synchronization - scalable, decentralized, simple",
-   "url": "https://ethresear.ch/t/proof-of-personhood-by-synchronization-scalable-decentralized-simple/26420",
-   "meta": {
-    "forum": "ethresear.ch",
-    "created": "2026-12-13",
-    "posts": 1,
-    "views": 8
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethresear.ch:26423",
-   "title": "SLH-DSA-SHA2-128s on EVM: Conformance Negative Vectors and a Reproducible Differential Benchmark (Pure Solidity, Circle Arc, and Draft EIP-8538",
-   "url": "https://ethresear.ch/t/slh-dsa-sha2-128s-on-evm-conformance-negative-vectors-and-a-reproducible-differential-benchmark-pure-solidity-circle-arc-and-draft-eip-8538/26423",
-   "meta": {
-    "forum": "ethresear.ch",
-    "created": "2026-12-13",
-    "posts": 1,
-    "views": 6
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-13",
-   "dossier": "circlearc"
-  },
-  {
-   "key": "forum:forum.solana.com:5506",
-   "title": "Feedback wanted: plain-language issuer-power checks for Solana tokens",
-   "url": "https://forum.solana.com/t/feedback-wanted-plain-language-issuer-power-checks-for-solana-tokens/5506",
-   "meta": {
-    "forum": "forum.solana.com",
-    "created": "2026-12-13",
-    "posts": 1,
-    "views": 9
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "pr:bitcoin/bips#2417",
-   "title": "scripts: report BIP table diff errors",
-   "url": "https://github.com/bitcoin/bips/pull/2417",
-   "meta": {
-    "repo": "bitcoin/bips",
-    "created": "2026-12-13"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "pr:bitcoin/bips#2418",
-   "title": "Add P2MR missing-output sighash vector",
-   "url": "https://github.com/bitcoin/bips/pull/2418",
-   "meta": {
-    "repo": "bitcoin/bips",
-    "created": "2026-12-13"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12922",
-   "title": "Update EIP-7979: a streaming JIT at both widths; tables redone",
-   "url": "https://github.com/ethereum/EIPs/pull/12922",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-13"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12923",
-   "title": "Update EIP-8483: accept proofs of possession at any leaf",
-   "url": "https://github.com/ethereum/EIPs/pull/12923",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-13"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12924",
-   "title": "Update EIP-8337: Constraint 5 states the limit on a demand",
-   "url": "https://github.com/ethereum/EIPs/pull/12924",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-13"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/ercs#2373",
-   "title": "Update ERC-7963: Move to Review ",
-   "url": "https://github.com/ethereum/ERCs/pull/2373",
-   "meta": {
-    "repo": "ethereum/ERCs",
-    "created": "2026-12-13"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/ercs#2374",
-   "title": "Update ERC-8520: Lock every asset in the container until the burn",
-   "url": "https://github.com/ethereum/ERCs/pull/2374",
-   "meta": {
-    "repo": "ethereum/ERCs",
-    "created": "2026-12-13"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-13",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/ercs#2375",
-   "title": "Update ERC-8403: proof frames, HASCLAIM, and 32-byte keys from EIP-8141",
-   "url": "https://github.com/ethereum/ERCs/pull/2375",
-   "meta": {
-    "repo": "ethereum/ERCs",
-    "created": "2026-12-13"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-13",
-   "dossier": "frame"
-  },
-  {
    "key": "chaincontract:giwasepolia:0x0bb87fe743826542e75e78e356d3c6afd07e98d7",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -8581,6 +8322,42 @@
    "src": "proposals",
    "date": "2026-12-26",
    "dossier": null
+  },
+  {
+   "key": "chaincontract:qms:0x0d9af9b8550ffc55b948fea7c097c048f6d0acd4",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x0d9af9b8550ffc55b948fea7c097c048f6d0acd4",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x0d9af9b8550ffc55b948fea7c097c048f6d0acd4"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "key": "chaincontract:qms:0xb4e63ce20695928c18671bd5b063d490bcc3dd84",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SimpleVault op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xb4e63ce20695928c18671bd5b063d490bcc3dd84",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xb4e63ce20695928c18671bd5b063d490bcc3dd84"
+   },
+   "date": "2026-12-28"
+  },
+  {
+   "key": "chaincontract:qms:0xdd3b1c654898266aeb8677878b4bb01268d4116e",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QDayQuorumVaultFactory op QMS",
+   "url": "https://testnet.qmsscan.io/address/0xdd3b1c654898266aeb8677878b4bb01268d4116e",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0xdd3b1c654898266aeb8677878b4bb01268d4116e"
+   },
+   "date": "2026-12-28"
   }
  ],
  "seen": {
@@ -9611,6 +9388,7 @@
    "chaincontract:qms:0x056f558ae03765845bda838d6381ca1873b63744",
    "chaincontract:qms:0x0b2d1490ea0e9a566eccd61e8baeab81559c0f60",
    "chaincontract:qms:0x0b6bf556915d1acd775deb7e0c01a328dc007e26",
+   "chaincontract:qms:0x0d9af9b8550ffc55b948fea7c097c048f6d0acd4",
    "chaincontract:qms:0x0ebd9c9523fbd5f4dacc7c46ec56e7e4a215792a",
    "chaincontract:qms:0x0ed0ac67cf71d62b0a0e1757102ae23906d65a31",
    "chaincontract:qms:0x10641e7bef6d36ce4edf7779db5334433b0dfd81",
@@ -9698,6 +9476,7 @@
    "chaincontract:qms:0xb31e54a5c2f7c3aad478798f787b0164de76f53a",
    "chaincontract:qms:0xb425a4454917be86c8799daa4101afa53a5fd237",
    "chaincontract:qms:0xb452e794e841521877f4a242ce71c65a9a50a6fb",
+   "chaincontract:qms:0xb4e63ce20695928c18671bd5b063d490bcc3dd84",
    "chaincontract:qms:0xb60fba5960251fde49b7b32039183cfde958da0e",
    "chaincontract:qms:0xb6530355d0f8c18d41b29443bc0deff3be7e65f2",
    "chaincontract:qms:0xb788bc6b56d3350ec74bd9a052fbba7c8de8354b",
@@ -9725,6 +9504,7 @@
    "chaincontract:qms:0xcf334c593e23d1bb0accaccb89a7bc122880f331",
    "chaincontract:qms:0xd89a5e86f82bd80cad84f58b42aac5e24962c5ea",
    "chaincontract:qms:0xdb9b30d75c1c65dcd41713f5c8abd411f4409c71",
+   "chaincontract:qms:0xdd3b1c654898266aeb8677878b4bb01268d4116e",
    "chaincontract:qms:0xdf7ed9c0a8eef6eadf1fbb90ba118130db5bf9ff",
    "chaincontract:qms:0xe20d32b19767642988a5994ec2c72ac6c98d5d8a",
    "chaincontract:qms:0xe22c54dfed544a0c5731ed67b8f80dac5e989e90",
