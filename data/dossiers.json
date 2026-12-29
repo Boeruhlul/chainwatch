@@ -4839,7 +4839,7 @@
     "n:anychain"
    ],
    "firstSeen": "2026-12-18",
-   "lastActivity": "2026-12-20",
+   "lastActivity": "2026-12-29",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -4866,6 +4866,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 5108",
      "url": "https://github.com/ethereum-lists/chains/pull/9313",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-29",
+     "source": "defillama",
+     "family": "markt",
+     "kind": "mainnet",
+     "what": "defillama: mainnet · ID 5108",
+     "url": "https://defillama.com/chain/AnyChain",
+     "noRpc": true,
+     "strength": "technical"
     }
    ],
    "chainIds": [
@@ -4875,12 +4885,13 @@
    "architecture": "EVM",
    "explorer": "https://anychainscan.com",
    "mainnetSince": "2026-12-18",
-   "confidence": "C",
+   "confidence": "B",
    "reasons": [
-    "één technisch signaal (register)"
+    "2 onafhankelijke bronfamilies: register, markt"
    ],
    "families": [
-    "register"
+    "register",
+    "markt"
    ],
    "rpc": [
     "https://mainnet.anychainscan.org"
@@ -6506,6 +6517,53 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "astnetwork": {
+   "id": "astnetwork",
+   "name": "AST Network",
+   "aliases": [
+    "AST Network"
+   ],
+   "keys": [
+    "d:astnetwork.online",
+    "id:9041993",
+    "n:astnetwork"
+   ],
+   "firstSeen": "2026-12-29",
+   "lastActivity": "2026-12-29",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 9041993",
+     "url": "https://github.com/ethereum-lists/chains/pull/9358",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "9041993"
+   ],
+   "website": "https://app.astnetwork.online",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.astnetwork.online"
+   ],
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "atharvdhimanmiragelensstellar": {
@@ -13834,6 +13892,55 @@
     "github"
    ]
   },
+  "cpprochainsovereign": {
+   "id": "cpprochainsovereign",
+   "name": "CPPRO Chain Sovereign",
+   "aliases": [
+    "CPPRO Chain Sovereign"
+   ],
+   "keys": [
+    "d:cryptoplatformpro.com",
+    "id:210042",
+    "n:cpprochainsovereign"
+   ],
+   "firstSeen": "2026-12-29",
+   "lastActivity": "2026-12-29",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 210042",
+     "url": "https://github.com/ethereum-lists/chains/pull/9359",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "210042"
+   ],
+   "website": "https://cryptoplatformpro.com",
+   "architecture": "EVM",
+   "github": "https://github.com/ethereum-lists",
+   "rpc": [
+    "https://cryptoplatformpro.com/cppro-rpc"
+   ],
+   "explorer": "https://cryptoplatformpro.com/cppro-chain/",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "crackdevsfirstspend": {
    "id": "crackdevsfirstspend",
    "name": "Crackdevs/FirstSpend",
@@ -14790,7 +14897,7 @@
     "n:dacquantumchainnieuwsubdomeinvehicleapidachainio"
    ],
    "firstSeen": "2026-09-23",
-   "lastActivity": "2026-12-28",
+   "lastActivity": "2026-12-29",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -14837,6 +14944,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 21892",
      "url": "https://github.com/ethereum-lists/chains/pull/9354",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 21892",
+     "url": "https://github.com/ethereum-lists/chains/pull/9354",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -14848,9 +14964,9 @@
    "github": "https://github.com/dacblockchain",
    "explorer": "https://dacscan.io/",
    "mainnetSince": "2026-10-11",
-   "confidence": "B",
+   "confidence": "A",
    "reasons": [
-    "2 onafhankelijke bronfamilies: register, infra"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 21892)"
    ],
    "families": [
     "register",
@@ -14858,7 +14974,8 @@
    ],
    "rpc": [
     "https://rpc.dachain.tech"
-   ]
+   ],
+   "liveRpc": "https://rpc.dachain.tech"
   },
   "dagcore": {
    "id": "dagcore",
@@ -62198,12 +62315,16 @@
     "n:tipboxcoin"
    ],
    "firstSeen": "2026-12-28",
-   "lastActivity": "2026-12-28",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-29",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-28"
+    },
+    {
+     "stage": "draait",
+     "date": "2026-12-29"
     }
    ],
    "evidence": [
@@ -62215,6 +62336,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 8479",
      "url": "https://github.com/ethereum-lists/chains/pull/9357",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 8479",
+     "url": "https://github.com/ethereum-lists/chains/pull/9357",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -62226,13 +62356,14 @@
     "https://tipboxcoin.net/rpc"
    ],
    "explorer": "https://tipboxcoin.net",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 8479)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://tipboxcoin.net/rpc"
   },
   "tnoxoulbitariaofficialplugins": {
    "id": "tnoxoulbitariaofficialplugins",
