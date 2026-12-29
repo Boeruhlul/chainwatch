@@ -31055,7 +31055,7 @@
     "d:kinetiq.xyz"
    ],
    "firstSeen": "2026-11-11",
-   "lastActivity": "2026-12-22",
+   "lastActivity": "2026-12-29",
    "stage": "draait",
    "stageHistory": [
     {
@@ -35623,10 +35623,14 @@
    ],
    "firstSeen": "2026-12-29",
    "lastActivity": "2026-12-29",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-29"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-29"
     }
    ],
@@ -35639,6 +35643,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 1410",
      "url": "https://github.com/ethereum-lists/chains/pull/9360",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 1410",
+     "url": "https://github.com/ethereum-lists/chains/pull/9360",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -35650,13 +35663,14 @@
     "https://rpc.lrxmining.com"
    ],
    "explorer": "https://scan.lrxmining.com",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 1410)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.lrxmining.com"
   },
   "lspx1halfkeystellar": {
    "id": "lspx1halfkeystellar",
@@ -43540,6 +43554,43 @@
      "kind": "stealth",
      "what": "blob-submitters: onaangekondigd · blob",
      "url": "https://blobscan.com/address/0xc280232d710272d27b4ae6f1f49bd1f5f0c62e7c",
+     "stealthKind": "blob",
+     "strength": "onchain"
+    }
+   ],
+   "architecture": "EVM (rollup op Ethereum)",
+   "confidence": "B",
+   "reasons": [
+    "on-chain activiteit zonder bekende naam"
+   ],
+   "families": [
+    "onchain"
+   ]
+  },
+  "naamlozerollup0xc3959def": {
+   "id": "naamlozerollup0xc3959def",
+   "name": "Naamloze rollup 0xc3959def…",
+   "aliases": [],
+   "keys": [
+    "a:0xc3959def7a8998f4b9d95b741b55c85d4ed8d2e1"
+   ],
+   "firstSeen": "2026-12-29",
+   "lastActivity": "2026-12-29",
+   "stage": "draait",
+   "stageHistory": [
+    {
+     "stage": "draait",
+     "date": "2026-12-29"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-29",
+     "source": "blob-submitters",
+     "family": "onchain",
+     "kind": "stealth",
+     "what": "blob-submitters: onaangekondigd · blob",
+     "url": "https://blobscan.com/address/0xc3959def7a8998f4b9d95b741b55c85d4ed8d2e1",
      "stealthKind": "blob",
      "strength": "onchain"
     }
@@ -61390,12 +61441,16 @@
     "n:sovereignglobalwealthchainkronosapex"
    ],
    "firstSeen": "2026-12-28",
-   "lastActivity": "2026-12-28",
-   "stage": "aangekondigd",
+   "lastActivity": "2026-12-29",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-28"
+    },
+    {
+     "stage": "draait",
+     "date": "2026-12-29"
     }
    ],
    "evidence": [
@@ -61407,6 +61462,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 7773001",
      "url": "https://github.com/ethereum-lists/chains/pull/9355",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 7773001",
+     "url": "https://github.com/ethereum-lists/chains/pull/9355",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -61419,13 +61483,14 @@
     "https://four8b-5.onrender.com/rpc"
    ],
    "explorer": "https://four8b-5.onrender.com/explorer",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 7773001)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://four8b-5.onrender.com/rpc"
   },
   "sovl1": {
    "id": "sovl1",
