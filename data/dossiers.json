@@ -6532,10 +6532,14 @@
    ],
    "firstSeen": "2026-12-29",
    "lastActivity": "2026-12-29",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-29"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-29"
     }
    ],
@@ -6548,6 +6552,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 9041993",
      "url": "https://github.com/ethereum-lists/chains/pull/9358",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 9041993",
+     "url": "https://github.com/ethereum-lists/chains/pull/9358",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -6558,13 +6571,14 @@
    "rpc": [
     "https://rpc.astnetwork.online"
    ],
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 9041993)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.astnetwork.online"
   },
   "atharvdhimanmiragelensstellar": {
    "id": "atharvdhimanmiragelensstellar",
@@ -13905,10 +13919,14 @@
    ],
    "firstSeen": "2026-12-29",
    "lastActivity": "2026-12-29",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-29"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-29"
     }
    ],
@@ -13921,6 +13939,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 210042",
      "url": "https://github.com/ethereum-lists/chains/pull/9359",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-29",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 210042",
+     "url": "https://github.com/ethereum-lists/chains/pull/9359",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -13933,13 +13960,14 @@
     "https://cryptoplatformpro.com/cppro-rpc"
    ],
    "explorer": "https://cryptoplatformpro.com/cppro-chain/",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 210042)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://cryptoplatformpro.com/cppro-rpc"
   },
   "crackdevsfirstspend": {
    "id": "crackdevsfirstspend",
@@ -72165,6 +72193,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-28"
+  "lastSent": "2026-12-29"
  }
 }
