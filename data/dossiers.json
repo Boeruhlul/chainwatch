@@ -50984,10 +50984,14 @@
    ],
    "firstSeen": "2026-12-30",
    "lastActivity": "2026-12-30",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-30"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-30"
     }
    ],
@@ -51000,6 +51004,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 330",
      "url": "https://github.com/ethereum-lists/chains/pull/9365",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-30",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 330",
+     "url": "https://github.com/ethereum-lists/chains/pull/9365",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -51011,13 +51024,14 @@
     "https://rpc.pnxchain.com"
    ],
    "explorer": "https://pnxscan.io",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 330)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.pnxchain.com"
   },
   "poabitcoin": {
    "id": "poabitcoin",
@@ -64764,10 +64778,14 @@
    ],
    "firstSeen": "2026-12-30",
    "lastActivity": "2026-12-30",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-30"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-30"
     }
    ],
@@ -64780,6 +64798,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 8377",
      "url": "https://github.com/ethereum-lists/chains/pull/9366",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-30",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 8377",
+     "url": "https://github.com/ethereum-lists/chains/pull/9366",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -64791,13 +64818,14 @@
     "https://rpc.terracoin.cc"
    ],
    "explorer": "https://scan.terracoin.cc",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 8377)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.terracoin.cc"
   },
   "terramikexrplinscribeskill": {
    "id": "terramikexrplinscribeskill",
