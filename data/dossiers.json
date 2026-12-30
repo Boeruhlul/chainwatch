@@ -50971,6 +50971,54 @@
     "github"
    ]
   },
+  "pnx": {
+   "id": "pnx",
+   "name": "PNX",
+   "aliases": [
+    "PNX"
+   ],
+   "keys": [
+    "d:pnxchain.com",
+    "id:330",
+    "n:pnx"
+   ],
+   "firstSeen": "2026-12-30",
+   "lastActivity": "2026-12-30",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-30"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-30",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 330",
+     "url": "https://github.com/ethereum-lists/chains/pull/9365",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "330"
+   ],
+   "website": "https://pnxchain.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.pnxchain.com"
+   ],
+   "explorer": "https://pnxscan.io",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "poabitcoin": {
    "id": "poabitcoin",
    "name": "PoA Bitcoin",
@@ -64701,6 +64749,54 @@
    ],
    "families": [
     "onderzoek"
+   ]
+  },
+  "terracoin": {
+   "id": "terracoin",
+   "name": "Terracoin",
+   "aliases": [
+    "Terracoin"
+   ],
+   "keys": [
+    "d:terracoin.cc",
+    "id:8377",
+    "n:terracoin"
+   ],
+   "firstSeen": "2026-12-30",
+   "lastActivity": "2026-12-30",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-30"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-30",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 8377",
+     "url": "https://github.com/ethereum-lists/chains/pull/9366",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "8377"
+   ],
+   "website": "https://terracoin.cc",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.terracoin.cc"
+   ],
+   "explorer": "https://scan.terracoin.cc",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "terramikexrplinscribeskill": {
