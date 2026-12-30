@@ -187,824 +187,6 @@
  ],
  "items": [
   {
-   "key": "chaincontract:alpen:0xaceb3bb6c75488b5b806b9de4dcf78814465bdae",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "ProxyFactory op Alpen",
-   "url": "https://explorer.mainnet.alpen.org/address/0xaceb3bb6c75488b5b806b9de4dcf78814465bdae",
-   "meta": {
-    "chain": "Alpen",
-    "addr": "0xaceb3bb6c75488b5b806b9de4dcf78814465bdae"
-   },
-   "date": "2026-12-15",
-   "dossier": "alpen"
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x0a8122814bc204fc742c90cfa12a9c407cb42831",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "SocialTokenAllocationFactory op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x0a8122814bc204fc742c90cfa12a9c407cb42831",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x0a8122814bc204fc742c90cfa12a9c407cb42831"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x1c75e877cc567f371fa3cb61aff9385e8bf90d1f",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "BondingCurveDeployer op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x1c75e877cc567f371fa3cb61aff9385e8bf90d1f",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x1c75e877cc567f371fa3cb61aff9385e8bf90d1f"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x238b1c5d44110fb8791a91c2830add54c5a2bd7e",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "LaunchDeployer op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x238b1c5d44110fb8791a91c2830add54c5a2bd7e",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x238b1c5d44110fb8791a91c2830add54c5a2bd7e"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x2b57d22d0afa7566fe87d567645274a8f276d3fd",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "OnggiPlatformLaunch op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x2b57d22d0afa7566fe87d567645274a8f276d3fd",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x2b57d22d0afa7566fe87d567645274a8f276d3fd"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x361910b56763fb062640f15b3cd7eeb80752c7d4",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "LaunchFactory op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x361910b56763fb062640f15b3cd7eeb80752c7d4",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x361910b56763fb062640f15b3cd7eeb80752c7d4"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x3ae310614dc2cc21de33ddd77f1abc32a3304aad",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "CreatorPerformanceVault op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x3ae310614dc2cc21de33ddd77f1abc32a3304aad",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x3ae310614dc2cc21de33ddd77f1abc32a3304aad"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x3c6f6d1266645fcfc675787ae1e2a998eb67f37f",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "BuybackVaultV2 op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x3c6f6d1266645fcfc675787ae1e2a998eb67f37f",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x3c6f6d1266645fcfc675787ae1e2a998eb67f37f"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x48051f08522aa71cc93bab43e10693681727b0d8",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "BondingCurve op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x48051f08522aa71cc93bab43e10693681727b0d8",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x48051f08522aa71cc93bab43e10693681727b0d8"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x4b8a19ffb147dee81b262fb3533f3fed2843a5ab",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "UniversalRouter op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x4b8a19ffb147dee81b262fb3533f3fed2843a5ab",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x4b8a19ffb147dee81b262fb3533f3fed2843a5ab"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x519fa207363d8f9772302001cff17f1999812639",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "OnggiRouter op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x519fa207363d8f9772302001cff17f1999812639",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x519fa207363d8f9772302001cff17f1999812639"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x6adb98aba664a46f3218977fe1cfd865fbf94971",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "BondingCurve op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x6adb98aba664a46f3218977fe1cfd865fbf94971",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x6adb98aba664a46f3218977fe1cfd865fbf94971"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0x82ed0fc7cd71dfeeede9c194e055b59bc6fc9660",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "UniswapV2Factory op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0x82ed0fc7cd71dfeeede9c194e055b59bc6fc9660",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0x82ed0fc7cd71dfeeede9c194e055b59bc6fc9660"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xa14259a0621201913947e15a1666510052dbfc1c",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "BondingCurve op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xa14259a0621201913947e15a1666510052dbfc1c",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xa14259a0621201913947e15a1666510052dbfc1c"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xbf6d94d3faea6f70c4d9faca7885344e3ebc151d",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "LaunchToken op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xbf6d94d3faea6f70c4d9faca7885344e3ebc151d",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xbf6d94d3faea6f70c4d9faca7885344e3ebc151d"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xd9e3f255ba17964192568158bfb136fbee3d81d8",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "BondingCurve op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xd9e3f255ba17964192568158bfb136fbee3d81d8",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xd9e3f255ba17964192568158bfb136fbee3d81d8"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xe7c51e079f1255d04de5e8e04656b4f6595f04d5",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "Launcher op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xe7c51e079f1255d04de5e8e04656b4f6595f04d5",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xe7c51e079f1255d04de5e8e04656b4f6595f04d5"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xec440f90274e8096774e0182374ccbcf87e2d7d7",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "FdvLockVault op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xec440f90274e8096774e0182374ccbcf87e2d7d7",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xec440f90274e8096774e0182374ccbcf87e2d7d7"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xedf045dcee0966166f13a13f437ab81b0f1260cc",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "OnggiLaunchHook op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xedf045dcee0966166f13a13f437ab81b0f1260cc",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xedf045dcee0966166f13a13f437ab81b0f1260cc"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xf91a106c51c071f9747825e43ffc6204b72ea191",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "UniswapV2Router02 op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xf91a106c51c071f9747825e43ffc6204b72ea191",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xf91a106c51c071f9747825e43ffc6204b72ea191"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xfa1d2af20bad2d02d3f3eec2d50cd6a286bf31bb",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "PoolManager op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xfa1d2af20bad2d02d3f3eec2d50cd6a286bf31bb",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xfa1d2af20bad2d02d3f3eec2d50cd6a286bf31bb"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xfae3c3f0826e22f89e10eab8ad844aa4fd1394d9",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "GordOneClickRouter op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xfae3c3f0826e22f89e10eab8ad844aa4fd1394d9",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xfae3c3f0826e22f89e10eab8ad844aa4fd1394d9"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xfc0d5257853113af363468bc9294b388a340163b",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "BondingCurve op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xfc0d5257853113af363468bc9294b388a340163b",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xfc0d5257853113af363468bc9294b388a340163b"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:giwasepolia:0xfd2181ae0d4c1faa1543dafa589400f36dab77f2",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "LaunchpadFactory op GIWA Sepolia",
-   "url": "https://sepolia-explorer.giwa.io/address/0xfd2181ae0d4c1faa1543dafa589400f36dab77f2",
-   "meta": {
-    "chain": "GIWA Sepolia",
-    "addr": "0xfd2181ae0d4c1faa1543dafa589400f36dab77f2"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "chaincontract:qms:0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3",
-   "src": "chain-contracts",
-   "cat": "contracten",
-   "title": "SimpleVault op QMS",
-   "url": "https://testnet.qmsscan.io/address/0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3",
-   "meta": {
-    "chain": "QMS",
-    "addr": "0xef3f4ce71d1c81e18a51a2a428a54e6450bf5cc3"
-   },
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:delvingbitcoin.org:3698",
-   "title": "Tripwire Vault - An application-layer, opt-in mechanism for disabling ECC spending paths",
-   "url": "https://delvingbitcoin.org/t/tripwire-vault-an-application-layer-opt-in-mechanism-for-disabling-ecc-spending-paths/3698",
-   "meta": {
-    "forum": "delvingbitcoin.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 14
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:delvingbitcoin.org:3700",
-   "title": "Can protocol-level or Layer-2 primitives mitigate off-chain price distortion and \"paper Bitcoin\"?",
-   "url": "https://delvingbitcoin.org/t/can-protocol-level-or-layer-2-primitives-mitigate-off-chain-price-distortion-and-paper-bitcoin/3700",
-   "meta": {
-    "forum": "delvingbitcoin.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 213
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:delvingbitcoin.org:3703",
-   "title": "A directory of post-quantum proposals and prototypes (pqbitcoin.fans)",
-   "url": "https://delvingbitcoin.org/t/a-directory-of-post-quantum-proposals-and-prototypes-pqbitcoin-fans/3703",
-   "meta": {
-    "forum": "delvingbitcoin.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 24
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": "postquantum"
-  },
-  {
-   "key": "forum:delvingbitcoin.org:3706",
-   "title": "Agent-based tools for thinking about Bitcoin and AI",
-   "url": "https://delvingbitcoin.org/t/agent-based-tools-for-thinking-about-bitcoin-and-ai/3706",
-   "meta": {
-    "forum": "delvingbitcoin.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 15
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:delvingbitcoin.org:3709",
-   "title": "Quality Assurance in Bitcoin's Post-Quantum Efforts",
-   "url": "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709",
-   "meta": {
-    "forum": "delvingbitcoin.org",
-    "created": "2026-12-15",
-    "posts": 2,
-    "views": 26
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": "postquantum"
-  },
-  {
-   "key": "forum:delvingbitcoin.org:3710",
-   "title": "Could someone run a paired SHRINCS benchmark on a Jade Plus?",
-   "url": "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710",
-   "meta": {
-    "forum": "delvingbitcoin.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 14
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:delvingbitcoin.org:3720",
-   "title": "[BIP Draft] PSBT fields for BIP 445 FROST signing",
-   "url": "https://delvingbitcoin.org/t/bip-draft-psbt-fields-for-bip-445-frost-signing/3720",
-   "meta": {
-    "forum": "delvingbitcoin.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 23
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethereum-magicians.org:30787",
-   "title": "Relayed token signatures after migration to post-quantum accounts: results from hegota-devnet-0",
-   "url": "https://ethereum-magicians.org/t/relayed-token-signatures-after-migration-to-post-quantum-accounts-results-from-hegota-devnet-0/30787",
-   "meta": {
-    "forum": "ethereum-magicians.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 5
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": "postquantum"
-  },
-  {
-   "key": "forum:ethereum-magicians.org:30788",
-   "title": "ERC: Relayable Vouches for Restricted ecRecover",
-   "url": "https://ethereum-magicians.org/t/erc-relayable-vouches-for-restricted-ecrecover/30788",
-   "meta": {
-    "forum": "ethereum-magicians.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 4
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethereum-magicians.org:30791",
-   "title": "ERC-XXXX: Compute Token Standard (CTS-1) — Metered GPU and Model-Time Settlement",
-   "url": "https://ethereum-magicians.org/t/erc-xxxx-compute-token-standard-cts-1-metered-gpu-and-model-time-settlement/30791",
-   "meta": {
-    "forum": "ethereum-magicians.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 1
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethereum-magicians.org:30792",
-   "title": "PQ Stealth Key Derivation: m/5564/schemeId/role/index (draft ERC)",
-   "url": "https://ethereum-magicians.org/t/pq-stealth-key-derivation-m-5564-schemeid-role-index-draft-erc/30792",
-   "meta": {
-    "forum": "ethereum-magicians.org",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 4
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethresear.ch:26439",
-   "title": "Who authorized the key that signed this transaction?",
-   "url": "https://ethresear.ch/t/who-authorized-the-key-that-signed-this-transaction/26439",
-   "meta": {
-    "forum": "ethresear.ch",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 9
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethresear.ch:26440",
-   "title": "Nova : A Proof of Human Work Protocol",
-   "url": "https://ethresear.ch/t/nova-a-proof-of-human-work-protocol/26440",
-   "meta": {
-    "forum": "ethresear.ch",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 8
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethresear.ch:26443",
-   "title": "What should native SLH-DSA verification cost? Timings on three CPUs and hash counts for all twelve FIPS 205 parameter sets",
-   "url": "https://ethresear.ch/t/what-should-native-slh-dsa-verification-cost-timings-on-three-cpus-and-hash-counts-for-all-twelve-fips-205-parameter-sets/26443",
-   "meta": {
-    "forum": "ethresear.ch",
-    "created": "2026-12-15",
-    "posts": 3,
-    "views": 9
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:ethresear.ch:26444",
-   "title": "Verifying leanVM's Rust Verifier in Verus (Z3/SMT)",
-   "url": "https://ethresear.ch/t/verifying-leanvms-rust-verifier-in-verus-z3-smt/26444",
-   "meta": {
-    "forum": "ethresear.ch",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 8
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:forum.cosmos.network:17754",
-   "title": "Operating an independent IBC v2 route to Zenith: field notes, failure tests and an open route monitor",
-   "url": "https://forum.cosmos.network/t/operating-an-independent-ibc-v2-route-to-zenith-field-notes-failure-tests-and-an-open-route-monitor/17754",
-   "meta": {
-    "forum": "forum.cosmos.network",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 2
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": "zenith"
-  },
-  {
-   "key": "forum:forum.polygon.technology:22817",
-   "title": "Cost-Effective Trimble TMS Alternatives for SMBs in 2027: A Build vs. Buy Guide",
-   "url": "https://forum.polygon.technology/t/cost-effective-trimble-tms-alternatives-for-smbs-in-2027-a-build-vs-buy-guide/22817",
-   "meta": {
-    "forum": "forum.polygon.technology",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 0
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:forum.polygon.technology:22818",
-   "title": "Announcement: Heimdall v0.14.4",
-   "url": "https://forum.polygon.technology/t/announcement-heimdall-v0-14-4/22818",
-   "meta": {
-    "forum": "forum.polygon.technology",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 2
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "forum:gov.optimism.io:11036",
-   "title": "USDC vs USDC.e on OP Mainnet: which one you're holding, and which one to deposit",
-   "url": "https://gov.optimism.io/t/usdc-vs-usdc-e-on-op-mainnet-which-one-youre-holding-and-which-one-to-deposit/11036",
-   "meta": {
-    "forum": "gov.optimism.io",
-    "created": "2026-12-15",
-    "posts": 1,
-    "views": 8
-   },
-   "cat": "techniek",
-   "src": "forums",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:bitcoin/bips#2420",
-   "title": "BIP360: allow empty leaf scripts in the reference implementation",
-   "url": "https://github.com/bitcoin/bips/pull/2420",
-   "meta": {
-    "repo": "bitcoin/bips",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:bitcoin/bips#2421",
-   "title": "BIP-158: preserve existing test vectors on generation failure",
-   "url": "https://github.com/bitcoin/bips/pull/2421",
-   "meta": {
-    "repo": "bitcoin/bips",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:bitcoin/bips#2422",
-   "title": "BIP Draft: Canonical Form for Output Script Descriptors",
-   "url": "https://github.com/bitcoin/bips/pull/2422",
-   "meta": {
-    "repo": "bitcoin/bips",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:bitcoin/bips#2423",
-   "title": "Add draft BIP: Post-Quantum Migration Safety Envelope (MSE-1)",
-   "url": "https://github.com/bitcoin/bips/pull/2423",
-   "meta": {
-    "repo": "bitcoin/bips",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": "postquantum"
-  },
-  {
-   "key": "pr:ethereum/eips#12929",
-   "title": "Update EIP-8365: clarify rationale, churn, and fork boundary",
-   "url": "https://github.com/ethereum/EIPs/pull/12929",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12930",
-   "title": "Update EIP-8141: Allow variable-length keys and messages in proof frames",
-   "url": "https://github.com/ethereum/EIPs/pull/12930",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": "frame"
-  },
-  {
-   "key": "pr:ethereum/eips#12931",
-   "title": "Update EIP-8141: Extend the canonical signing hash to 40 bytes",
-   "url": "https://github.com/ethereum/EIPs/pull/12931",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12932",
-   "title": "Update EIP-8141: Verify 40-byte leanSPHINCS messages without padding",
-   "url": "https://github.com/ethereum/EIPs/pull/12932",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12933",
-   "title": "Update EIP-8558: match the pq-orbit consensus spec",
-   "url": "https://github.com/ethereum/EIPs/pull/12933",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12934",
-   "title": "Update EIP-8337: Lean proof that reference algorithm is sound and complete",
-   "url": "https://github.com/ethereum/EIPs/pull/12934",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12935",
-   "title": "Update EIP-7979: Zisk costs of evmone vs ethrex",
-   "url": "https://github.com/ethereum/EIPs/pull/12935",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/eips#12936",
-   "title": "Update EIP-8070: state the secondary reliability threshold in sampler peers",
-   "url": "https://github.com/ethereum/EIPs/pull/12936",
-   "meta": {
-    "repo": "ethereum/EIPs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/ercs#2379",
-   "title": "Update ERC-8373: leanSPHINCS profile extension (draft, stacked on #2361)",
-   "url": "https://github.com/ethereum/ERCs/pull/2379",
-   "meta": {
-    "repo": "ethereum/ERCs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/ercs#2380",
-   "title": "Update ERC-7746: Align layer function names and fix test assets",
-   "url": "https://github.com/ethereum/ERCs/pull/2380",
-   "meta": {
-    "repo": "ethereum/ERCs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/ercs#2381",
-   "title": "Update ERC-8519: Use `leanVM 0.24.0-beta.1`",
-   "url": "https://github.com/ethereum/ERCs/pull/2381",
-   "meta": {
-    "repo": "ethereum/ERCs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
-   "key": "pr:ethereum/ercs#2382",
-   "title": "Update ERC-8499: Shorten the draft and move test vectors and reference code to assets",
-   "url": "https://github.com/ethereum/ERCs/pull/2382",
-   "meta": {
-    "repo": "ethereum/ERCs",
-    "created": "2026-12-15"
-   },
-   "cat": "techniek",
-   "src": "proposals",
-   "date": "2026-12-15",
-   "dossier": null
-  },
-  {
    "key": "chaincontract:giwasepolia:0x0e34fee1355536bfe1ee1d187ccc80e76c5857e2",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -7820,6 +7002,468 @@
    },
    "date": "2026-12-28",
    "dossier": null
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4040",
+   "title": "Qsecp512k1: A 512-bit alternative to P-521 for Bitcoin",
+   "url": "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-26",
+    "posts": 11,
+    "views": 478
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4041",
+   "title": "Case for VAULT in the Post-Quantum migration era",
+   "url": "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-26",
+    "posts": 11,
+    "views": 336
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4051",
+   "title": "[BIP Draft] P2MR fields for PSBT",
+   "url": "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-28",
+    "posts": 1,
+    "views": 196
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4052",
+   "title": "RegScript: A formally verified, register-based Bitcoin Script upgrade for post-quantum signatures",
+   "url": "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-28",
+    "posts": 3,
+    "views": 306
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4061",
+   "title": "Completing Waystone (P2MR): Post-Quantum Non-Aggregation, Two TRUC Policy Cliffs, and a Pure-Hash Fix for OP_CCV",
+   "url": "https://delvingbitcoin.org/t/completing-waystone-p2mr-post-quantum-non-aggregation-two-truc-policy-cliffs-and-a-pure-hash-fix-for-op-ccv/4061",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-28",
+    "posts": 2,
+    "views": 98
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4062",
+   "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+   "url": "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-28",
+    "posts": 17,
+    "views": 256
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4064",
+   "title": "Grin/Mimblewimble and how nothing is yet broken",
+   "url": "https://delvingbitcoin.org/t/grin-mimblewimble-and-how-nothing-is-yet-broken/4064",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-28",
+    "posts": 2,
+    "views": 80
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4090",
+   "title": "Post-Quantum Payjoin Message Encryption",
+   "url": "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-29",
+    "posts": 1,
+    "views": 57
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4092",
+   "title": "Evaluating SHRINCS on DIY Hardware Wallets (Part 1): Signing Performance, Optimizations, and Stateful Counter Constraints",
+   "url": "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-29",
+    "posts": 1,
+    "views": 54
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30963",
+   "title": "ERC-8587: Follower Accounts",
+   "url": "https://ethereum-magicians.org/t/erc-8587-follower-accounts/30963",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-25",
+    "posts": 5,
+    "views": 92
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30968",
+   "title": "Tokyo Work Protocol: a small escrow interface for agent and human jobs, with an exit from every state",
+   "url": "https://ethereum-magicians.org/t/tokyo-work-protocol-a-small-escrow-interface-for-agent-and-human-jobs-with-an-exit-from-every-state/30968",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-26",
+    "posts": 10,
+    "views": 110
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30969",
+   "title": "Rolling-xmss: a post-quantum smart account with 572-byte hash-based signatures",
+   "url": "https://ethereum-magicians.org/t/rolling-xmss-a-post-quantum-smart-account-with-572-byte-hash-based-signatures/30969",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-26",
+    "posts": 5,
+    "views": 70
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30970",
+   "title": "EIP-8586: Application Code for Keyed Accounts",
+   "url": "https://ethereum-magicians.org/t/eip-8586-application-code-for-keyed-accounts/30970",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-26",
+    "posts": 1,
+    "views": 62
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30971",
+   "title": "All Core Devs - Consensus (ACDC) #195, January 7, 2027",
+   "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-195-january-7-2027/30971",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-26",
+    "posts": 1,
+    "views": 33
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30979",
+   "title": "ERC-8589: Swarm Meeting Protocol",
+   "url": "https://ethereum-magicians.org/t/erc-8589-swarm-meeting-protocol/30979",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-27",
+    "posts": 5,
+    "views": 84
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30980",
+   "title": "ASIN-HHC: a live verification-and-compensation protocol — open for testing and review",
+   "url": "https://ethereum-magicians.org/t/asin-hhc-a-live-verification-and-compensation-protocol-open-for-testing-and-review/30980",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-27",
+    "posts": 1,
+    "views": 18
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30992",
+   "title": "EIP-8588: Disable Post-Quantum Material Registration",
+   "url": "https://ethereum-magicians.org/t/eip-8588-disable-post-quantum-material-registration/30992",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-28",
+    "posts": 1,
+    "views": 29
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30996",
+   "title": "Matching ERC-7540 claims to request IDs in a batch",
+   "url": "https://ethereum-magicians.org/t/matching-erc-7540-claims-to-request-ids-in-a-batch/30996",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-28",
+    "posts": 3,
+    "views": 29
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:30998",
+   "title": "All Core Devs - Testing (ACDT) #110, Jan 4, 2027",
+   "url": "https://ethereum-magicians.org/t/all-core-devs-testing-acdt-110-jan-4-2027/30998",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-28",
+    "posts": 1,
+    "views": 15
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31015",
+   "title": "New EIP: intent contracts",
+   "url": "https://ethereum-magicians.org/t/new-eip-intent-contracts/31015",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-29",
+    "posts": 1,
+    "views": 31
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31016",
+   "title": "EIP-8592: Frame-Scoped SSTORE Write Firewall",
+   "url": "https://ethereum-magicians.org/t/eip-8592-frame-scoped-sstore-write-firewall/31016",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-29",
+    "posts": 1,
+    "views": 46
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31026",
+   "title": "ERC-8593: Accounts with Rolling One-Time Keys",
+   "url": "https://ethereum-magicians.org/t/erc-8593-accounts-with-rolling-one-time-keys/31026",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-29",
+    "posts": 5,
+    "views": 30
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26545",
+   "title": "A DoS with no attacker: two inscription mints left X Layer 128 MB behind",
+   "url": "https://ethresear.ch/t/a-dos-with-no-attacker-two-inscription-mints-left-x-layer-128-mb-behind/26545",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-25",
+    "posts": 1,
+    "views": 231
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26558",
+   "title": "Native Post-Quantum Stealth Accounts on EIP-8141 Frame Transactions with Groth16 Privacy Pools Proofs of Innocence",
+   "url": "https://ethresear.ch/t/native-post-quantum-stealth-accounts-on-eip-8141-frame-transactions-with-groth16-privacy-pools-proofs-of-innocence/26558",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-27",
+    "posts": 8,
+    "views": 168
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26561",
+   "title": "Sponsored EIP-7702 stealth sweeps with an optional Groth16 Proof of Innocence",
+   "url": "https://ethresear.ch/t/sponsored-eip-7702-stealth-sweeps-with-an-optional-groth16-proof-of-innocence/26561",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-27",
+    "posts": 1,
+    "views": 46
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26565",
+   "title": "Verifying Falcon-signed validator headers on Ethereum and Base with a custom STARK verifier: design, gas measurements, recursive follow-up and staged L2 rollout",
+   "url": "https://ethresear.ch/t/verifying-falcon-signed-validator-headers-on-ethereum-and-base-with-a-custom-stark-verifier-design-gas-measurements-recursive-follow-up-and-staged-l2-rollout/26565",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-27",
+    "posts": 2,
+    "views": 118
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26566",
+   "title": "Smart Contracts: Immutable Specifications, Mutable Implementations",
+   "url": "https://ethresear.ch/t/smart-contracts-immutable-specifications-mutable-implementations/26566",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-27",
+    "posts": 4,
+    "views": 97
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26568",
+   "title": "CVE-Hardened 101k-R1CS secp256k1 ECDSA and Poseidon2 GLV-RLC Batch-PLUME (K=8 in 2^21 PLONK FFT) on BN254 in gnark + Lean 4",
+   "url": "https://ethresear.ch/t/cve-hardened-101k-r1cs-secp256k1-ecdsa-and-poseidon2-glv-rlc-batch-plume-k-8-in-2-21-plonk-fft-on-bn254-in-gnark-lean-4/26568",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-28",
+    "posts": 1,
+    "views": 28
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26571",
+   "title": "Intent based pq smart contracts",
+   "url": "https://ethresear.ch/t/intent-based-pq-smart-contracts/26571",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-28",
+    "posts": 5,
+    "views": 64
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26574",
+   "title": "Two-Axis Orthogonal Fenced High Availability for Stateful leanXMSS Validators (with TLA+/TLC Proof)",
+   "url": "https://ethresear.ch/t/two-axis-orthogonal-fenced-high-availability-for-stateful-leanxmss-validators-with-tla-tlc-proof/26574",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-29",
+    "posts": 1,
+    "views": 35
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:ethresear.ch:26575",
+   "title": "Policy-Bound Mandates for Autonomous Agents: Commitment-Backed Spend Caps, Payee-Bound Allowlists, and Epoch Kill-Switches",
+   "url": "https://ethresear.ch/t/policy-bound-mandates-for-autonomous-agents-commitment-backed-spend-caps-payee-bound-allowlists-and-epoch-kill-switches/26575",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-29",
+    "posts": 1,
+    "views": 42
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:forum.polygon.technology:22903",
+   "title": "Estimating Cost to Develop a Fleet Management App for 2027: A Buyer's Checklist",
+   "url": "https://forum.polygon.technology/t/estimating-cost-to-develop-a-fleet-management-app-for-2027-a-buyers-checklist/22903",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-26",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
+  },
+  {
+   "key": "forum:forum.polygon.technology:22916",
+   "title": "Fleetio vs Custom-Built Fleet Software: Pros and Cons for 2027",
+   "url": "https://forum.polygon.technology/t/fleetio-vs-custom-built-fleet-software-pros-and-cons-for-2027/22916",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-29",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-30"
   }
  ],
  "seen": {
@@ -9264,6 +8908,15 @@
    "forum:delvingbitcoin.org:3994",
    "forum:delvingbitcoin.org:3995",
    "forum:delvingbitcoin.org:3997",
+   "forum:delvingbitcoin.org:4040",
+   "forum:delvingbitcoin.org:4041",
+   "forum:delvingbitcoin.org:4051",
+   "forum:delvingbitcoin.org:4052",
+   "forum:delvingbitcoin.org:4061",
+   "forum:delvingbitcoin.org:4062",
+   "forum:delvingbitcoin.org:4064",
+   "forum:delvingbitcoin.org:4090",
+   "forum:delvingbitcoin.org:4092",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -9465,6 +9118,19 @@
    "forum:ethereum-magicians.org:30949",
    "forum:ethereum-magicians.org:30951",
    "forum:ethereum-magicians.org:30953",
+   "forum:ethereum-magicians.org:30963",
+   "forum:ethereum-magicians.org:30968",
+   "forum:ethereum-magicians.org:30969",
+   "forum:ethereum-magicians.org:30970",
+   "forum:ethereum-magicians.org:30971",
+   "forum:ethereum-magicians.org:30979",
+   "forum:ethereum-magicians.org:30980",
+   "forum:ethereum-magicians.org:30992",
+   "forum:ethereum-magicians.org:30996",
+   "forum:ethereum-magicians.org:30998",
+   "forum:ethereum-magicians.org:31015",
+   "forum:ethereum-magicians.org:31016",
+   "forum:ethereum-magicians.org:31026",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -9575,6 +9241,15 @@
    "forum:ethresear.ch:26526",
    "forum:ethresear.ch:26527",
    "forum:ethresear.ch:26534",
+   "forum:ethresear.ch:26545",
+   "forum:ethresear.ch:26558",
+   "forum:ethresear.ch:26561",
+   "forum:ethresear.ch:26565",
+   "forum:ethresear.ch:26566",
+   "forum:ethresear.ch:26568",
+   "forum:ethresear.ch:26571",
+   "forum:ethresear.ch:26574",
+   "forum:ethresear.ch:26575",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -9718,6 +9393,8 @@
    "forum:forum.polygon.technology:22877",
    "forum:forum.polygon.technology:22879",
    "forum:forum.polygon.technology:22888",
+   "forum:forum.polygon.technology:22903",
+   "forum:forum.polygon.technology:22916",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",

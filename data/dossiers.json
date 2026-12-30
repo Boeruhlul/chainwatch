@@ -23871,7 +23871,7 @@
     "n:gatelayer"
    ],
    "firstSeen": "2026-12-21",
-   "lastActivity": "2026-12-21",
+   "lastActivity": "2026-12-30",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -23897,6 +23897,33 @@
      "what": "viem: mainnet · ID 10088",
      "url": "https://github.com/wevm/viem/blob/main/src/chains/definitions/gateLayer.ts",
      "strength": "running"
+    },
+    {
+     "date": "2026-12-30",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0x72bd59a7…",
+     "url": "https://www.gatescan.org/gatelayer/address/0x72bd59a79ab79d6326b7c2424188978ee5c103f3",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-30",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0xd67f69fc…",
+     "url": "https://www.gatescan.org/gatelayer/address/0xd67f69fc09872580a4453a69a436574651220dff",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-30",
+     "source": "ecosystem",
+     "family": "onchain",
+     "kind": "eco",
+     "what": "ecosystem: DEX (Uniswap v2-fork) 0xf2775da4…",
+     "url": "https://www.gatescan.org/gatelayer/address/0xf2775da4226d1017fadef1a6f3f717ccbdfbfcff",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -23911,6 +23938,7 @@
    "confidence": "A",
    "reasons": [
     "draaiend netwerk aangetoond (ecosystem: launchpad-kandidaat 0x20c003c5…)",
+    "DEX op de chain gevonden",
     "launchpad-kandidaat op de chain"
    ],
    "families": [
@@ -23919,7 +23947,23 @@
    ],
    "liveRpc": "https://gatelayer-mainnet.gatenode.cc",
    "eco": {
-    "dex": [],
+    "dex": [
+     {
+      "addr": "0xf2775da4226d1017fadef1a6f3f717ccbdfbfcff",
+      "type": "Uniswap v2-fork",
+      "date": "2026-12-30"
+     },
+     {
+      "addr": "0xd67f69fc09872580a4453a69a436574651220dff",
+      "type": "Uniswap v2-fork",
+      "date": "2026-12-30"
+     },
+     {
+      "addr": "0x72bd59a79ab79d6326b7c2424188978ee5c103f3",
+      "type": "Uniswap v2-fork",
+      "date": "2026-12-30"
+     }
+    ],
     "launchpad": [
      {
       "addr": "0x20c003c52b538882a28fa06b687ddfb31b7bcf4e",
@@ -24566,7 +24610,7 @@
     "n:upbitl2"
    ],
    "firstSeen": "2026-10-15",
-   "lastActivity": "2026-12-26",
+   "lastActivity": "2026-12-30",
    "stage": "draait",
    "stageHistory": [
     {
@@ -37008,12 +37052,13 @@
     "d:maroo.io",
     "id:410",
     "id:41001",
+    "id:4100101",
     "n:hashedmaroo",
     "n:maroo",
     "n:maroopreview"
    ],
    "firstSeen": "2026-11-02",
-   "lastActivity": "2026-11-21",
+   "lastActivity": "2026-12-30",
    "stage": "mainnet",
    "stageHistory": [
     {
@@ -37082,6 +37127,15 @@
      "url": "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-41001.json",
      "noRpc": true,
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-30",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 4100101",
+     "url": "https://github.com/ethereum-lists/chains/pull/9361",
+     "strength": "technical"
     }
    ],
    "architecture": "Soevereine L1 · OKRW-stablecoin als settlement, programmable compliance, ZK-pri…",
@@ -37123,10 +37177,15 @@
    ],
    "chainIds": [
     "410",
-    "41001"
+    "41001",
+    "4100101"
    ],
    "website": "https://maroo.io",
-   "mainnetSince": "2026-11-21"
+   "mainnetSince": "2026-11-21",
+   "rpc": [
+    "https://rpc-testnet.maroo.io"
+   ],
+   "explorer": "https://explorer-testnet.maroo.io"
   },
   "martijnwiptangoagenda": {
    "id": "martijnwiptangoagenda",
