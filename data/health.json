@@ -12,9 +12,7 @@
     "ok": true
   },
   "ct-hostnames": {
-    "ok": false,
-    "error": "crt.sh onbereikbaar — rpc-mainnet.%: HTTP 502 voor https://crt.sh/?q=rpc-mainnet.%25&output=json; sequencer.%: This operation was aborted",
-    "failingSince": "2026-12-29T16:08:19.186Z",
+    "ok": true,
     "lastNotifiedAt": "2026-12-24T20:05:55.545Z"
   },
   "blob-submitters": {

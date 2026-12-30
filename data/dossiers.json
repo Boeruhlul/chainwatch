@@ -34472,6 +34472,54 @@
     "register"
    ]
   },
+  "litedriveevm": {
+   "id": "litedriveevm",
+   "name": "LiteDrive EVM",
+   "aliases": [
+    "LiteDrive EVM"
+   ],
+   "keys": [
+    "d:litedrive.io",
+    "id:8442",
+    "n:litedriveevm"
+   ],
+   "firstSeen": "2026-12-30",
+   "lastActivity": "2026-12-30",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-30"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-30",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 8442",
+     "url": "https://github.com/ethereum-lists/chains/pull/9362",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "8442"
+   ],
+   "website": "https://litedrive.io",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.litedrive.io"
+   ],
+   "explorer": "https://explorer.litedrive.io",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "litvm": {
    "id": "litvm",
    "name": "LitVM",
@@ -75518,6 +75566,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-29"
+  "lastSent": "2026-12-30"
  }
 }

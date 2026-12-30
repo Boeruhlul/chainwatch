@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-29",
+ "lastSent": "2026-12-30",
  "health": {
   "verified-contracts": {
    "ok": false,
@@ -7015,7 +7015,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:4041",
@@ -7029,7 +7030,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:delvingbitcoin.org:4051",
@@ -7043,7 +7045,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:4052",
@@ -7057,7 +7060,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:delvingbitcoin.org:4061",
@@ -7071,7 +7075,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:delvingbitcoin.org:4062",
@@ -7085,7 +7090,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:4064",
@@ -7099,7 +7105,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:delvingbitcoin.org:4090",
@@ -7113,7 +7120,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:delvingbitcoin.org:4092",
@@ -7127,7 +7135,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30963",
@@ -7141,7 +7150,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30968",
@@ -7155,7 +7165,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30969",
@@ -7169,7 +7180,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethereum-magicians.org:30970",
@@ -7183,7 +7195,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30971",
@@ -7197,7 +7210,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30979",
@@ -7211,7 +7225,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30980",
@@ -7225,7 +7240,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30992",
@@ -7239,7 +7255,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethereum-magicians.org:30996",
@@ -7253,7 +7270,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:30998",
@@ -7267,7 +7285,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:31015",
@@ -7281,7 +7300,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethereum-magicians.org:31016",
@@ -7295,7 +7315,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": "frame"
   },
   {
    "key": "forum:ethereum-magicians.org:31026",
@@ -7309,7 +7330,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26545",
@@ -7323,7 +7345,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26558",
@@ -7337,7 +7360,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": "postquantum"
   },
   {
    "key": "forum:ethresear.ch:26561",
@@ -7351,7 +7375,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26565",
@@ -7365,7 +7390,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26566",
@@ -7379,7 +7405,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26568",
@@ -7393,7 +7420,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26571",
@@ -7407,7 +7435,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26574",
@@ -7421,7 +7450,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:ethresear.ch:26575",
@@ -7435,7 +7465,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22903",
@@ -7449,7 +7480,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   },
   {
    "key": "forum:forum.polygon.technology:22916",
@@ -7463,7 +7495,8 @@
    },
    "cat": "techniek",
    "src": "forums",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "dossier": null
   }
  ],
  "seen": {
