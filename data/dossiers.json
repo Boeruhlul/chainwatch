@@ -7848,7 +7848,7 @@
     "n:atveno"
    ],
    "firstSeen": "2026-12-14",
-   "lastActivity": "2026-12-22",
+   "lastActivity": "2026-12-31",
    "stage": "testnet",
    "stageHistory": [
     {
@@ -7892,6 +7892,15 @@
      "url": "https://github.com/ethereum-lists/chains/pull/9320",
      "testnetName": true,
      "strength": "running"
+    },
+    {
+     "date": "2026-12-31",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 20261117",
+     "url": "https://github.com/ethereum-lists/chains/pull/9370",
+     "strength": "technical"
     }
    ],
    "confidence": "A",
@@ -7910,7 +7919,8 @@
    "rpc": [
     "https://rpc-testnet.atveno.ai"
    ],
-   "liveRpc": "https://rpc-testnet.atveno.ai"
+   "liveRpc": "https://rpc-testnet.atveno.ai",
+   "explorer": "https://scan.atveno.ai"
   },
   "aultblockchain": {
    "id": "aultblockchain",
@@ -63606,10 +63616,14 @@
    ],
    "firstSeen": "2026-12-31",
    "lastActivity": "2026-12-31",
-   "stage": "aangekondigd",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
+     "date": "2026-12-31"
+    },
+    {
+     "stage": "draait",
      "date": "2026-12-31"
     }
    ],
@@ -63622,6 +63636,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 77771",
      "url": "https://github.com/ethereum-lists/chains/pull/9369",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-31",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 77771",
+     "url": "https://github.com/ethereum-lists/chains/pull/9369",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -63633,13 +63656,14 @@
     "https://rpc.shimonay.xyz"
    ],
    "explorer": "https://shimonay.xyz/explorer.html#",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 77771)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.shimonay.xyz"
   },
   "shin09gitmaterialsidentifiabilitystudies": {
    "id": "shin09gitmaterialsidentifiabilitystudies",
@@ -80057,6 +80081,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-30"
+  "lastSent": "2026-12-31"
  }
 }

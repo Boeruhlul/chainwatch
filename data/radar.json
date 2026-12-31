@@ -1,5 +1,5 @@
 {
- "lastSent": "2026-12-30",
+ "lastSent": "2026-12-31",
  "health": {
   "verified-contracts": {
    "ok": false,
@@ -6517,6 +6517,433 @@
    "src": "forums",
    "date": "2026-12-30",
    "dossier": null
+  },
+  {
+   "key": "chaincontract:atveno:0x14f2982d601c9458f93bd70b218933a6f8165e7b",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SafeProxyFactory op Atveno",
+   "url": "https://scan.atveno.ai/address/0x14f2982d601c9458f93bd70b218933a6f8165e7b",
+   "meta": {
+    "chain": "Atveno",
+    "addr": "0x14f2982d601c9458f93bd70b218933a6f8165e7b"
+   },
+   "date": "2026-12-31",
+   "dossier": "atveno"
+  },
+  {
+   "key": "chaincontract:atveno:0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "SafeProxyFactory op Atveno",
+   "url": "https://scan.atveno.ai/address/0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67",
+   "meta": {
+    "chain": "Atveno",
+    "addr": "0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67"
+   },
+   "date": "2026-12-31",
+   "dossier": "atveno"
+  },
+  {
+   "key": "chaincontract:atveno:0xa6b71e26c5e0845f74c812102ca7114b6a896ab2",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GnosisSafeProxyFactory op Atveno",
+   "url": "https://scan.atveno.ai/address/0xa6b71e26c5e0845f74c812102ca7114b6a896ab2",
+   "meta": {
+    "chain": "Atveno",
+    "addr": "0xa6b71e26c5e0845f74c812102ca7114b6a896ab2"
+   },
+   "date": "2026-12-31",
+   "dossier": "atveno"
+  },
+  {
+   "key": "chaincontract:atveno:0xc22834581ebc8527d974f8a1c97e1bea4ef910bc",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "GnosisSafeProxyFactory op Atveno",
+   "url": "https://scan.atveno.ai/address/0xc22834581ebc8527d974f8a1c97e1bea4ef910bc",
+   "meta": {
+    "chain": "Atveno",
+    "addr": "0xc22834581ebc8527d974f8a1c97e1bea4ef910bc"
+   },
+   "date": "2026-12-31",
+   "dossier": "atveno"
+  },
+  {
+   "key": "forum:community.starknet.io:116640",
+   "title": "[SNIP] Falcon-512 keys from a BIP-39 mnemonic",
+   "url": "https://community.starknet.io/t/snip-falcon-512-keys-from-a-bip-39-mnemonic/116640",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 14
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:community.starknet.io:116641",
+   "title": "Fully native Starknet app for Trezor, including post-quantum and shielded accounts",
+   "url": "https://community.starknet.io/t/fully-native-starknet-app-for-trezor-including-post-quantum-and-shielded-accounts/116641",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 17
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": "postquantum"
+  },
+  {
+   "key": "forum:community.starknet.io:116642",
+   "title": "MIESC for Cairo: open-source, multi-tool security analysis for Starknet contracts (feedback welcome)",
+   "url": "https://community.starknet.io/t/miesc-for-cairo-open-source-multi-tool-security-analysis-for-starknet-contracts-feedback-welcome/116642",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 8
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:community.starknet.io:116646",
+   "title": "StarkHub: an open STRK bounty board for Starknet education",
+   "url": "https://community.starknet.io/t/starkhub-an-open-strk-bounty-board-for-starknet-education/116646",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:community.starknet.io:116648",
+   "title": "Introducing KuboFun — An Ecosystem DeFi Platform on Starknet",
+   "url": "https://community.starknet.io/t/introducing-kubofun-an-ecosystem-defi-platform-on-starknet/116648",
+   "meta": {
+    "forum": "community.starknet.io",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 6
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4106",
+   "title": "A census for home mining",
+   "url": "https://delvingbitcoin.org/t/a-census-for-home-mining/4106",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 63
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4108",
+   "title": "Waystone Updates",
+   "url": "https://delvingbitcoin.org/t/waystone-updates/4108",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-30",
+    "posts": 21,
+    "views": 1672
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4111",
+   "title": "Predicated SHRINCS",
+   "url": "https://delvingbitcoin.org/t/predicated-shrincs/4111",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-30",
+    "posts": 3,
+    "views": 401
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4113",
+   "title": "Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft & Reference Implementation)",
+   "url": "https://delvingbitcoin.org/t/introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation/4113",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 93
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": "postquantum"
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4127",
+   "title": "TREADSTONE - Maximal optionality with supreme security via decentralized tripwires!",
+   "url": "https://delvingbitcoin.org/t/treadstone-maximal-optionality-with-supreme-security-via-decentralized-tripwires/4127",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-30",
+    "posts": 2,
+    "views": 77
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4135",
+   "title": "What is the shape of Bitcoin's full PQ migration?",
+   "url": "https://delvingbitcoin.org/t/what-is-the-shape-of-bitcoins-full-pq-migration/4135",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-31",
+    "posts": 2,
+    "views": 86
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:delvingbitcoin.org:4141",
+   "title": "A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
+   "url": "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141",
+   "meta": {
+    "forum": "delvingbitcoin.org",
+    "created": "2026-12-31",
+    "posts": 4,
+    "views": 50
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31031",
+   "title": "ERC-8580: Private Account Abstraction",
+   "url": "https://ethereum-magicians.org/t/erc-8580-private-account-abstraction/31031",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-30",
+    "posts": 5,
+    "views": 58
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31036",
+   "title": "EIP-8595: SHAKE Beacon Block Root in the EVM",
+   "url": "https://ethereum-magicians.org/t/eip-8595-shake-beacon-block-root-in-the-evm/31036",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 38
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31037",
+   "title": "ERC-8596: Conservation of Authority Migration Gate",
+   "url": "https://ethereum-magicians.org/t/erc-8596-conservation-of-authority-migration-gate/31037",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 24
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31043",
+   "title": "Should an ERC-7540 claim job stop if another operator has already claimed?",
+   "url": "https://ethereum-magicians.org/t/should-an-erc-7540-claim-job-stop-if-another-operator-has-already-claimed/31043",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 24
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31046",
+   "title": "Protocol-Enforced Account Spending Limits",
+   "url": "https://ethereum-magicians.org/t/protocol-enforced-account-spending-limits/31046",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-30",
+    "posts": 5,
+    "views": 64
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31051",
+   "title": "EIP-8591: System Registry",
+   "url": "https://ethereum-magicians.org/t/eip-8591-system-registry/31051",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 11
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31059",
+   "title": "Activation for Dual Nature Token Pairs",
+   "url": "https://ethereum-magicians.org/t/activation-for-dual-nature-token-pairs/31059",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-31",
+    "posts": 1,
+    "views": 27
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethereum-magicians.org:31074",
+   "title": "K-star name for Consensus Layer upgrade",
+   "url": "https://ethereum-magicians.org/t/k-star-name-for-consensus-layer-upgrade/31074",
+   "meta": {
+    "forum": "ethereum-magicians.org",
+    "created": "2026-12-31",
+    "posts": 1,
+    "views": 13
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethresear.ch:26578",
+   "title": "The 3 party problem",
+   "url": "https://ethresear.ch/t/the-3-party-problem/26578",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 53
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:ethresear.ch:26580",
+   "title": "Migration for Independently-Generated Non-BIP39 & Never Used EOAs",
+   "url": "https://ethresear.ch/t/migration-for-independently-generated-non-bip39-never-used-eoas/26580",
+   "meta": {
+    "forum": "ethresear.ch",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 37
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:forum.arbitrum.foundation:31829",
+   "title": "ArbitrumDAO Wrapped 2026",
+   "url": "https://forum.arbitrum.foundation/t/arbitrumdao-wrapped-2026/31829",
+   "meta": {
+    "forum": "forum.arbitrum.foundation",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 9
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:forum.cosmos.network:17847",
+   "title": "Anyone using a 12V car fridge with a small solar setup on weekend trips?",
+   "url": "https://forum.cosmos.network/t/anyone-using-a-12v-car-fridge-with-a-small-solar-setup-on-weekend-trips/17847",
+   "meta": {
+    "forum": "forum.cosmos.network",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 12
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
+  },
+  {
+   "key": "forum:forum.polygon.technology:22919",
+   "title": "Best Manhattan WMS Alternatives in 2027 for Growing Businesses",
+   "url": "https://forum.polygon.technology/t/best-manhattan-wms-alternatives-in-2027-for-growing-businesses/22919",
+   "meta": {
+    "forum": "forum.polygon.technology",
+    "created": "2026-12-30",
+    "posts": 1,
+    "views": 12
+   },
+   "cat": "techniek",
+   "src": "forums",
+   "date": "2026-12-31",
+   "dossier": null
   }
  ],
  "seen": {
@@ -6555,6 +6982,10 @@
    "chaincontract:anychain:0xe2d40233db57f8efde57534fa9cb61b2ce2eecaa",
    "chaincontract:anychain:0xea2ecdfb6cc34402db7e88934e799066d9afc491",
    "chaincontract:anychain:0xef364e2cfcb64bd07018bade712cc991e760b7b9",
+   "chaincontract:atveno:0x14f2982d601c9458f93bd70b218933a6f8165e7b",
+   "chaincontract:atveno:0x4e1dcf7ad4e460cfd30791ccc4f9c8a4f820ec67",
+   "chaincontract:atveno:0xa6b71e26c5e0845f74c812102ca7114b6a896ab2",
+   "chaincontract:atveno:0xc22834581ebc8527d974f8a1c97e1bea4ef910bc",
    "chaincontract:blenonetwork:0x03e74f5cf51a8c5ed87d60f2ebb1da96b66ec427",
    "chaincontract:blenonetwork:0x25e981bceb057875f050d8ccf3e053479a5d2bd6",
    "chaincontract:blenonetwork:0xdf8bf9a78e76fe08dfd96029218546b830d21ceb",
@@ -7804,6 +8235,11 @@
    "forum:community.starknet.io:116564",
    "forum:community.starknet.io:116568",
    "forum:community.starknet.io:116585",
+   "forum:community.starknet.io:116640",
+   "forum:community.starknet.io:116641",
+   "forum:community.starknet.io:116642",
+   "forum:community.starknet.io:116646",
+   "forum:community.starknet.io:116648",
    "forum:delvingbitcoin.org:2967",
    "forum:delvingbitcoin.org:2969",
    "forum:delvingbitcoin.org:2970",
@@ -7970,6 +8406,13 @@
    "forum:delvingbitcoin.org:4064",
    "forum:delvingbitcoin.org:4090",
    "forum:delvingbitcoin.org:4092",
+   "forum:delvingbitcoin.org:4106",
+   "forum:delvingbitcoin.org:4108",
+   "forum:delvingbitcoin.org:4111",
+   "forum:delvingbitcoin.org:4113",
+   "forum:delvingbitcoin.org:4127",
+   "forum:delvingbitcoin.org:4135",
+   "forum:delvingbitcoin.org:4141",
    "forum:ethereum-magicians.org:30038",
    "forum:ethereum-magicians.org:30039",
    "forum:ethereum-magicians.org:30040",
@@ -8184,6 +8627,14 @@
    "forum:ethereum-magicians.org:31015",
    "forum:ethereum-magicians.org:31016",
    "forum:ethereum-magicians.org:31026",
+   "forum:ethereum-magicians.org:31031",
+   "forum:ethereum-magicians.org:31036",
+   "forum:ethereum-magicians.org:31037",
+   "forum:ethereum-magicians.org:31043",
+   "forum:ethereum-magicians.org:31046",
+   "forum:ethereum-magicians.org:31051",
+   "forum:ethereum-magicians.org:31059",
+   "forum:ethereum-magicians.org:31074",
    "forum:ethresear.ch:26167",
    "forum:ethresear.ch:26169",
    "forum:ethresear.ch:26170",
@@ -8303,6 +8754,8 @@
    "forum:ethresear.ch:26571",
    "forum:ethresear.ch:26574",
    "forum:ethresear.ch:26575",
+   "forum:ethresear.ch:26578",
+   "forum:ethresear.ch:26580",
    "forum:forum.arbitrum.foundation:31604",
    "forum:forum.arbitrum.foundation:31605",
    "forum:forum.arbitrum.foundation:31606",
@@ -8329,6 +8782,7 @@
    "forum:forum.arbitrum.foundation:31813",
    "forum:forum.arbitrum.foundation:31817",
    "forum:forum.arbitrum.foundation:31822",
+   "forum:forum.arbitrum.foundation:31829",
    "forum:forum.celestia.org:2324",
    "forum:forum.celestia.org:2328",
    "forum:forum.celestia.org:2340",
@@ -8400,6 +8854,7 @@
    "forum:forum.cosmos.network:17795",
    "forum:forum.cosmos.network:17796",
    "forum:forum.cosmos.network:17802",
+   "forum:forum.cosmos.network:17847",
    "forum:forum.polygon.technology:22425",
    "forum:forum.polygon.technology:22428",
    "forum:forum.polygon.technology:22441",
@@ -8448,6 +8903,7 @@
    "forum:forum.polygon.technology:22888",
    "forum:forum.polygon.technology:22903",
    "forum:forum.polygon.technology:22916",
+   "forum:forum.polygon.technology:22919",
    "forum:forum.solana.com:5268",
    "forum:forum.solana.com:5320",
    "forum:forum.solana.com:5329",
