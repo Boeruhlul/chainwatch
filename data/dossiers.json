@@ -2535,12 +2535,13 @@
    "keys": [
     "d:aere.network",
     "gh:aerenetwork2800",
+    "id:2800",
     "id:28001",
     "n:aerenetwork"
    ],
    "firstSeen": "2026-12-17",
-   "lastActivity": "2026-12-18",
-   "stage": "testnet",
+   "lastActivity": "2026-12-31",
+   "stage": "mainnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
@@ -2549,6 +2550,10 @@
     {
      "stage": "testnet",
      "date": "2026-12-18"
+    },
+    {
+     "stage": "mainnet",
+     "date": "2026-12-31"
     }
    ],
    "evidence": [
@@ -2587,15 +2592,35 @@
      "what": "github-discovery: aanwijzing · github-config",
      "url": "https://github.com/AereNetwork2800/aere-node",
      "strength": "technical"
+    },
+    {
+     "date": "2026-12-31",
+     "source": "viem",
+     "family": "code",
+     "kind": "mainnet",
+     "what": "viem: mainnet · ID 2800",
+     "url": "https://github.com/wevm/viem/blob/main/src/chains/definitions/aere.ts",
+     "strength": "running"
+    },
+    {
+     "date": "2026-12-31",
+     "source": "viem",
+     "family": "code",
+     "kind": "testnet",
+     "what": "viem: testnet · ID 28001",
+     "url": "https://github.com/wevm/viem/blob/main/src/chains/definitions/aereTestnet.ts",
+     "strength": "running"
     }
    ],
    "chainIds": [
-    "28001"
+    "28001",
+    "2800"
    ],
    "website": "https://aere.network",
    "architecture": "EVM",
    "rpc": [
-    "https://testnet-rpc.aere.network"
+    "https://testnet-rpc.aere.network",
+    "https://rpc.aere.network"
    ],
    "confidence": "A",
    "reasons": [
@@ -2603,9 +2628,12 @@
    ],
    "families": [
     "register",
-    "github"
+    "github",
+    "code"
    ],
-   "liveRpc": "https://testnet-rpc.aere.network"
+   "liveRpc": "https://testnet-rpc.aere.network",
+   "explorer": "https://explorer.aere.network",
+   "mainnetSince": "2026-12-31"
   },
   "aether": {
    "id": "aether",
@@ -14750,6 +14778,54 @@
    ],
    "families": [
     "github"
+   ]
+  },
+  "cidenetwork": {
+   "id": "cidenetwork",
+   "name": "CIDE Network",
+   "aliases": [
+    "CIDE Network"
+   ],
+   "keys": [
+    "d:cidenetwork.com",
+    "id:225225",
+    "n:cidenetwork"
+   ],
+   "firstSeen": "2026-12-31",
+   "lastActivity": "2026-12-31",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2026-12-31"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2026-12-31",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 225225",
+     "url": "https://github.com/ethereum-lists/chains/pull/9372",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "225225"
+   ],
+   "website": "https://cidenetwork.com",
+   "architecture": "EVM",
+   "rpc": [
+    "https://cidenetwork.com/relay/evm-rpc"
+   ],
+   "explorer": "https://cidenetwork.com/tr/explorer",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
    ]
   },
   "circlearc": {

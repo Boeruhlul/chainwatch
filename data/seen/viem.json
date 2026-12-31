@@ -11,6 +11,8 @@
   "viem:acria.ts",
   "viem:adf.ts",
   "viem:adi.ts",
+  "viem:aere.ts",
+  "viem:aereTestnet.ts",
   "viem:agungTestnet.ts",
   "viem:aioz.ts",
   "viem:alephZero.ts",
