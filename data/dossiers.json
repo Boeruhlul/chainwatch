@@ -14792,12 +14792,16 @@
     "n:cidenetwork"
    ],
    "firstSeen": "2026-12-31",
-   "lastActivity": "2026-12-31",
-   "stage": "aangekondigd",
+   "lastActivity": "2027-01-01",
+   "stage": "draait",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2026-12-31"
+    },
+    {
+     "stage": "draait",
+     "date": "2027-01-01"
     }
    ],
    "evidence": [
@@ -14809,6 +14813,15 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 225225",
      "url": "https://github.com/ethereum-lists/chains/pull/9372",
      "strength": "technical"
+    },
+    {
+     "date": "2027-01-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 225225",
+     "url": "https://github.com/ethereum-lists/chains/pull/9372",
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -14820,13 +14833,14 @@
     "https://cidenetwork.com/relay/evm-rpc"
    ],
    "explorer": "https://cidenetwork.com/tr/explorer",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 225225)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://cidenetwork.com/relay/evm-rpc"
   },
   "circlearc": {
    "id": "circlearc",
