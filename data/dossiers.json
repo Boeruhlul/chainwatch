@@ -53771,6 +53771,54 @@
     "github"
    ]
   },
+  "pado": {
+   "id": "pado",
+   "name": "PADO",
+   "aliases": [
+    "PADO"
+   ],
+   "keys": [
+    "d:pado.trade",
+    "id:1885430895",
+    "n:pado"
+   ],
+   "firstSeen": "2027-01-01",
+   "lastActivity": "2027-01-01",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2027-01-01"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2027-01-01",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 1885430895",
+     "url": "https://github.com/ethereum-lists/chains/pull/9373",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "1885430895"
+   ],
+   "website": "https://pado.trade",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.pado.trade"
+   ],
+   "explorer": "https://scan.pado.trade",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "pagachain": {
    "id": "pagachain",
    "name": "Pagachain",
@@ -82890,6 +82938,6 @@
  },
  "outbox": [],
  "digest": {
-  "lastSent": "2026-12-31"
+  "lastSent": "2027-01-01"
  }
 }
