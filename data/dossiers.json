@@ -35110,12 +35110,16 @@
     "n:kisinode"
    ],
    "firstSeen": "2027-01-01",
-   "lastActivity": "2027-01-01",
-   "stage": "aangekondigd",
+   "lastActivity": "2027-01-02",
+   "stage": "testnet",
    "stageHistory": [
     {
      "stage": "aangekondigd",
      "date": "2027-01-01"
+    },
+    {
+     "stage": "testnet",
+     "date": "2027-01-02"
     }
    ],
    "evidence": [
@@ -35127,6 +35131,16 @@
      "what": "ethlists-pr: chain-ID-aanvraag · ID 5474",
      "url": "https://github.com/ethereum-lists/chains/pull/9374",
      "strength": "technical"
+    },
+    {
+     "date": "2027-01-02",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "launched",
+     "what": "ethlists-pr: RPC antwoordt · ID 5474",
+     "url": "https://github.com/ethereum-lists/chains/pull/9374",
+     "testnetName": true,
+     "strength": "running"
     }
    ],
    "chainIds": [
@@ -35138,13 +35152,14 @@
     "https://rpc.kevincode.space"
    ],
    "explorer": "https://kisiscan.kevincode.space",
-   "confidence": "C",
+   "confidence": "A",
    "reasons": [
-    "één technisch signaal (register)"
+    "draaiend netwerk aangetoond (ethlists-pr: RPC antwoordt · ID 5474)"
    ],
    "families": [
     "register"
-   ]
+   ],
+   "liveRpc": "https://rpc.kevincode.space"
   },
   "kite": {
    "id": "kite",
