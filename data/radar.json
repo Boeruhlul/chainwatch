@@ -5078,6 +5078,30 @@
    "dossier": null
   },
   {
+   "key": "chaincontract:qms:0x60176b4848042ab73dfd56dec5092cbf4e30fa15",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QuantumSafeAccountFactoryNext op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x60176b4848042ab73dfd56dec5092cbf4e30fa15",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x60176b4848042ab73dfd56dec5092cbf4e30fa15"
+   },
+   "date": "2027-01-02"
+  },
+  {
+   "key": "chaincontract:qms:0x6786d51a36ebe706066de5b60a2168051482768d",
+   "src": "chain-contracts",
+   "cat": "contracten",
+   "title": "QMSGovernanceVoteStaking op QMS",
+   "url": "https://testnet.qmsscan.io/address/0x6786d51a36ebe706066de5b60a2168051482768d",
+   "meta": {
+    "chain": "QMS",
+    "addr": "0x6786d51a36ebe706066de5b60a2168051482768d"
+   },
+   "date": "2027-01-02"
+  },
+  {
    "key": "chaincontract:qms:0x97044718d7e8938d8c0c80ba62fab2ddecbccc5f",
    "src": "chain-contracts",
    "cat": "contracten",
@@ -6180,10 +6204,12 @@
    "chaincontract:qms:0x5cef4936a15b8831027f447b18daededf8fd5817",
    "chaincontract:qms:0x5d219ddbc30c2928e4f3d17b1250052798919973",
    "chaincontract:qms:0x5f3dbaa1d284a27a14e87fe3f421286059abda0c",
+   "chaincontract:qms:0x60176b4848042ab73dfd56dec5092cbf4e30fa15",
    "chaincontract:qms:0x60dd805d0af155dd34cbaee4cc9b9019832f83db",
    "chaincontract:qms:0x63b8db21f404188d47ec5a0157d4f2e67afc5a9d",
    "chaincontract:qms:0x63bc2009bf6bc07fdc1aeeae04ffbf827104d374",
    "chaincontract:qms:0x63f2f329e7d16c24a1e4c9cab5bb4fcd4a604f3a",
+   "chaincontract:qms:0x6786d51a36ebe706066de5b60a2168051482768d",
    "chaincontract:qms:0x681c993939baed7ce5c76f05df5c0592ba4905b1",
    "chaincontract:qms:0x6a74f04bc2d336ca9cbc33081a18c566ef4a48cb",
    "chaincontract:qms:0x6cb5ac4c0e6b77e21e819ba9d10937792495021b",

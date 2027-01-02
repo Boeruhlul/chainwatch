@@ -42376,6 +42376,54 @@
     "github"
    ]
   },
+  "mevonchain": {
+   "id": "mevonchain",
+   "name": "MEVONCHAIN",
+   "aliases": [
+    "MEVONCHAIN"
+   ],
+   "keys": [
+    "d:mevonchain.tech",
+    "id:95111",
+    "n:mevonchain"
+   ],
+   "firstSeen": "2027-01-02",
+   "lastActivity": "2027-01-02",
+   "stage": "aangekondigd",
+   "stageHistory": [
+    {
+     "stage": "aangekondigd",
+     "date": "2027-01-02"
+    }
+   ],
+   "evidence": [
+    {
+     "date": "2027-01-02",
+     "source": "ethlists-pr",
+     "family": "register",
+     "kind": "proposal",
+     "what": "ethlists-pr: chain-ID-aanvraag · ID 95111",
+     "url": "https://github.com/ethereum-lists/chains/pull/9378",
+     "strength": "technical"
+    }
+   ],
+   "chainIds": [
+    "95111"
+   ],
+   "website": "https://mevonchain.tech",
+   "architecture": "EVM",
+   "rpc": [
+    "https://rpc.mevonchain.tech"
+   ],
+   "explorer": "https://scan.mevonchain.tech",
+   "confidence": "C",
+   "reasons": [
+    "één technisch signaal (register)"
+   ],
+   "families": [
+    "register"
+   ]
+  },
   "mezo": {
    "id": "mezo",
    "name": "Mezo",
